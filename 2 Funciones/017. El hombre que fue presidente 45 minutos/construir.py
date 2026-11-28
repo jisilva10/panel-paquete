@@ -5,7 +5,7 @@ MOTOR = sys.argv[1]
 _d = os.path.abspath('.')
 while not os.path.isdir(os.path.join(_d, '.motor')) and _d != os.path.dirname(_d): _d = os.path.dirname(_d)
 S = os.path.join(_d, '.motor', 'sonidos') + os.sep; MUS = os.path.join(_d, '.motor', 'musica', 'historia.mp3')
-T = json.load(open(f'tiempos-{MOTOR}.json', encoding='utf8', errors='replace'))
+T = json.load(open(f'tiempos-{MOTOR}.json', encoding='cp1252'))  # voces.py lo escribe en cp1252 en Windows
 norm = lambda s: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode())
 PAL = [(norm(w['p']), w['a']) for l in T['lineas'] for w in l['palabras']]
 def W(p, k=1):

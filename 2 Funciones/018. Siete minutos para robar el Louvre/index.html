@@ -61,7 +61,7 @@
       const VENT = 640;                 // la ventana por donde entraron
       const GAL0 = 1000, GAL1 = 1900;   // el tramo de la galería que se abre como casa de muñecas
       const CALLE = 2250;               // la huida
-      const CASETA = 3150;              // la caseta de vigilancia
+      const CASETA = -760;              // la caseta de vigilancia
       const cargarClip = (n) => { const a = []; for (let i = 1; i <= 90; i++) { const im = new Image(); im.src = `clips/${n}/${String(i).padStart(3, "0")}.jpg`; a.push(im); } return a; };
       const C_CAMION = cargarClip("camion"), C_ESCALERA = cargarClip("escalera"), C_TIARA = cargarClip("tiara"), C_COLLAR = cargarClip("collar");
       const FOTO = new Image(); FOTO.src = "fotos/corona.jpg";
@@ -83,27 +83,27 @@
       // ---------- la cámara (siempre se mueve un poco: parallax profundo) ----------
       function camara(t) {
         const K = [
-          [0, VENT - 60, GY - 200, 0.95],
-          [1.6, VENT + 40, PISO1 + 30, 1.25],                     // sube por la escalera hasta la ventana
-          [M.ventana + 0.8, VENT + 60, PISO1 + 40, 1.4],
+          [0, VENT - 60, GY - 260, 0.9],
+          [1.6, VENT + 60, PISO1 - 20, 1.08],                     // sube por la escalera hasta la ventana
+          [M.ventana + 0.8, VENT + 90, PISO1 - 10, 1.18],
           [M.domingo - 0.2, VENT - 40, GY - 420, 0.95],            // baja: la mañana del domingo, el camión
           [M.camion + 0.3, VENT - 180, GY - 360, 1.08],
           [M.escalera + 0.6, VENT - 140, GY - 400, 1.12],
           [M.reloj + 0.2, VENT - 80, GY - 420, 1.0],
-          [M.cuatro + 0.1, VENT + 60, PISO1 + 80, 1.2],            // los cuatro, arriba en la canasta
-          [M.cortan + 0.3, VENT + 120, PISO1 + 40, 1.45],
-          [M.vitrinas + 0.2, GAL0 + 420, PISO1 + 10, 1.25],        // de lado, adentro de la galería
-          [M.ocho + 0.2, GAL0 + 600, PISO1 - 10, 1.5],
-          [M.millones + 0.3, GAL0 + 640, PISO1 - 10, 1.55],
-          [M.escapan + 0.2, CALLE - 360, GY - 360, 1.0],          // la huida por la calle
-          [M.cae + 0.2, CALLE + 120, GY - 300, 1.2],
-          [M.emperatriz + 0.3, CALLE + 220, GY - 360, 1.15],
-          [M.lad.ini + 0.3, CALLE - 40, GY - 470, 1.5],            // el ladrón confiesa
-          [M.lad.fin + 0.1, CALLE - 20, GY - 470, 1.55],
-          [M.camaras + 0.4, CASETA - 30, GY - 380, 1.05],         // la caseta
+          [M.cuatro + 0.1, VENT - 20, PISO1 + 60, 1.15],            // los cuatro, arriba en la canasta
+          [M.cortan + 0.3, VENT + 0, PISO1 + 40, 1.4],
+          [M.vitrinas + 0.2, GAL0 + 450, PISO1 + 20, 1.15],        // de lado, adentro de la galería
+          [M.ocho + 0.2, GAL0 + 520, PISO1 + 10, 1.35],
+          [M.millones + 0.3, GAL0 + 600, PISO1 - 10, 1.4],
+          [M.escapan + 0.2, CALLE - 200, GY - 380, 0.95],          // la huida por la calle
+          [M.cae + 0.2, CALLE - 260, GY - 340, 1.1],
+          [M.emperatriz + 0.3, CALLE - 520, GY - 380, 1.1],
+          [M.lad.ini + 0.3, CALLE - 60, GY - 470, 1.45],            // el ladrón confiesa
+          [M.lad.fin + 0.1, CALLE - 40, GY - 470, 1.5],
+          [M.camaras + 1.0, CASETA - 30, GY - 380, 1.0],         // la caseta (de lado, hasta la otra punta)
           [M.contrasena + 0.1, CASETA + 60, GY - 470, 1.45],
           [M.louvre2 + 0.4, CASETA + 90, GY - 480, 1.75],
-          [M.siete2 + 0.6, VENT + 300, PISO1 + 60, 0.9],           // de vuelta a la ventana del principio
+          [M.siete2 + 0.6, VENT + 300, PISO1 + 40, 0.88],           // de vuelta a la ventana del principio
           [M.nadie + 0.4, VENT + 520, PISO1 + 40, 1.12],
           [M.fin, VENT + 560, PISO1 + 30, 1.16],
         ];
@@ -123,27 +123,27 @@
       }
 
       // ---------- el fondo en capas (cada una a su velocidad) ----------
-      function capa(g, cam, f, dibujar) { g.save(); g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * f * cam.z, 960 - (cam.y * (0.4 + 0.6 * f)) * cam.z); dibujar(g); g.restore(); }
+      function capa(g, cam, f, dibujar) { g.save(); g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * f * cam.z, 960 - cam.y * f * cam.z); dibujar(g); g.restore(); }
       function cielo(g, cam, t) {
         const noche = 0;
         const gr = g.createLinearGradient(0, 0, 0, 1920); gr.addColorStop(0, "#86bde6"); gr.addColorStop(0.6, "#d6e8ef"); gr.addColorStop(1, "#f3dfb8");
         g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
         // capa 1: nubes (casi quietas)
-        capa(g, cam, 0.06, (c) => { for (const [x, y, s] of [[100, 120, 1], [800, 40, 0.8], [1500, 160, 1.1], [2300, 60, 0.9], [3000, 140, 1]]) recorte(c, "nube" + x, 420, 200, 210, 100, (q) => forma(q, "#fffdf6", (p) => { p.ellipse(-70, 10, 90, 50, 0, 0, 7); p.ellipse(30, -10, 110, 62, 0, 0, 7); p.ellipse(120, 18, 70, 42, 0, 0, 7); }, 3), x, y, 0, s); });
+        capa(g, cam, 0.06, (c) => { for (const [x, y, s] of [[100, -560, 1], [800, -690, 0.8], [1500, -520, 1.1], [2300, -650, 0.9], [-600, -600, 1]]) recorte(c, "nube" + x, 420, 200, 210, 100, (q) => forma(q, "#fffdf6", (p) => { p.ellipse(-70, 10, 90, 50, 0, 0, 7); p.ellipse(30, -10, 110, 62, 0, 0, 7); p.ellipse(120, 18, 70, 42, 0, 0, 7); }, 3), x, y, 0, s); });
         // capa 2: París a lo lejos, con la torre Eiffel
         capa(g, cam, 0.2, (c) => {
           c.fillStyle = "#a9b7c9"; c.strokeStyle = INK; c.lineWidth = 3;
-          c.beginPath(); c.moveTo(-1200, 560); for (let x = -1200; x <= 3600; x += 90) { const h = 40 + rnd(x) * 90; c.lineTo(x, 560 - h); c.lineTo(x + 90, 560 - h); } c.lineTo(3600, 1400); c.lineTo(-1200, 1400); c.closePath(); c.fill(); c.stroke();
+          c.beginPath(); c.moveTo(-1200, -200); for (let x = -1200; x <= 3600; x += 90) { const h = 40 + rnd(x) * 90; c.lineTo(x, -200 - h); c.lineTo(x + 90, -200 - h); } c.lineTo(3600, 900); c.lineTo(-1200, 900); c.closePath(); c.fill(); c.stroke();
           recorte(c, "eiffel", 300, 760, 150, 740, (q) => {
             forma(q, "#8e9db3", (p) => { p.moveTo(-120, 0); p.quadraticCurveTo(-40, -260, -12, -640); p.lineTo(12, -640); p.quadraticCurveTo(40, -260, 120, 0); p.lineTo(70, 0); p.quadraticCurveTo(0, -120, -70, 0); p.closePath(); }, 4);
             q.strokeStyle = INK; q.lineWidth = 4; for (const y of [-200, -400]) { q.beginPath(); q.moveTo(-60 + (y + 400) * 0.1, y); q.lineTo(60 - (y + 400) * 0.1, y); q.stroke(); }
             forma(q, "#8e9db3", (p) => p.rect(-4, -700, 8, 60), 3);
-          }, 1500, 520, 0, 0.75);
+          }, 500, -200, 0, 0.75);
         });
         // capa 3: los techos de París más cerca, gris azulado
         capa(g, cam, 0.45, (c) => {
-          for (let i = 0; i < 26; i++) {
-            const x = -900 + i * 190, h = 150 + rnd(i + 2) * 120, y = 640;
+          for (let i = 0; i < 34; i++) {
+            const x = -1700 + i * 190, h = 150 + rnd(i + 2) * 120, y = -40;
             forma(c, i % 2 ? "#c7cdd6" : "#d4d6d9", (p) => { p.moveTo(x, y); p.lineTo(x, y - h); p.lineTo(x + 30, y - h - 50); p.lineTo(x + 160, y - h - 50); p.lineTo(x + 190, y - h); p.lineTo(x + 190, y); p.closePath(); }, 3);
             forma(c, "#7b8798", (p) => p.rect(x + 40, y - h - 80, 24, 34), 3);
             c.fillStyle = "#8aa0b8"; for (let k = 0; k < 3; k++) c.fillRect(x + 28 + k * 52, y - h + 30, 26, 40);
@@ -153,23 +153,24 @@
 
       // ---------- el Louvre (capa principal) ----------
       function fachada(g, t) {
-        const top = GY - 1000;
+        const top = GY - 820;
         // piedra
-        forma(g, "#e4d3ad", (p) => p.rect(-700, top, 4400, 1000), 6);
+        forma(g, "#e4d3ad", (p) => p.rect(-1500, top, 5200, 820), 6);
         // techo de pizarra
-        forma(g, "#7d8796", (p) => { p.moveTo(-700, top); p.lineTo(-640, top - 120); p.lineTo(3640, top - 120); p.lineTo(3700, top); p.closePath(); }, 6);
+        forma(g, "#7d8796", (p) => { p.moveTo(-1500, top); p.lineTo(-1440, top - 120); p.lineTo(3640, top - 120); p.lineTo(3700, top); p.closePath(); }, 6);
         // cornisas
-        g.fillStyle = "#cdb88c"; g.fillRect(-700, PISO1 + 230, 4400, 26); g.fillRect(-700, top + 40, 4400, 22);
-        g.strokeStyle = INK; g.lineWidth = 4; g.strokeRect(-700, PISO1 + 230, 4400, 26);
+        g.fillStyle = "#cdb88c"; g.fillRect(-1500, PISO1 + 230, 5200, 26);
+        g.strokeStyle = INK; g.lineWidth = 4; g.strokeRect(-1500, PISO1 + 230, 5200, 26);
         // ventanas: planta baja y primer piso (salvo el tramo de la galería y la ventana del robo)
-        for (let x = -560; x < 3600; x += 300) {
+        for (let x = -1360; x < 3600; x += 300) {
+          if (Math.abs(x - CASETA) < 400) continue;
           if (x > GAL0 - 120 && x < GAL1) continue;
           if (Math.abs(x - VENT) < 140) continue;
           ventanaPapel(g, x, PISO1, false);
           forma(g, "#9fb3c2", (p) => p.roundRect(x - 60, GY - 260, 120, 200, [60, 60, 0, 0]), 4);
         }
         // el letrero
-        g.save(); g.font = "54px Rye"; g.textAlign = "center"; g.fillStyle = INK; g.fillText("MUSÉE DU LOUVRE", 2300, top + 140); g.restore();
+        g.save(); g.font = "46px Rye"; g.textAlign = "center"; g.fillStyle = INK; g.fillText("MUSÉE DU LOUVRE", 2300, top + 62); g.restore();
       }
       function ventanaPapel(g, x, y, robo, abre = 0) {
         forma(g, "#cdb88c", (p) => p.rect(x - 92, y - 170, 184, 330), 4);
@@ -183,6 +184,12 @@
           // el vidrio cortado: un agujero oscuro que crece
           g.save(); g.globalAlpha = abre; forma(g, "#2a2230", (p) => { p.moveTo(x - 66, y + 136); p.lineTo(x - 60, y - 40); p.lineTo(x - 10, y - 90); p.lineTo(x + 50, y - 30); p.lineTo(x + 66, y + 136); p.closePath(); }, 4); g.restore();
         }
+      }
+      function flecha(g, t) {
+        const k = eBack(prog(t, 0.3, 0.8)), sale = eOut(prog(t, M.siete - 0.1, M.siete + 0.4));
+        if (k <= 0 || sale >= 1) return;
+        const x = VENT + 250 + Math.sin(t * 6) * 14, y = PISO1 - 40;
+        recorte(g, "flecha", 300, 160, 150, 80, (c) => forma(c, AMA, (p) => { p.moveTo(-120, -26); p.lineTo(20, -26); p.lineTo(20, -60); p.lineTo(120, 0); p.lineTo(20, 60); p.lineTo(20, 26); p.lineTo(-120, 26); p.closePath(); }), x, y, Math.PI, k * (1 - sale));
       }
       function ventanaRobo(g, t) {
         const abre = prog(t, M.cortan, M.cortan + 0.5);
@@ -204,12 +211,12 @@
         forma(g, "#7a2e2a", (p) => p.rect(GAL0, y0, w, y1 - y0), 5);
         // techo dorado con cuadros
         forma(g, "#d8a945", (p) => p.rect(GAL0, y0, w, 70), 4);
-        for (let x = GAL0 + 40; x < GAL1 - 60; x += 170) forma(g, "#5f8fb8", (p) => p.roundRect(x, y0 + 12, 120, 46, 10), 3);
+        
         // columnas doradas
         for (let x = GAL0 + 60; x < GAL1; x += 260) { forma(g, "#c99a3c", (p) => p.rect(x - 16, y0 + 70, 32, y1 - y0 - 70), 3); }
         // piso
         forma(g, "#6b4a32", (p) => p.rect(GAL0, y1 - 40, w, 40), 4);
-        g.save(); g.font = "40px Rye"; g.textAlign = "center"; g.fillStyle = AMA; g.fillText("GALERÍA DE APOLO", (GAL0 + GAL1) / 2 - 140, y0 + 120); g.restore();
+        g.save(); g.font = "40px Rye"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = INK; g.fillText("GALERÍA DE APOLO", GAL0 + 450, y0 + 37); g.restore();
         // vitrinas: con joyas hasta que las vacían
         vitrinas(g, t);
         // el muro de afuera que se pliega hacia arriba como una hoja de papel
@@ -223,41 +230,44 @@
       }
       function vitrinas(g, t) {
         const vaciar = t > M.vitOut;
-        const pos = [GAL0 + 220, GAL0 + 620];
-        pos.forEach((x, i) => {
-          const y = PISO1 + 190;
-          forma(g, "#4a3a2c", (p) => p.rect(x - 150, y - 90, 300, 90), 4);
-          // la joya de papel (hasta que se la llevan)
-          if (!vaciar || i === 1 && t < M.escapan - 0.6) {
-            if (i === 0) recorte(g, "tiaraP", 300, 160, 150, 120, (c) => { forma(c, "#d9dfe6", (p) => { p.moveTo(-110, 0); p.quadraticCurveTo(0, -90, 110, 0); p.lineTo(90, 8); p.quadraticCurveTo(0, -60, -90, 8); p.closePath(); }, 4); for (let k = -2; k <= 2; k++) forma(c, "#2fa36b", (p) => p.arc(k * 38, -40 + Math.abs(k) * 12, 13, 0, 7), 3); }, x, y - 110, 0, 0.9);
-            else recorte(g, "collarP", 300, 180, 150, 60, (c) => { c.strokeStyle = "#d9dfe6"; c.lineWidth = 12; c.beginPath(); c.arc(0, -30, 90, 0.2, Math.PI - 0.2); c.stroke(); for (let k = 0; k < 7; k++) { const a = 0.35 + k * 0.4; forma(c, "#2fa36b", (p) => p.arc(Math.cos(a) * 90, -30 + Math.sin(a) * 90 + 10, 14, 0, 7), 3); } }, x, y - 120, 0, 0.9);
+        const y = PISO1 + 190;
+        // dos vitrinas chicas a los lados, con joyas de papel
+        [[GAL0 + 130, 0], [GAL0 + 770, 1]].forEach(([x, i]) => {
+          forma(g, "#4a3a2c", (p) => p.rect(x - 100, y - 90, 200, 90), 4);
+          if (!vaciar) {
+            if (i === 0) recorte(g, "tiaraP", 300, 160, 150, 120, (c) => { forma(c, "#d9dfe6", (p) => { p.moveTo(-110, 0); p.quadraticCurveTo(0, -90, 110, 0); p.lineTo(90, 8); p.quadraticCurveTo(0, -60, -90, 8); p.closePath(); }, 4); for (let k = -2; k <= 2; k++) forma(c, "#2fa36b", (p) => p.arc(k * 38, -40 + Math.abs(k) * 12, 13, 0, 7), 3); }, x, y - 110, 0, 0.62);
+            else recorte(g, "collarP", 300, 180, 150, 60, (c) => { c.strokeStyle = "#d9dfe6"; c.lineWidth = 12; c.beginPath(); c.arc(0, -30, 90, 0.2, Math.PI - 0.2); c.stroke(); for (let k = 0; k < 7; k++) { const a = 0.35 + k * 0.4; forma(c, "#2fa36b", (p) => p.arc(Math.cos(a) * 90, -30 + Math.sin(a) * 90 + 10, 14, 0, 7), 3); } }, x, y - 130, 0, 0.62);
           }
-          // el vidrio (roto después de «vitrinas»)
-          const roto = t > M.vitrinas;
-          g.save(); g.globalAlpha = 0.35; g.fillStyle = "#cfe8f5"; g.fillRect(x - 140, y - 330, 280, 240); g.restore();
-          g.lineWidth = 5; g.strokeStyle = INK; g.strokeRect(x - 140, y - 330, 280, 240);
-          if (roto) { g.strokeStyle = PAPEL; g.lineWidth = 4; g.beginPath(); for (let k = 0; k < 6; k++) { const a = k * 1.05 + i; g.moveTo(x - 20, y - 230); g.lineTo(x - 20 + Math.cos(a) * 130, y - 230 + Math.sin(a) * 100); } g.stroke(); }
+          vidrio(g, t, x, y, 180, 230, i);
         });
-        // el clip real dentro de la vitrina de en medio: la tiara (y después el collar)
+        // la vitrina grande del medio: adentro se ve el clip real (la tiara y el collar de verdad)
+        const cx = GAL0 + 450;
+        forma(g, "#4a3a2c", (p) => p.rect(cx - 230, y - 90, 460, 90), 4);
         const kin = eOut(prog(t, M.tiara - 0.1, M.tiara + 0.35)), kout = prog(t, M.vitOut - 0.3, M.vitOut);
         if (kin > 0 && kout < 1) {
           const usa = t >= M.collar ? C_COLLAR : C_TIARA, t0 = t >= M.collar ? M.collar : M.tiara;
           const im = usa[Math.min(89, Math.max(0, Math.floor((t - t0) * 30)))];
-          const cx = GAL0 + 420, cy = PISO1 - 30, w = 330 * kin * (1 - kout), h = w * 9 / 16;
-          if (w > 4) {
-            recorte(g, "marcoClip", 420, 280, 210, 140, (c) => forma(c, "#3a2a20", (p) => p.rect(-180, -105, 360, 210), 4), cx, cy, 0, w / 330);
-            if (im && im.complete && im.naturalWidth) g.drawImage(im, cx - w / 2, cy - h / 2, w, h);
-            g.lineWidth = 4; g.strokeStyle = INK; g.strokeRect(cx - w / 2, cy - h / 2, w, h);
-            g.save(); g.font = `${Math.round(14 * w / 330)}px Lilita`; g.textAlign = "center"; g.fillStyle = PAPEL; g.fillText("Video: FRANCE 24", cx, cy + h / 2 + 22 * w / 330); g.restore();
-          }
+          const w = 400, h = 225, cy = y - 90 - 150;
+          g.save(); g.globalAlpha = Math.min(kin, 1 - kout);
+          if (im && im.complete && im.naturalWidth) g.drawImage(im, cx - w / 2, cy - h / 2, w, h);
+          g.lineWidth = 3; g.strokeStyle = INK; g.strokeRect(cx - w / 2, cy - h / 2, w, h);
+          g.restore();
+          g.save(); g.font = "20px Lilita"; g.textAlign = "center"; g.fillStyle = PAPEL; g.fillText("Video: FRANCE 24", cx, y - 60); g.restore();
         }
+        vidrio(g, t, cx, y, 440, 290, 2);
         // la etiqueta de precio: 88 millones de euros (el único letrero del robo)
         const ke = eBack(prog(t, M.ochenta - 0.1, M.ochenta + 0.3));
         if (ke > 0 && t < M.escapan) {
-          const x = GAL0 + 760, y = PISO1 - 70;
+          const x = GAL0 + 760, y = PISO1 - 110;
           g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y - 150); g.lineTo(x, y - 60); g.stroke();
           recorte(g, "precio", 340, 220, 170, 100, (c) => { forma(c, AMA, (p) => { p.moveTo(-140, -70); p.lineTo(120, -70); p.lineTo(150, 0); p.lineTo(120, 70); p.lineTo(-140, 70); p.closePath(); }); c.font = "64px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("88 M €", -6, 4); }, x, y, Math.sin(t * 3) * 0.06, ke * 0.95);
         }
+      }
+
+      function vidrio(g, t, x, y, w, h, i) {
+        g.save(); g.globalAlpha = 0.22; g.fillStyle = "#cfe8f5"; g.fillRect(x - w / 2, y - 90 - h, w, h); g.restore();
+        g.lineWidth = 5; g.strokeStyle = INK; g.strokeRect(x - w / 2, y - 90 - h, w, h);
+        if (t > M.vitrinas + i * 0.12) { g.strokeStyle = PAPEL; g.lineWidth = 4; g.beginPath(); const ox = x - w * 0.18, oy = y - 90 - h * 0.6; for (let k = 0; k < 6; k++) { const a = k * 1.05 + i; g.moveTo(ox, oy); g.lineTo(ox + Math.cos(a) * w * 0.45, oy + Math.sin(a) * h * 0.42); } g.stroke(); }
       }
 
       // ---------- personas de papel ----------
@@ -295,7 +305,7 @@
         const x = VENT - 330, y = GY + 40;
         // la escalera sube desde el primer segundo (ya en movimiento)
         const sube = eOut(prog(t, 0, 1.6));
-        const ang = lerp(-0.15, -1.1, sube), largo = lerp(260, 760, sube);
+        const ang = lerp(-0.15, -1.18, sube), largo = lerp(260, 540, sube);
         // brazo (se dibuja antes que la cabina)
         g.save(); g.translate(x + 70, y - 210); g.rotate(ang);
         forma(g, "#2f6fb3", (p) => p.rect(0, -26, largo, 52), 5);
@@ -320,7 +330,7 @@
         // dos en la canasta, dos abajo en las motos
         for (const i of [0, 1]) {
           const x = tip.px - 40 + i * 80, y = tip.py + 20 + (1 - Math.min(1, k)) * 300;
-          recorte(g, "ladA" + i, 600, 820, 300, 760, (c) => persona(c, { ...LADRONES[i], chaleco: true, casco: true, ceño: 0.6, mira: 1 }), x, y, Math.sin(t * 2 + i) * 0.04, 0.42);
+          recorte(g, "ladA" + i, 600, 820, 300, 760, (c) => persona(c, { ...LADRONES[i], chaleco: true, casco: true, ceño: 0.6, mira: 1 }), x, y, Math.sin(t * 2 + i) * 0.04, 0.5);
         }
         for (const i of [2, 3]) {
           const x = VENT - 760 + (i - 2) * 150, y = GY + 170 + (1 - Math.min(1, k)) * 700;
@@ -361,31 +371,36 @@
         forma(c, "#3a3440", (p) => p.roundRect(-150, -205, 190, 40, 14), 4);
         forma(c, "#5d6b7a", (p) => { p.moveTo(130, -150); p.lineTo(180, -300); p.lineTo(200, -290); p.lineTo(160, -140); p.closePath(); }, 4);
       }
+      // dónde va cada moto: llegan, se quedan mientras el ladrón confiesa y salen disparadas a la derecha
+      function motoX(t, i) {
+        const F = [CALLE - 100, CALLE + 330][i];
+        const llega = eOut(prog(t, M.escapan - 0.2, M.cae + 0.3));
+        const sale = Math.max(0, t - M.lad.fin - 0.1);
+        return F - (1 - llega) * (1100 + i * 250) + sale * sale * 2600;
+      }
       function huida(g, t) {
         if (t < M.escapan - 0.4) return;
-        const va = eIO(prog(t, M.escapan - 0.2, M.lad.fin + 2.5));
-        for (const i of [0, 1]) {
-          const x0 = CALLE - 520 - i * 380, x = x0 + va * 1700, y = GY + 175 + Math.sin(t * 22 + i) * 4;
+        if (t < M.lad.fin + 1.0) for (const i of [0, 1]) {
+          const x = motoX(t, i), y = GY + 175 + Math.sin(t * 22 + i) * 4;
           const sal = Math.abs(Math.sin(t * 9 + i)) * 6;
-          // dos ladrones por moto
           for (const j of [0, 1]) {
             const L = LADRONES[i * 2 + j], habla = i === 0 && j === 1 ? boca(t, "LADRON") : 0;
-            recorte(g, "ladM" + i + j, 600, 820, 300, 760, (c) => persona(c, { ...L, chaleco: true, casco: true, boca: habla, triste: i === 0 && j === 1 && t > M.cae ? 1 : 0, bolsa: i === 0 && j === 1 }), x - 50 + j * 90 - 40, y - 160 - sal, (j ? -0.04 : 0.03), 0.6);
+            recorte(g, "ladM" + i + j, 600, 820, 300, 760, (c) => persona(c, { ...L, chaleco: true, casco: true, boca: habla, triste: i === 0 && j === 1 && t > M.cae ? 1 : 0, bolsa: i === 0 && j === 1 }), x - 80 + j * 150, y - 170 - sal, (j ? -0.04 : 0.03), 0.62);
           }
-          recorte(g, "moto" + i, 520, 360, 260, 300, (c) => moto(c, { color: i ? "#b3262f" : "#2b2f3a" }), x, y, 0, 0.95);
+          recorte(g, "moto" + i, 520, 360, 260, 300, (c) => moto(c, { color: i ? "#b3262f" : "#2b2f3a" }), x + 30, y, 0, 1.15);
         }
-        // la corona: se cae de la bolsa en «cae» y rueda hasta quedarse en la vereda
-        const kc = prog(t, M.cae - 0.1, M.cae + 0.7);
-        if (kc > 0) {
-          const xs = CALLE - 520 + prog(M.cae - 0.1, M.escapan - 0.2, M.lad.fin + 2.5) * 1700 + 40;
-          const x = xs + eOut(kc) * 90, y = GY + 150 - Math.abs(Math.sin(kc * Math.PI * 2.5)) * 160 * (1 - kc);
+        // la corona se cae de la bolsa en «cae» y rueda hacia atrás hasta quedarse en la vereda
+        const kc = prog(t, M.cae - 0.1, M.cae + 0.8);
+        if (kc > 0 && t < M.camaras + 0.8) {
+          const xs = motoX(M.cae - 0.1, 0) + 120;
+          const x = xs - eOut(kc) * 330, y = GY + 150 - Math.abs(Math.sin(kc * Math.PI * 2.5)) * 160 * (1 - kc);
+          coronaFoto(g, t, CALLE - 640);
           recorte(g, "coronaP", 300, 280, 150, 240, (c) => {
             forma(c, "#d8a945", (p) => { p.moveTo(-100, 0); p.lineTo(-110, -110); p.quadraticCurveTo(-60, -200, 0, -170); p.quadraticCurveTo(60, -200, 110, -110); p.lineTo(100, 0); p.closePath(); });
             forma(c, "#9c2f2f", (p) => p.ellipse(0, -110, 60, 50, 0, 0, 7), 3);
             for (let k = -3; k <= 3; k++) forma(c, "#2fa36b", (p) => p.arc(k * 28, -22, 9, 0, 7), 3);
             forma(c, "#e9ecef", (p) => { p.rect(-6, -230, 12, 50); p.rect(-22, -214, 44, 12); }, 3);
-          }, x, y, kc < 1 ? kc * 6 : 0.35, 0.75);
-          coronaFoto(g, t, xs + 330);
+          }, x, y, kc < 1 ? -kc * 6 : -0.35, 0.75);
         }
       }
       function coronaFoto(g, t, x) {
@@ -411,7 +426,7 @@
         recorte(g, "caseta", 760, 900, 380, 860, (c) => {
           forma(c, "#d7dde3", (p) => p.rect(-330, -700, 660, 700));
           forma(c, "#2f3540", (p) => { p.moveTo(-360, -700); p.lineTo(0, -820); p.lineTo(360, -700); p.closePath(); });
-          c.font = "46px Rye"; c.textAlign = "center"; c.fillStyle = INK; c.fillText("SÉCURITÉ", 0, -730 + 0);
+          c.font = "46px Rye"; c.textAlign = "center"; c.fillStyle = INK; c.fillText("SÉCURITÉ", 0, -640);
           forma(c, "#3b3a46", (p) => p.rect(-280, -280, 560, 40), 4); // mesa
         }, x, y, 0, 1);
         // el monitor de las cámaras: rayas y «REC» (no muestra el robo)
@@ -488,7 +503,7 @@
         const cam = camara(t);
         cielo(g, cam, t);
         g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * cam.z, 960 - cam.y * cam.z);
-        fachada(g, t); galeria(g, t); ventanaRobo(g, t);
+        fachada(g, t); galeria(g, t); ventanaRobo(g, t); flecha(g, t);
         // la vereda y la calzada
         forma(g, "#c9c2b4", (p) => p.rect(-1500, GY + 40, 6500, 120), 5);
         forma(g, "#8f8a84", (p) => p.rect(-1500, GY + 160, 6500, 3000), 5);

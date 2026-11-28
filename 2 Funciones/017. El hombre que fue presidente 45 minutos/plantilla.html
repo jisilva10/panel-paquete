@@ -65,14 +65,14 @@
 
       const M = {};
       function momentos() {
-        M.minutos = W("minutos", 1); M.febrero = W("febrero"); M.canon = W("canonazos"); M.capital = W("capital");
+        M.minutos = W("minutos", 1); M.febrero = W("febrero"); M.canon = W("canonazos");
         M.huerta1 = W("huerta", 1); M.madero1 = W("madero", 1); M.traiciona = W("traiciona"); M.embajador = W("embajador"); M.unidos = W("unidos");
         M.renuncia1 = W("renuncia", 1); M.canciller = W("canciller"); M.lasc1 = W("lascurain", 1);
         M.jura = W("jura"); M.cosas = W("cosas"); M.nombra = W("nombra"); M.gob = W("gobernacion");
         M.despues = W("despues", 1); M.renuncia2 = W("renuncia", 2); M.nuevo = W("nuevo"); M.huerta3 = W("huerta", 3); M.golpe = W("golpe");
         M.lasc2 = W("lascurain", 2); M.vida = W("vida"); M.prometio = W("prometio");
         M.tres = W("tres"); M.madero4 = W("madero", 4); M.asesinados = W("asesinados"); M.carcel = W("carcel");
-        M.lasc3 = W("lascurain", 3); M.carta = W("carta"); M.cita = LINEA("LASCURAIN").ini; M.citaFin = LINEA("LASCURAIN").fin;
+        M.lasc3 = LINEA("NARRADOR", 12).ini; M.carta = W("carta"); M.cita = LINEA("LASCURAIN").ini; M.citaFin = LINEA("LASCURAIN").fin;
         M.fue = LINEA("NARRADOR", 13).ini; M.noventa = W("noventa"); M.comparte = W("compartelo"); M.fin = T.dura;
         // los dos clips reales (2-4 s)
         M.cineIn = M.canon - 0.35; M.cineOut = Math.min(M.cineIn + 3.5, M.huerta1 - 0.25);
