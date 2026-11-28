@@ -1,0 +1,19 @@
+# 017. El hombre que fue presidente 45 minutos · Ciudad de México, febrero de 1913 (Decena Trágica)
+# Fuentes: 1) BBC News Mundo, «La olvidada historia del presidente fugaz de México: duró solo 45 minutos en el cargo» (19/02/2022; con la historiadora Graziella Altamirano, que vio la carta de Lascuráin)  2) Wikipedia, «Pedro Lascuráin» y «Decena Trágica». Apoyo: México Desconocido, «Pedro Lascuráin, presidente de México por 45 minutos».
+# La frase de Lascuráin es literal de su carta («fui completamente engañado»), según Altamirano en BBC Mundo.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Este hombre fue presidente de México... cuarenta y cinco *minutos*.
+NARRADOR [tension]: Febrero de mil novecientos trece. Diez días de cañonazos en plena capital.
+NARRADOR [indignado]: El general Huerta, que debía defender al presidente Madero, lo traiciona... con ayuda del embajador de Estados Unidos.
+NARRADOR [tension]: Madero renuncia. Y por ley, el que sigue es el canciller... Pedro Lascuráin.
+NARRADOR [asombro]: Jura como presidente... y hace solo dos cosas.
+NARRADOR [solemne]: Nombra a Huerta ministro de Gobernación.
+NARRADOR [confidencial]: Y después...
+NARRADOR [burla]: *renuncia*.
+NARRADOR [asombro]: Por ley, el nuevo presidente era... *Huerta*. Un golpe de Estado con todas las de la ley.
+NARRADOR [tension]: Lascuráin solo pidió una cosa: que respetaran la vida de Madero. Huerta lo prometió.
+NARRADOR [triste]: Tres días después, Madero y su vicepresidente fueron asesinados afuera de la cárcel.
+NARRADOR [resignado]: Lascuráin no quiso nada con Huerta. Y en una carta escribió esto:
+LASCURAIN [conmovido]: Fui completamente engañado.
+NARRADOR [cierre]: Fue presidente cuarenta y cinco minutos... y vivió hasta los noventa y seis explicándolos.
+NARRADOR [confidencial]: Compártelo con alguien que no lo sabía.

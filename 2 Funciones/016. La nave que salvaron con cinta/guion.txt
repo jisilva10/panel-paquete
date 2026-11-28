@@ -1,0 +1,15 @@
+# 016. La nave que salvaron con cinta · Apolo 13 · abril de 1970 · el espacio → Houston → el Pacífico
+# Fuentes: 1) NASA, «Apollo 13 Mission Details» (nasa.gov): explosión el 13/04 a las 21:08, «Houston, we've had a problem here» (Swigert), módulo lunar para dos hombres y dos días (tres hombres, cuatro días), 38 °F, agua a 1/5 de lo normal, filtros cuadrados contra aberturas redondas, adaptador con bolsas de plástico, cartón y cinta, amerizaje el 17/04 cerca de Samoa  2) Wikipedia «Apollo 13» / «Apolo 13»: ~330.000 km de la Tierra, Swigert «Okay, Houston, we've had a problem here», 3 °C, cubiertas de los manuales y cinta adhesiva, CAPCOM les leyó el procedimiento por radio, los tres volvieron vivos.
+# La frase de Swigert va traducida, tal cual (no la del cine: «tenemos un problema»).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+SWIGERT [tension]: Houston... hemos tenido un problema aquí.
+NARRADOR [misterio]: Esta frase la dijo Jack Swigert en mil novecientos setenta, a trescientos treinta mil kilómetros de la Tierra.
+NARRADOR [alarma]: En el Apolo trece acababa de *explotar* un tanque de oxígeno. Iban a la Luna... y ahora solo querían volver vivos.
+NARRADOR [tension]: Los tres se metieron al módulo lunar, una navecita hecha para dos personas y dos días. Necesitaban *cuatro*.
+NARRADOR [confidencial]: Apagaron casi todo. Adentro hacía tres grados, y tomaban un quinto del agua normal.
+NARRADOR [alarma]: Pero lo peor era el aire. Los filtros de repuesto eran *cuadrados*...
+NARRADOR [asombro]: y el hueco donde iban era *redondo*.
+NARRADOR [tension]: En Houston armaron un adaptador con lo que había a bordo. Bolsas de plástico, tapas de los manuales... y *cinta adhesiva*.
+NARRADOR [confidencial]: Se lo dictaron por radio, paso a paso. Y funcionó.
+NARRADOR [asombro]: El diecisiete de abril cayeron en el Pacífico. Los tres, *vivos*.
+NARRADOR [cierre]: Houston tuvo un problema... y parte de la solución fue cinta adhesiva.

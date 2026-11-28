@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Lilita"; src: url("fuentes/LilitaOne-Regular.ttf"); }
+      @font-face { font-family: "Rye"; src: url("fuentes/Rye-Regular.ttf"); }
+      @font-face { font-family: "Bagel"; src: url("fuentes/BagelFatOne-Regular.ttf"); }
+      html, body { margin: 0; background: #9cc9e6; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #9cc9e6; }
+      canvas { position: absolute; inset: 0; }
+      .pre { position: absolute; left: -999px; font-size: 10px; }
+    </style>
+  </head>
+  <body>
+    <div class="pre" style="font-family: Lilita">a</div><div class="pre" style="font-family: Rye">a</div><div class="pre" style="font-family: Bagel">a</div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DURA__" data-width="1080" data-height="1920">
+      <canvas id="lienzo" class="clip" width="1080" height="1920" data-start="0" data-duration="__DURA__" data-track-index="1"></canvas>
+      <audio id="mezcla" src="mezcla.wav" data-start="0" data-duration="__DURA__" data-track-index="30" data-volume="1"></audio>
+    </div>
+    <script>
+      const T = __TIEMPOS__;
+      // ================= utilidades =================
+      const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+      const prog = (t, a, b) => cl((t - a) / (b - a));
+      const eOut = (x) => 1 - Math.pow(1 - x, 3);
+      const eIO = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+      const eBack = (x) => { const c = 1.9; return x <= 0 ? 0 : 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+      const lerp = (a, b, k) => a + (b - a) * k;
+      const INK = "#2b1e2e", PAPEL = "#fff8ea";
+      function rnd(s) { s = Math.sin(s * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); }
+      const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
+      const PAL = T.lineas.flatMap((l) => l.palabras.map((w) => ({ ...w, n: norm(w.p) })));
+      function W(p, k = 1) { const n = norm(p); let c = 0; for (const w of PAL) if (w.n === n && ++c === k) return w.a; throw new Error("falta la palabra " + p + " #" + k); }
+      const LINEA = (q, k = 1) => T.lineas.filter((l) => l.quien === q)[k - 1];
+      const boca = (t, q) => { const l = T.lineas.find((l) => t >= l.ini && t <= l.fin); return l && l.quien === q ? T.boca[Math.min(T.boca.length - 1, Math.round(t * T.fps))] || 0 : 0; };
+
+      // recorte de papel: dibuja aparte, borde blanco y sombra
+      const capas = {};
+      function recorte(ctx, id, w, h, ox, oy, dibujar, x, y, rot = 0, esc = 1, fx = 1) {
+        let c = capas[id];
+        if (!c) { c = capas[id] = { a: document.createElement("canvas"), b: document.createElement("canvas") }; c.a.width = c.b.width = w; c.a.height = c.b.height = h; }
+        const a = c.a.getContext("2d"), b = c.b.getContext("2d");
+        a.clearRect(0, 0, w, h); a.save(); a.translate(ox, oy); a.lineJoin = a.lineCap = "round"; dibujar(a); a.restore();
+        b.globalCompositeOperation = "source-over"; b.clearRect(0, 0, w, h); b.drawImage(c.a, 0, 0);
+        b.globalCompositeOperation = "source-in"; b.fillStyle = PAPEL; b.fillRect(0, 0, w, h);
+        ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(esc * fx, esc); ctx.translate(-ox, -oy);
+        ctx.shadowColor = "rgba(40,20,10,.35)"; ctx.shadowBlur = 20; ctx.shadowOffsetX = 8; ctx.shadowOffsetY = 14;
+        ctx.drawImage(c.b, 0, 0); ctx.shadowColor = "transparent";
+        for (let k = 0; k < 12; k++) { const an = (k / 12) * Math.PI * 2; ctx.drawImage(c.b, Math.cos(an) * 8, Math.sin(an) * 8); }
+        ctx.drawImage(c.a, 0, 0); ctx.restore();
+      }
+      function forma(g, fill, path, lw = 5) { g.beginPath(); path(g); g.fillStyle = fill; g.fill(); g.lineWidth = lw; g.strokeStyle = INK; g.stroke(); }
+      function palito(g, x, y, rot = 0, largo = 520) { g.save(); g.translate(x, y); g.rotate(rot); forma(g, "#8a5a32", (p) => p.roundRect(-10, 0, 20, largo, 8), 4); g.restore(); }
+      function texto(c, s, x, y, font, color, align = "center") { c.font = font; c.textAlign = align; c.textBaseline = "middle"; c.fillStyle = color; c.fillText(s, x, y); }
+
+      // ================= el mundo: una sola calle de la Ciudad de México, 1913 =================
+      const GY = 1250;
+      const CALLE = 700, CINE = 1250, PALACIO = 2350, CONGRESO = 3750, CARCEL = 5150, DESPACHO = 6450;
+      const cargarClip = (dir, n) => { const a = []; for (let i = 1; i <= n; i++) { const im = new Image(); im.src = `clips/${dir}/${String(i).padStart(3, "0")}.jpg`; a.push(im); } return a; };
+      const CLIP_CANON = cargarClip("canon2", 108), CLIP_CARCEL = cargarClip("carcel2", 108);
+      const FOTO = {}; for (const n of ["lascurain", "huerta", "madero"]) { FOTO[n] = new Image(); FOTO[n].src = `fotos/${n}.jpg`; }
+
+      const M = {};
+      function momentos() {
+        M.minutos = W("minutos", 1); M.febrero = W("febrero"); M.canon = W("canonazos"); M.capital = W("capital");
+        M.huerta1 = W("huerta", 1); M.madero1 = W("madero", 1); M.traiciona = W("traiciona"); M.embajador = W("embajador"); M.unidos = W("unidos");
+        M.renuncia1 = W("renuncia", 1); M.canciller = W("canciller"); M.lasc1 = W("lascurain", 1);
+        M.jura = W("jura"); M.cosas = W("cosas"); M.nombra = W("nombra"); M.gob = W("gobernacion");
+        M.despues = W("despues", 1); M.renuncia2 = W("renuncia", 2); M.nuevo = W("nuevo"); M.huerta3 = W("huerta", 3); M.golpe = W("golpe");
+        M.lasc2 = W("lascurain", 2); M.vida = W("vida"); M.prometio = W("prometio");
+        M.tres = W("tres"); M.madero4 = W("madero", 4); M.asesinados = W("asesinados"); M.carcel = W("carcel");
+        M.lasc3 = W("lascurain", 3); M.carta = W("carta"); M.cita = LINEA("LASCURAIN").ini; M.citaFin = LINEA("LASCURAIN").fin;
+        M.fue = LINEA("NARRADOR", 13).ini; M.noventa = W("noventa"); M.comparte = W("compartelo"); M.fin = T.dura;
+        // los dos clips reales (2-4 s)
+        M.cineIn = M.canon - 0.35; M.cineOut = Math.min(M.cineIn + 3.5, M.huerta1 - 0.25);
+        M.diarioIn = M.asesinados - 0.3; M.diarioOut = Math.min(M.diarioIn + 3.5, M.carta - 0.4);
+      }
+
+      // ---------- la cámara: viaja de lado de un lugar al otro ----------
+      function camara(t) {
+        const K = [
+          [0, CONGRESO - 40, 820, 1.0],
+          [M.minutos - 0.3, CONGRESO - 40, 640, 0.9],
+          [M.febrero - 0.1, CALLE + 120, 900, 1.0],
+          [M.canon - 0.1, CINE - 60, 900, 1.08],
+          [M.huerta1 - 0.2, PALACIO - 40, 880, 1.0],
+          [M.traiciona, PALACIO - 140, 900, 1.14],
+          [M.embajador - 0.1, PALACIO + 120, 880, 1.02],
+          [M.renuncia1 + 0.1, PALACIO + 20, 880, 1.0],
+          [M.canciller - 0.1, CONGRESO - 60, 880, 1.0],
+          [M.jura, CONGRESO - 120, 860, 1.1],
+          [M.nombra, CONGRESO + 20, 900, 1.0],
+          [M.despues, CONGRESO - 60, 760, 0.94],
+          [M.renuncia2, CONGRESO - 170, 860, 1.26],
+          [M.nuevo, CONGRESO + 70, 880, 1.06],
+          [M.golpe, CONGRESO + 20, 820, 0.96],
+          [M.lasc2, CONGRESO - 20, 900, 1.1],
+          [M.tres - 0.1, CARCEL - 40, 880, 1.0],
+          [M.asesinados - 0.4, CARCEL + 60, 880, 1.04],
+          [M.lasc3 - 0.1, DESPACHO - 40, 880, 1.0],
+          [M.cita - 0.1, DESPACHO - 120, 820, 1.32],
+          [M.fue - 0.1, CONGRESO - 40, 660, 0.9],
+          [M.comparte - 0.2, CONGRESO - 40, 700, 0.95],
+          [M.fin, CONGRESO - 40, 720, 0.98],
+        ];
+        let i = 0; while (i < K.length - 1 && t > K[i + 1][0]) i++;
+        const a = K[i], b = K[Math.min(i + 1, K.length - 1)];
+        const dur = Math.min(1.1, Math.max(0.01, b[0] - a[0]));
+        const k = b === a ? 0 : eIO(prog(t, b[0] - dur, b[0]));
+        let x = lerp(a[1], b[1], k), y = lerp(a[2], b[2], k), z = Math.exp(lerp(Math.log(a[3]), Math.log(b[3]), k));
+        z *= 1.25;
+        x += Math.sin(t * 0.5) * 6; y += Math.cos(t * 0.4) * 4;
+        // sacudida con el cañonazo
+        const sac = prog(t, M.canon, M.canon + 0.05) * (1 - prog(t, M.canon + 0.05, M.canon + 0.5));
+        x += Math.sin(t * 90) * 14 * sac; y += Math.cos(t * 77) * 10 * sac;
+        return { x, y, z };
+      }
+
+      // ---------- el fondo ----------
+      function cielo(g, cam) {
+        const gr = g.createLinearGradient(0, 0, 0, 1920); gr.addColorStop(0, "#86bde3"); gr.addColorStop(0.55, "#d3e7ee"); gr.addColorStop(1, "#f4dfb0");
+        g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+        g.save(); g.translate(-cam.x * 0.06, 0);
+        recorte(g, "sol", 240, 240, 120, 120, (c) => forma(c, "#ffcf4a", (p) => p.arc(0, 0, 80, 0, 7)), 900, 300);
+        for (const [x, y, s] of [[150, 420, 1], [900, 250, 0.8], [1500, 380, 1.1]])
+          recorte(g, "nube" + x, 420, 200, 210, 100, (c) => forma(c, "#fffdf6", (p) => { p.ellipse(-70, 10, 90, 50, 0, 0, 7); p.ellipse(30, -10, 110, 62, 0, 0, 7); p.ellipse(120, 18, 70, 42, 0, 0, 7); }, 3), x, y, 0, s);
+        g.restore();
+      }
+      function volcanes(g, cam) {
+        // los dos volcanes y la ciudad a lo lejos (parallax)
+        g.save(); g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * 0.35 * cam.z, 960 - cam.y * cam.z);
+        for (const [x, w, h] of [[300, 900, 520], [1300, 1300, 420], [2600, 1000, 480]]) {
+          forma(g, "#9fa7c2", (p) => { p.moveTo(x - w / 2, GY - 160); p.lineTo(x - 70, GY - 160 - h); p.lineTo(x + 70, GY - 160 - h + 10); p.lineTo(x + w / 2, GY - 160); p.closePath(); }, 4);
+          forma(g, "#fbfbf6", (p) => { p.moveTo(x - 150, GY - 160 - h * 0.62); p.lineTo(x - 70, GY - 160 - h); p.lineTo(x + 70, GY - 150 - h); p.lineTo(x + 160, GY - 160 - h * 0.62); p.lineTo(x + 60, GY - 160 - h * 0.7); p.lineTo(x, GY - 160 - h * 0.6); p.closePath(); }, 3);
+        }
+        g.fillStyle = "#c7b38e"; g.strokeStyle = INK; g.lineWidth = 4; g.beginPath(); g.moveTo(-1500, GY - 120);
+        for (let x = -1500; x <= 5000; x += 70) { const h = 40 + rnd(Math.floor(x / 70)) * 90; g.lineTo(x, GY - 120 - h); g.lineTo(x + 70, GY - 120 - h); }
+        g.lineTo(5000, GY + 2000); g.lineTo(-1500, GY + 2000); g.closePath(); g.fill(); g.stroke();
+        g.restore();
+      }
+      function calle(g) {
+        g.fillStyle = "#cdbb98"; g.fillRect(-1500, GY - 40, 10000, 4000);
+        g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(-1500, GY - 40); g.lineTo(8500, GY - 40); g.stroke();
+        g.strokeStyle = "#a89670"; g.lineWidth = 3;
+        for (let i = 0; i < 260; i++) { const x = -1400 + i * 36 + rnd(i) * 10, y = GY - 10 + rnd(i + 7) * 150; g.beginPath(); g.ellipse(x, y, 14, 7, 0, 0, 7); g.stroke(); }
+      }
+      function sueloDelante(g) {
+        // banqueta lisa delante: solo tapa los palitos (nada que estorbe)
+        g.fillStyle = "#b9a37c"; g.fillRect(-1500, GY + 170, 10000, 4000);
+        g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(-1500, GY + 170); g.lineTo(8500, GY + 170); g.stroke();
+      }
+
+      // ---------- títeres (personas reales dibujadas parecidas) ----------
+      function persona(c, o) {
+        // cuerpo
+        forma(c, o.ropa, (p) => { p.moveTo(-120, 0); p.lineTo(-96, -265); p.quadraticCurveTo(0, -300, 96, -265); p.lineTo(120, 0); p.closePath(); });
+        if (o.saco) { forma(c, "#fbf7ee", (p) => { p.moveTo(-46, -282); p.lineTo(0, -170); p.lineTo(46, -282); p.closePath(); }, 4); forma(c, o.corbata || "#3a2a2a", (p) => { p.moveTo(-12, -270); p.lineTo(12, -270); p.lineTo(16, -190); p.lineTo(0, -172); p.lineTo(-16, -190); p.closePath(); }, 3); }
+        if (o.botones) for (const s of [-1, 1]) for (const y of [-220, -150, -80]) forma(c, "#c9a24a", (p) => p.arc(s * 34, y, 9, 0, 7), 3);
+        if (o.banda) { // banda presidencial tricolor
+          c.save(); c.beginPath(); c.moveTo(-120, 0); c.lineTo(-96, -265); c.quadraticCurveTo(0, -300, 96, -265); c.lineTo(120, 0); c.closePath(); c.clip();
+          c.translate(0, -140); c.rotate(-0.85); c.globalAlpha = o.banda;
+          for (const [i, col] of [[0, "#1f8a4c"], [1, "#fbf7ee"], [2, "#c8102e"]]) { c.fillStyle = col; c.fillRect(-300, -36 + i * 24, 600, 24); }
+          c.lineWidth = 4; c.strokeStyle = INK; c.strokeRect(-300, -36, 600, 72); c.restore();
+        }
+        if (o.mano) { c.save(); c.translate(-118, -230); c.rotate(-2.6 + 0.0); forma(c, o.ropa, (p) => p.roundRect(-20, -10, 40, 150 * o.mano, 16)); forma(c, o.cara, (p) => p.arc(0, 150 * o.mano, 26, 0, 7)); c.restore(); }
+        // pelo detrás
+        if (o.pelo) forma(c, o.pelo, (p) => p.ellipse(0, -430, 132, 112, 0, Math.PI, 0), 5);
+        forma(c, o.cara, (p) => p.ellipse(0, -400, 120, 130, 0, 0, 7));
+        if (o.pelo) forma(c, o.pelo, (p) => { p.moveTo(-122, -440); p.quadraticCurveTo(-110, -540, 0, -538); p.quadraticCurveTo(110, -540, 122, -440); p.quadraticCurveTo(60, -500, -10, -478); p.quadraticCurveTo(-80, -500, -122, -440); p.closePath(); }, 4);
+        if (o.gorra) { // quepí militar de Huerta
+          forma(c, o.gorra, (p) => p.roundRect(-118, -600, 236, 112, 24));
+          forma(c, "#26201c", (p) => p.ellipse(10, -486, 140, 22, 0, 0, 7), 4);
+          forma(c, "#d8b24a", (p) => p.arc(0, -560, 20, 0, 7), 3);
+        }
+        const sorpresa = o.sorpresa || 0, triste = o.triste || 0;
+        for (const s of [-1, 1]) {
+          forma(c, "#fff", (p) => p.ellipse(s * 44, -420, 27 + sorpresa * 9, (triste ? 18 : 29) + sorpresa * 12, 0, 0, 7), 4);
+          c.fillStyle = INK; c.beginPath(); c.arc(s * 44 + (o.mira || 0) * 8, triste ? -414 : -418, 12 - sorpresa * 3, 0, 7); c.fill();
+        }
+        if (o.ceño) { c.lineWidth = 10; c.strokeStyle = INK; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 82, -468); c.lineTo(s * 16, -452 + 4 * (1 - o.ceño)); c.stroke(); } }
+        if (triste) { c.lineWidth = 9; c.strokeStyle = INK; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 80, -448); c.lineTo(s * 16, -468); c.stroke(); } }
+        if (o.lentes) { c.lineWidth = 6; c.strokeStyle = INK; for (const s of [-1, 1]) { c.beginPath(); c.arc(s * 44, -420, 38, 0, 7); c.stroke(); } c.beginPath(); c.moveTo(-8, -424); c.lineTo(8, -424); c.stroke(); }
+        forma(c, o.nariz || "#e49a72", (p) => p.ellipse(0, -362, 30, 26, 0, 0, 7));
+        const ab = 8 + (o.boca || 0) * 60 + sorpresa * 30;
+        forma(c, "#5a1a22", (p) => p.ellipse(0, -300 + ab * 0.25, 42, ab * 0.5, 0, 0, 7));
+        if (o.barba) forma(c, o.barba, (p) => { p.moveTo(-70, -322); p.quadraticCurveTo(-60, -250, 0, -205); p.quadraticCurveTo(60, -250, 70, -322); p.quadraticCurveTo(0, -270 + ab * 0.2, -70, -322); p.closePath(); });
+        if (o.bigote) forma(c, o.bigote, (p) => { p.moveTo(0, -336); p.bezierCurveTo(-70, -368, -130, -318, -120, -288); p.bezierCurveTo(-80, -316, -40, -312, 0, -320); p.bezierCurveTo(40, -312, 80, -316, 120, -288); p.bezierCurveTo(130, -318, 70, -368, 0, -336); });
+      }
+      const LASC = (o = {}) => ({ cara: "#f0c7a3", ropa: "#2f3340", saco: true, pelo: o.viejo ? "#f4f2ec" : "#d8d4cc", bigote: o.viejo ? "#f4f2ec" : "#dcd8d0", ...o });
+      const MADERO = (o = {}) => ({ cara: "#efc49f", ropa: "#24222a", saco: true, pelo: "#2a1d18", barba: "#2a1d18", bigote: "#2a1d18", ...o });
+      const HUERTA = (o = {}) => ({ cara: "#b98361", nariz: "#a06a4c", ropa: "#8f8c7c", gorra: "#c9c5b4", botones: true, bigote: "#9a958d", lentes: true, ...o });
+      const WILSON = (o = {}) => ({ cara: "#f3cfb2", ropa: "#4a4a52", saco: true, corbata: "#7a2a2a", pelo: "#b89a6a", bigote: "#a8885a", ...o });
+      function titere(g, id, o, x, y, esc, rot = 0, fx = 1) { palito(g, x, y - 40); recorte(g, id, 620, 860, 310, 790, (c) => persona(c, o), x, y, rot, esc, fx); }
+      const sube = (t, a, d = 0.45) => eBack(prog(t, a, a + d));
+
+      // foto real que se levanta del suelo, con la fuente chiquita abajo
+      function fotoSube(g, t, id, im, a, b, x, ancho, fuente, rot = -0.03) {
+        const k = sube(t, a, 0.5), out = eOut(prog(t, b, b + 0.4)); if (k <= 0 || out >= 1 || !im.width) return;
+        const W0 = ancho, H0 = Math.round(W0 * im.height / im.width);
+        const y = GY + 140 + (1 - Math.min(1, k)) * (H0 + 500) + out * (H0 + 600);
+        recorte(g, id, W0 + 120, H0 + 420, (W0 + 120) / 2, H0 + 330, (c) => {
+          forma(c, "#8a5a32", (p) => p.rect(-14, -40, 28, 300));
+          c.save(); c.translate(0, -40); c.rotate(rot);
+          forma(c, "#f6efe0", (p) => p.rect(-W0 / 2 - 22, -H0 - 96, W0 + 44, H0 + 96 + 10), 3);
+          c.drawImage(im, -W0 / 2, -H0 - 74, W0, H0); c.lineWidth = 3; c.strokeStyle = INK; c.strokeRect(-W0 / 2, -H0 - 74, W0, H0);
+          texto(c, fuente, 0, -36, "26px Lilita", "#6b5a52");
+          c.fillStyle = "rgba(240,226,180,.9)"; for (const s of [-1, 1]) { c.save(); c.translate(s * (W0 / 2 - 24), -H0 - 92); c.rotate(s * 0.5); c.fillRect(-56, -16, 112, 32); c.restore(); }
+          c.restore();
+        }, x, y, 0, 1);
+      }
+
+      // ---------- 1. la calle de los cañonazos ----------
+      function casa(c, w, h, color, techo) {
+        forma(c, color, (p) => p.rect(-w / 2, -h, w, h));
+        forma(c, techo, (p) => p.rect(-w / 2 - 14, -h - 26, w + 28, 30), 4);
+        for (let r = 0; r < 2; r++) for (let i = 0; i < 3; i++) {
+          const x = -w / 2 + w * (0.2 + i * 0.3), y = -h + 70 + r * (h * 0.48);
+          forma(c, "#5d4a5a", (p) => p.roundRect(x - 34, y, 68, 100, [30, 30, 4, 4]), 4);
+          if (r === 0) forma(c, "#3b3036", (p) => p.rect(x - 52, y + 104, 104, 12), 3);
+        }
+      }
+      function laCalle(g, t) {
+        recorte(g, "casaA", 520, 640, 260, 620, (c) => casa(c, 420, 560, "#e9b77d", "#8f5b3a"), CALLE - 420, GY - 30, 0, 1);
+        recorte(g, "casaB", 520, 640, 260, 620, (c) => casa(c, 400, 500, "#cf8e7a", "#7a4636"), CALLE + 60, GY - 30, 0, 1);
+        recorte(g, "casaC", 520, 640, 260, 620, (c) => casa(c, 420, 580, "#e8d6a8", "#8f7a4a"), CALLE + 560, GY - 30, 0, 1);
+        // el letrero del año
+        const k = sube(t, M.febrero - 0.2, 0.45);
+        if (k > 0) recorte(g, "ano", 700, 460, 350, 430, (c) => {
+          forma(c, "#8a5a32", (p) => p.rect(-14, -170, 28, 170));
+          forma(c, "#fff3d6", (p) => p.roundRect(-300, -400, 600, 240, 22));
+          texto(c, "CIUDAD DE MÉXICO", 0, -350, "44px Rye", INK); texto(c, "1913", 0, -238, "124px Bagel", "#b3262f");
+        }, CALLE - 160, GY + 150 + (1 - Math.min(1, k)) * 700, 0, 1);
+        // el cañón dispara
+        const kc = sube(t, M.febrero + 0.2, 0.4);
+        if (kc > 0) {
+          const ret = prog(t, M.canon - 0.05, M.canon + 0.05) * (1 - prog(t, M.canon + 0.1, M.canon + 0.6));
+          recorte(g, "canon", 620, 360, 310, 260, (c) => {
+            forma(c, "#3c4148", (p) => { p.save(); p.rotate(-0.22); p.roundRect(-60, -46, 300, 70, 20); p.restore(); });
+            forma(c, "#7a5a36", (p) => p.rect(-180, -10, 200, 40));
+            forma(c, "#8a6a42", (p) => p.arc(-40, 30, 76, 0, 7)); c.lineWidth = 5; c.strokeStyle = INK; for (let a = 0; a < 6; a++) { c.beginPath(); c.moveTo(-40, 30); c.lineTo(-40 + Math.cos(a) * 70, 30 + Math.sin(a) * 70); c.stroke(); }
+          }, CALLE + 280 - ret * 40, GY + 120 + (1 - Math.min(1, kc)) * 600, 0, 1);
+          if (t > M.canon - 0.05 && t < M.canon + 1.6) {
+            const kb = eBack(prog(t, M.canon - 0.05, M.canon + 0.2)), f = 1 - prog(t, M.canon + 1.1, M.canon + 1.6);
+            g.save(); g.globalAlpha = f;
+            for (let i = 0; i < 4; i++) recorte(g, "humo" + i, 220, 220, 110, 110, (c) => forma(c, "#ece8e2", (p) => p.arc(0, 0, 66 + i * 6, 0, 7), 4), CALLE + 560 + i * 50, GY - 20 - i * 40 - (t - M.canon) * 70, 0, 0.7 * kb);
+            recorte(g, "bum", 460, 240, 230, 120, (c) => { forma(c, "#ffd23f", (p) => { for (let a = 0; a < 16; a++) { const r = a % 2 ? 150 : 100, an = (a / 16) * Math.PI * 2; a ? p.lineTo(Math.cos(an) * r * 1.4, Math.sin(an) * r * 0.7) : p.moveTo(Math.cos(an) * r * 1.4, Math.sin(an) * r * 0.7); } p.closePath(); }); texto(c, "¡BUM!", 0, 6, "92px Bagel", "#b3262f"); }, CALLE + 560, GY - 360, -0.08, kb);
+            g.restore();
+          }
+        }
+        // la cámara de cine de 1913 (por su visor se ve lo que filmaron)
+        const kk = sube(t, M.febrero + 0.4, 0.4);
+        if (kk > 0) recorte(g, "cine", 520, 900, 260, 820, (c) => {
+          c.lineWidth = 12; c.strokeStyle = "#6b4a2b"; for (const a of [-0.25, 0, 0.25]) { c.beginPath(); c.moveTo(0, -360); c.lineTo(Math.sin(a) * 600, 0); c.stroke(); }
+          forma(c, "#3a3230", (p) => p.roundRect(-150, -560, 260, 200, 14));
+          for (const [x, y] of [[-80, -640], [50, -640]]) { forma(c, "#3a3230", (p) => p.arc(x, y, 66, 0, 7)); c.strokeStyle = "#8d8580"; c.lineWidth = 4; for (let r = 0; r < 3; r++) { c.beginPath(); c.arc(x, y, 18 + r * 15, 0, 7); c.stroke(); } }
+          forma(c, "#2a2422", (p) => p.rect(110, -500, 70, 80)); forma(c, "#9fd3f0", (p) => p.arc(182, -460, 30, 0, 7));
+        }, CINE, GY + 140 + (1 - Math.min(1, kk)) * 800, 0, 1, -1);
+      }
+
+      // ---------- 2. el Palacio Nacional ----------
+      function palacio(g, t) {
+        recorte(g, "palacio", 1500, 820, 750, 800, (c) => {
+          forma(c, "#b8574a", (p) => p.rect(-700, -560, 1400, 560));
+          forma(c, "#c9694f", (p) => p.rect(-160, -720, 320, 720));
+          forma(c, "#7a3a30", (p) => p.rect(-720, -590, 1440, 34), 4); forma(c, "#7a3a30", (p) => p.rect(-180, -750, 360, 34), 4);
+          for (let i = 0; i < 8; i++) { const x = -620 + i * 170; if (Math.abs(x + 50) < 200) continue; forma(c, "#3f2e38", (p) => p.roundRect(x, -480, 90, 140, [40, 40, 4, 4]), 4); forma(c, "#3f2e38", (p) => p.roundRect(x, -250, 90, 140, [40, 40, 4, 4]), 4); forma(c, "#d8c7a0", (p) => p.rect(x - 16, -336, 122, 14), 3); }
+          forma(c, "#3f2e38", (p) => p.roundRect(-90, -300, 180, 300, [90, 90, 0, 0]), 4);
+          forma(c, "#d8c7a0", (p) => p.rect(-130, -470, 260, 18), 3);
+          // la bandera
+          forma(c, "#8a5a32", (p) => p.rect(-6, -960, 12, 220), 3);
+          for (const [i, col] of [[0, "#1f8a4c"], [1, "#fbf7ee"], [2, "#c8102e"]]) forma(c, col, (p) => p.rect(6 + i * 60, -950, 60, 110), 3);
+        }, PALACIO, GY - 30, 0, 0.82);
+        // Madero, con la banda
+        const km = sube(t, M.huerta1 - 0.5);
+        const enJaula = eBack(prog(t, M.traiciona - 0.1, M.traiciona + 0.35));
+        const firma = prog(t, M.renuncia1 - 0.4, M.renuncia1);
+        if (km > 0 && t < M.canciller + 0.6) titere(g, "madero", MADERO({ banda: 1 - firma, sorpresa: enJaula > 0.3 && firma < 1 ? 0.6 : 0, triste: firma >= 1 ? 1 : 0, mira: 1 }), PALACIO - 120, GY + 160 + (1 - Math.min(1, km)) * 800, 0.92, Math.sin(t * 1.3) * 0.03);
+        // la jaula de papel cae sobre Madero
+        if (enJaula > 0 && t < M.canciller + 0.6) recorte(g, "jaula", 460, 760, 230, 740, (c) => {
+          c.lineWidth = 16; c.strokeStyle = "#3a3436"; for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(-180 + i * 72, -700); c.lineTo(-180 + i * 72, 0); c.stroke(); }
+          forma(c, "#4a4446", (p) => p.rect(-210, -720, 420, 40)); forma(c, "#4a4446", (p) => p.rect(-210, -30, 420, 30));
+        }, PALACIO - 120, GY + 175 - (1 - Math.min(1, enJaula)) * 900, 0, 0.95);
+        // la hoja de la renuncia sale volando al Congreso
+        const vuela = prog(t, M.renuncia1, M.canciller + 0.2);
+        if (vuela > 0 && vuela < 1) {
+          const x = lerp(PALACIO - 20, CONGRESO - 300, eIO(vuela)), y = GY - 300 - Math.sin(vuela * Math.PI) * 260;
+          recorte(g, "hoja", 300, 360, 150, 180, (c) => { forma(c, "#fffdf6", (p) => p.rect(-110, -150, 220, 290), 4); texto(c, "RENUNCIA", 0, -100, "36px Rye", "#b3262f"); c.strokeStyle = "#9a8f88"; c.lineWidth = 4; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-80, -40 + i * 34); c.lineTo(80, -40 + i * 34); c.stroke(); } }, x, y, Math.sin(t * 6) * 0.3, 0.8);
+        }
+        // Huerta llega y traiciona
+        const kh = sube(t, M.huerta1 - 0.2);
+        if (kh > 0 && t < M.canciller + 0.6) titere(g, "huertaP", HUERTA({ ceño: t > M.traiciona - 0.2 ? 1 : 0, mira: -1 }), PALACIO + 170, GY + 160 + (1 - Math.min(1, kh)) * 800, 1.0, Math.sin(t * 1.1) * 0.03, -1);
+        // el embajador de Estados Unidos lo apoya
+        const kw = sube(t, M.embajador - 0.25);
+        if (kw > 0 && t < M.canciller + 0.6) {
+          const x = PALACIO + 470, y = GY + 165 + (1 - Math.min(1, kw)) * 800;
+          const kb = sube(t, M.unidos - 0.3);
+          if (kb > 0) { g.save(); g.translate(x + 150, y - 560); g.rotate(Math.sin(t * 2) * 0.05); forma(g, "#8a5a32", (p) => p.rect(-6, -10, 12, 300 * kb), 3);
+            recorte(g, "eeuu", 300, 220, 10, 110, (c) => { for (let i = 0; i < 7; i++) { c.fillStyle = i % 2 ? "#fbf7ee" : "#b22234"; c.fillRect(0, -90 + i * 26, 200, 26); } c.fillStyle = "#3c3b6e"; c.fillRect(0, -90, 86, 78); c.lineWidth = 4; c.strokeStyle = INK; c.strokeRect(0, -90, 200, 182); }, 6, -10, 0, kb); g.restore(); }
+          titere(g, "wilson", WILSON({ mira: -1 }), x, y, 0.86, Math.sin(t * 1.4) * 0.03, -1);
+        }
+      }
+
+      // ---------- 3. el Congreso con su gran reloj ----------
+      function minutero(t) {
+        // el reloj: en el gancho corre 45 minutos de golpe; desde «jura» corre de verdad hasta «renuncia»; al final vuelve a correr
+        if (t < M.febrero) return 45 * eIO(prog(t, 0.6, M.minutos + 0.2));
+        if (t < M.jura) return 0;
+        if (t < M.fue) return 45 * eIO(prog(t, M.jura, M.renuncia2));
+        return 45 * eIO(prog(t, M.fue, M.minutos2 || M.fue + 2));
+      }
+      function congreso(g, t) {
+        const min = minutero(t);
+        recorte(g, "congreso", 1300, 1200, 650, 1160, (c) => {
+          forma(c, "#efe3c4", (p) => p.rect(-560, -620, 1120, 620));
+          forma(c, "#e6d6b0", (p) => { p.moveTo(-600, -620); p.lineTo(0, -820); p.lineTo(600, -620); p.closePath(); });
+          for (let i = 0; i < 6; i++) { const x = -470 + i * 188; forma(c, "#fbf5e4", (p) => p.rect(x - 30, -600, 60, 560), 4); forma(c, "#d8c7a0", (p) => p.rect(x - 44, -60, 88, 28), 3); forma(c, "#d8c7a0", (p) => p.rect(x - 44, -616, 88, 24), 3); }
+          forma(c, "#3f2e38", (p) => p.roundRect(-80, -260, 160, 260, [80, 80, 0, 0]), 4);
+          texto(c, "CONGRESO", 0, -660, "46px Rye", INK);
+          // el reloj
+          forma(c, "#8f6a3a", (p) => p.rect(-170, -1110, 340, 300), 5);
+          forma(c, "#fffdf6", (p) => p.arc(0, -960, 132, 0, 7), 6);
+          c.fillStyle = INK; for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; c.beginPath(); c.arc(Math.sin(a) * 110, -960 - Math.cos(a) * 110, i % 3 ? 6 : 11, 0, 7); c.fill(); }
+          // la parte que ya pasó, en amarillo
+          if (min > 0.2) { c.fillStyle = "rgba(255,210,63,.75)"; c.beginPath(); c.moveTo(0, -960); c.arc(0, -960, 100, -Math.PI / 2, -Math.PI / 2 + (min / 60) * Math.PI * 2); c.closePath(); c.fill(); }
+          c.lineCap = "round"; c.strokeStyle = INK; c.lineWidth = 10; const am = -Math.PI / 2 + (min / 60) * Math.PI * 2; c.beginPath(); c.moveTo(0, -960); c.lineTo(Math.cos(am) * 104, -960 + Math.sin(am) * 104); c.stroke();
+          c.lineWidth = 14; c.beginPath(); c.moveTo(0, -960); c.lineTo(0, -1020); c.stroke();
+          forma(c, "#b3262f", (p) => p.arc(0, -960, 14, 0, 7), 3);
+        }, CONGRESO + 260, GY - 30, 0, 0.92);
+        // el «45 MIN» que se pega al reloj cuando llega a 45
+        const k45 = (t < M.febrero) ? sube(t, M.minutos - 0.05, 0.35) * (1 - prog(t, M.febrero - 0.4, M.febrero - 0.1))
+                   : (t < M.fue) ? sube(t, M.renuncia2, 0.35) * (1 - prog(t, M.lasc2 - 0.2, M.lasc2 + 0.1)) : sube(t, M.minutos2 || M.fue + 2, 0.35);
+        if (k45 > 0) recorte(g, "min45", 420, 220, 210, 110, (c) => { forma(c, "#ffd23f", (p) => p.roundRect(-170, -70, 340, 140, 26)); texto(c, "45 MIN", 0, 6, "84px Bagel", "#b3262f"); }, CONGRESO + 560, GY - 1000, 0.1, k45);
+        // Lascuráin: en el gancho ya tiene la banda; en la historia la recibe en «jura» y se la quita en «renuncia»
+        const enHistoria = t >= M.febrero && t < M.fue;
+        let banda = 0;
+        if (!enHistoria) banda = 1;
+        else banda = prog(t, M.jura - 0.1, M.jura + 0.4) * (1 - prog(t, M.renuncia2 - 0.1, M.renuncia2 + 0.2));
+        const visible = !enHistoria || t >= M.canciller - 0.4;
+        const kl = enHistoria ? sube(t, M.canciller - 0.4) : (t < M.febrero ? sube(t, 0.0, 0.4) : sube(t, M.fue - 0.1, 0.4));
+        if (visible && kl > 0) {
+          const h = boca(t, "LASCURAIN");
+          titere(g, "lascC", LASC({ banda, sorpresa: t > M.prometio + 0.2 && t < M.fue ? 0 : 0, triste: t > M.renuncia2 + 0.3 && t < M.fue ? 1 : 0, mira: 1, boca: h }), CONGRESO - 230, GY + 160 + (1 - Math.min(1, kl)) * 800, 1.0, Math.sin(t * 1.2) * 0.03);
+        }
+        // la banda que vuela de Lascuráin a Huerta (el golpe «legal»)
+        const vb = prog(t, M.renuncia2 + 0.05, M.huerta3);
+        if (vb > 0 && vb < 1) { const x = lerp(CONGRESO - 230, CONGRESO + 150, eIO(vb)), y = GY - 380 - Math.sin(vb * Math.PI) * 300;
+          recorte(g, "bandaV", 420, 160, 210, 80, (c) => { for (const [i, col] of [[0, "#1f8a4c"], [1, "#fbf7ee"], [2, "#c8102e"]]) forma(c, col, (p) => p.rect(-170, -36 + i * 24, 340, 24), 3); }, x, y, Math.sin(t * 9) * 0.4, 0.8); }
+        // Huerta: entra en «nombra», recibe la banda en «Huerta» y promete con la mano en alto
+        const kh = sube(t, M.nombra - 0.2);
+        if (enHistoria && kh > 0 && t < M.tres + 0.6) {
+          const bandaH = prog(t, M.huerta3 - 0.1, M.huerta3 + 0.2);
+          titere(g, "huertaC", HUERTA({ banda: bandaH, mano: sube(t, M.prometio - 0.3, 0.35) * (1 - prog(t, M.tres - 0.2, M.tres)), mira: -1, ceño: bandaH > 0.5 ? 0.6 : 0 }), CONGRESO + 150, GY + 160 + (1 - Math.min(1, kh)) * 800, 1.0, Math.sin(t * 1.1) * 0.03, -1);
+          // el nombramiento: una hoja chica
+          const kn = sube(t, M.gob - 0.3, 0.3) * (1 - prog(t, M.despues - 0.2, M.despues + 0.1));
+          if (kn > 0) recorte(g, "nombram", 420, 200, 210, 100, (c) => { forma(c, "#fffdf6", (p) => p.roundRect(-180, -60, 360, 120, 14)); texto(c, "GOBERNACIÓN", 0, 4, "42px Rye", INK); }, CONGRESO + 150, GY - 760, -0.05, kn);
+        }
+        // fotos reales que se levantan: Lascuráin y, en el golpe, Huerta
+        fotoSube(g, t, "fLasc", FOTO.lascurain, M.lasc1 - 0.2, M.jura - 0.2, CONGRESO + 330, 360, "Foto: Wikimedia Commons");
+        fotoSube(g, t, "fHuerta", FOTO.huerta, M.huerta3 + 0.15, M.lasc2 - 0.3, CONGRESO + 560, 340, "Foto: Wikimedia Commons · 1912", 0.03);
+      }
+
+      // ---------- 4. la cárcel de Lecumberri, de noche ----------
+      function carcel(g, t) {
+        recorte(g, "muro", 1500, 900, 750, 880, (c) => {
+          forma(c, "#9a9488", (p) => p.rect(-700, -520, 1400, 520));
+          c.strokeStyle = "#6e695f"; c.lineWidth = 3; for (let r = 0; r < 8; r++) for (let i = 0; i < 18; i++) { c.strokeRect(-700 + i * 80 + (r % 2) * 40, -520 + r * 65, 80, 65); }
+          forma(c, "#8a8478", (p) => p.rect(-130, -800, 260, 300)); forma(c, "#6e695f", (p) => p.rect(-160, -830, 320, 40), 4);
+          forma(c, "#2a2430", (p) => p.roundRect(-50, -740, 100, 120, [50, 50, 0, 0]), 4);
+          forma(c, "#2a2430", (p) => p.roundRect(-110, -260, 220, 260, [110, 110, 0, 0]), 4);
+          c.lineWidth = 8; c.strokeStyle = "#6e695f"; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-80 + i * 40, -230); c.lineTo(-80 + i * 40, 0); c.stroke(); }
+          texto(c, "PENITENCIARÍA", 0, -330, "48px Rye", INK);
+        }, CARCEL + 120, GY - 30, 0, 0.9);
+        // el farol
+        recorte(g, "farol", 200, 760, 100, 740, (c) => { forma(c, "#2f2f36", (p) => p.rect(-10, -620, 20, 620), 3); forma(c, "#ffe08a", (p) => p.roundRect(-40, -700, 80, 90, 10), 4); }, CARCEL - 520, GY + 80, 0, 1);
+        // la foto de Madero, con su cinta negra
+        fotoSube(g, t, "fMadero", FOTO.madero, M.madero4 - 0.25, M.diarioIn + 0.1, CARCEL - 220, 330, "Foto: Wikimedia Commons");
+        const kc = sube(t, M.madero4 - 0.1, 0.4) * (1 - prog(t, M.diarioIn, M.diarioIn + 0.4));
+        if (kc > 0) recorte(g, "cinta", 260, 160, 130, 80, (c) => forma(c, "#1f1622", (p) => { p.moveTo(-90, -40); p.lineTo(90, -40); p.lineTo(40, 50); p.lineTo(0, 10); p.lineTo(-40, 50); p.closePath(); }, 3), CARCEL - 80, GY - 470, 0.2, kc);
+      }
+      function noche(g, cam) {
+        const n = prog(cam.x, CONGRESO + 500, CARCEL - 300) * (1 - prog(cam.x, CARCEL + 500, DESPACHO - 400));
+        if (n <= 0) return;
+        g.fillStyle = `rgba(22,26,70,${0.48 * n})`; g.fillRect(0, 0, 1080, 1920);
+        g.save(); g.globalAlpha = n; for (let i = 0; i < 30; i++) { g.fillStyle = "#fff7d6"; g.beginPath(); g.arc(rnd(i) * 1080, rnd(i + 40) * 600, 3 + rnd(i + 9) * 3, 0, 7); g.fill(); }
+        recorte(g, "luna", 260, 260, 130, 130, (c) => forma(c, "#fff3c4", (p) => { p.arc(0, 0, 80, 0, 7); }), 820, 260, 0, 1); g.restore();
+      }
+
+      // ---------- 5. el despacho de Lascuráin (abogado otra vez) ----------
+      function despacho(g, t) {
+        recorte(g, "cuarto", 1300, 1000, 650, 980, (c) => {
+          forma(c, "#7b8f6e", (p) => p.rect(-600, -900, 1200, 900));
+          forma(c, "#5a6b50", (p) => p.rect(-600, -260, 1200, 260), 4);
+          forma(c, "#8a5a32", (p) => p.rect(250, -760, 260, 320), 5); forma(c, "#bfe0f0", (p) => p.rect(270, -740, 220, 280), 4);
+          c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(380, -740); c.lineTo(380, -460); c.moveTo(270, -600); c.lineTo(490, -600); c.stroke();
+          for (let i = 0; i < 4; i++) for (let j = 0; j < 6; j++) forma(c, ["#8a3a32", "#3a5a7a", "#6a5a32", "#4a3a5a"][(i + j) % 4], (p) => p.rect(-520 + j * 44, -780 + i * 120, 38, 100), 3);
+          forma(c, "#6b4a2b", (p) => p.rect(-540, -790, 300, 14), 3);
+        }, DESPACHO, GY - 30, 0, 0.9);
+        const kl = sube(t, M.lasc3 - 0.4);
+        if (kl > 0 && t < M.fue + 0.6) {
+          const h = boca(t, "LASCURAIN");
+          titere(g, "lascViejo", LASC({ viejo: true, triste: t < M.cita ? 1 : 0, boca: h, mira: 1 }), DESPACHO - 140, GY + 170 + (1 - Math.min(1, kl)) * 800 - Math.abs(Math.sin(t * 12)) * 14 * h, 1.0, Math.sin(t * 1.1) * 0.03);
+        }
+        // el escritorio y la carta (delante del títere, a la altura de la cintura)
+        recorte(g, "escritorio", 760, 420, 380, 400, (c) => {
+          forma(c, "#7a4a2b", (p) => p.rect(-340, -280, 680, 60)); forma(c, "#6b4a2b", (p) => p.rect(-320, -220, 70, 220)); forma(c, "#6b4a2b", (p) => p.rect(250, -220, 70, 220));
+          forma(c, "#3a3030", (p) => p.rect(160, -330, 50, 50), 3); c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(185, -330); c.lineTo(230, -400); c.stroke();
+        }, DESPACHO + 40, GY + 175, 0, 1);
+        const kcarta = sube(t, M.carta - 0.3, 0.4);
+        if (kcarta > 0 && t < M.fue + 0.6) recorte(g, "carta", 360, 300, 180, 150, (c) => { forma(c, "#fffdf6", (p) => p.rect(-140, -110, 280, 200), 4); c.strokeStyle = "#5a4a6a"; c.lineWidth = 4; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-110, -70 + i * 34); for (let x = -110; x < 100; x += 20) c.lineTo(x + 20, -70 + i * 34 + Math.sin(x * 0.3 + i) * 5); c.stroke(); } }, DESPACHO + 80, GY - 150, -0.12, kcarta * 0.9);
+      }
+
+      // ---------- lo real que se ve «dentro» de algo: visor de la cámara de cine y el diario ----------
+      function clipDentro(g, t, frames, a, b, tipo, titulo, fuente) {
+        const entra = eOut(prog(t, a, a + 0.45)), sale = eOut(prog(t, b, b + 0.45));
+        if (entra <= 0 || sale >= 1) return;
+        const im = frames[Math.min(frames.length - 1, Math.floor((t - a) * 30))];
+        g.save();
+        if (tipo === "visor") { g.beginPath(); g.arc(540, 960, 30 + entra * 1150, 0, 7); g.clip(); g.fillStyle = "#15100f"; g.fillRect(0, 0, 1080, 1920); }
+        g.globalAlpha = 1 - sale;
+        const s = tipo === "diario" ? (0.4 + 0.6 * eBack(prog(t, a, a + 0.5))) * (1 + 0.3 * sale) : 1 + 0.5 * sale;
+        g.translate(540, 880); g.scale(s, s); if (tipo === "diario") g.rotate(-0.04 + 0.04 * entra);
+        const w = 900, h = im && im.width ? Math.round(w * im.height / im.width) : 660;
+        if (tipo === "diario") {
+          g.shadowColor = "rgba(0,0,0,.4)"; g.shadowBlur = 30; g.shadowOffsetY = 16;
+          g.fillStyle = "#f3ecd8"; g.fillRect(-500, -h / 2 - 210, 1000, h + 330); g.shadowColor = "transparent";
+          g.lineWidth = 6; g.strokeStyle = INK; g.strokeRect(-500, -h / 2 - 210, 1000, h + 330);
+          texto(g, "EL DIARIO", 0, -h / 2 - 140, "86px Rye", INK);
+          g.lineWidth = 4; g.beginPath(); g.moveTo(-460, -h / 2 - 80); g.lineTo(460, -h / 2 - 80); g.stroke();
+          texto(g, "MÉXICO, FEBRERO DE 1913", 0, -h / 2 - 50, "30px Lilita", "#5a4a4a");
+        }
+        g.save(); g.beginPath(); g.roundRect(-w / 2, -h / 2, w, h, tipo === "visor" ? 40 : 6); g.clip();
+        if (im && im.complete) g.drawImage(im, -w / 2, -h / 2, w, h);
+        g.fillStyle = `rgba(255,240,210,${0.05 + 0.04 * rnd(Math.floor(t * 24))})`; g.fillRect(-w / 2, -h / 2, w, h);
+        g.restore();
+        if (tipo === "visor") {
+          g.lineWidth = 14; g.strokeStyle = PAPEL; g.beginPath(); g.roundRect(-w / 2, -h / 2, w, h, 40); g.stroke();
+          g.strokeStyle = "rgba(255,248,234,.8)"; g.lineWidth = 6;
+          for (const [sx, sy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { g.beginPath(); g.moveTo(sx * (w / 2 - 40), sy * (h / 2 - 90)); g.lineTo(sx * (w / 2 - 40), sy * (h / 2 - 40)); g.lineTo(sx * (w / 2 - 90), sy * (h / 2 - 40)); g.stroke(); }
+          texto(g, titulo, 0, -h / 2 - 50, "44px Lilita", "#ffd23f");
+          texto(g, fuente, 0, h / 2 + 50, "30px Lilita", "rgba(255,248,234,.75)");
+        } else {
+          g.lineWidth = 4; g.strokeStyle = INK; g.strokeRect(-w / 2, -h / 2, w, h);
+          texto(g, fuente, 0, h / 2 + 48, "28px Lilita", "#6b5a52");
+        }
+        g.restore();
+      }
+
+      // ---------- subtítulos: tres palabras, la que suena en amarillo ----------
+      const GRUPOS = [];
+      for (const l of T.lineas) { const ws = l.palabras; for (let i = 0; i < ws.length; i += 3) { const gr = ws.slice(i, i + 3); GRUPOS.push({ ws: gr, a: Math.max(0, gr[0].a), b: i + 3 < ws.length ? ws[i + 3].a : l.fin + 0.2 }); } }
+      function subs(g, t) {
+        const gr = GRUPOS.find((x) => t >= x.a && t < x.b); if (!gr) return;
+        g.font = "84px Lilita"; g.textBaseline = "middle"; g.textAlign = "left"; g.lineJoin = "round";
+        const txt = gr.ws.map((w) => w.p.replace(/\.\.\.|…|:/g, "").replace(/,$/, ""));
+        const an = txt.map((s) => g.measureText(s + " ").width); const total = an.reduce((a, b) => a + b, 0);
+        const fit = Math.min(1, 940 / total); let x = 540 - total / 2; const y = 1580;
+        const pop = eBack(prog(t, gr.a, gr.a + 0.16));
+        g.save(); g.translate(540, y); g.scale(fit * (0.86 + 0.14 * pop), fit * (0.86 + 0.14 * pop)); g.translate(-540, -y);
+        gr.ws.forEach((w, i) => { if (t >= w.a - 0.03) { const on = t >= w.a && t < w.f + 0.06; g.lineWidth = 16; g.strokeStyle = INK; g.strokeText(txt[i], x, y); g.fillStyle = on ? "#ffd23f" : PAPEL; g.fillText(txt[i], x, y); } x += an[i]; });
+        g.restore();
+      }
+
+      // ================= pintar un fotograma =================
+      function pintar(t) {
+        const g = document.getElementById("lienzo").getContext("2d");
+        g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 1080, 1920); g.textAlign = "left";
+        const cam = camara(t);
+        cielo(g, cam);
+        volcanes(g, cam);
+        g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * cam.z, 960 - cam.y * cam.z);
+        calle(g);
+        laCalle(g, t); palacio(g, t); congreso(g, t); carcel(g, t); despacho(g, t);
+        sueloDelante(g);
+        g.setTransform(1, 0, 0, 1, 0, 0);
+        noche(g, cam);
+        clipDentro(g, t, CLIP_CANON, M.cineIn, M.cineOut, "visor", "ESTO PASÓ DE VERDAD", "Video: Filmoteca UNAM · 1913");
+        clipDentro(g, t, CLIP_CARCEL, M.diarioIn, M.diarioOut, "diario", "", "Video: Filmoteca UNAM · afuera de la penitenciaría, 1913");
+        const v = g.createRadialGradient(540, 900, 520, 540, 960, 1250); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(60,30,10,.28)"); g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
+        subs(g, t);
+      }
+
+      // ================= reloj de Hyperframes =================
+      momentos();
+      M.minutos2 = W("minutos", 2);
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true }); const rel = { t: 0 }; window.__ultimoT = 0;
+      tl.to(rel, { t: T.dura, duration: T.dura, ease: "none", onUpdate: () => { window.__ultimoT = rel.t; pintar(rel.t); } }, 0);
+      window.__timelines["main"] = tl; window.__hfTimelinesBuilding = true; window.pintar = pintar; window.M = M;
+      const cargar = (im) => new Promise((r) => (im.complete ? r() : ((im.onload = r), (im.onerror = r))));
+      Promise.all([...Object.values(FOTO), ...CLIP_CANON, ...CLIP_CARCEL].map(cargar))
+        .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel"].map((f) => document.fonts.load(f))))
+        .then(() => { window.__listo = true; pintar(window.__ultimoT || 0); window.__hfTimelinesBuilding = false; window.dispatchEvent(new Event("hf-timelines-built")); });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+# 018. Siete minutos para robar el Louvre
+# Fuentes: 1) Infobae, «A un año del robo al Louvre en siete minutos…» (19/10/2026)  2) CNN Chile / EFE, «A un año del millonario robo al Louvre: las ocho joyas siguen desaparecidas…» (10/2026) · la contraseña: ABC News / ABC7 (empleado del museo, 11/2025)
+# La frase del ladrón es real: Abdoulaye N. ante los jueces, citado por Infobae.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Esta ventana del Louvre... es por donde robaron joyas de la corona francesa en solo siete minutos.
+NARRADOR [tension]: Un domingo a las nueve y media, un camión de mudanzas sube su escalera hasta el primer piso. Empieza el reloj.
+NARRADOR [tension]: Cuatro hombres. Cortan la ventana, rompen las vitrinas...
+NARRADOR [asombro]: y se llevan ocho joyas. *Ochenta y ocho* millones de euros.
+NARRADOR [burla]: Escapan en moto... y a uno se le cae la corona de una emperatriz.
+LADRON [resignado]: Sí, fui yo. Se me cayó de la bolsa.
+NARRADOR [confidencial]: ¿Y las cámaras? Según un empleado, la contraseña del sistema era... *Louvre*.
+NARRADOR [cierre]: Siete minutos para llevárselas... y un año después, nadie sabe dónde están.
