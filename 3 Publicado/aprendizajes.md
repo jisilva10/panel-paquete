@@ -9,6 +9,11 @@ Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edici
 - YouTube frena algunos casi a cero (005: 12, 006: 10, 007: 2 vistas) y a otros les da ~1.300: no es solo la guerra (007 es un robo). Parece que YouTube decide en la primera hora; vigilar si es la hora de subida (007 salió 18:50).
 - 008 no tiene números de TikTok (no salió ahí o quedó en borradores): revisar la cola.
 
+## 2026-11-28 (9:45 · tarea 2, que hizo el video 1 del 30/11)
+- Ya hay 3 piezas con 48 h: 003 hipopótama (0,896) > 002 pierna (0,785) >> 001 robo de Cartagena (0,357). El que más gana tiene gancho en pregunta, tono tierno y cierre con la frase del protagonista; el que menos, gancho «en medio del lío» con primera palabra verbo y la cámara que entra por un objeto.
+- La «frase del protagonista» funcionó como cierre (003): hoy se prueba por primera vez como gancho (Apolo 13, «Houston, tenemos un problema»).
+- El 30/11 va con los tres temas que hace más no salen (inventos y ciencia, política, crimen) y prueba 6+ reales (material de la NASA) y velocidad 1.12.
+
 ## 2026-11-28 (día 4 · lo escribió la central en la madrugada del 27/11)
 - Todavía 0 piezas con 48 h (001 cumple el 27/11 ~21:30): `ganadores.py` y el laboratorio siguen en «explorando». Los números del panel no cambiaron desde la última lectura (26/11).
 - Tiempo medio de visión en IG: 15,8-23,7 s en todos, duren 54 o 61 s. La gente se queda ~20 s sin importar el largo → hoy se prueba por primera vez un video de 20-30 s (puede terminarse entero y contar como retención alta).
