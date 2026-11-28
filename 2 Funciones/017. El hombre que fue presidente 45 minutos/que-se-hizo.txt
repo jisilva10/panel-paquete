@@ -5,60 +5,96 @@ QUÉ SE HIZO · 017. El hombre que fue presidente 45 minutos
 Número: 017
 Título: El hombre que fue presidente 45 minutos
 Nombre en el panel: 017. El hombre que fue presidente 45 minutos
-Creado: 2026-11-28
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-11-28 (tarea 3, video 2 del 30/11, con adelanto)
+Hora programada: 2026-11-30 21:50 (Ecuador · lunes) · franja noche tarde (21-23), sugerida 21:45
+Duración (s): 59.9
+Tipo: política
+Tema en una frase: México, 19/02/1913 (Decena Trágica): el general Huerta traiciona y apresa a Madero con apoyo del embajador de EE. UU.; Madero renuncia y por ley asume el canciller Pedro Lascuráin, que en unos 45 minutos nombra a Huerta ministro de Gobernación y renuncia, así Huerta queda presidente «legal». Lascuráin pidió que respetaran la vida de Madero; Huerta lo prometió y tres días después (22/02) Madero y el vicepresidente Pino Suárez fueron asesinados afuera de la penitenciaría de Lecumberri. Lascuráin escribió en una carta «fui completamente engañado» y vivió hasta los 96 (murió en 1952).
+Por qué debería enganchar: récord imposible (la presidencia más corta) que se entiende en un segundo, y debajo un golpe de Estado hecho «con la ley»; el reloj de 45 minutos lo vuelve visual. Política de verdad, de Latinoamérica.
+Fuentes: 1) BBC News Mundo, «La olvidada historia del presidente fugaz de México: duró solo 45 minutos en el cargo» (19/02/2022; leída en teletica.com, con la historiadora Graziella Altamirano)  2) Wikipedia «Pedro Lascuráin» y «Decena Trágica». Apoyo: México Desconocido (juramento de Huerta de proteger la vida de Madero; murió a los 96), Mental Floss (murió en 1952).
+Datos con cuidado: la frase de Lascuráin es literal de su carta según Altamirano en BBC Mundo («fui completamente engañado»; también dice «me engañaron totalmente»). El juramento de Huerta ante una imagen religiosa NO se cuenta (regla: nada religioso): solo «Huerta lo prometió». Las horas del día (17:15-18:00 vs 23:25) no coinciden entre fuentes: no se dan. El cargo que recibió Huerta: Gobernación (BBC y Wikipedia; México Desconocido dice Relaciones Exteriores). Se sacó del guion «no quiso nada con Huerta» (rechazó un cargo, Wikipedia) solo por largo.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Este
+Gancho (primera frase, literal): «Este hombre fue presidente de México... cuarenta y cinco minutos.»
+Tipo de gancho: dato imposible
+Estructura: gancho en el Congreso con el reloj que corre 45 min y el sello «45 MIN» (0-4 s) · viaje a la calle de 1913, letrero «CIUDAD DE MÉXICO 1913», cañón y ¡BUM! (4-7 s) · visor de la cámara de cine con el clip real del cañón (7-9.7 s) · Palacio Nacional: Huerta traiciona (jaula sobre Madero), llega el embajador con la bandera de EE. UU. (8-14 s) · «Madero renuncia»: la hoja RENUNCIA vuela al Congreso (14-16 s) · Congreso: Lascuráin y su foto real, jura, el reloj empieza a correr, nombra a Huerta (hoja GOBERNACIÓN) (16-26 s) · «Y después...» SILENCIO 0,5 s · «renuncia» (27.5 s): la banda vuela de Lascuráin a Huerta (giro 1) · foto real de Huerta, «un golpe con todas las de la ley» (28-33.7 s) · la promesa: Huerta levanta la mano (33.8-39.5 s) · de noche, la penitenciaría: foto de Madero con cinta negra y el clip real en «EL DIARIO» (39.5-44.4 s, giro 2) · el despacho: Lascuráin viejo con la carta, «Fui completamente engañado» (44.5-49.8 s) · cierre de vuelta en el Congreso, el reloj vuelve a llegar a 45 (49.9-56 s) · llamado (56.3-58.9 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · (1) la presidencia de 45 minutos era la trampa: nombra a Huerta y renuncia para que Huerta quede presidente por ley; (2) Huerta prometió respetar la vida de Madero y tres días después lo asesinaron.
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR; LASCURAIN (solo su frase literal de la carta; voz nueva en voces.py)
+Cierre (estilo): bucle al gancho
+Frase de cierre (literal): «Fue presidente cuarenta y cinco minutos... y vivió hasta los noventa y seis explicándolos.»
+Llamado: «Compártelo con alguien que no lo sabía.» (pide compartir, al final, después del cierre)
+Palabras totales: 136 (sin las líneas de fuentes)
+Emociones usadas en la voz: misterio, tension, indignado, tension, asombro, solemne, confidencial, burla, asombro, tension, triste, resignado, conmovido (Lascuráin), cierre, confidencial
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola calle de papel de la Ciudad de México de 1913, con los dos volcanes nevados y una ciudad lejana en parallax, empedrado continuo: casas coloniales con cañón y cámara de cine en trípode → Palacio Nacional (tezontle rojo, bandera) → Congreso (columnas, frontón, «CONGRESO» en Rye y un gran reloj encima) → penitenciaría de Lecumberri de noche (muro de piedra, torre, farol, estrellas y luna) → despacho de Lascuráin (pared verde, libros, ventana, escritorio) → vuelta al Congreso.
+Lugares y cómo se entra a cada uno: abre en el Congreso con Lascuráin ya con la banda y el reloj corriendo → viaje de lado a la calle en «febrero» → en «cañonazos» el visor de la cámara de cine se abre en iris → al salir del visor ya estamos en el Palacio → la hoja RENUNCIA cruza volando hacia el Congreso y la cámara la sigue → en «tres días» viaje de lado a la cárcel y cae la noche → viaje al despacho en «Después» → viaje largo de vuelta al Congreso en «Fue presidente».
+Personajes dibujados (y a quién se parecen): Lascuráin (pelo canoso, gran bigote blanco, traje oscuro; de viejo, todo blanco), Madero (pelo, barba en punta y bigote negros, traje, banda tricolor), Huerta (quepí gris con botón dorado, uniforme gris con botones, piel morena, bigote gris, lentes redondos), el embajador Henry Lane Wilson (pelo castaño claro, bigote, traje, corbata roja). Jaula de papel, banda presidencial tricolor que vuela, hojas RENUNCIA y GOBERNACIÓN, cañón, cámara de cine.
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · Wikimedia Commons: retrato de Pedro Lascuráin (18.5 s, se levanta junto a él), Victoriano Huerta en 1912 (31 s, en «Huerta»), Francisco I. Madero (40.5 s, con cinta negra). Fuente chiquita abajo de cada una.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · Filmoteca UNAM, «La decena trágica, caída del presidente Madero» (YouTube RAAuCgkjJlM): cañón en la calle (desde 275 s del original, 2,7 s, por el visor de la cámara de cine, «ESTO PASÓ DE VERDAD») y la multitud afuera de la penitenciaría (desde 1080.5 s, ~2 s visibles, dentro de la foto de un diario de papel «EL DIARIO · MÉXICO, FEBRERO DE 1913»). En total 5 reales.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, 3 palabras, la que suena en amarillo.
+Música (cuál y a qué volumen): historia.mp3 (la de siempre) a 0.32, con sidechain que se aparta de la voz; se apaga en el silencio.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0 s), pop («minutos»), whoosh-corto («febrero»), golpe-grave + whoosh-cine («cañonazos»), carton-pone («Huerta»), metal («traiciona», la jaula), carton-pone («embajador»), papel-aletea («renuncia» 1, la hoja vuela), carton-pone («jura»), papel-swish («renuncia» 2, la banda vuela), whoosh-grave («tres»), papel-despliega («asesinados», el diario), pop («minutos» 2).
+Audio original de los clips: no (la película de 1913 es muda, −42 dB; la base decía «bajito»).
+Silencios: sí · 0,5 s de silencio total (voz, música y efectos) metidos a mano en la voz justo antes de «renuncia» (26.97-27.52 s); todo lo que sigue se corrió 0,5 s.
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado entre lugares (1,1 s), paneo suave con respiración, acercamientos a los personajes; sacudida en el cañonazo; primer plano de Lascuráin en el silencio y en «Fui completamente engañado». Cambio de imagen cada 2-3 s.
+El primer segundo (qué se ve y qué se mueve): Lascuráin con la banda frente al Congreso y el minutero del reloj ya corriendo (se pinta de amarillo lo que pasó).
+Portada (escena y titular): el clímax (31.6 s): reloj en 45, sello «45 MIN», Huerta con la banda y su foto real, Lascuráin derrotado a la izquierda · «PRESIDENTE 45 MINUTOS» / «¿POR QUÉ RENUNCIÓ?» (afirmación + pregunta).
+Texto de la publicación: «Fue presidente de México 45 minutos y vivió hasta los 96 explicándolos.» + «Compártelo con alguien que no lo sabía.» + Fuentes + #Lascuráin #México #historia #historiasreales #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: silencio, texto_pub, llamado
+Historia: Tema: política · Época: siglo XX · Dónde pasó: latinoamérica · Tono: indignante
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · ★ Llamado al público: pide compartir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · ★ Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
+Publicación: Hora de subida: noche tarde (21-23)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): la forma de 002 (Santa Anna, el 2.º mejor y también de México): gancho «Este + dato imposible», cronológico con 2 giros, viaje de lado por un solo camino de papel, foto real que se levanta, cierre en bucle al gancho; de 003: la frase real de un protagonista dicha por su propia voz.
+Lo nuevo que se probó en este video:
+- silencio · no → sí (todo calla 0,5 s antes de «renuncia») · nunca probado; el giro principal cae en una sola palabra y el silencio la hace esperar.
+- texto_pub · afirmación que intriga → frase del video (la frase de cierre) · nunca probado.
+- llamado · no → pide compartir («Compártelo con alguien que no lo sabía.») · nunca probado; los compartidos pesan en el puntaje.
+(El laboratorio dio primero gancho «frase del protagonista», reales 6+ y velocidad 1.12, pero las tomó el video 1 del mismo día, 016; al escribir el plan en la carpeta reasignó estas tres.)
+Hipótesis (qué espero que pase): el récord se entiende en el primer segundo y retiene; el silencio antes de «renuncia» sube la retención en ese punto; el llamado a compartir sube los compartidos frente a los videos sin llamado.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 017. El hombre que fue presidente 45 minutos · Ciudad de México, febrero de 1913 (Decena Trágica)
+# Fuentes: 1) BBC News Mundo, «La olvidada historia del presidente fugaz de México: duró solo 45 minutos en el cargo» (19/02/2022; con la historiadora Graziella Altamirano, que vio la carta de Lascuráin)  2) Wikipedia, «Pedro Lascuráin» y «Decena Trágica». Apoyo: México Desconocido, «Pedro Lascuráin, presidente de México por 45 minutos».
+# La frase de Lascuráin es literal de su carta («fui completamente engañado»), según Altamirano en BBC Mundo.
+NARRADOR [misterio]: Este hombre fue presidente de México... cuarenta y cinco *minutos*.
+NARRADOR [tension]: En febrero de mil novecientos trece, diez días de cañonazos.
+NARRADOR [indignado]: El general Huerta, que debía defender a Madero, lo traiciona... con ayuda del embajador de Estados Unidos.
+NARRADOR [tension]: Madero renuncia. Y por ley, el que sigue es el canciller... Pedro Lascuráin.
+NARRADOR [asombro]: Jura como presidente... y hace solo dos cosas.
+NARRADOR [solemne]: Nombra a Huerta ministro de Gobernación.
+NARRADOR [confidencial]: Y después...
+NARRADOR [burla]: *renuncia*.
+NARRADOR [asombro]: Así, el nuevo presidente era... *Huerta*. Un golpe con todas las de la ley.
+NARRADOR [tension]: Lascuráin solo pidió una cosa: que respetaran la vida de Madero. Huerta lo prometió.
+NARRADOR [triste]: Tres días después, Madero y su vicepresidente fueron asesinados afuera de la cárcel.
+NARRADOR [resignado]: Después, en una carta, escribió esto:
+LASCURAIN [conmovido]: Fui completamente engañado.
+NARRADOR [cierre]: Fue presidente cuarenta y cinco minutos... y vivió hasta los noventa y seis explicándolos.
+NARRADOR [confidencial]: Compártelo con alguien que no lo sabía.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #2 de hoy.md del 30/11 (la dejó la tarea 2, que corría a la vez haciendo el video 1). ya_hecho.py: Lascuráin nuevo (solo salió 002 por «México/presidente»).
+2. Fotos con curl desde commons.wikimedia.org/wiki/Special:FilePath (?width=900) con User-Agent propio: sin 429. Clip: yt-dlp a 480p de la Filmoteca UNAM; la película viene con barras negras a los lados (cropdetect 480:360:80:0): se recortó crop=460:340:90:12 antes de sacar los fotogramas (la primera prueba con 7 % de recorte dejaba una barra negra). No se pudo borrar las carpetas de la primera prueba (clips/canon, clips/carcel): se usaron canon2 y carcel2; limpiar.py se lleva todo.
+3. Voz: voces.py con voz nueva LASCURAIN. La primera toma dio 63,7 s → se recortó el guion (≈3,5 s: «en plena capital», «al presidente», «Por ley», «de Estado», «Lascuráin no quiso nada con Huerta») y dio 59,7 s. voces.py repartió bien las palabras (las cifras ya iban en palabras). Para la prueba del silencio, el hueco natural antes de «renuncia» era de 0,1 s: se metieron 0,5 s de silencio en voz-qwen.wav y se corrieron los tiempos y la boca (script en el momento); dura fijada en 59,9 s. tiempos-qwen.json sale en cp1252: construir.py lo abre así.
+4. Película: plantilla nueva (mundo de 1913, persona() con pelo, barba, quepí, lentes, banda tricolor y mano en alto; fotoSube() genérica; clipDentro() con visor o diario). Render 1m50s con hyperframes 0.8.33.
+5. Revisión de fotogramas (3 renders): (a) el sello «45 MIN» salía cortado a la derecha y el gancho se iba antes de mostrarlo → sello a la izquierda del reloj y la cámara se queda hasta «febrero»; (b) Wilson y las fotos de Lascuráin y Huerta cortadas a la derecha → se corrieron y la cámara se queda en la foto de Huerta hasta «golpe»; (c) el visor del clip duraba 1,4 s → 2,7 s desde «cañonazos»; (d) Lascuráin viejo hundido detrás del escritorio → subido. Queda a propósito: el reloj sale recortado en el primer plano de «renuncia» (es encuadre, sin texto).
+6. Revisiones: revisar_celeste 0 cuadros vacíos de 1797; ffmpeg decodifica entero sin errores; 59,9 s; −14,5 LUFS.
+7. Portada: cuadro sin subtítulos sacado con «hyperframes snapshot --at 31.6 --describe false» sobre index.html con subs() comentado (luego se regeneró con construir.py). El cuadro de 28,1 s (la banda en el aire) dejaba las placas sobre las caras.
+8. Programado: npm run programar --probar y después de verdad, lunes 30/11 21:50.
