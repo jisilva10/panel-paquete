@@ -5,60 +5,87 @@ QUÉ SE HIZO · 018. Siete minutos para robar el Louvre
 Número: 018
 Título: Siete minutos para robar el Louvre
 Nombre en el panel: 018. Siete minutos para robar el Louvre
-Creado: 2026-11-28
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-11-28 (tarea 1 de la PC, que arrancó a las 9:43 junto con las tareas 2 y 3; DIA 2026-11-30, VIDEO 3)
+Hora programada: 2026-11-30 08:25, Ecuador · lunes (franja mañana 7-10; 08:25 y no 08:40 porque 014 sale el 29/11 a las 08:40)
+Duración (s): 37.7
+Tipo: crimen
+Tema en una frase: El 19/10/2025, un domingo a las 9:30, cuatro hombres subieron con un camión de mudanzas y su escalera (montacargas) hasta una ventana del primer piso del Louvre, la de la Galería de Apolo, cortaron el vidrio y las vitrinas y se llevaron ocho joyas de la corona francesa (88 millones de euros) en unos siete minutos; huyeron en moto y a uno se le cayó la corona de la emperatriz Eugenia («Sí, fui yo, se me cayó de la bolsa», dijo Abdoulaye N. a los jueces). Según un empleado (ABC News), la contraseña del sistema de las cámaras era «Louvre». Un año después hay cuatro detenidos y las joyas siguen sin aparecer.
+Por qué debería enganchar: el museo más famoso del mundo robado en siete minutos, con dos giros que dan risa (la corona que se cae de la bolsa, la contraseña «Louvre»); se entiende en el primer segundo y tiene mucho material real.
+Fuentes: 1) Infobae, «A un año del robo al Louvre en siete minutos: joyas de Napoleón, un influencer endeudado y un autor intelectual que sigue escondido» (19/10/2026)  2) CNN Chile / EFE, «A un año del millonario robo al Louvre: las ocho joyas siguen desaparecidas…» (10/2026) · la contraseña: ABC News / ABC7 (empleado del museo, 11/2025; Libération lo había visto en una auditoría de 2014)
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Esta
+Gancho (primera frase, literal): «Esta ventana del Louvre... es por donde robaron joyas de la corona francesa en solo siete minutos.»
+Tipo de gancho: dato imposible
+Estructura: gancho con flecha de papel que señala la ventana, la escalera ya subiendo (0-6,8 s) · domingo 9:30, camión de mudanzas, clips reales de AP en un cuadro que se levanta, «Empieza el reloj» y baja el reloj 7:00 (7-13,7 s) · cuatro hombres en la canasta y abajo, cortan la ventana con chispas (13,8-16,3 s) · la galería se abre como casa de muñecas, rompen las vitrinas, clip real de la tiara y el collar dentro de la vitrina grande, etiqueta «88 M €» (16,3-20,9 s) · GIRO 1: escapan en moto, el reloj llega a 0:00 en rojo, se cae la corona y se levanta su foto real (21-24,3 s) · el ladrón confiesa (24,4-26,8 s) · viaje de lado hasta la caseta de seguridad: GIRO 2, el papelito con la contraseña «LOUVRE» (27,1-31,5 s) · cierre: el reloj vuelve a 7:00, la cámara vuelve a la ventana del principio y a las vitrinas vacías (31,6-37,7 s)
+Desarrollo (cómo se cuenta): cuenta regresiva (PRUEBA): un reloj de papel colgado arriba baja de 7:00 a 0:00 entre «reloj» y «moto»; se pone rojo en el último minuto y vuelve a 7:00 en el cierre.
+Giros (cuántos y cuáles): 2 · a uno se le cae de la bolsa la corona de la emperatriz · la contraseña de las cámaras era «Louvre»
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR y LADRON (frase real de Abdoulaye N. ante los jueces, citada por Infobae; dibujado como un ladrón genérico con casco y chaleco amarillo, no hay foto pública)
+Cierre (estilo): bucle al gancho (vuelven los «siete minutos» y la ventana del principio)
+Frase de cierre (literal): «Siete minutos para llevárselas... y un año después, nadie sabe dónde están.»
+Palabras totales: 99
+Emociones usadas en la voz: misterio, tension (2), asombro, burla, resignado (ladrón), confidencial, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): un solo muelle de papel frente a la fachada del Louvre (piedra crema, techo de pizarra, letrero «MUSÉE DU LOUVRE» en Rye), con la vereda y la calzada adelante. Detrás del techo, 4 capas que se mueven a distinta velocidad (PRUEBA parallax): nubes (6 %), París a lo lejos con la torre Eiffel (20 %), techos de París (45 %) y el Louvre (100 %). La cámara deriva siempre un poco para que las capas se separen.
+Lugares y cómo se entra a cada uno: la ventana del robo con el camión y su escalera azul → baja al camión y al cuadro con los clips → sube a la canasta y la ventana → de lado a la Galería de Apolo (el muro se pliega hacia arriba como una hoja y se ve adentro: paredes rojas, franja dorada con el nombre, 3 vitrinas) → baja a la calle de la huida (motos, corona, foto) → viaje de lado largo hasta la otra punta: la caseta «SÉCURITÉ» con el monitor REC → vuelve de lado a la ventana y la galería vacía.
+Personajes dibujados (y a quién se parecen): 4 ladrones genéricos con casco de moto (visera arriba), chaleco amarillo reflectante y ropa oscura (como en las noticias; no hay fotos de sus caras); un empleado de seguridad con credencial azul. Nadie real dibujado con cara reconocible.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · la corona de la emperatriz Eugenia (Wouter Engler, Wikimedia Commons, CC BY-SA 4.0): se levanta del suelo junto a la corona de papel con «emperatriz» (23,4 s) y queda hasta «cámaras».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4 · AP Archive «Police outside the Louvre Museum after thieves strike in brazen jewel heist» (YouTube _TdntWRlBrg): el camión con la escalera (9,0-11,4 s) y la escalera en la ventana (11,4-13,7 s), en un cuadro de papel en palito que se levanta junto al camión, fuente «Video: AP · París, 19/10/2025» · FRANCE 24 (YouTube v5XdDEU-u6k): la tiara en su vitrina (16,3-18,3 s) y el collar de esmeraldas (18,3-20,6 s) DENTRO de la vitrina grande de la galería, fuente «Video: FRANCE 24». Total reales: 5.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y 1580), 3 palabras, la que suena en amarillo, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 al 32 %, se aparta de la voz (sidechain), fade al final.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0 s y el cuadro de clips), whoosh-corto (domingo, cámaras), carton-pone (cuatro), metal ×2 (cortan), papel-aletea (el muro que se pliega, contraseña), golpe-seco (vitrinas), pop (ochenta, emperatriz), whoosh-cine (escapan), carton-cae (cae la corona).
+Audio original de los clips: bajito (35 %) solo en los 2 de AP (sonido ambiente); los de FRANCE 24 van sin audio porque traen la voz del periodista.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado entre lugares (1,1 s; 1,7 s cuando cruza más de 1.200 px), cambio de plano cada 2-3 s, zooms suaves 0,88-1,5, deriva constante + sacudida al cortar.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la escalera del camión sube hacia la ventana, la cámara sube con ella y una flecha amarilla de papel aparece señalando la ventana.
+Portada (escena y titular): el clímax en 15,5 s sin subtítulos: los dos ladrones en la canasta cortando la ventana con chispas y el reloj en 5:03; placas «ROBARON EL LOUVRE EN 7 MINUTOS» (amarilla) y «¿Y NADIE LOS VIO?» (tinta).
+Texto de la publicación: afirmación que intriga · «Robaron el Louvre en 7 minutos y la contraseña de las cámaras era «Louvre»» / «Un camión de mudanzas, una ventana y una corona que se cayó en la huida. Un año después, las joyas no aparecen.» · Fuentes: Infobae · CNN Chile/EFE · ABC News · #louvre #robo #paris #historiasreales #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: desarrollo, camara, duracion
+Historia: Tema: crimen · Época: últimos 10 años · Dónde pasó: Europa · Tono: suspenso
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: cuenta regresiva · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · ★ Cámara: parallax profundo · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 30-40 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mañana (7-10)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): de 003 (el que más gana con 48 h): una frase real en boca de un protagonista (003 cerraba con el director; aquí la dice el ladrón), viaje de lado (0,84, la transición que mejor va), 4-5 reales en mezcla, 2 giros, tercera persona; de 002 el cierre en bucle al gancho.
+Lo nuevo que se probó en este video:
+- desarrollo · cronológico → cuenta regresiva · nunca probado; un robo de 7 minutos es la historia perfecta para un reloj que baja y le da urgencia a cada frase.
+- cámara · paneo suave → parallax profundo · nunca probado; 4 capas de fondo (nubes, París con la Eiffel, techos, el Louvre) y una cámara que nunca se queda quieta, para ver si el movimiento retiene más.
+- duración · 50-60 s → 30-40 s (37,7 s) · casi sin probar (solo el 010, de 28 s); en IG la gente se queda 20-30 s: un video corto puede verse entero y repetirse.
+- Nota: el laboratorio primero dio gancho/reales/velocidad, pero las tareas 1 y 2 arrancaron a la vez y el video 1 del día (016) ya las tenía; se volvió a pedir el plan con 016 creado y salió este.
+Hipótesis (qué espero que pase): más retención en porcentaje (el video se termina) y más compartidos por los dos giros chistosos; si la cuenta regresiva funciona, debería bajar el abandono a la mitad.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 018. Siete minutos para robar el Louvre
+# Fuentes: 1) Infobae, «A un año del robo al Louvre en siete minutos…» (19/10/2026)  2) CNN Chile / EFE, «A un año del millonario robo al Louvre: las ocho joyas siguen desaparecidas…» (10/2026) · la contraseña: ABC News / ABC7 (empleado del museo, 11/2025)
+# La frase del ladrón es real: Abdoulaye N. ante los jueces, citado por Infobae.
+NARRADOR [misterio]: Esta ventana del Louvre... es por donde robaron joyas de la corona francesa en solo siete minutos.
+NARRADOR [tension]: Un domingo a las nueve y media, un camión de mudanzas sube su escalera hasta el primer piso. Empieza el reloj.
+NARRADOR [tension]: Cuatro hombres. Cortan la ventana, rompen las vitrinas...
+NARRADOR [asombro]: y se llevan ocho joyas. *Ochenta y ocho* millones de euros.
+NARRADOR [burla]: Escapan en moto... y a uno se le cae la corona de una emperatriz.
+LADRON [resignado]: Sí, fui yo. Se me cayó de la bolsa.
+NARRADOR [confidencial]: ¿Y las cámaras? Según un empleado, la contraseña del sistema era... *Louvre*.
+NARRADOR [cierre]: Siete minutos para llevárselas... y un año después, nadie sabe dónde están.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la tarea 2 (video 1 del 30/11) dejó hoy.md con #3 «El robo del Louvre en siete minutos» (crimen). ya_hecho.py: solo aparecía en listas de candidatas (007 y 013), nunca se hizo. Datos verificados con Infobae (19/10/2026) y CNN Chile/EFE; la contraseña con ABC News/ABC7 y Libération (vía TechRadar).
+2. Voz: se agregó LADRON a VOZ_QWEN en .motor/voces.py («hombre joven francés hablando español, voz baja y apagada, de alguien que confiesa ante un juez»). `voces.py . qwen rapido 1.07` → 37,7 s; el reparto de palabras salió bien solo (cifras incluidas).
+3. Material: yt-dlp en 720p (avisa que falta runtime de JS, igual baja) de AP _TdntWRlBrg, 11Alive C6S5GxUbvyk (no se usó) y FRANCE 24 v5XdDEU-u6k; trozos de 3 s a 30 fps en clips/camion, escalera, tiara, collar. Foto de la corona desde thumb.wikimedia.org con curl y User-Agent propio.
+4. Película: plantilla.html nueva entera (fachada del Louvre, camion(), ladronesArriba(), cuadroReal(), galeria() que se pliega, vitrinas() con el clip adentro, huida() con motoX() que llega/espera/sale, coronaFoto(), caseta() con el papelito, reloj() colgado, flecha() del gancho, capas de fondo con capa()). construir.py: 14 efectos, audio de AP al 35 %.
+5. Lo que se vio mal en los snapshots y se arregló (2 tandas): la escalera pasaba por encima de la ventana (ahora termina en el balcón); el edificio tapaba el cielo y no se veía el parallax (fachada más baja y capas ubicadas sobre el techo); el clip tapaba el letrero de la galería (vitrina grande al medio y letrero en la franja dorada); las motos seguían hasta la caseta y la foto tapaba al ladrón que habla (la caseta pasó a la otra punta; las motos se detienen mientras confiesa y salen disparadas; la foto va detrás de la corona); el ladrón quedaba bajo los subtítulos (cámara más baja).
+6. Render 1 m 33 s; 4 hojas de fotogramas sin fallas; revisar_celeste: 0 vacíos; archivo sano de 37,73 s. La mezcla dio −14,8 LUFS: se subió +0,8 dB al audio del mp4 (−14,0 LUFS, pico −0,4 dBTP). Para la próxima: en construir.py el loudnorm de una pasada queda ~0,8 dB bajo.
+7. Portada: snapshot en 15,5 s con los subtítulos apagados (window.SIN en index.html) y portada.py.
+8. Programado con --probar y después en serio: lunes 30/11 08:25.
