@@ -5,60 +5,90 @@ QUÉ SE HIZO · 016. La nave que salvaron con cinta
 Número: 016
 Título: La nave que salvaron con cinta
 Nombre en el panel: 016. La nave que salvaron con cinta
-Creado: 2026-11-28
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-11-28 (tarea 2, en cola con adelanto: video 1 del 30/11)
+Hora programada: 2026-11-30 19:10, Ecuador · lunes (franja noche 18-20; sugerida 19:00)
+Duración (s): 52.8
+Tipo: inventos y ciencia
+Tema en una frase: Apolo 13, abril de 1970: a unos 330.000 km de la Tierra explota un tanque de oxígeno; los tres astronautas se refugian en el módulo lunar (hecho para 2 personas y 2 días, necesitaban 4), a 3 °C y con un quinto del agua; el CO2 sube porque los filtros de repuesto de la nave grande son cuadrados y el hueco del módulo es redondo; en Houston arman un adaptador con lo que había a bordo (bolsas de plástico, tapas de los manuales y cinta adhesiva), se lo dictan por radio, funciona y el 17 de abril caen vivos en el Pacífico.
+Por qué debería enganchar: la frase más famosa del espacio abre el video (la real, no la del cine) y el giro se entiende en un segundo (un cuadrado que no entra en un redondo, y la solución con cinta). Mucho material real de la NASA.
+Fuentes: 1) NASA, «Apollo 13 Mission Details» (nasa.gov)  2) Wikipedia «Apollo 13» y «Apolo 13» (fotos y video de Wikimedia Commons, NASA)
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Houston (nombre propio: la obliga la prueba de gancho «frase del protagonista»; la base era «este/esta»)
+Gancho (primera frase, literal): «Houston... hemos tenido un problema aquí.» (la dice el títere de Swigert) + «Esta frase la dijo Jack Swigert en mil novecientos setenta, a trescientos treinta mil kilómetros de la Tierra.»
+Tipo de gancho: frase del protagonista
+Estructura: gancho, Swigert habla junto a la nave (0-1.9 s) · quién lo dijo y dónde: foto real de la tripulación con Swigert marcado y letrero 330.000 KM, audio real de la radio bajito (2-8.3 s) · explota el tanque: estallido, panel que sale volando, oxígeno que se escapa, foto real del módulo roto (8.6-14.6 s) · viaje de lado a la cabina del módulo lunar: los tres entran, letrero «PARA 2 PERSONAS Y 2 DÍAS» y sello «3 Y 4» (14.7-21.5 s) · se apaga todo: velo azul, escarcha, termómetro 3 °C, botella 1/5 (21.7-26.1 s) · el aire: burbujas de CO2 (26.2-28 s) · giro 1, viaje a los filtros: el cuadrado LiOH choca con el hueco redondo (28-32.9 s) · viaje de lado a Houston (el cielo se vuelve de la Tierra): pantalla grande con la foto real del control y del adaptador, ingeniero, mesa con bolsa, tapa MANUAL y rollo de cinta (33-39.1 s) · giro 2, la radio: ondas desde la antena, otro ingeniero dicta, la pantalla muestra el adaptador real dentro de la nave y un visto verde (39.2-42.1 s) · el Pacífico: la cápsula cae con 3 paracaídas junto al barco IWO JIMA; el visor de la cámara del barco con 2 clips reales (cápsula flotando 43-45.6 s; los tres en la cubierta 45.6-48.3 s) · cierre en Houston (bucle): foto real del festejo en la pantalla, ingenieros saltando, la cinta en la mesa (48.3-52.8 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · los filtros cuadrados no entran en el hueco redondo · lo arreglan desde Houston con bolsas, tapas de manuales y cinta adhesiva
+Narrador en: tercera persona
+Personajes que hablan: SWIGERT (su frase real traducida tal cual; voz nueva en voces.py) y NARRADOR
+Cierre (estilo): bucle al gancho
+Frase de cierre (literal): «Houston tuvo un problema... y parte de la solución fue cinta adhesiva.»
+Palabras totales: 151
+Emociones usadas en la voz: tension, misterio, alarma (2), tension (2), confidencial (2), asombro (2), cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.12 (se oyó entera con Whisper: no se comió palabras; la voz dio 51.6 s)
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): uno solo y horizontal: el espacio (azul noche, estrellas de papel, la Tierra abajo a la izquierda y la Luna arriba a la derecha en parallax) con la nave de perfil (módulo lunar dorado · cápsula · módulo de servicio «UNITED STATES» · tobera) → la cabina del módulo lunar cortada para ver adentro → el filtro y el hueco flotando → el cielo se vuelve de día y aparece una loma verde → Houston (edificio cortado con letrero HOUSTON en Rye, antena, pantalla grande, consolas, mesa) → el mar del Pacífico con el barco IWO JIMA y su cámara de TV.
+Lugares y cómo se entra a cada uno: todo con viaje de lado (la cámara se desplaza 1.1 s): nave (0 s) → cabina («tres», 14.4 s) → filtros («filtros», 28.2 s) → Houston («Houston», 32.6 s; el fondo pasa de espacio a cielo en el viaje) → Pacífico («diecisiete», 41.5 s) → el visor de la cámara del barco se abre en iris (43 s) → al cerrarse el visor ya estamos de vuelta en Houston (48.3 s).
+Personajes dibujados (y a quién se parecen): Swigert (pelo oscuro con raya, cara angosta, traje blanco con parche azul, micrófono), Lovell (castaño claro) y Haise (pelo oscuro corto, cara redonda), como en la foto oficial de la tripulación; dos ingenieros sin nombre en Houston (camisa blanca y corbata, uno con lentes, como en las fotos del control de 1970).
+Fotos reales (cuántas, de dónde, en qué segundo): 6, todas NASA vía Wikimedia Commons: tripulación (Apollo_13_Prime_Crew, 3-8.5 s, flotando con cinta, Swigert marcado con un aro amarillo) · módulo de servicio roto (10.6-14.5 s, flotando) · control de la misión 1970 (32.6-34 s, en la pantalla grande) · el adaptador en Houston («Apollo 13 Mailbox at Mission Control», 34-41 s, pantalla) · el adaptador en la nave («Apollo 13 LM with Mailbox», 41-42 s, pantalla) · el festejo del control («Mission Control Celebrates», 47-52.8 s, pantalla).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · NASA KSC «Apollo 13 Splashdown and Recovery» (Commons, 480p): la cápsula flotando (min 18:58, 2.6 s) y los tres en la cubierta del Iwo Jima (min 55:58, 2.7 s), por el visor de la cámara del barco (iris).
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, 3 palabras, la que suena en amarillo, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 al 32 %, se aparta de la voz (sidechain).
+Efectos de sonido (cuántos y en qué palabras): 13 · papel al empezar, whoosh en «frase», pop en «kilómetros», subdrop + golpe grave en «explotar», whoosh cine en «tres», golpe seco en «cuatro», cartón cae en «cuadrados», metal en «redondo», whoosh grave antes de «Houston», cartón en «bolsas», whoosh cine en «diecisiete», papel swish en el último «Houston».
+Audio original de los clips: bajito (35 %): la radio real de la NASA con «Okay, Houston, we've had a problem here» (Commons, Apollo13-wehaveaproblem.ogg, segundos 0-3.9) bajo la línea 2, y el audio del amerizaje bajo cada clip.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con zooms leves cada 2-3 s; sacudida en «explotar»; viaje de lado entre los 5 lugares.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: Swigert junto a la nave, la boca con la voz, la cámara respirando; la Tierra y la Luna en parallax.
+Portada (escena y titular): el clímax: el filtro cuadrado chocando con el hueco redondo (32.55 s, fotograma del video; las placas tapan los subtítulos); placas «SE QUEDABAN SIN AIRE» (amarilla) y «¿Y CINTA ADHESIVA?» (tinta).
+Texto de la publicación: «A 330.000 km de la Tierra, tres astronautas se quedaban sin aire. La solución llevaba cinta adhesiva.» + «Fuentes: NASA «Apollo 13 Mission Details» · Wikipedia «Apolo 13» · fotos y video: NASA (1970)» + #Apolo13 #NASA #espacio #historiareal #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: velocidad, gancho, reales
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: suspenso
+Texto: ★ Tipo de gancho: frase del protagonista · Primera palabra: nombre propio · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · ★ Fotos + clips reales: 6 o más · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: noche (18-20)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): 003 (hipopótama, el mejor): la frase real de una persona como pieza clave (allá en el cierre, aquí en el gancho), 2 giros, mezcla de fotos y clips con un visor; 002 (pierna): cadena de giros absurdos y viaje de lado por un mundo continuo, cierre en bucle al gancho; de los dos: ritmo rápido, 50-60 s, Lilita 84 px, música historia al 32 %.
+Lo nuevo que se probó en este video:
+- gancho · dato imposible → frase del protagonista · nunca probado; la «frase del protagonista» ganó como cierre en 003 y «Houston, hemos tenido un problema» es la más famosa del espacio. Consecuencia: la primera palabra pasó a «nombre propio» (Houston).
+- reales · 4-5 → 6 o más (8: 6 fotos + 2 clips, más el audio real de la radio) · nunca probado; ¿más material real retiene más o satura?
+- velocidad · 1.07 → 1.12 · nunca probado; a 1.12 no se comió palabras y dejó 52.8 s con 151 palabras.
+Hipótesis (qué espero que pase): una frase que todos conocen en el primer segundo frena el scroll más que un dato; con 8 reales la historia se siente «de verdad» y sube compartidos; 1.12 se oye natural y sube la retención.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 016. La nave que salvaron con cinta · Apolo 13 · abril de 1970 · el espacio → Houston → el Pacífico
+# Fuentes: 1) NASA, «Apollo 13 Mission Details» (nasa.gov): explosión el 13/04 a las 21:08, «Houston, we've had a problem here» (Swigert), módulo lunar para dos hombres y dos días (tres hombres, cuatro días), 38 °F, agua a 1/5 de lo normal, filtros cuadrados contra aberturas redondas, adaptador con bolsas de plástico, cartón y cinta, amerizaje el 17/04 cerca de Samoa  2) Wikipedia «Apollo 13» / «Apolo 13»: ~330.000 km de la Tierra, Swigert «Okay, Houston, we've had a problem here», 3 °C, cubiertas de los manuales y cinta adhesiva, CAPCOM les leyó el procedimiento por radio, los tres volvieron vivos.
+# La frase de Swigert va traducida, tal cual (no la del cine: «tenemos un problema»).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+SWIGERT [tension]: Houston... hemos tenido un problema aquí.
+NARRADOR [misterio]: Esta frase la dijo Jack Swigert en mil novecientos setenta, a trescientos treinta mil kilómetros de la Tierra.
+NARRADOR [alarma]: En el Apolo trece acababa de *explotar* un tanque de oxígeno. Iban a la Luna... y ahora solo querían volver vivos.
+NARRADOR [tension]: Los tres se metieron al módulo lunar, una navecita hecha para dos personas y dos días. Necesitaban *cuatro*.
+NARRADOR [confidencial]: Apagaron casi todo. Adentro hacía tres grados, y tomaban un quinto del agua normal.
+NARRADOR [alarma]: Pero lo peor era el aire. Los filtros de repuesto eran *cuadrados*...
+NARRADOR [asombro]: y el hueco donde iban era *redondo*.
+NARRADOR [tension]: En Houston armaron un adaptador con lo que había a bordo. Bolsas de plástico, tapas de los manuales... y *cinta adhesiva*.
+NARRADOR [confidencial]: Se lo dictaron por radio, paso a paso. Y funcionó.
+NARRADOR [asombro]: El diecisiete de abril cayeron en el Pacífico. Los tres, *vivos*.
+NARRADOR [cierre]: Houston tuvo un problema... y parte de la solución fue cinta adhesiva.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la tarea 2 corrió el 28/11 a las 9:43 (no corrió a las 4:15) y le tocó DIA 2026-11-30, VIDEO 1: hizo hoy.md del 30/11 (#1 Apolo 13, #2 Lascuráin, #3 robo del Louvre; reservas guerra del fútbol y guerra del cerdo), el paso 1 del día (ganadores.py, laboratorio --guardar, aprendizajes) y este video. Datos verificados en la página de misión de la NASA y en Wikipedia (en/es). Se dejó fuera el «calcetín» (ninguna de las dos fuentes lo nombra) y que las cadenas no transmitieron el programa de TV de la tripulación (solo lo dice un resumen de Wikipedia en español).
+2. Voz: Qwen rapido 1.12, voz nueva SWIGERT en .motor/voces.py. Esperó la tarjeta (otra sesión la usaba). Whisper (small, CPU) oyó todo bien; los tiempos de palabras salieron bien solos.
+3. Material: 6 fotos de Wikimedia (thumb.wikimedia.org con curl y User-Agent propio) y el video del amerizaje: el original pesa más de 1 GB (se cortó la bajada); se bajó la versión transcodificada 480p.vp9 (620 MB, 1 h 1 min) y se buscaron los trozos con una hoja de contacto (un cuadro por minuto). El audio de la radio: Whisper ubicó la frase de Swigert en los segundos 0-4.
+4. Película: plantilla.html nueva (espacio → cabina → filtros → Houston → Pacífico): astronauta() con el pelo de cada uno, nave(), tarjeta() para fotos flotando con cinta, pantalla() para la pantalla grande de Houston, visor() de la cámara del barco. construir.py con 13 efectos y 3 audios reales al 35 %.
+5. Lo que se vio mal y se arregló (3 tandas de snapshots + 2 renders): la foto de la tripulación tapaba la nave (se bajó la foto y se subió la nave); la foto del módulo salía cortada; los astronautas se veían chicos (solo cabezas); el letrero «2 PERSONAS · 2 DÍAS» no cabía y el sello lo tapaba (dos líneas, placa más ancha, sello abajo); la escena de los filtros arrancaba vacía (ahora entran con «filtros»); en Houston la mesa tapaba a los ingenieros (mesa más angosta y baja, ingenieros a los lados); el nombre del barco salía cortado; el visto de «funcionó» y la fuente de la foto final se cortaban. Ojo: snapshot lee index.html, hay que correr construir.py antes.
+6. El tramo del Pacífico era corto para dos clips (2.3 s): el visor se abre en «diecisiete» y se queda hasta «problema» del cierre.
+7. Sonido: la mezcla dio −15.4 LUFS; se subió +1.4 dB con limitador antes del render y +0.8 dB al mp4 (el AAC bajaba): −14.0 LUFS. Archivo sano (ffmpeg sin errores, 52.8 s), revisar_celeste: 1584 cuadros, 0 vacíos.
+8. Programado con --probar y después de verdad: lunes 30/11 19:10 en IG, TikTok y YouTube.

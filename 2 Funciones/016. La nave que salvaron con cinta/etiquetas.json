@@ -1,10 +1,10 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "inventos y ciencia",
+ "epoca": "siglo XX",
+ "region": "EE. UU.",
+ "tono": "suspenso",
  "gancho": "frase del protagonista",
- "primera_palabra": "este/esta",
+ "primera_palabra": "nombre propio",
  "desarrollo": "cronológico",
  "giros": "2",
  "narrador": "tercera persona",
@@ -38,8 +38,9 @@
   "gancho",
   "reales"
  ],
- "novedad": "",
- "edicion": "",
+ "novedad": "gancho con la frase real de Swigert (traducida tal cual, no la del cine) dicha por su títere; 8 reales de la NASA (6 fotos + 2 clips) y el audio real de la radio bajito",
+ "edicion": "mundo de papel continuo espacio→cabina del módulo lunar→filtros→Houston→Pacífico, viaje de lado; fotos flotando con cinta, pantalla grande del control de la misión y visor de la cámara del barco",
  "dia": "2026-11-30",
- "hora_sugerida": "19:00"
+ "hora_sugerida": "19:00",
+ "portada_ms": 32550
 }

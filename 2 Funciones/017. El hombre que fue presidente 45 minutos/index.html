@@ -75,7 +75,7 @@
         M.lasc3 = LINEA("NARRADOR", 12).ini; M.carta = W("carta"); M.cita = LINEA("LASCURAIN").ini; M.citaFin = LINEA("LASCURAIN").fin;
         M.fue = LINEA("NARRADOR", 13).ini; M.noventa = W("noventa"); M.comparte = W("compartelo"); M.fin = T.dura;
         // los dos clips reales (2-4 s)
-        M.cineIn = M.canon - 0.35; M.cineOut = Math.min(M.cineIn + 3.5, M.huerta1 - 0.25);
+        M.cineIn = M.canon + 0.15; M.cineOut = M.cineIn + 2.7;
         M.diarioIn = M.asesinados - 0.3; M.diarioOut = Math.min(M.diarioIn + 3.5, M.carta - 0.4);
       }
 
@@ -84,18 +84,19 @@
         const K = [
           [0, CONGRESO - 40, 820, 1.0],
           [M.minutos - 0.3, CONGRESO - 40, 640, 0.9],
-          [M.febrero - 0.1, CALLE + 120, 900, 1.0],
+          [M.febrero - 0.4, CONGRESO - 40, 640, 0.9],
+          [M.febrero + 0.6, CALLE + 120, 900, 1.0],
           [M.canon - 0.1, CINE - 60, 900, 1.08],
           [M.huerta1 - 0.2, PALACIO - 40, 880, 1.0],
           [M.traiciona, PALACIO - 140, 900, 1.14],
-          [M.embajador - 0.1, PALACIO + 120, 880, 1.02],
-          [M.renuncia1 + 0.1, PALACIO + 20, 880, 1.0],
+          [M.embajador - 0.1, PALACIO + 170, 880, 1.02],
+          [M.renuncia1 + 0.1, PALACIO + 100, 880, 1.0],
           [M.canciller - 0.1, CONGRESO - 60, 880, 1.0],
           [M.jura, CONGRESO - 120, 860, 1.1],
           [M.nombra, CONGRESO + 20, 900, 1.0],
-          [M.despues, CONGRESO - 60, 760, 0.94],
-          [M.renuncia2, CONGRESO - 170, 860, 1.26],
-          [M.nuevo, CONGRESO + 70, 880, 1.06],
+          [M.despues, CONGRESO - 60, 740, 0.92],
+          [M.renuncia2, CONGRESO - 150, 800, 1.16],
+          [M.nuevo, CONGRESO + 190, 880, 0.9],
           [M.golpe, CONGRESO + 20, 820, 0.96],
           [M.lasc2, CONGRESO - 20, 900, 1.1],
           [M.tres - 0.1, CARCEL - 40, 880, 1.0],
@@ -295,7 +296,7 @@
         // el embajador de Estados Unidos lo apoya
         const kw = sube(t, M.embajador - 0.25);
         if (kw > 0 && t < M.canciller + 0.6) {
-          const x = PALACIO + 470, y = GY + 165 + (1 - Math.min(1, kw)) * 800;
+          const x = PALACIO + 390, y = GY + 165 + (1 - Math.min(1, kw)) * 800;
           const kb = sube(t, M.unidos - 0.3);
           if (kb > 0) { g.save(); g.translate(x + 150, y - 560); g.rotate(Math.sin(t * 2) * 0.05); forma(g, "#8a5a32", (p) => p.rect(-6, -10, 12, 300 * kb), 3);
             recorte(g, "eeuu", 300, 220, 10, 110, (c) => { for (let i = 0; i < 7; i++) { c.fillStyle = i % 2 ? "#fbf7ee" : "#b22234"; c.fillRect(0, -90 + i * 26, 200, 26); } c.fillStyle = "#3c3b6e"; c.fillRect(0, -90, 86, 78); c.lineWidth = 4; c.strokeStyle = INK; c.strokeRect(0, -90, 200, 182); }, 6, -10, 0, kb); g.restore(); }
@@ -330,9 +331,9 @@
           forma(c, "#b3262f", (p) => p.arc(0, -960, 14, 0, 7), 3);
         }, CONGRESO + 260, GY - 30, 0, 0.92);
         // el «45 MIN» que se pega al reloj cuando llega a 45
-        const k45 = (t < M.febrero) ? sube(t, M.minutos - 0.05, 0.35) * (1 - prog(t, M.febrero - 0.4, M.febrero - 0.1))
+        const k45 = (t < M.febrero) ? sube(t, M.minutos - 0.05, 0.35) * (1 - prog(t, M.febrero + 0.0, M.febrero + 0.3))
                    : (t < M.fue) ? sube(t, M.renuncia2, 0.35) * (1 - prog(t, M.lasc2 - 0.2, M.lasc2 + 0.1)) : sube(t, M.minutos2 || M.fue + 2, 0.35);
-        if (k45 > 0) recorte(g, "min45", 420, 220, 210, 110, (c) => { forma(c, "#ffd23f", (p) => p.roundRect(-170, -70, 340, 140, 26)); texto(c, "45 MIN", 0, 6, "84px Bagel", "#b3262f"); }, CONGRESO + 560, GY - 1000, 0.1, k45);
+        if (k45 > 0) recorte(g, "min45", 420, 220, 210, 110, (c) => { forma(c, "#ffd23f", (p) => p.roundRect(-170, -70, 340, 140, 26)); texto(c, "45 MIN", 0, 6, "84px Bagel", "#b3262f"); }, CONGRESO - 110, GY - 930, -0.08, k45);
         // Lascuráin: en el gancho ya tiene la banda; en la historia la recibe en «jura» y se la quita en «renuncia»
         const enHistoria = t >= M.febrero && t < M.fue;
         let banda = 0;
@@ -358,8 +359,8 @@
           if (kn > 0) recorte(g, "nombram", 420, 200, 210, 100, (c) => { forma(c, "#fffdf6", (p) => p.roundRect(-180, -60, 360, 120, 14)); texto(c, "GOBERNACIÓN", 0, 4, "42px Rye", INK); }, CONGRESO + 150, GY - 760, -0.05, kn);
         }
         // fotos reales que se levantan: Lascuráin y, en el golpe, Huerta
-        fotoSube(g, t, "fLasc", FOTO.lascurain, M.lasc1 - 0.2, M.jura - 0.2, CONGRESO + 330, 360, "Foto: Wikimedia Commons");
-        fotoSube(g, t, "fHuerta", FOTO.huerta, M.huerta3 + 0.15, M.lasc2 - 0.3, CONGRESO + 560, 340, "Foto: Wikimedia Commons · 1912", 0.03);
+        fotoSube(g, t, "fLasc", FOTO.lascurain, M.lasc1 - 0.2, M.jura - 0.2, CONGRESO + 150, 340, "Foto: Wikimedia Commons");
+        fotoSube(g, t, "fHuerta", FOTO.huerta, M.huerta3 + 0.15, M.lasc2 - 0.3, CONGRESO + 450, 270, "Foto: Wikimedia Commons · 1912", 0.03);
       }
 
       // ---------- 4. la cárcel de Lecumberri, de noche ----------
@@ -401,7 +402,7 @@
         const kl = sube(t, M.lasc3 - 0.4);
         if (kl > 0 && t < M.fue + 0.6) {
           const h = boca(t, "LASCURAIN");
-          titere(g, "lascViejo", LASC({ viejo: true, triste: t < M.cita ? 1 : 0, boca: h, mira: 1 }), DESPACHO - 140, GY + 170 + (1 - Math.min(1, kl)) * 800 - Math.abs(Math.sin(t * 12)) * 14 * h, 1.0, Math.sin(t * 1.1) * 0.03);
+          titere(g, "lascViejo", LASC({ viejo: true, triste: t < M.cita ? 1 : 0, boca: h, mira: 1 }), DESPACHO - 140, GY + 30 + (1 - Math.min(1, kl)) * 800 - Math.abs(Math.sin(t * 12)) * 14 * h, 1.0, Math.sin(t * 1.1) * 0.03);
         }
         // el escritorio y la carta (delante del títere, a la altura de la cintura)
         recorte(g, "escritorio", 760, 420, 380, 400, (c) => {
@@ -409,7 +410,7 @@
           forma(c, "#3a3030", (p) => p.rect(160, -330, 50, 50), 3); c.strokeStyle = INK; c.lineWidth = 5; c.beginPath(); c.moveTo(185, -330); c.lineTo(230, -400); c.stroke();
         }, DESPACHO + 40, GY + 175, 0, 1);
         const kcarta = sube(t, M.carta - 0.3, 0.4);
-        if (kcarta > 0 && t < M.fue + 0.6) recorte(g, "carta", 360, 300, 180, 150, (c) => { forma(c, "#fffdf6", (p) => p.rect(-140, -110, 280, 200), 4); c.strokeStyle = "#5a4a6a"; c.lineWidth = 4; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-110, -70 + i * 34); for (let x = -110; x < 100; x += 20) c.lineTo(x + 20, -70 + i * 34 + Math.sin(x * 0.3 + i) * 5); c.stroke(); } }, DESPACHO + 80, GY - 150, -0.12, kcarta * 0.9);
+        if (kcarta > 0 && t < M.fue + 0.6) recorte(g, "carta", 360, 300, 180, 150, (c) => { forma(c, "#fffdf6", (p) => p.rect(-140, -110, 280, 200), 4); c.strokeStyle = "#5a4a6a"; c.lineWidth = 4; for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-110, -70 + i * 34); for (let x = -110; x < 100; x += 20) c.lineTo(x + 20, -70 + i * 34 + Math.sin(x * 0.3 + i) * 5); c.stroke(); } }, DESPACHO + 170, GY - 150, -0.12, kcarta * 0.9);
       }
 
       // ---------- lo real que se ve «dentro» de algo: visor de la cámara de cine y el diario ----------
