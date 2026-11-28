@@ -1,38 +1,34 @@
-# Hoy · 29/11/2026
+# Hoy · 30/11/2026
 
-Las 3 mejores historias del día, de 3 temas distintos (ninguno de los del 28/11: historia absurda, error de millones, latinoamérica). La armó la central en la madrugada del 27/11 (video 1 del 29/11, hecho con adelanto).
-Tres países distintos (Escocia/Honduras, EE. UU./Taiwán, España). Nada de Japón, nada de Ecuador, nada de Gales.
-Candidatas revisadas: 11 (abajo). Tendencias buscadas: UPI Odd News 20-25/11, Infobae América 26-27/11, Google Trends MX/CO (sin fecha útil), noticias insólitas y estafas de la semana. Lo más comentado con historia detrás: la salida de Jensen Huang de Nvidia (Trump dijo esta semana que le gustaría que volviera).
+Las 3 mejores historias del día, de 3 temas distintos (ninguno de los del 29/11: golpe/estafa, noticia/tendencia, persona increíble; ni del 28/11: historia absurda, error de millones, latinoamérica). Van los tres temas que hace más que no salen: inventos y ciencia, política y crimen.
+La armó la tarea 2 el 28/11 a las 9:45 (video 1 del 30/11, en cola con adelanto). Tres países distintos (EE. UU., México, Francia).
+Candidatas revisadas: 9 (abajo). Ninguna noticia de esta semana se sostenía mejor que estas; el robo del Louvre es lo más «tendencia» (sigue en las noticias a un año).
 
-## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · El país que nunca existió
-- Tema: golpe/estafa. Londres, 1822: el escocés Gregor MacGregor, que volvía de pelear en las guerras de independencia de Sudamérica, se presentó como «Cazique de Poyais», un país en la costa de Honduras con capital, Saint Joseph, que según su guía tenía bulevares, un teatro, una ópera y una catedral. Vendió tierras, un préstamo de 200.000 libras e imprimió sus propios billetes (los colonos cambiaron su plata de verdad por esos). Unos 250 colonos zarparon y encontraron selva; más de la mitad murió. Lo intentó otra vez en Francia, lo juzgaron y salió absuelto. Murió en Caracas en 1845, enterrado con honores militares en la catedral.
-- Por qué: el «¿en serio?» se entiende en un segundo (vendió un país que no existía), deja el gancho de cifra gigante (la prueba de hoy) y se cuenta casi sin fotos (la prueba «0-1 reales»: solo su retrato de época y el billete). La cara del protagonista va en la portada (prueba).
-- Fuentes: 1) Wikipedia «Gregor MacGregor» (con Sinclair, *The Land That Never Was*, 2003)  2) Historic UK, «Gregor MacGregor, Prince of Poyais».
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · Apolo 13: la nave que salvaron con cinta adhesiva
+- Tema: inventos y ciencia. Abril de 1970: a 320.000 km de la Tierra explota un tanque de oxígeno del Apolo 13. Swigert: «Okay, Houston, we've had a problem here». Los tres astronautas se meten en el módulo lunar (hecho para 2 personas y 2 días); el CO2 sube y los filtros de la nave son cuadrados y los del módulo, redondos. En Houston arman un adaptador con lo que había a bordo: bolsas, cartón de los manuales, cinta adhesiva y un calcetín. Vuelven el 17 de abril.
+- Por qué: la frase del protagonista es la más famosa del espacio (prueba de gancho), hay mucho material real de la NASA (prueba 6+ reales) y el giro (un cuadrado en un agujero redondo, con cinta) es un «¿en serio?».
+- Fuentes: 1) NASA, «Apollo 13» (nasa.gov, misión y transcripción)  2) Wikipedia «Apolo 13» / Smithsonian Air and Space Museum.
 
-## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 08:30) · El hombre que fundó Nvidia en un Denny's y se fue en un día
-- Tema: noticia/tendencia. Jensen Huang, que fundó Nvidia en 1993 en un restaurante Denny's y la hizo una de las empresas más valiosas del mundo, renunció este mes tras 33 años al mando; la acción cayó más de 4 % y esta semana Trump dijo que le gustaría que volviera. Contar la historia detrás (el Denny's, el chico que llegó de Taiwán, la empresa) y por qué se fue solo con lo que dicen las noticias: **nada de lo sexual ni nombres**, sin difamar; lo de seguridad nacional solo como lo dijeron la empresa, China y Trump.
-- Por qué: es lo que todos comentan esta semana; llegar a tiempo suma. Si a la hora del video 2 ya no se sostiene con dos medios, va la reserva.
-- HECHO (27/11, central): «014. El jefe que volvió en 11 días», programado 29/11 08:40. Al verificar, Huang ya había VUELTO el 23/11 (Trump: «I convinced them»): se contó la salida y la vuelta. Fuentes usadas: CNBC (12/11 y 23/11) y ABC News (23/11).
-- Fuentes: 1) Univision, «Jensen Huang se va de Nvidia…»  2) Telemundo/NBC News (Megan Brand y Rob Wile) · y Primera Hora / TVN-2 (lo que dijo Trump).
+## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · El presidente que duró 45 minutos
+- Tema: política. México, 19/02/1913, la Decena Trágica: Pedro Lascuráin, canciller de Madero, asume la presidencia por ley tras la renuncia forzada de Madero y Pino Suárez; nombra a Victoriano Huerta ministro de Gobernación y renuncia, para que Huerta quede de presidente. Menos de una hora (se cuentan 45 minutos, según la fuente). Madero y Pino Suárez son asesinados días después.
+- Por qué: el récord de la presidencia más corta del mundo, giro imposible, y es política de verdad (un golpe «legal»). OJO: México ya salió con el 002 (Santa Anna): gancho, título y forma nuevos.
+- Fuentes: 1) Wikipedia «Pedro Lascuráin»  2) Gobierno de México / Infobae o BBC Mundo (verificar la cifra de minutos con dos fuentes).
 
-## #3 · VIDEO 3 · franja tarde (14-17, cerca de las 15:30) · El espía que inventó 27 espías
-- Tema: persona increíble. Juan Pujol García, «Garbo», barcelonés: los alemanes lo contrataron como espía en Londres y él se inventó una red de 27 agentes que no existían (cobraba sus sueldos). Engañó a Hitler sobre el desembarco de Normandía y recibió medallas de los dos bandos: la Cruz de Hierro alemana y la orden del Imperio británico. Fingió su muerte en África.
-- Por qué: giro imposible, sin violencia, de España (país nuevo). Nada de batallas: es un engaño.
-- Fuentes: 1) Wikipedia «Juan Pujol García»  2) MI5, «Garbo» (mi5.gov.uk).
-- HECHO (27/11, central): «015. El espía que inventó 27 espías», programado 29/11 15:20. Fuentes usadas: MI5 «Agent GARBO» y Wikipedia. No se cuenta la vida en Caracas (013 ya terminó en Caracas el mismo día).
+## #3 · VIDEO 3 · franja mañana (7-10, cerca de las 08:30) · El robo del Louvre en siete minutos
+- Tema: crimen. 19/10/2025: a plena luz del día, con un montacargas de mudanza por una ventana de la Galería de Apolo, se llevaron joyas de la corona francesa (unos 88 millones de euros) en unos 7 minutos; se les cayó la corona de la emperatriz Eugenia al escapar. Contar lo que se sabe hoy (detenidos, las joyas) con dos medios del día.
+- Por qué: es lo que se sigue comentando; mucho clip real de noticieros. Distinto del 007 (Amberes): aquí el giro es lo fácil que fue.
+- Fuentes: 1) Infobae (19/10/2026, un año después)  2) Telemundo / AP / BBC Mundo.
 
-## Reserva 1 · El robo del Louvre en siete minutos
-- Tema: crimen. 19/10/2025: entraron al Louvre con un montacargas por una ventana y se llevaron joyas de la corona francesa en unos 7 minutos. Contar lo que se sabe hoy con la fuente del día.
-- Fuentes: 1) Infobae (19/10/2026, un año después)  2) Telemundo / AP.
+## Reserva 1 · La guerra del fútbol
+- Tema: política (latinoamérica). Honduras y El Salvador, 1969: tras las eliminatorias del Mundial estalla una guerra de 100 horas. (Solo si el #2 no se sostiene: no van dos de política.)
+- Fuentes: 1) Wikipedia «Guerra del Fútbol»  2) BBC Mundo.
 
 ## Reserva 2 · La guerra del cerdo
-- Tema: política. Isla San Juan, 1859: un granjero de EE. UU. mató a un cerdo de un irlandés de la compañía británica y los dos países llevaron barcos y soldados; la única víctima fue el cerdo.
+- Tema: política. Isla San Juan, 1859: un cerdo casi hace pelear a EE. UU. y el Reino Unido; la única víctima fue el cerdo. (No el mismo día que el #1: EE. UU.)
 - Fuentes: 1) Wikipedia «Pig War»  2) National Park Service (San Juan Island).
 
 ## Las otras candidatas (descartadas hoy)
-- El panadero del Titanic (Charles Joughin): persona increíble, británico como el #1. Otro día.
-- Baby Face Nelson (Infobae 26/11): crimen, el gánster que más agentes del FBI mató; violento y de EE. UU. como el #2.
-- El Slinky (Infobae 26/11): inventos; el inventor dejó todo por una secta (religioso): no.
-- El Super Mario de 1985 vendido en 96.875 dólares (UPI 25/11): cifra sin giro.
-- Ajedrez en el Chimborazo (UPI 24/11): sin giro y Ecuador salió el 28/11.
-- La plaga del baile (1518) y la melaza de Boston (1919): historia absurda, salió el 28/11.
+- El panadero del Titanic (Charles Joughin): persona increíble, salió el 29/11.
+- Baby Face Nelson: crimen violento de EE. UU. (mismo país que el #1).
+- El ladrón del jugo de limón (McArthur Wheeler, 1995): crimen de EE. UU.; otro día.
+- Liechtenstein invade Suiza por error (2007): absurda, salió el 28/11; al banco.
