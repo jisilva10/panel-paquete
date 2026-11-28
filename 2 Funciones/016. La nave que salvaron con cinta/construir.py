@@ -1,4 +1,4 @@
-"""construir.py qwen|edge  (ejemplo: la guerra de los emús; los clips de audio salen de material/movietone.mp4, cámbialos por los de cada historia)
+"""construir.py qwen|edge  (016 · Apolo 13: audio real de la NASA y del amerizaje)
 construir.py edge|qwen → index.html + mezcla.wav (voz, música que se aparta, efectos, audio del noticiero)."""
 import json, re, subprocess, sys, unicodedata
 MOTOR = sys.argv[1]
@@ -19,16 +19,15 @@ def W(p, k=1):
             if c == k: return a
     raise SystemExit(f'falta {p} #{k}')
 lin = lambda q: [l for l in T['lineas'] if l['quien'] == q][0]
-visorIn = W('filmar') + 0.15; corte = max(visorIn + 2.6, W('grupitos') - 0.9); visorOut = max(corte + 2.6, W('dias') - 0.1)
-# (archivo, segundo, volumen)
-FX = [('papel-despliega', 0.0, .7), ('pop.wav', W('emus') , .5), ('pop.wav', W('emus') + .3, .4), ('papel-aletea', W('comiendo') - .2, .6),
-      ('whoosh-corto', W('ejercito') - .3, .6), ('carton-pone', W('mayor') - .2, .7), ('carton-pone', W('soldados') - .2, .6), ('carton-pone', W('soldados') + .1, .6),
-      ('metal', W('ametralladoras') - .1, .55), ('metal', W('ametralladoras') + .15, .45), ('whoosh-corto', W('real') - .3, .5), ('papel-despliega', W('real') - .1, .7),
-      ('carton-pone', W('camara') - .2, .6), ('whoosh-cine', visorIn - .1, .6), ('whoosh-corto', visorOut, .55),
-      ('riser', W('apuntaron') - 1.6, .45), ('golpe-seco', W('trabo'), .8), ('metal', W('trabo') + .02, .7), ('whoosh-corto', W('vigia') - .3, .5),
-      ('subdrop', W('enorme') - .2, .7), ('papel-aletea', W('rindio') - .2, .6), ('whoosh-corto', W('dijo') - .2, .4),
-      ('whoosh-grave', W('hoy') + .0, .5), ('pop.wav', W('seiscientos') - .2, .5), ('pop.wav', W('seiscientos') + .2, .5), ('pop.wav', W('seiscientos') + .5, .4),
-      ('golpe-grave', W('nunca') , .6)]
+visorIn = W('diecisiete') + 0.6; corte = W('tres', 3) - 0.3; visorOut = W('problema', 2) + 0.15
+frase = W('frase')
+# (archivo, segundo, volumen) · efectos normales (7-14): 13
+FX = [('papel-despliega', 0.0, .6), ('whoosh-corto', frase - .25, .45), ('pop.wav', W('kilometros'), .5),
+      ('subdrop', W('explotar') - .15, .7), ('golpe-grave', W('explotar'), .65),
+      ('whoosh-cine', W('tres', 1) - .5, .5), ('golpe-seco', W('cuatro'), .6),
+      ('carton-cae', W('cuadrados') - .1, .6), ('metal', W('redondo') + .25, .55),
+      ('whoosh-grave', W('houston', 2) - .6, .5), ('carton-pone', W('bolsas') - .1, .55),
+      ('whoosh-cine', W('diecisiete') - .3, .5), ('papel-swish', W('houston', 3) - .3, .5)]
 dura = T['dura']
 h = open('plantilla.html', encoding='utf8').read().replace('__TIEMPOS__', json.dumps(T, ensure_ascii=False)).replace('__DURA__', str(dura))
 open('index.html', 'w', encoding='utf8').write(h)
@@ -39,12 +38,12 @@ f = ['[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,asplit=2[voz][llave]',
 mix = ['[voz]', '[mus]']
 # Audio original de los clips reales: (archivo, desde qué segundo del original, en qué segundo entra, cuánto dura).
 # Ejemplo de los emús: el noticiero de 1932 en material/movietone.mp4. Si el archivo no está, se salta.
-CLIPS_AUDIO = [('material/movietone.mp4', 46, visorIn, corte - visorIn), ('material/movietone.mp4', 31, corte, visorOut - corte + .4)]
+CLIPS_AUDIO = [('material/problema.ogg', 0.0, frase, 3.9), ('material/amerizaje.webm', 1138, visorIn, corte - visorIn), ('material/amerizaje.webm', 3358, corte, visorOut - corte + .3)]
 for (arch, desde, entra, largo) in CLIPS_AUDIO:
     if not os.path.exists(arch) or largo <= 0: continue
     k = sum(1 for x in ins if x == "-i")
     ins += ['-ss', str(desde), '-t', str(round(largo, 2)), '-i', arch]
-    f.append(f'[{k}:a]aresample=48000,volume=0.55,adelay={int(entra*1000)}|{int(entra*1000)},afade=t=in:st={entra}:d=0.3,afade=t=out:st={entra+largo-0.4}:d=0.4[c{k}]'); mix.append(f'[c{k}]')
+    f.append(f'[{k}:a]aresample=48000,volume=0.35,adelay={int(entra*1000)}|{int(entra*1000)},afade=t=in:st={entra}:d=0.3,afade=t=out:st={entra+largo-0.4}:d=0.4[c{k}]'); mix.append(f'[c{k}]')
 for i, (n, a, v) in enumerate(FX):
     k = sum(1 for x in ins if x == '-i')
     ins += ['-i', S + (n if '.' in n else n + '.mp3')]
