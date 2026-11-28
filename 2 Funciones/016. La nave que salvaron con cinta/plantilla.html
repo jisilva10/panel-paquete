@@ -58,7 +58,7 @@
 
       // ================= el mundo: del espacio a Houston y al Pacífico, la cámara viaja de lado =================
       const GY = 1250;                       // el suelo de la Tierra (Houston)
-      const NAVE = 560, CABINA = 1560, FILTRO = 2420, HOUSTON = 3650, PACIFICO = 5000, SUELO0 = 2980, MAR0 = 4350;
+      const NAVE = 560, CABINA = 1560, FILTRO = 2540, HOUSTON = 3900, PACIFICO = 5250, SUELO0 = 3150, MAR0 = 4650;
       const img = (s) => { const i = new Image(); i.src = s; return i; };
       const F = { trip: img("fotos/tripulacion.jpg"), modulo: img("fotos/modulo.jpg"), control: img("fotos/control.jpg"), buzonH: img("fotos/buzon_houston.jpg"), buzonLM: img("fotos/buzon_lm.jpg"), festejo: img("fotos/festejo.jpg") };
       const CLIP_CAPSULA = [], CLIP_TRIP = [];
@@ -82,28 +82,28 @@
       // ---------- la cámara (paneo suave; entre lugares viaja de lado) ----------
       function camara(t) {
         const K = [
-          [0, NAVE - 120, 820, 1.35],
-          [M.sw.fin, NAVE - 100, 830, 1.3],
-          [M.frase + 0.2, NAVE + 40, 860, 0.95],
-          [M.km - 0.2, NAVE + 60, 860, 0.9],
-          [M.apolo - 0.1, NAVE + 60, 860, 1.05],
-          [M.explotar + 0.15, NAVE + 120, 860, 1.22],
-          [M.luna - 0.2, NAVE + 160, 860, 0.95],
-          [M.tres - 0.3, CABINA, 880, 1.0],
-          [M.dias + 0.1, CABINA, 860, 1.05],
-          [M.apagaron - 0.1, CABINA, 900, 1.15],
-          [M.agua + 0.2, CABINA + 60, 900, 1.2],
-          [M.filtros - 0.25, FILTRO, 880, 1.05],
-          [M.redondo + 0.3, FILTRO + 20, 880, 1.12],
-          [M.houston + 0.1, HOUSTON, 900, 0.98],
-          [M.bordo, HOUSTON + 20, 940, 1.12],
-          [M.cinta + 0.1, HOUSTON + 40, 960, 1.22],
-          [M.radio - 0.2, HOUSTON - 40, 820, 0.92],
-          [M.funciono - 0.3, HOUSTON - 60, 760, 1.12],
-          [M.diecisiete + 0.2, PACIFICO, 860, 0.98],
-          [M.houston3 - 0.1, HOUSTON, 900, 1.0],
-          [M.cinta2, HOUSTON + 20, 940, 1.14],
-          [M.fin, HOUSTON + 20, 940, 1.18],
+          [0, NAVE - 120, 800, 1.35],
+          [M.sw.fin, NAVE - 100, 810, 1.3],
+          [M.frase + 0.2, NAVE + 60, 960, 0.88],
+          [M.km - 0.2, NAVE + 80, 950, 0.86],
+          [M.apolo - 0.1, NAVE + 80, 930, 0.95],
+          [M.explotar + 0.15, NAVE + 120, 900, 1.05],
+          [M.luna - 0.2, NAVE + 140, 960, 0.9],
+          [M.tres - 0.3, CABINA, 900, 0.92],
+          [M.dias + 0.1, CABINA, 880, 0.94],
+          [M.apagaron - 0.1, CABINA, 900, 0.96],
+          [M.agua + 0.2, CABINA + 20, 900, 0.98],
+          [M.filtros - 0.25, FILTRO, 880, 0.9],
+          [M.redondo + 0.3, FILTRO + 20, 880, 0.95],
+          [M.houston + 0.1, HOUSTON, 880, 0.95],
+          [M.bordo, HOUSTON, 900, 1.0],
+          [M.cinta + 0.1, HOUSTON, 920, 1.04],
+          [M.radio - 0.2, HOUSTON - 20, 820, 0.9],
+          [M.funciono - 0.3, HOUSTON, 780, 1.0],
+          [M.diecisiete + 0.2, PACIFICO + 100, 860, 0.92],
+          [M.houston3 - 0.1, HOUSTON, 880, 0.95],
+          [M.cinta2, HOUSTON, 900, 1.0],
+          [M.fin, HOUSTON, 900, 1.02],
         ];
         let i = 0; while (i < K.length - 1 && t > K[i + 1][0]) i++;
         const a = K[i], b = K[Math.min(i + 1, K.length - 1)];
@@ -120,7 +120,7 @@
 
       // ---------- el fondo: espacio que se vuelve cielo de la Tierra ----------
       function fondo(g, cam) {
-        const k = prog(cam.x, 2650, 3250);
+        const k = prog(cam.x, 2850, 3500);
         const gr = g.createLinearGradient(0, 0, 0, 1920);
         const mez = (c1, c2) => { const p = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); const A = p(c1), B = p(c2); return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i], k))).join(",")})`; };
         gr.addColorStop(0, mez("#0b1030", "#7fbbe3")); gr.addColorStop(0.6, mez("#1d2556", "#cfe6ee")); gr.addColorStop(1, mez("#2b2a5e", "#f6e2ab"));
@@ -212,14 +212,14 @@
         if (t > M.houston + 1.5 && t < M.fin + 1) { /* la nave ya no se ve desde Houston */ }
         const roto = t >= M.explotar;
         const deriva = Math.sin(t * 0.6) * 0.03 + (roto ? (t - M.explotar) * 0.02 : 0);
-        recorte(g, "nave" + (roto ? "R" : ""), 900, 420, 450, 210, (c) => nave(c, roto), NAVE + 80, 820, deriva, 1);
+        recorte(g, "nave" + (roto ? "R" : ""), 900, 420, 450, 210, (c) => nave(c, roto), NAVE + 80, 700, deriva, 1);
         // la explosión: estallido amarillo, el panel que sale volando y el oxígeno que se escapa
         if (roto) {
           const e = prog(t, M.explotar, M.explotar + 0.25), f = 1 - prog(t, M.explotar + 0.6, M.explotar + 1.2);
-          if (f > 0) { g.save(); g.globalAlpha = f; recorte(g, "boom", 520, 520, 260, 260, (c) => forma(c, "#ffd23f", (p) => { for (let a = 0; a < 20; a++) { const r = a % 2 ? 230 : 120, an = (a / 20) * Math.PI * 2; a ? p.lineTo(Math.cos(an) * r, Math.sin(an) * r) : p.moveTo(Math.cos(an) * r, Math.sin(an) * r); } p.closePath(); }), NAVE + 240, 760, t * 2, 0.3 + eOut(e) * 0.8); g.restore(); }
+          if (f > 0) { g.save(); g.globalAlpha = f; recorte(g, "boom", 520, 520, 260, 260, (c) => forma(c, "#ffd23f", (p) => { for (let a = 0; a < 20; a++) { const r = a % 2 ? 230 : 120, an = (a / 20) * Math.PI * 2; a ? p.lineTo(Math.cos(an) * r, Math.sin(an) * r) : p.moveTo(Math.cos(an) * r, Math.sin(an) * r); } p.closePath(); }), NAVE + 240, 640, t * 2, 0.3 + eOut(e) * 0.8); g.restore(); }
           const v = t - M.explotar;
-          recorte(g, "panel", 220, 340, 110, 170, (c) => forma(c, "#e9ebee", (p) => p.rect(-75, -150, 150, 300)), NAVE + 245 + v * 260, 700 - v * 210, v * 3, 0.9);
-          for (let i = 0; i < 26; i++) { const ph = (v * 0.9 + rnd(i)) % 1, ang = -1.2 + rnd(i + 3) * 1.4; const x = NAVE + 240 + Math.cos(ang) * ph * 520, y = 760 + Math.sin(ang) * ph * 420; g.fillStyle = `rgba(255,255,255,${0.85 * (1 - ph)})`; g.beginPath(); g.arc(x, y, 10 + ph * 30, 0, 7); g.fill(); }
+          recorte(g, "panel", 220, 340, 110, 170, (c) => forma(c, "#e9ebee", (p) => p.rect(-75, -150, 150, 300)), NAVE + 245 + v * 260, 580 - v * 210, v * 3, 0.9);
+          for (let i = 0; i < 26; i++) { const ph = (v * 0.9 + rnd(i)) % 1, ang = -1.2 + rnd(i + 3) * 1.4; const x = NAVE + 240 + Math.cos(ang) * ph * 520, y = 640 + Math.sin(ang) * ph * 420; g.fillStyle = `rgba(255,255,255,${0.85 * (1 - ph)})`; g.beginPath(); g.arc(x, y, 10 + ph * 30, 0, 7); g.fill(); }
         }
         // Swigert al lado de la cápsula, con el micrófono (habla en el gancho)
         const hs = boca(t, "SWIGERT");
@@ -227,13 +227,13 @@
         if (fuera < 1) titere(g, "swigert0", NAVE - 210, 1290 + fuera * 700 - Math.abs(Math.sin(t * 12)) * 14 * hs, ks, { pelo: "swigert", boca: hs, micro: true, mira: -1, preocupa: true }, 0.92, Math.sin(t * 1.3) * 0.03);
         // la foto real de la tripulación aparece flotando, con Swigert marcado
         const kf = eBack(prog(t, M.swigert - 0.25, M.swigert + 0.25)), sf = prog(t, M.apolo - 0.1, M.apolo + 0.4);
-        if (kf > 0 && sf < 1) tarjeta(g, "fTrip", F.trip, NAVE - 160, 1010 + sf * 900, 470, kf, "Foto: NASA (1970)", -0.04, (c, w, h) => { c.lineWidth = 9; c.strokeStyle = "#ffd23f"; c.beginPath(); c.arc(-w / 2 + w * 0.44, -h + h * 0.17, 58, 0, 7); c.stroke(); });
+        if (kf > 0 && sf < 1) tarjeta(g, "fTrip", F.trip, NAVE + 60, 1440 + sf * 900, 400, kf, "Foto: NASA (1970)", -0.04, (c, w, h) => { c.lineWidth = 9; c.strokeStyle = "#ffd23f"; c.beginPath(); c.arc(-w / 2 + w * 0.44, -h + h * 0.17, 58, 0, 7); c.stroke(); });
         // la distancia (un letrero)
         const kd = eBack(prog(t, M.km - 0.2, M.km + 0.2)), sd = prog(t, M.apolo - 0.1, M.apolo + 0.3);
-        if (kd > 0 && sd < 1) recorte(g, "km", 640, 220, 320, 110, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-290, -80, 580, 160, 24)); c.textAlign = "center"; c.textBaseline = "middle"; c.font = "96px Bagel"; c.fillStyle = "#b3262f"; c.fillText("330.000 KM", 0, 8); }, NAVE + 300, 520 - sd * 700, -0.04, kd * 0.9);
+        if (kd > 0 && sd < 1) recorte(g, "km", 640, 220, 320, 110, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-290, -80, 580, 160, 24)); c.textAlign = "center"; c.textBaseline = "middle"; c.font = "96px Bagel"; c.fillStyle = "#b3262f"; c.fillText("330.000 KM", 0, 8); }, NAVE + 80, 360 - sd * 700, -0.04, kd * 0.85);
         // la foto real del módulo de servicio roto, después de la explosión
         const km = eBack(prog(t, M.oxigeno - 0.2, M.oxigeno + 0.3)), sm = prog(t, M.tres - 0.5, M.tres);
-        if (km > 0 && sm < 1) tarjeta(g, "fMod", F.modulo, NAVE + 450, 1060 + sm * 900, 270, km, "Foto: NASA", 0.05);
+        if (km > 0 && sm < 1) tarjeta(g, "fMod", F.modulo, NAVE + 360, 1450 + sm * 900, 230, km, "Foto: NASA", 0.05);
       }
       // una foto de papel con cinta en las esquinas y la fuente chiquita abajo
       function tarjeta(g, id, im, x, y, w, k, fuente, rot = 0, extra) {
@@ -262,7 +262,7 @@
         // los tres astronautas entran con «tres»
         const fr = prog(t, M.apagaron, M.grados);
         const quien = [["lovell", -230], ["swigert", 0], ["haise", 230]];
-        quien.forEach(([p, dx], i) => { const a = M.tres - 0.2 + i * 0.15; titere(g, "lm_" + p, X + dx, Y + 470, eBack(prog(t, a, a + 0.35)), { pelo: p, frio: fr, t, sorpresa: t > M.cuatro && t < M.apagaron ? 0.6 : 0, mira: i === 2 ? -1 : i === 0 ? 1 : 0 }, 0.62, Math.sin(t * 1.3 + i) * 0.03); });
+        quien.forEach(([p, dx], i) => { const a = M.tres - 0.2 + i * 0.15; titere(g, "lm_" + p, X + dx, Y + 430, eBack(prog(t, a, a + 0.35)), { pelo: p, frio: fr, t, sorpresa: t > M.cuatro && t < M.apagaron ? 0.6 : 0, mira: i === 2 ? -1 : i === 0 ? 1 : 0 }, 0.78, Math.sin(t * 1.3 + i) * 0.03); });
         // tapa del frente del módulo (tapa los palitos)
         recorte(g, "lmFrente", 1000, 300, 500, 60, (c) => { forma(c, "#d8a93a", (p) => p.rect(-440, 0, 880, 200)); c.lineWidth = 3; for (let i = 0; i < 9; i++) { c.beginPath(); c.moveTo(-420 + i * 100, 10); c.lineTo(-380 + i * 100, 190); c.stroke(); } }, X, Y + 330, 0, 1);
         // a oscuras: un velo azul sobre la cabina
@@ -271,9 +271,9 @@
           g.save(); g.globalAlpha = oscuro; g.fillStyle = "#e6f4ff"; for (let i = 0; i < 14; i++) { const x = X - 430 + rnd(i) * 860, y = Y - 330 + (i % 2) * 650 - 10; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 14, y + (i % 2 ? -36 : 36)); g.lineTo(x + 28, y); g.fill(); } g.restore(); }
         // letrero del módulo: hecho para 2 personas y 2 días
         const kl = eBack(prog(t, M.dos - 0.25, M.dos + 0.2));
-        if (kl > 0) recorte(g, "para2", 620, 220, 310, 110, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-280, -80, 560, 160, 22)); c.textAlign = "center"; c.textBaseline = "middle"; c.font = "66px Rye"; c.fillStyle = INK; c.fillText("2 PERSONAS · 2 DÍAS", 0, 6); }, X, Y - 500, -0.02, kl * 0.82);
+        if (kl > 0) recorte(g, "para2", 860, 300, 430, 150, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-390, -120, 780, 240, 22)); c.textAlign = "center"; c.textBaseline = "middle"; c.font = "62px Rye"; c.fillStyle = INK; c.fillText("PARA 2 PERSONAS", 0, -40); c.fillText("Y 2 DÍAS", 0, 50); }, X, Y - 530, -0.02, kl * 0.85);
         const kc = eBack(prog(t, M.cuatro - 0.1, M.cuatro + 0.2));
-        if (kc > 0) recorte(g, "sello4", 520, 260, 260, 130, (c) => { c.strokeStyle = "#b3262f"; c.lineWidth = 12; c.beginPath(); c.roundRect(-220, -90, 440, 180, 20); c.stroke(); c.textAlign = "center"; c.textBaseline = "middle"; c.font = "110px Bagel"; c.fillStyle = "#b3262f"; c.fillText("3 · 4", 0, 10); }, X + 230, Y - 430, -0.16, 1.6 - 0.8 * Math.min(1, kc));
+        if (kc > 0) recorte(g, "sello4", 520, 260, 260, 130, (c) => { c.strokeStyle = "#b3262f"; c.lineWidth = 12; c.beginPath(); c.roundRect(-220, -90, 440, 180, 20); c.stroke(); c.textAlign = "center"; c.textBaseline = "middle"; c.font = "110px Bagel"; c.fillStyle = "#b3262f"; c.fillText("3 Y 4", 0, 10); }, X + 250, Y - 310, -0.16, 1.2 - 0.6 * Math.min(1, kc));
         // termómetro (3 °C) y la botella con un quinto del agua
         const kt = eBack(prog(t, M.grados - 0.3, M.grados + 0.1));
         if (kt > 0) recorte(g, "termo", 200, 520, 100, 470, (c) => { forma(c, "#fffdf6", (p) => p.roundRect(-34, -440, 68, 380, 34)); forma(c, "#3d8fd6", (p) => p.roundRect(-14, -150, 28, 90, 14), 3); forma(c, "#3d8fd6", (p) => p.arc(0, -40, 42, 0, 7)); c.font = "60px Bagel"; c.fillStyle = "#1d4f8a"; c.textAlign = "center"; c.fillText("3°C", 0, 60); }, X - 330, Y + 160, 0.05, kt * 0.8);
@@ -287,13 +287,13 @@
       // ---------- el filtro cuadrado y el hueco redondo ----------
       function filtros(g, t) {
         const X = FILTRO, Y = 880;
-        const kh = eBack(prog(t, M.hueco - 0.3, M.hueco + 0.2));
-        if (kh > 0) recorte(g, "hueco", 640, 640, 320, 320, (c) => { forma(c, "#8f949b", (p) => p.roundRect(-280, -280, 560, 560, 30)); forma(c, "#1b1d22", (p) => p.arc(0, 0, 150, 0, 7), 6); c.lineWidth = 4; for (const [x, y] of [[-240, -240], [240, -240], [-240, 240], [240, 240]]) { c.beginPath(); c.arc(x, y, 12, 0, 7); c.stroke(); } }, X + 180, Y, 0, kh * 0.95);
-        const kq = eBack(prog(t, M.cuadrados - 0.35, M.cuadrados + 0.1));
+        const kh = eBack(prog(t, M.filtros - 0.1, M.filtros + 0.3));
+        if (kh > 0) recorte(g, "hueco", 640, 640, 320, 320, (c) => { forma(c, "#8f949b", (p) => p.roundRect(-280, -280, 560, 560, 30)); forma(c, "#1b1d22", (p) => p.arc(0, 0, 150, 0, 7), 6); c.lineWidth = 4; for (const [x, y] of [[-240, -240], [240, -240], [-240, 240], [240, 240]]) { c.beginPath(); c.arc(x, y, 12, 0, 7); c.stroke(); } }, X + 160, Y, 0, kh * 0.85);
+        const kq = eBack(prog(t, M.filtros - 0.3, M.filtros + 0.1));
         if (kq > 0) {
           // el filtro cuadrado entra; con «redondo» choca contra el hueco y rebota
           const empuja = prog(t, M.redondo - 0.1, M.redondo + 0.25), rebota = prog(t, M.redondo + 0.25, M.redondo + 0.7);
-          const x = X - 230 + empuja * 300 - eOut(rebota) * 140 + Math.sin(t * 60) * 8 * (rebota > 0 && rebota < 1 ? 1 - rebota : 0);
+          const x = X - 260 + empuja * 250 - eOut(rebota) * 140 + Math.sin(t * 60) * 8 * (rebota > 0 && rebota < 1 ? 1 - rebota : 0);
           recorte(g, "cuadrado", 480, 480, 240, 240, (c) => { forma(c, "#e8c74a", (p) => p.roundRect(-190, -190, 380, 380, 18)); c.lineWidth = 4; for (let i = -150; i <= 150; i += 50) { c.beginPath(); c.moveTo(i, -160); c.lineTo(i, 160); c.moveTo(-160, i); c.lineTo(160, i); c.stroke(); } c.font = "42px Lilita"; c.fillStyle = INK; c.textAlign = "center"; c.fillText("LiOH", 0, -200 + 0); }, x, Y + (1 - Math.min(1, kq)) * -700, rebota > 0 ? -0.12 * Math.sin(rebota * Math.PI) : 0, 0.92 * Math.min(1, kq));
           if (rebota > 0 && rebota < 1) { g.save(); g.globalAlpha = 1 - rebota; recorte(g, "toc", 300, 200, 150, 100, (c) => forma(c, "#fffdf6", (p) => { for (let a = 0; a < 14; a++) { const r = a % 2 ? 90 : 50, an = (a / 14) * Math.PI * 2; a ? p.lineTo(Math.cos(an) * r * 1.3, Math.sin(an) * r * 0.8) : p.moveTo(Math.cos(an) * r * 1.3, Math.sin(an) * r * 0.8); } p.closePath(); }), X + 10, Y - 230, 0, 0.8 + rebota * 0.4); g.restore(); }
         }
@@ -323,16 +323,16 @@
         const ki = eBack(prog(t, M.houston - 0.3, M.houston + 0.2));
         const fest = t > M.houston3 - 0.3;
         const salta = fest ? Math.abs(Math.sin(t * 9)) * 30 : 0;
-        titere(g, "ing1", X - 340, GY + 170 - salta, ki, { pelo: "ingeniero", camisa: true, lentes: true, cara: "#f1c49b", mira: 1, sorpresa: fest ? 0.5 : 0 }, 0.86, Math.sin(t * 1.4) * 0.03);
+        titere(g, "ing1", X - 320, GY + 170 - salta, ki, { pelo: "ingeniero", camisa: true, lentes: true, cara: "#f1c49b", mira: 1, sorpresa: fest ? 0.5 : 0 }, 0.86, Math.sin(t * 1.4) * 0.03);
         const kr = eBack(prog(t, M.radio - 0.4, M.radio));
-        titere(g, "ing2", X + 400, GY + 170 - (fest ? Math.abs(Math.sin(t * 9 + 1)) * 30 : 0), Math.max(kr, fest ? 1 : 0), { pelo: "lovell", camisa: true, cara: "#e2b088", micro: t < M.funciono + 0.5, boca: t > M.radio && t < M.funciono ? 0.3 + 0.3 * Math.abs(Math.sin(t * 13)) : 0, mira: -1, sorpresa: fest ? 0.5 : 0 }, 0.86, Math.sin(t * 1.3) * 0.03);
+        titere(g, "ing2", X + 320, GY + 170 - (fest ? Math.abs(Math.sin(t * 9 + 1)) * 30 : 0), Math.max(kr, fest ? 1 : 0), { pelo: "lovell", camisa: true, cara: "#e2b088", micro: t < M.funciono + 0.5, boca: t > M.radio && t < M.funciono ? 0.3 + 0.3 * Math.abs(Math.sin(t * 13)) : 0, mira: -1, sorpresa: fest ? 0.5 : 0 }, 0.86, Math.sin(t * 1.3) * 0.03);
         // la mesa con lo que había a bordo
         const km = eBack(prog(t, M.bordo - 0.4, M.bordo));
-        if (km > 0) recorte(g, "mesa", 760, 300, 380, 40, (c) => { forma(c, "#8a5a32", (p) => p.rect(-340, -30, 680, 40)); forma(c, "#8a5a32", (p) => p.rect(-300, 10, 30, 200)); forma(c, "#8a5a32", (p) => p.rect(270, 10, 30, 200)); }, X, GY + 40 + (1 - Math.min(1, km)) * 500, 0, 1);
-        const cosa = (id, a, dx, dib, w = 300, h = 300) => { const k = eBack(prog(t, a - 0.2, a + 0.2)); if (k > 0) recorte(g, id, w, h, w / 2, h - 20, dib, X + dx, GY + 10 + (1 - Math.min(1, k)) * -500, 0, Math.min(1, k)); };
-        cosa("bolsa", M.bolsas, -220, (c) => { c.save(); c.globalAlpha = 0.85; forma(c, "#e6f2f7", (p) => { p.moveTo(-90, 0); p.lineTo(-100, -200); p.lineTo(100, -200); p.lineTo(90, 0); p.closePath(); }); c.restore(); c.lineWidth = 3; c.beginPath(); c.moveTo(-60, -170); c.lineTo(-40, -40); c.stroke(); });
-        cosa("tapa", M.tapas, -40, (c) => { forma(c, "#2f5fa8", (p) => p.rect(-80, -230, 160, 220)); c.font = "34px Lilita"; c.fillStyle = "#fff"; c.textAlign = "center"; c.fillText("MANUAL", 0, -120); });
-        cosa("cinta", M.cinta, 140, (c) => { const r = (t - M.cinta) * 6; c.save(); c.translate(0, -100); c.rotate(r); forma(c, "#9a9ea6", (p) => { p.arc(0, 0, 90, 0, 7); }); forma(c, "#c9cdd3", (p) => p.arc(0, 0, 40, 0, 7)); c.lineWidth = 4; c.beginPath(); c.arc(0, 0, 70, 0, 2); c.stroke(); c.restore(); forma(c, "#9a9ea6", (p) => p.rect(80, -40, 90, 30), 3); });
+        if (km > 0) recorte(g, "mesa", 760, 300, 380, 40, (c) => { forma(c, "#8a5a32", (p) => p.rect(-260, -30, 520, 40)); forma(c, "#8a5a32", (p) => p.rect(-230, 10, 30, 200)); forma(c, "#8a5a32", (p) => p.rect(200, 10, 30, 200)); }, X, GY + 80 + (1 - Math.min(1, km)) * 500, 0, 1);
+        const cosa = (id, a, dx, dib, w = 300, h = 300) => { const k = eBack(prog(t, a - 0.2, a + 0.2)); if (k > 0) recorte(g, id, w, h, w / 2, h - 20, dib, X + dx, GY + 50 + (1 - Math.min(1, k)) * -500, 0, 0.8 * Math.min(1, k)); };
+        cosa("bolsa", M.bolsas, -160, (c) => { c.save(); c.globalAlpha = 0.85; forma(c, "#e6f2f7", (p) => { p.moveTo(-90, 0); p.lineTo(-100, -200); p.lineTo(100, -200); p.lineTo(90, 0); p.closePath(); }); c.restore(); c.lineWidth = 3; c.beginPath(); c.moveTo(-60, -170); c.lineTo(-40, -40); c.stroke(); });
+        cosa("tapa", M.tapas, -10, (c) => { forma(c, "#2f5fa8", (p) => p.rect(-80, -230, 160, 220)); c.font = "34px Lilita"; c.fillStyle = "#fff"; c.textAlign = "center"; c.fillText("MANUAL", 0, -120); });
+        cosa("cinta", M.cinta, 130, (c) => { const r = (t - M.cinta) * 6; c.save(); c.translate(0, -100); c.rotate(r); forma(c, "#9a9ea6", (p) => { p.arc(0, 0, 90, 0, 7); }); forma(c, "#c9cdd3", (p) => p.arc(0, 0, 40, 0, 7)); c.lineWidth = 4; c.beginPath(); c.arc(0, 0, 70, 0, 2); c.stroke(); c.restore(); forma(c, "#9a9ea6", (p) => p.rect(80, -40, 90, 30), 3); });
         // ondas de radio desde la antena hacia la nave (a la izquierda)
         if (t > M.radio - 0.2 && t < M.funciono + 0.6) { g.save(); g.strokeStyle = "#ffd23f"; g.lineWidth = 10; for (let i = 0; i < 4; i++) { const ph = ((t - M.radio) * 1.2 + i / 4) % 1; g.globalAlpha = 1 - ph; g.beginPath(); g.arc(X + 478, GY + 40 - 1240, 60 + ph * 520, 3.3, 4.4); g.stroke(); } g.restore(); }
         // «funcionó»: un visto verde
@@ -351,9 +351,9 @@
       function pacifico(g, t) {
         const X = PACIFICO;
         // el barco de rescate a la derecha
-        recorte(g, "barco", 900, 420, 450, 380, (c) => { forma(c, "#8b9198", (p) => { p.moveTo(-420, -120); p.lineTo(420, -120); p.lineTo(360, 20); p.lineTo(-380, 20); p.closePath(); }); forma(c, "#9aa1a8", (p) => p.rect(140, -300, 160, 180)); forma(c, "#9aa1a8", (p) => p.rect(200, -360, 40, 60)); c.font = "44px Lilita"; c.fillStyle = INK; c.textAlign = "center"; c.fillText("IWO JIMA", -120, -50); }, X + 520, GY - 10, 0, 0.9);
+        recorte(g, "barco", 900, 420, 450, 380, (c) => { forma(c, "#8b9198", (p) => { p.moveTo(-420, -120); p.lineTo(420, -120); p.lineTo(360, 20); p.lineTo(-380, 20); p.closePath(); }); forma(c, "#9aa1a8", (p) => p.rect(140, -300, 160, 180)); forma(c, "#9aa1a8", (p) => p.rect(200, -360, 40, 60)); c.font = "44px Lilita"; c.fillStyle = INK; c.textAlign = "center"; c.fillText("IWO JIMA", -120, -50); }, X + 330, GY - 10, 0, 0.6);
         // la cámara de TV en la cubierta (por su visor se ve lo real)
-        recorte(g, "camTV", 300, 400, 150, 380, (c) => { c.lineWidth = 10; c.strokeStyle = "#5a5f66"; for (const a of [-0.3, 0, 0.3]) { c.beginPath(); c.moveTo(0, -170); c.lineTo(Math.sin(a) * 220, 0); c.stroke(); } forma(c, "#3a3e45", (p) => p.roundRect(-80, -280, 170, 110, 12)); forma(c, "#1b1d22", (p) => p.arc(-90, -225, 34, 0, 7)); }, X + 330, GY - 130, 0, 0.8);
+        recorte(g, "camTV", 300, 400, 150, 380, (c) => { c.lineWidth = 10; c.strokeStyle = "#5a5f66"; for (const a of [-0.3, 0, 0.3]) { c.beginPath(); c.moveTo(0, -170); c.lineTo(Math.sin(a) * 220, 0); c.stroke(); } forma(c, "#3a3e45", (p) => p.roundRect(-80, -280, 170, 110, 12)); forma(c, "#1b1d22", (p) => p.arc(-90, -225, 34, 0, 7)); }, X + 380, GY - 80, 0, 0.7);
         // la cápsula: baja del cielo con «diecisiete» y amariza con «Pacífico»
         const baja = prog(t, M.diecisiete - 0.7, M.diecisiete + 0.4);
         if (baja > 0) {
