@@ -14,15 +14,15 @@ Estados: **explorando** (sin datos) · **va ganando** (gana con 3+ videos) · **
 5. Fase explorar (hasta el 16/12/2026 o 30 videos con 48 h): **3 pruebas por video**. Después, de cada 10: **7** «ganador» (la fórmula + 1 prueba), **2** «rival» (la segunda opción de 2 palancas) y **1** «nuevo» (3 pruebas + una idea nunca hecha). Lo reparte `laboratorio.py` solo.
 6. Lo que JIS dice al ver un video **pesa como dato**: se anota aquí con fecha y se aplica de inmediato.
 
-## La fórmula hoy (28/11/2026 · día 4 · explorando, 0 videos con 48 h; señales tempranas: IG/YT prefieren las absurdas del 25/11, retención IG mejor en la estafa 004, en IG se quedan ~20 s sin importar el largo)
+## La fórmula hoy (28/11/2026 · día 4 · explorando, 3 videos con 48 h: 003 > 002 > 001; señal fuerte sin 48 h: 009 Midgley —lista de 3, música suspenso, ritmo medio— gana en las 3 redes y despega en TikTok; tiempo medio en IG sube de ~18 s a 25-30 s en los nuevos)
 
 Es la BASE que usa el laboratorio (`3 Publicado/laboratorio.md` tiene el detalle de cada palanca y se rehace cada día). Cuando una palanca pasa a «va ganando», se cambia aquí también.
 
 | Grupo | Hoy se usa (la base) | Lo que más falta probar |
 |---|---|---|
 | Historia | Las mejores, de 3 temas distintos por día | historia absurda y error de millones (nunca salieron) · últimos 10 años |
-| Texto | Gancho «dato imposible» en la primera frase · tercera persona · cronológico · 2-3 giros · cierre que remata · sin llamado | (27/11: contradicción, lista de 3, giro final) · (28/11 video 1: misterio que se revela al final) · gancho en «tú», cifra gigante, final primero · cierre en pregunta, «cómo está hoy» · llamado (comentar el video, seguir, like) |
-| Edición y sonido | Mundo de papel continuo · la cámara entra por un objeto · 4-5 fotos y clips reales · subtítulos Lilita 84 px abajo · música «historia» al 32 % · 7-14 efectos · audio real bajito | (27/11: música alta 45 %, iris, música suspenso) · (28/11 video 1: foto que se levanta) · hoja que pasa, zoom rápido · cortes rápidos o tranquilos · parallax · subtítulos al centro o en caja · música chistosa o sin música · silencio antes del giro |
+| Texto | Gancho «dato imposible» en la primera frase · tercera persona · cronológico · 2 giros · cierre en bucle al gancho · voces «narrador + frase real» · sin llamado (base del laboratorio, 28/11) | (28/11: 009 con «lista de 3» va primero sin 48 h; 30/11 video 3: gancho con la frase del protagonista) · (27/11: contradicción, lista de 3, giro final) · (28/11 video 1: misterio que se revela al final) · gancho en «tú», cifra gigante, final primero · cierre en pregunta, «cómo está hoy» · llamado (comentar el video, seguir, like) |
+| Edición y sonido | Mundo de papel continuo · viaje de lado (la que mejor va: 0,84 en 2 videos con 48 h) · 4-5 fotos y clips reales · subtítulos Lilita 84 px abajo · música «historia» al 32 % · 7-14 efectos · audio real bajito | (27/11: música alta 45 %, iris, música suspenso) · (28/11 video 1: foto que se levanta) · hoja que pasa, zoom rápido · cortes rápidos o tranquilos · parallax · subtítulos al centro o en caja · música chistosa o sin música · silencio antes del giro |
 | Voz, duración, portada | Ritmo rápido · velocidad 1.07 · 50-60 s · portada en el clímax con «afirmación + pregunta» | (27/11: velocidad 1.17, ritmo medio) · (28/11 video 1: 20-30 s) · velocidad 1.00 / 1.12 · 30-40 y 40-50 s · portada con la cara o el objeto clave · titular en pregunta sola o cifra |
 | Hora | Rota por franjas (3 distintas por día) | tarde (14-17), la menos usada |
 

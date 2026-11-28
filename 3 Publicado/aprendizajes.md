@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-11-28 (día 4 · lo escribió la tarea de las 3 a las 9:45, al prender la PC)
+- Ya hay 3 piezas con 48 h (001, 002, 003): 003 hipopótama 0,90 · 002 pierna 0,79 · 001 robo 0,36. Muy pocas para decidir; todo sigue «explorando».
+- **El que más rinde de lejos es el 009 (Midgley, inventos y ciencia)**, con menos de 48 h: IG 1.755, TikTok 1.595 (110 likes, 13 compartidos: el primero que despega en TikTok), YouTube 1.303 y el mejor tiempo medio en IG (30,5 s). Llevaba desarrollo «lista de 3», música suspenso y ritmo medio: mirar esas tres palancas cuando cumpla 48 h.
+- Tiempo medio en IG sube con los videos nuevos (004 26,3 s · 006 27,2 · 008 24,8 · 009 30,5) frente a los del 25/11 (15,8-19,7): la forma va mejorando.
+- YouTube frena algunos casi a cero (005: 12, 006: 10, 007: 2 vistas) y a otros les da ~1.300: no es solo la guerra (007 es un robo). Parece que YouTube decide en la primera hora; vigilar si es la hora de subida (007 salió 18:50).
+- 008 no tiene números de TikTok (no salió ahí o quedó en borradores): revisar la cola.
+
 ## 2026-11-28 (día 4 · lo escribió la central en la madrugada del 27/11)
 - Todavía 0 piezas con 48 h (001 cumple el 27/11 ~21:30): `ganadores.py` y el laboratorio siguen en «explorando». Los números del panel no cambiaron desde la última lectura (26/11).
 - Tiempo medio de visión en IG: 15,8-23,7 s en todos, duren 54 o 61 s. La gente se queda ~20 s sin importar el largo → hoy se prueba por primera vez un video de 20-30 s (puede terminarse entero y contar como retención alta).

@@ -1,4 +1,4 @@
-# Ganadores · 2026-11-28 09:44
+# Ganadores · 2026-11-28 09:45
 
 3 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
