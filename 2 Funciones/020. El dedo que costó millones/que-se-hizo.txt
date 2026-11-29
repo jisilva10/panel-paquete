@@ -5,45 +5,45 @@ QUÉ SE HIZO · 020. El dedo que costó millones
 Número: 020
 Título: El dedo que costó millones
 Nombre en el panel: 020. El dedo que costó millones
-Creado: 2026-11-29
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-11-29 (tarea 1 de la PC, con adelanto: DIA 2026-12-01, VIDEO 2 de 3)
+Hora programada: 2026-12-01 15:15, Ecuador · martes (franja tarde 14-17; sugerida 15:30 ±20)
+Duración (s): 48.1
+Tipo: error de millones
+Tema en una frase: Tokio, 8/12/2005, el día que J-Com salió a la bolsa: un operador de Mizuho Securities quiso vender 1 acción a 610.000 yenes y escribió 610.000 acciones a 1 yen (unas 42 veces las 14.500 acciones que existían). La Bolsa de Tokio aceptó la orden; Mizuho trató de cancelarla y el sistema de la bolsa falló. Perdió unos 40.000 millones de yenes (más de 300 millones de dólares); un joven de 27 años sin trabajo ganó más de 2.000 millones de yenes con el error; en 2009 un tribunal de Tokio dijo que parte de la culpa era de la bolsa (le hizo pagar unos 10.700 millones de yenes).
+Por qué debería enganchar: el error se entiende en un segundo (el 1 y el 610.000 al revés), cifra gigante, el sistema que no deja deshacer, y alguien que se hizo rico con el error ajeno. La pregunta final (¿el dedo o la bolsa?) invita a comentar.
+Fuentes: 1) The Japan Times, «Mizuho Securities mars J-Com market debut» (09/12/2005) y «TSE to blame for trading error: court» (05/12/2009)  2) NBC News/AP «Botched stock trade costs Japan firm $225M» y Al Jazeera «$224m typo shakes Tokyo exchange» (09/12/2005). Apoyo: The Globe and Mail «Two investors reap millions from bungled J-Com trade» (el joven de 27 años); ANN News 04/12/2009 (pérdida de 407 億円 ≈ 40.700 millones de yenes).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Este
+Gancho (primera frase, literal): «Este hombre quiso vender una acción... y por un dedo, puso en venta cuarenta y dos veces la empresa entera.»
+Tipo de gancho: dato imposible
+Estructura: gancho en la oficina de Mizuho: operador con auricular, cartel «LA EMPRESA» con 1 edificio J-COM, tarjeta «1 ACCIÓN» sobre la pantalla; en «dedo» baja un dedo gigante de papel y aprieta la tecla, la pantalla se pone roja; en «cuarenta» el cartel se llena de 42 edificios y cae el sello «×42» (0-6.6 s) · la Bolsa de Tokio por fuera: «TOKIO 2005» baja del cielo, la foto real del edificio se levanta del suelo, la empresita J-COM con cinta «¡NUEVA!» llega a saltitos (6.8-10.0 s) · de vuelta a la oficina, primer plano: la pantalla dice VENDER · CANTIDAD 1 · PRECIO ¥610.000 (10.2-14.1 s) · la cámara entra por la pantalla: «ORDEN DE VENTA», en «revés» el 1 y el ¥610.000 se cambian de caja y cae «¡AL REVÉS!» (14.2-18.6 s) · sala de la Bolsa: tablero gigante con el clip real de la pantalla de J-Com del 8/12/2005; carteles «EXISTÍAN 14.500» y «VENDIÓ 610.000»; sello verde «ACEPTADA» en «aceptó» (18.7-23.7 s) · misma sala: tres sobres «CANCELAR» rebotan por un tubo contra el armario «SISTEMA»; en «sistema» el tablero pasa al clip real de la sala de la Bolsa (ANN) que tiembla; en «falla» humo y sello «ERROR» (23.8-27.5 s) · la calle: edificio con pantalla gigante que muestra el edificio de Mizuho (clip ANN), el operador triste, billetes que vuelan, sellos «−¥40.000 MILLONES» y «+300 MILLONES DE US$» (27.6-33.0 s) · el departamento del joven: «27 AÑOS», la compu, en «ganó» la flecha sube, entran billetes por la ventana, sello «+¥2.000 MILLONES» (33.1-39.6 s) · el tribunal: «TRIBUNAL DE TOKIO 2009» baja, clip real de los jueces (ANN) en un televisor, el juez de papel con su mazo en «dijo»; en «culpa» la cámara va a la balanza (el dedo contra la bolsa), en «bolsa» se inclina hacia la bolsa y cae «PARTE DE LA CULPA» (39.7-43.8 s) · llamado: la balanza se mece, «?» sobre el dedo en «dedo» y sobre la bolsa en «bolsa» (44.1-48.1 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 4 — la bolsa acepta una orden 42 veces más grande que la empresa · el sistema de la bolsa falla al cancelar · un joven sin trabajo gana millones con el error · el tribunal culpa en parte a la bolsa
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador (nadie tiene frases inventadas; el operador y el joven no tienen nombre en las fuentes)
+Cierre (estilo): dato que remata + llamado con pregunta para comentar (PRUEBA)
+Frase de cierre (literal): «Años después, un tribunal dijo que parte de la culpa... era de la bolsa.» · llamado: «¿Y tú a quién culpas, al dedo o a la bolsa?»
+Palabras totales: 128
+Emociones usadas en la voz: misterio, tension, confidencial, asombro, indignado, burla, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola calle de Tokio de papel, de izquierda a derecha, con edificios celestes y la Torre de Tokio lejos en parallax: oficina de Mizuho en corte (letrero Rye MIZUHO) → la Bolsa de Tokio (bloque de piedra con la entrada de vidrio, parecida al edificio real) → la sala de la Bolsa (pared azul oscuro, tablero, tubo y armario SISTEMA) → edificio con pantalla gigante → departamento del joven → el tribunal (madera) con la balanza.
+Lugares y cómo se entra a cada uno: paneos suaves de 1,4 s entre lugares; a la sala de la Bolsa se entra POR la pantalla del operador (zoom ×6,5 al monitor → pantalla verde de 2005 a pantalla completa → se abre a la sala).
+Personajes dibujados (y a quién se parecen): el operador (sin nombre: pelo negro corto, traje azul, corbata, auricular con micrófono), el joven (capucha verde, pelo revuelto), el juez (toga negra, canoso, lentes; como los jueces del clip de ANN), el dedo gigante de papel (con puño de camisa), la empresita J-COM.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 — edificio de la Bolsa de Tokio (Kakidai, Wikimedia Commons, CC BY-SA 4.0), se levanta del suelo después de «Tokio» (≈7.3 s), con la fuente chiquita.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4 — (1) la pantalla de cotización de J-Com del 8/12/2005, 09:30 (YouTube bH9iFQc294E, 18-21 s, recorte del panel) en el tablero gigante de la sala (≈18.4-26 s); (2) el tablero de la sala de la Bolsa (ANN News yyiMYhRrgDk, 10.9-13.5 s, recorte del centro sin letreros) en el mismo tablero desde «sistema» (≈26-28 s); (3) la fachada de Mizuho (ANN, 31-33.4 s) en la pantalla gigante de la calle (≈27.5-34 s); (4) los jueces del Tribunal de Tokio (ANN, 41.6-43.8 s) en un televisor del tribunal (≈40.8-44 s). Los clips solo existen en 240p: van en marcos chicos (pantalla de época).
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 al 32 %, se aparta de la voz (sidechain).
+Efectos de sonido (cuántos y en qué palabras): 42 — papel al abrir, pop en «acción», golpe seco + pop en «dedo» (la tecla), whoosh en «venta», 3 pops y cartón en «cuarenta», whoosh al pasar a la bolsa, cartón en «Tokio», pop en «nueva», papel en «bolsa», whoosh-cine al entrar a la pantalla, swish en «revés» y cartón del sello, whoosh grave al salir, cartones de los carteles, golpe seco en «aceptó», 3 swish de los sobres, subdrop en «sistema», metal + golpe grave en «falla», papel aleteando en «pierden» y «ganó», cartones de las cifras, golpe seco del mazo en «dijo», metal de la balanza en «culpa», cartón del sello en «bolsa», pops de los «?». Sin braam.
+Audio original de los clips: bajito (35 %): el audio de ANN bajo el clip del tablero, de la fachada de Mizuho y del tribunal.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): PRUEBA cortes tranquilos: la cámara se queda 4-5 s en cada lugar (10 planos en 48 s) y se mueve con paneos suaves de 1,4 s; respiración lenta; sacudida corta en «falla»; entra por la pantalla del operador.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la oficina con el operador, la cámara deslizándose, el dedo ya viene.
+Portada (escena y titular): el clímax del gancho (5.8 s): el operador asustado, el dedo gigante sobre la pantalla roja, el cartel con los 42 edificios y el sello «×42»; escena subida 150 px; placas «VENDIÓ 610.000 A 1 YEN» (amarilla) y «¿POR UN DEDO?» (tinta). portada_ms 5800.
+Texto de la publicación: «Quiso vender 1 acción a 610.000 yenes y vendió 610.000 acciones a 1 yen» / «Y la bolsa de Tokio no lo dejó cancelar. Le costó más de 300 millones de dólares.» + fuentes + #japon #bolsa #error #historiasreales #enserio
 
 == PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
 Modo: explorar · Pruebas: cortes, duracion, llamado
@@ -54,17 +54,38 @@ Voz, duración, portada: ★ Duración: 40-50 s · Pausas de la voz: rapido · V
 Publicación: Hora de subida: tarde (14-17)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 009 (Midgley) y 004 (Lustig): gancho «dato imposible» con «Este…», 3+ giros, cierre «dato que remata», cámara que entra por un objeto (aquí, por la pantalla), paneo suave, 4-5 reales en mezcla, sello o cifra en cada giro, 15+ efectos (como 004), voz rápida a 1.07.
+Lo nuevo que se probó en este video:
+- cortes · medio (2-3 s) → tranquilo (4-5 s) · nunca probado: ¿un video que respira (menos cambios de plano) retiene igual o más? 10 planos en 48 s.
+- duracion · 50-60 s → 40-50 s (48,1 s) · nunca probado: en IG la gente se queda ~25-30 s; uno más corto puede terminarse más veces.
+- llamado · no → pregunta para comentar el video («¿Y tú a quién culpas, al dedo o a la bolsa?») · nunca probado: una pregunta con dos bandos fáciles debería sacar comentarios.
+Hipótesis (qué espero que pase): más comentarios que el promedio (la pregunta tiene dos bandos), retención alta por ser corto, y compartidos por el «error de dedo» que cualquiera entiende.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 020. El dedo que costó millones · Mizuho Securities y J-Com, Bolsa de Tokio, 8 de diciembre de 2005
+# Fuentes: 1) The Japan Times (09/12/2005 y 05/12/2009)  2) NBC News / AP y Al Jazeera (09/12/2005). Apoyo: The Globe and Mail (2005); ANN News (04/12/2009).
+NARRADOR [misterio]: Este hombre quiso vender una acción... y por un dedo, puso en venta cuarenta y dos veces la empresa entera.
+NARRADOR [tension]: Tokio, dos mil cinco. Una empresa nueva sale a la bolsa.
+NARRADOR [confidencial]: Un operador de Mizuho debe vender *una* acción, a seiscientos diez mil yenes.
+NARRADOR [asombro]: Y lo escribe al revés... seiscientas diez mil acciones, a *un* yen.
+NARRADOR [indignado]: La empresa solo tenía catorce mil quinientas. Y la bolsa aceptó la orden igual.
+NARRADOR [tension]: Mizuho intenta cancelarla... pero el sistema de la bolsa *falla*.
+NARRADOR [asombro]: Pierden unos cuarenta mil millones de yenes. Más de trescientos millones de dólares.
+NARRADOR [burla]: Y un joven de veintisiete años, sin trabajo, ganó con ese error más de dos mil millones de yenes.
+NARRADOR [cierre]: Años después, un tribunal dijo que parte de la culpa... era de la *bolsa*.
+NARRADOR [confidencial]: ¿Y tú a quién culpas, al dedo o a la bolsa?
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #2 de hoy.md del 01/12 (la dejó la tarea 2, que hacía el video 1 del 01/12 a la vez). Lugar en la cola: DIA 2026-12-01, VIDEO 2 (laboratorio --reservar tarea1, 29/11 13:41). ya_hecho.py «Mizuho» «Tokio» «J-Com» → nuevo (el aviso de «Japón» era solo por 005 y 006). Cifras verificadas con Japan Times, NBC/AP, Al Jazeera, The Globe and Mail y ANN (407 億円 de pérdida). El joven de 27 años no se nombra.
+2. Material: clips con yt-dlp (solo hay 240p). Los cortes con -ss salían corridos; se cortó con el filtro trim=start=…,setpts y se recortó cada clip para sacar los letreros japoneses (crop). Foto de Wikimedia con curl y User-Agent propio (thumb a 960 px).
+3. Voz: la PC tenía un juego abierto (la tarjeta al 99 % con ~3,5-4 GB usados) y voces.py se quedaba esperando «la tarjeta ocupada por otra voz» (también la voz del video 1 del día). Se agregó a voces.py QWEN_DISPOSITIVO=cpu (mismo modelo Qwen3-TTS 1.7B en float32, 8 hilos): ~1 min por línea, 10 líneas en ~13 min, 46,9 s de voz. Whisper la transcribe bien («Misujo» = Mizuho). tiempos-qwen.json sale en cp1252: construir.py ahora lo lee como utf8 y, si falla, como cp1252 (antes las tildes salían rotas).
+4. Película: plantilla.html escrita de cero sobre la base: titere() con pelo (corto, revuelto, canoso), auricular, camisa y corbata, capucha, toga, lentes; el dedo gigante; la empresita J-COM; sello() genérico; clipEn() para clips en marcos; la pantalla verde de 2005 a pantalla completa con las cajas que se cambian; tablero, tubo con sobres, armario SISTEMA; pantalla gigante en la calle; billetes; departamento; tribunal y balanza que se inclina.
+5. Lo que se vio mal y se arregló (2 vueltas de capturas + 2 renders): el tubo cruzaba el tablero (bajó debajo), la sala asomaba en la calle (lo de la derecha se corrió), los billetes tapaban la cifra (se dibujan antes), el juez quedaba delante de la balanza (pasó a la izquierda y el tribunal es más ancho), la foto de la Bolsa salía tarde y cortada (sale tras «Tokio» y más chica), la J-COM y el cartel VENDIÓ se cortaban por el borde, la cámara se iba antes del ERROR (se queda hasta el fin de la línea), el sello «+300 MILLONES» pisaba el brazo del operador (brazos abajo), «PARTE DE LA CULPA» casi no se veía (ahora queda hasta el final, en el pie de la balanza).
+6. Render: hyperframes 0.8.33 (4 min 12 s el primero con el juego abierto; 1 min 46 s el final). revisar_celeste.py: 1443 cuadros, 0 vacíos, todo bien. ffmpeg sin errores; 48,1 s. La mezcla dio −14,9 LUFS: +0,9 dB → −14,0. Se miraron las 4 hojas del render final.
+7. Portada: snapshot en 5.8 s con SUBS = false, escena subida 150 px, portada.py.
+8. Programado: npm run programar --probar y después de verdad: martes 01/12 15:15 (IG, TikTok, YouTube).
