@@ -19,7 +19,7 @@ Columnas: tipo · por qué engancha · fuentes por confirmar. Se tacha cuando sa
 - **El soldado que siguió peleando 29 años** · historia · Hiroo Onoda en la selva de Filipinas hasta 1974. · Wikipedia, NYT (obituario)
 - ~~**Sobrevivió a las dos bombas atómicas** · historia · Tsutomu Yamaguchi. · Wikipedia, The Guardian~~ · video 1 del 26/11/2026
 - **La plaga del baile (1518)** · misterio · cientos bailaron sin parar en Estrasburgo. · Wikipedia, History.com
-- **La inundación de melaza (Boston, 1919)** · absurdo trágico · una ola de melaza a 55 km/h. · Wikipedia, Smithsonian
+- ~~**La inundación de melaza (Boston, 1919)** · absurdo trágico · una ola de melaza a 55 km/h. · Wikipedia, Smithsonian~~ (019, video 1 del 01/12)
 - **El espía que inventó 27 espías** · historia · Juan Pujol «Garbo», español, engañó a Hitler. · Wikipedia, MI5
 - ~~**Mike, el pollo sin cabeza** · absurdo · vivió 18 meses (1945-47). · Wikipedia, Smithsonian~~ (video 1 del 28/11)
 
