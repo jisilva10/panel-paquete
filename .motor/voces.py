@@ -155,8 +155,14 @@ def qwen_linea(L, i):
     import torch
     from qwen_tts import Qwen3TTSModel
     if MODELO is None:
-        esperar_tarjeta()
-        MODELO = ('torch', Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', device_map='cuda:0', dtype=torch.bfloat16))
+        # QWEN_DISPOSITIVO=cpu: el mismo modelo y la misma voz, sin la tarjeta (más lento). Sirve cuando la tarjeta
+        # está ocupada por otra cosa (un juego abierto la deja con ~2 GB libres y Qwen no cabe: 29/11/2026).
+        if os.environ.get('QWEN_DISPOSITIVO', '').lower() == 'cpu':
+            torch.set_num_threads(int(os.environ.get('QWEN_HILOS', '8')))
+            MODELO = ('torch', Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', device_map='cpu', dtype=torch.float32))
+        else:
+            esperar_tarjeta()
+            MODELO = ('torch', Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign', device_map='cuda:0', dtype=torch.bfloat16))
     torch.manual_seed(7 + i)
     wavs, sr = MODELO[1].generate_voice_design(text=texto, language='Spanish', instruct=instr)
     x = np.asarray(wavs[0], dtype=np.float32)
