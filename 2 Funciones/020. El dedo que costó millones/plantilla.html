@@ -83,8 +83,8 @@
         const K = [
           [0, OF - 40, 820, 1.02],
           [M.entera + 0.2, OF + 10, 800, 1.0],
-          [M.l2 + 0.3, BOLSA + 60, 790, 0.86],
-          [M.l3 - 0.05, BOLSA + 90, 790, 0.86],
+          [M.l2 + 0.3, BOLSA + 40, 790, 0.86],
+          [M.l3 - 0.05, BOLSA + 70, 790, 0.86],
           [M.l3 + 0.9, OF + 110, 880, 1.32],
           [M.escribe - 0.2, OF + 120, 880, 1.36],
           [M.dentroIn + 0.45, OF + 190, GY - 335, 6.5],         // se mete por la pantalla
@@ -322,7 +322,7 @@
         const ke = eOut(prog(t, M.l2 + 0.5, M.sale + 0.2));
         if (ke > 0 && t < M.l3 + 1) {
           const hop = Math.abs(Math.sin(t * 9)) * 30 * (ke < 1 ? 1 : 0.3);
-          const ex = lerp(BOLSA - 700, BOLSA - 440, ke);
+          const ex = lerp(BOLSA - 660, BOLSA - 400, ke);
           palito(g, ex, GY + 120 - hop);
           recorte(g, "jcom", 320, 420, 160, 380, (c) => empresita(c, true), ex, GY + 160 - hop, Math.sin(t * 9) * 0.05, 1.0);
         }
@@ -413,7 +413,7 @@
         if (t > M.l7 - 0.3) {
           const x = JUMBO - 290, y = GY + 165;
           palito(g, x, y - 40);
-          recorte(g, "operador2", 620, 860, 310, 780, (c) => titere(c, { cara: "#f2cfa8", ropa: "#3d4a63", camisa: true, pelo: "corto", triste: 1, sudor: 1, brazoI: -2.2, brazoD: 2.2 }), x, y, Math.sin(t * 1.1) * 0.03, 0.9);
+          recorte(g, "operador2", 620, 860, 310, 780, (c) => titere(c, { cara: "#f2cfa8", ropa: "#3d4a63", camisa: true, pelo: "corto", triste: 1, sudor: 1, mira: -1 }), x, y, Math.sin(t * 1.1) * 0.03, 0.9);
         }
         // billetes que vuelan de izquierda a derecha
         const kb = prog(t, M.pierden - 0.2, M.l8 + 1.2);
@@ -425,7 +425,7 @@
         // la cifra de la pérdida
         if (t < M.l8 + 0.9) {
           sello(g, "perdida", "−¥40.000 MILLONES", JUMBO + 120, GY - 430, M.cuarenta2, t, ROJO, 68, -0.06);
-          sello(g, "dolares", "+300 MILLONES DE US$", JUMBO + 240, GY - 220, M.trescientos, t, INK, 54, 0.05, AMA);
+          sello(g, "dolares", "+300 MILLONES DE US$", JUMBO + 250, GY - 200, M.trescientos, t, INK, 54, 0.05, AMA);
         }
       }
 
