@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-11-29 (día 5 · lo escribió la tarea 1 a las 13:45, que hace el video 2 del 01/12)
+- Ya hay 8 piezas con 48 h. Arriba: **009 Midgley 0,93** (inventos y ciencia) y **004 Lustig 0,91** (estafa); después 003 hipopótama 0,70, 008 Holt 0,58. Abajo: 002 pierna 0,50, 006 Onoda 0,50, 005 bombas 0,29, 001 robo de Cartagena 0,24.
+- Los dos que ganan comparten: gancho «dato imposible», 3+ giros o lista de 3, cierre «dato que remata», cámara que entra por un objeto, paneo suave, 4-5 reales, 50-60 s. Lo distinto: 009 suspenso + ritmo medio; 004 música «historia» + 15+ efectos + ritmo rápido. La base del laboratorio ya toma «dato imposible», «dato que remata» y «3 o más giros».
+- Abajo quedan los de guerra y lo «serio» sin giro (005, 006) y el robo de Cartagena (gancho «en medio del lío»). La estafa con giros y el invento con consecuencias enormes son lo que más se comparte.
+- TikTok: el 014 (Huang) quedó cortado (50 s de 54 s) y el panel pide borrarlo y volver a subirlo: lo tiene que hacer JIS en la app.
+
 ## 2026-11-28 (día 4 · lo escribió la tarea de las 3 a las 9:45, al prender la PC)
 - Ya hay 3 piezas con 48 h (001, 002, 003): 003 hipopótama 0,90 · 002 pierna 0,79 · 001 robo 0,36. Muy pocas para decidir; todo sigue «explorando».
 - **El que más rinde de lejos es el 009 (Midgley, inventos y ciencia)**, con menos de 48 h: IG 1.755, TikTok 1.595 (110 likes, 13 compartidos: el primero que despega en TikTok), YouTube 1.303 y el mejor tiempo medio en IG (30,5 s). Llevaba desarrollo «lista de 3», música suspenso y ritmo medio: mirar esas tres palancas cuando cumpla 48 h.

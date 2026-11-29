@@ -1,10 +1,52 @@
-# Ganadores · 2026-11-28 09:45
+# Ganadores · 2026-11-29 13:41
 
-3 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+8 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.896
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.934
+- Palancas:
+  Modo: explorar · Pruebas: desarrollo, musica, ritmo
+  Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: lista de 3 · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: mediodía (11-13)
+- Tipo: inventos y ciencia
+- Tema en una frase: Thomas Midgley Jr., químico de Estados Unidos, en 1921 encontró que el plomo (tetraetilo de plomo) en la gasolina evitaba que los motores golpearan; el plomo es veneno, murieron obreros de las fábricas y en 1924, frente a la prensa, él se echó el compuesto en las manos y respiró sus vapores para mostrar que era seguro, cuando él mismo ya se había enfermado de plomo (1923); después inventó el freón para las neveras, lo respiró y apagó una vela para mostrar que era seguro; décadas después el mexicano Mario Molina descubrió que esos gases rompían la capa de ozono (Nobel de Química 1995); en 1940 la polio lo dejó sin caminar, armó un sistema de cuerdas y poleas para salir de la cama y en 1944 murió enredado en esas cuerdas. Un historiador (J. R. McNeill) escribió que ningún ser vivo en la historia de la Tierra dañó tanto la atmósfera.
+- Duración (s): 58.7
+- Primera palabra: Este
+- Tipo de gancho: dato imposible
+- Estructura: gancho en el laboratorio: Midgley y sobre la mesa los tres inventos con su número (bidón GAS 1, nevera 2, poleas 3); en «Dos» aparece un planeta de papel que se ensucia con el humo del 1 y el 2 y le sale un hueco; en «tercero» el 3 se pone rojo y se sacude; en «él» la cámara va a su cara asustada (0-6.9 s) · «ESTADOS UNIDOS 1921» baja del techo y su foto real se levanta en «Midgley» (7.2-11.2 s) · INVENTO 1: la calle, un auto que golpea («¡TOC!», humo), el surtidor de vidrio; en «plomo» una botella PLOMO se vacía en el vidrio y la cámara se mete por el vidrio: clip real del compuesto rojo cayendo en un tanque (13.4-16.4 s) · sale: el auto anda liso y se va, se levanta la foto real del cartel «ETHYL» (16.4-17.4 s) · la fábrica: humo verde y una calavera de papel en «veneno»; dos obreros se ponen grises y se hunden, quedan sus gorras (17.4-19.9 s) · «CONFERENCIA DE PRENSA 1924»: dos periodistas con flash, Midgley sonríe, se echa plomo en las manos (flash) y se las lleva a la cara para respirar el vapor (flash) (19.9-23.8 s) · giro 1: la cámara se acerca y se pone verde y mareado en «enfermado» (23.9-27 s) · INVENTO 2: la casa; la cámara entra por la ventana de la cocina: lata FREÓN con manguera, lo respira, sopla y apaga la vela, sonríe en «seguro» (27-33 s) · sube por la chimenea al cielo: los gases suben a la CAPA DE OZONO; foto real de Mario Molina en una nube en «Molina»; un satélite con el clip real del agujero (NASA, 1982-1987) y la capa se rompe en «rompía» (33.2-39.2 s) · INVENTO 3: baja y entra por la ventana del cuarto (de noche): la cama, silla de ruedas en «caminar», poleas y cuerdas en «cuerdas», se levanta con la barra en «salir» (39.2-46.1 s) · 1944: la luz se apaga, la barra se balancea, él ya no está y se levanta su foto con cinta negra (46.3-50.3 s) · cierre: la cámara se aleja y se ve todo el mundo (surtidor, fábrica, casa) con humo y la capa rota arriba; en «como él» vuelve a entrar al cuarto, a su foto (50.5-58.7 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: medio (PRUEBA)
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Según un historiador, ningún ser vivo en la historia de la Tierra dañó tanto la atmósfera... como él.»
+- Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
+- Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
+
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.911
+- Palancas:
+  Modo: explorar · Pruebas: cierre
+  Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+  Texto: Tipo de gancho: dato imposible · Primera palabra: año o número · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · ★ Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: noche (18-20)
+- Tipo: golpe/estafa
+- Tema en una frase: En 1925 el estafador Victor Lustig leyó que arreglar la Torre Eiffel costaba una fortuna, se hizo pasar por subdirector del Ministerio de Correos y Telégrafos con papeles falsos, citó a cinco chatarreros en un hotel de lujo y les «vendió» en secreto las 7.000 toneladas de hierro de la torre; André Poisson pagó y encima le dio un soborno; Lustig huyó a Austria y Poisson no lo denunció por vergüenza; Lustig volvió a intentarlo y esta vez avisaron a la policía; huyó a EE. UU., engañó a Al Capone y terminó en Alcatraz. Su acta de defunción (1947) dice de oficio «Apprentice Salesman» (aprendiz de vendedor).
+- Duración (s): 58.3
+- Primera palabra: En
+- Tipo de gancho: dato imposible
+- Estructura: gancho con la torre, sello VENDIDA y un tornillo que se cae (0-6.2 s) · el café: Lustig y el diario con la torre real (6.3-13.4 s) · el ministerio de Correos y los papeles falsos, cartas que vuelan al hotel (13.7-20.6 s) · el Gran Hotel: la cámara entra, cinco chatarreros, la pantalla con el hierro real, «7.000 TONELADAS», Lustig hace «shh» (20.8-26.6 s) · Poisson se adelanta, la bolsa de francos y el sobre del soborno (26.7-34.0 s) · huida a Austria y Poisson rojo de vergüenza (34.1-40.6 s) · vuelta a la torre: SE VENDE, ¡PRIII!, la policía (40.7-46.4 s) · barco a EE. UU., Al Capone, Alcatraz con la ficha real (46.5-52.0 s) · cierre: el acta de defunción real y zoom con resaltador a «Apprentice Salesman» (52.2-56.8 s) · final quieto (hasta 58.3 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: rapido
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Y en su acta de defunción, donde dice oficio, pusieron... aprendiz de vendedor.»
+- Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
+- Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
+
+### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.697
 - Palancas:
   Modo: explorar · Pruebas: gancho, cierre, tono
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · ★ Tono: tierno
@@ -25,7 +67,9 @@
 - Mundo (lugar de papel): un solo zoológico de papel con lomas verdes y árboles, que se vuelve de noche al final: balanza en el pasto → arco de entrada «ZOOLÓGICO DE CINCINNATI» (Rye) → la cuna (panel verde claro con báscula, calendario y foto) → cámara de video del zoo en trípode → estante de la tienda → casa de los hipopótamos (techo verde, ventilador de techo, rendija sobre el vidrio, vidrio grande con agua y Fiona adentro, como en las fotos reales) → la veterinaria (panel con cruz roja) → de noche, el estanque con la foto de Fiona, flores y placa.
 - Portada (escena y titular): la casa de los hipopótamos en el segundo 30.9 sin subtítulos: el gorro atrapado en el ventilador, el visitante con la mano arriba y Fiona en el vidrio; placas «LA HIPOPÓTAMA MÁS FAMOSA» (amarilla) y «¿Y UN GORRO DE LANA?» (tinta).
 
-### 002. El presidente que enterró su pierna · puntaje 0.785
+## Los que menos (evitar)
+
+### 002. El presidente que enterró su pierna · puntaje 0.496
 - Palancas:
   Modo: explorar · Pruebas: voces
   Historia: Tema: latinoamérica · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso
@@ -46,7 +90,28 @@
 - Mundo (lugar de papel): un solo camino de papel de México a Illinois, con volcanes nevados a lo lejos: pastelería francesa de Tacubaya (toldo azul y blanco, letrero «PÂTISSERIE» en Rye, mesa con 3 pasteles) → playa de Veracruz con el mar y barcos franceses → cementerio (muro, cipreses, lápida «Q.E.P.D.» con la pierna, bandera de México) → lomas verdes de Cerro Gordo → fachada del «MUSEO MILITAR DE ILLINOIS» con vitrina «SPRINGFIELD» → vuelta a la pastelería.
 - Portada (escena y titular): el entierro en el segundo 29.3 sin subtítulos: Santa Anna a la izquierda, la pierna con cara saliendo del ataúd, lápida Q.E.P.D. y un soldado; placas «LE HIZO UN FUNERAL» (amarilla) y «¿A SU PIERNA?» (tinta).
 
-### 001. El robo que terminó en un supermercado · puntaje 0.357
+### 005. Dos bombas atómicas y un solo hombre · puntaje 0.291
+- Palancas:
+  Modo: explorar · Pruebas: tono
+  Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Asia · ★ Tono: serio con respeto
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: destello · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 2-3 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: mediodía (11-13)
+- Tipo: persona increíble
+- Tema en una frase: Tsutomu Yamaguchi, ingeniero que diseñaba barcos para Mitsubishi, estaba de viaje de trabajo en Hiroshima el 6/8/1945 y quedó quemado y medio sordo a 3 km de la bomba; al otro día volvió en tren a su casa, en Nagasaki, y el 9/8, vendado, le estaba contando a su jefe lo que vio cuando cayó la segunda bomba, otra vez a 3 km. Sobrevivió de nuevo; en 2009 Japón lo reconoció como el único sobreviviente oficial de las dos; murió en 2010 a los 93.
+- Duración (s): 54.1
+- Primera palabra: A
+- Tipo de gancho: dato imposible
+- Estructura: gancho con los dos calendarios (6 HIROSHIMA / 9 NAGASAKI) y la flecha «3 DÍAS» (0-3.6 s) · Hiroshima: quién era, el plano del barco, la maleta, el letrero (3.7-11 s) · destello blanco, la foto real de la nube se levanta, cae al suelo, vendas, «3 KM» (11-20 s) · el tren a Nagasaki con él vendado en la ventana; giro «su casa estaba en... Nagasaki» (20.4-25 s) · la oficina: la fachada se levanta, el jefe no le cree (26-33 s) · segundo destello: la cámara entra a la ventana y se ve el clip real de Nagasaki (35.5-39 s) · «sobrevivió»: se levanta y sonríe (39.5-41 s) · 2009: letrero «JAPÓN LO RECONOCE · 1 de 1», él de viejo y el televisor con su entrevista real (41.6-46.5 s) · cierre con la estrella «93 AÑOS» (46.8-54 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: rapido
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Las dos bombas más terribles de la historia no pudieron con él... vivió hasta los noventa y tres años.»
+- Mundo (lugar de papel): un solo paisaje de Japón de papel (montes verdes, pasto) que va de izquierda a derecha: los calendarios → Hiroshima (casitas de techo japonés) → la vía del tren → Nagasaki (mar, letrero, edificio de la oficina) → el lugar de 2009 (letrero, él de viejo, televisor).
+- Portada (escena y titular): el gancho (segundo 3.4): Yamaguchi sorprendido entre los calendarios 6 HIROSHIMA y 9 NAGASAKI con la flecha «3 DÍAS»; escena subida 250 px; placas «LE CAYERON DOS BOMBAS» (amarilla) y «¿Y SOBREVIVIÓ?» (tinta). portada_ms 3400.
+
+### 001. El robo que terminó en un supermercado · puntaje 0.238
 - Palancas:
   Modo: explorar · Pruebas: —
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: latinoamérica · Tono: chistoso
@@ -67,27 +132,25 @@
 - Portada (escena y titular): adentro, los 3 encapuchados con botellas delante de los estantes de licor (segundo 34, sin subtítulos); placas «17 HORAS DE SECUESTRO» (amarilla) y «¿CON ARMAS DE JUGUETE?» (tinta).
 - Lo nuevo que se probó en este video: noticia de hace horas (llegar a tiempo); una persona real habla con su frase literal y voz propia (REHEN, voz nueva en voces.py); un «giro de la investigación» (armas de juguete) justo antes del cierre.
 
-## Los que menos (evitar)
-
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 2 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.896) · peor «001. El robo que terminó en un supermercado» (0.357)
+- noticia/tendencia: 2 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.697) · peor «001. El robo que terminó en un supermercado» (0.238)
 - historia absurda: sin piezas todavía
-- persona increíble: sin piezas todavía
+- persona increíble: 2 piezas · mejor «006. El soldado que no se rindió en 29 años» (0.496) · peor «005. Dos bombas atómicas y un solo hombre» (0.291)
 - error de millones: sin piezas todavía
-- golpe/estafa: sin piezas todavía
-- política: sin piezas todavía
+- golpe/estafa: 1 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.911) · peor «004. El hombre que vendió la Torre Eiffel» (0.911)
+- política: 1 piezas · mejor «008. El primer ministro que se fue a nadar» (0.577) · peor «008. El primer ministro que se fue a nadar» (0.577)
 - crimen: sin piezas todavía
-- inventos y ciencia: sin piezas todavía
-- latinoamérica: 1 piezas · mejor «002. El presidente que enterró su pierna» (0.785) · peor «002. El presidente que enterró su pierna» (0.785)
+- inventos y ciencia: 1 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.934) · peor «009. El inventor que dañó el planeta dos veces» (0.934)
+- latinoamérica: 1 piezas · mejor «002. El presidente que enterró su pierna» (0.496) · peor «002. El presidente que enterró su pierna» (0.496)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 013. El país que nunca existió
+- 014. El jefe que volvió en 11 días
+- 011. Los 8.000 bitcoins que se fueron a la basura
+- 012. El astronauta que bajó a una cueva de Ecuador
+- 010. El pollo que vivió sin cabeza
 - 007. El robo perfecto que arruinó un sándwich
-- 009. El inventor que dañó el planeta dos veces
-- 008. El primer ministro que se fue a nadar
-- 004. El hombre que vendió la Torre Eiffel
-- 006. El soldado que no se rindió en 29 años
-- 005. Dos bombas atómicas y un solo hombre
