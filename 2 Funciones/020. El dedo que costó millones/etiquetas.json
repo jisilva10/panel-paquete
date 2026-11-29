@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "error de millones",
+ "epoca": "2000-2015",
+ "region": "Asia",
+ "tono": "chistoso",
  "gancho": "dato imposible",
  "primera_palabra": "este/esta",
  "desarrollo": "cronológico",
@@ -38,8 +38,9 @@
   "duracion",
   "llamado"
  ],
- "novedad": "",
- "edicion": "",
+ "novedad": "voz por el procesador (QWEN_DISPOSITIVO=cpu): misma voz Qwen, la tarjeta estaba ocupada por un juego",
+ "edicion": "mundo de papel: oficina de Mizuho → Bolsa de Tokio → dentro de la pantalla → sala de la Bolsa → calle con pantalla gigante → departamento del joven → tribunal con balanza; 5 reales (1 foto + 4 clips); 42 efectos; 48,1 s",
  "dia": "2026-12-01",
- "hora_sugerida": "15:30"
+ "hora_sugerida": "15:30",
+ "portada_ms": 5800
 }
