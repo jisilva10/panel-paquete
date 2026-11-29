@@ -5,60 +5,89 @@ QUÉ SE HIZO · 019. La ola de melaza que arrasó Boston
 Número: 019
 Título: La ola de melaza que arrasó Boston
 Nombre en el panel: 019. La ola de melaza que arrasó Boston
-Creado: 2026-11-29
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-11-29 (tarea 2 de la PC, con adelanto: es el video 1 del 01/12)
+Hora programada: 2026-12-01 11:50, Ecuador · martes
+Duración (s): 54.7
+Tipo: historia absurda
+Tema en una frase: El 15 de enero de 1919, en el North End de Boston, reventó un tanque de 15 m con 8,7 millones de litros de melaza; una ola de unos 8 m a 56 km/h se llevó casas, caballos y dobló el tren elevado; murieron 21 personas. La empresa (USIA) dijo que unos anarquistas pusieron una bomba; tras 3 años de audiencias el auditor Hugh Ogden la declaró responsable (1925): el tanque goteaba tanto que lo pintaron de marrón para esconderlo, nunca lo llenaron de agua para probarlo y la obra la dirigió el tesorero, sin experiencia en ingeniería. Pagó 628.000 dólares. Durante décadas, en los días de calor, el barrio olía a melaza.
+Por qué debería enganchar: «una ola de melaza mató a 21 personas» es imposible y se entiende en un segundo; las dos versiones (la bomba vs. la pintura marrón) dan un giro de indignación; el olor que dura décadas remata.
+Fuentes: 1) Wikipedia «Great Molasses Flood»  2) City of Boston, «100 years ago today, molasses crashes through Boston's North End» (boston.gov, 15/01/2019) y CBS Boston. Fotos: Wikimedia Commons (dominio público).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Esta
+Gancho (primera frase, literal): «Esta ola de ocho metros arrasó un barrio de Boston... y no era de agua.»
+Tipo de gancho: dato imposible
+Estructura: gancho (0-3.7 s, flash-forward de la ola en la calle) · Boston 1919 y el tanque (3.9-12.3 s) · revienta y la ola (12.4-20.8 s) · 21 muertos (20.9-22.8 s) · VERSIÓN 1, la bomba (23.0-29.2 s) · el juicio de 3 años y la otra versión (29.3-32.7 s) · VERSIÓN 2: goteaba y lo pintaron (33.0-37.9 s) · nunca lo probaron, el tesorero (38.0-43.9 s) · el fallo, 628.000 dólares (44.1-47.6 s) · cierre, el olor (47.8-53.2 s) · final quieto hasta 54.7 s
+Desarrollo (cómo se cuenta): dos versiones (lo que creían vs. lo que pasó): lo que pasó en la calle → lo que dijo la empresa (bomba de anarquistas, caballete «LO QUE DIJERON») → lo que se probó en el juicio (caballete «LO QUE PASÓ», vuelta a 1915 al tanque que goteaba)
+Giros (cuántos y cuáles): 4 · la empresa culpa a una bomba · el tanque goteaba y lo pintaron de marrón para esconderlo · nunca lo probaron con agua y lo dirigió el tesorero · el barrio siguió oliendo a melaza décadas
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador (nadie real dice nada; el juez, el abogado, el tesorero, el pintor y los vecinos son títeres sin nombre y sin voz)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Y durante décadas, en los días de calor... el barrio todavía olía a melaza.»
+Palabras totales: 146
+Emociones usadas en la voz: asombro, tension, alarma, solemne, indignado (x2), misterio, burla, resignado, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
+Lugares y cómo se entra a cada uno: la calle con la ola (gancho, ya en movimiento) → HOJA «BOSTON · 1919» → el tanque → la cámara corre detrás de la cresta por la calle → HOJA «VERSIÓN 1 · LO QUE DIJERON» → el tribunal, caballete izquierdo → paneo al calendario y al caballete derecho → HOJA «VERSIÓN 2 · LO QUE PASÓ» → el tanque en 1915 (gris, con goteras) → HOJA «EL FALLO · 1925» → el tribunal → HOJA «DÉCADAS DESPUÉS» → la calle de hoy, con calor.
+Personajes dibujados (y a quién se parecen): nadie real con cara: el abogado de la empresa (traje azul, bigote, levanta el diario), dos sombras sin cara con «?» (los anarquistas que culpó la empresa), el juez (peluca blanca), dos vecinos con baldes junto a las goteras, el pintor en su escalera, el tesorero (lentes, libro verde «$», el plano al revés), una vecina que huele el barrio. Más el caballo y la carreta.
+Fotos reales (cuántas, de dónde, en qué segundo): 5, todas de Wikimedia Commons (dominio público), con la fuente chiquita abajo · el tanque antes de 1919 (se levanta en estaca a la derecha del tanque en «tanque», 8.0-13.6 s) · el tren elevado doblado (estaca, «rieles», 19.8-20.6 s) · la vista de las ruinas desde arriba, Library of Congress (estaca grande, «Murieron», 20.7-22.6 s) · la portada del Boston Post del 16/01/1919 «HUGE MOLASSES TANK EXPLODES» (la levanta el abogado en «versión», 24.5-29.6 s) · las ruinas con el tanque roto, Boston Public Library (pegada en el caballete «LO QUE PASÓ» en «otra», 32.0-32.8 s)
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0 (de 1919 no hay película del desastre)
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, de a 3 palabras, la que suena en amarillo, sin «...» ni «:»
+Música (cuál y a qué volumen): historia.mp3 (la de siempre) al 32 %, se aparta de la voz (sidechain)
+Efectos de sonido (cuántos y en qué palabras): 55 · papel-swish + papel-aletea en cada una de las 5 hojas · golpe-seco + metal + subdrop + whoosh-grave en «reventó» (riser antes) · carton-cae en «casas» y «caballos» · metal en «rieles» · golpe-grave suave en «veintiuna» · pop en «bomba», «anarquistas», «años», en cada sello y 4 en los «seiscientos» (bolsas de dinero) · golpe-seco en «agua» (balde tachado) y en «pagó» (mazo del juez) · papel-despliega en «otra» (se destapa el caballete) · carton-pone en letreros y títeres que suben
+Audio original de los clips: no (no hay clips)
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): PRUEBA: 5 hojas de papel de cuaderno (renglones azules, margen rojo, borde roto) que cruzan la pantalla de derecha a izquierda en 0,84 s con el título del capítulo en Rye y Bagel; en su mitad la cámara ya está en otro lugar. Dentro de cada lugar, paneo suave con zooms leves cada 2-3 s; durante la ola la cámara corre detrás de la cresta; sacudida en «reventó» y en el mazo.
+El primer segundo (qué se ve y qué se mueve): la ola marrón ya avanzando por la calle, los edificios empiezan a torcerse, el caballo junto a la carreta; en «ocho» se clava la vara «8 METROS», en «agua» aparece una gota tachada.
+Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
+Texto de la publicación: «¿Una ola de melaza de 8 metros arrasó un barrio de Boston? Y la empresa dijo que fue una bomba.» + Fuentes + #Boston #melaza #historiareal #historiasreales #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
+Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: ★ Transición: hoja de papel que pasa · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
+Publicación: Hora de subida: mediodía (11-13)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 009 (Midgley, 0,93) y 004 (Lustig, 0,91): gancho «dato imposible» con «Esta», tono indignante, 3+ giros, cierre «dato que remata», 4-5 reales, sello o cifra en cada giro (8 METROS, 8.700.000 LITROS, 56 KM/H, 21, ¿BOMBA?, 3 AÑOS, ¡ESCONDIDO!, NUNCA, RESPONSABLE, $628.000, CALOR), muchos efectos (004), 50-60 s, ritmo rápido 1.07, portada en el clímax.
+Lo nuevo que se probó en este video:
+- desarrollo · cronológico → dos versiones (lo que creían vs. lo que pasó) · nunca probado: la empresa culpó a una bomba de anarquistas y el juicio probó que el tanque estaba mal hecho; se ve con dos caballetes («LO QUE DIJERON» con la bomba y «LO QUE PASÓ» con la foto real) y con la vuelta a 1915.
+- transicion · cámara entra por un objeto → hoja de papel que pasa · nunca probado: 5 hojas de cuaderno cruzan la pantalla con el capítulo escrito (BOSTON · 1919 / VERSIÓN 1 · LO QUE DIJERON / VERSIÓN 2 · LO QUE PASÓ / EL FALLO · 1925 / DÉCADAS DESPUÉS).
+- texto_pub · afirmación que intriga → pregunta · nunca probado: «¿Una ola de melaza de 8 metros arrasó un barrio de Boston? Y la empresa dijo que fue una bomba.»
+- (no es prueba, cambio forzado) audio_real · bajito → no: de 1919 no hay película; se compensó con 5 fotos reales.
+Hipótesis (qué espero que pase): el gancho imposible retiene los 3 primeros segundos; las dos versiones dan ganas de comentar «¿y la bomba?»; la hoja con el título ordena la historia y baja el abandono en los cambios de lugar. Si la retención media sube frente al 009, las dos versiones y la hoja suman.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 019. La ola de melaza que arrasó Boston · Boston (EE. UU.), 15 de enero de 1919
+# Fuentes: 1) Wikipedia «Great Molasses Flood» (tanque de 15 m con 2,3 millones de galones = 8,7 millones de litros; ola de 25 pies ≈ 8 m a 35 mph = 56 km/h; 21 muertos, unos 150 heridos, varios caballos; la empresa USIA dijo que fueron anarquistas; el auditor Hugh Ogden, tras 3 años de audiencias, la halló responsable: 628.000 dólares; el tanque goteaba tanto que lo pintaron de marrón; el tesorero Arthur Jell, sin experiencia en ingeniería ni arquitectura, no hizo pruebas básicas como llenarlo de agua; décadas de olor a melaza en días de calor)  2) City of Boston, «100 years ago today, molasses crashes through Boston's North End» (boston.gov, 15/01/2019) y CBS Boston (aniversario): la tesis de los anarquistas, el fallo de Ogden y los 628.000 dólares.
+# Fotos: Wikimedia Commons, dominio público (Boston Public Library, City of Boston Archives, The Boston Post 16/01/1919).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Esta ola de ocho metros arrasó un barrio de Boston... y no era de agua.
+NARRADOR [tension]: Enero de mil novecientos diecinueve. Junto al puerto había un tanque gigante con casi nueve millones de litros de *melaza*.
+NARRADOR [alarma]: Al mediodía, el tanque *reventó*. La ola salió a cincuenta y seis kilómetros por hora y se llevó casas, caballos y los rieles del tren.
+NARRADOR [solemne]: Murieron veintiuna personas.
+NARRADOR [indignado]: La empresa dueña del tanque dio su versión... una *bomba*. Según ellos, unos anarquistas lo hicieron explotar.
+NARRADOR [misterio]: Pero en el juicio, que duró tres años, salió la otra versión.
+NARRADOR [indignado]: El tanque goteaba tanto, que lo habían pintado de *marrón*... para que no se notara.
+NARRADOR [burla]: Nunca lo probaron con agua. Y la obra la dirigió el tesorero, que no sabía nada de ingeniería.
+NARRADOR [resignado]: La empresa pagó seiscientos veintiocho mil dólares.
+NARRADOR [cierre]: Y durante décadas, en los días de calor... el barrio todavía olía a *melaza*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la tarea 2 arrancó el 29/11 a las 13:40 (la PC se prendió tarde; las 3 tareas a la vez) y el laboratorio le dio DIA 2026-12-01 VIDEO 1. Hizo ganadores.py y laboratorio --guardar (aprendizajes y estilo ya los había escrito la tarea 1 ese día), buscó candidatas y dejó hoy.md del 01/12 (#1 melaza, #2 Mizuho, #3 hipopótamos de Escobar). ya_hecho.py: «melaza» y «Boston» solo aparecían como candidata descartada en el 004.
+2. Material: 5 fotos de Wikimedia Commons por la API (curl con User-Agent propio; miniaturas de 960 px desde thumb.wikimedia.org). La vista aérea (14968a) tiene bordes negros: se recorta 6 % a cada lado en la plantilla.
+3. Voz: voces.py qwen rapido 1.07 esperó ~40 min la tarjeta (otra sesión hacía su voz y algo más tenía 3,7 GB de la tarjeta ocupados). 53,4 s de voz. Whisper (small, CPU) oyó el guion completo sin errores. tiempos-qwen.json sale en cp1252: construir.py ahora lo lee probando utf8 y después cp1252.
+4. Película: plantilla.html nueva entera (de la base quedan utilidades, recorte, palito, persona y subtítulos). Se probó antes con tiempos falsos y hyperframes snapshot (sin esperar la voz): faltaba persona(), las piezas del tanque tapaban las casas, cosas cortadas por los bordes. En el primer render la ola corría más que la cámara y casi no se veía: se hizo el frente lineal y la cámara lo sigue (x = cresta − 230) entre «reventó» y «murieron». 2 renders.
+5. Sonido: la mezcla dio −16,1 LUFS (el loudnorm de una pasada lo frena el pico): +2,2 dB con limitador → −14,1 LUFS, pico −1,0 dBTP.
+6. Revisión: 5 hojas de fotogramas (1 por segundo) sin textos cortados que importen; revisar_celeste: 1640 cuadros, 0 vacíos; ffmpeg sin errores; 54,67 s.
+7. Portada: snapshot sin subtítulos en 18,1 s, escena subida 330 px.

@@ -22,7 +22,7 @@
  "musica": "historia (la de siempre)",
  "musica_vol": "media (≈32 %)",
  "efectos": "muchos (15 o más)",
- "audio_real": "bajito (≈35 %)",
+ "audio_real": "no",
  "silencio": "no",
  "duracion": "50-60 s",
  "ritmo": "rapido",
@@ -38,8 +38,9 @@
   "desarrollo",
   "transicion"
  ],
- "novedad": "",
- "edicion": "",
+ "novedad": "la hoja de papel que pasa lleva escrito el capítulo (VERSIÓN 1 · LO QUE DIJERON / VERSIÓN 2 · LO QUE PASÓ): la transición también ordena las dos versiones",
+ "edicion": "mundo de papel continuo del North End de Boston (1919): puerto y tanque de melaza → la calle con el tren elevado y 4 edificios → el tribunal (pared de madera, estrado, dos caballetes «LO QUE DIJERON» / «LO QUE PASÓ»); 5 hojas de papel que pasan entre lugares con el título del capítulo; la cámara corre detrás de la cresta de la ola; 5 fotos reales en estaca o en caballete; 55 efectos; sin clips (de 1919 no hay película)",
  "dia": "2026-12-01",
- "hora_sugerida": "12:00"
+ "hora_sugerida": "12:00",
+ "portada_ms": 18100
 }
