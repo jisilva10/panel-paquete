@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Lilita"; src: url("fuentes/LilitaOne-Regular.ttf"); }
+      @font-face { font-family: "Rye"; src: url("fuentes/Rye-Regular.ttf"); }
+      @font-face { font-family: "Bagel"; src: url("fuentes/BagelFatOne-Regular.ttf"); }
+      html, body { margin: 0; background: #8cc6e8; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #8cc6e8; }
+      canvas { position: absolute; inset: 0; }
+      .pre { position: absolute; left: -999px; font-size: 10px; }
+    </style>
+  </head>
+  <body>
+    <div class="pre" style="font-family: Lilita">a</div><div class="pre" style="font-family: Rye">a</div><div class="pre" style="font-family: Bagel">a</div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DURA__" data-width="1080" data-height="1920">
+      <canvas id="lienzo" class="clip" width="1080" height="1920" data-start="0" data-duration="__DURA__" data-track-index="1"></canvas>
+      <audio id="mezcla" src="mezcla.wav" data-start="0" data-duration="__DURA__" data-track-index="30" data-volume="1"></audio>
+    </div>
+    <script>
+      const T = __TIEMPOS__;
+      // ================= utilidades =================
+      const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+      const prog = (t, a, b) => cl((t - a) / (b - a));
+      const eOut = (x) => 1 - Math.pow(1 - x, 3);
+      const eIO = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+      const eBack = (x) => { const c = 1.9; return x <= 0 ? 0 : 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+      const lerp = (a, b, k) => a + (b - a) * k;
+      const INK = "#2b1e2e", PAPEL = "#fff8ea";
+      function rnd(s) { s = Math.sin(s * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); }
+      // cada cosa se ata a una PALABRA del guion, no a un segundo: sirve igual con cualquier voz
+      const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
+      const PAL = T.lineas.flatMap((l) => l.palabras.map((w) => ({ ...w, n: norm(w.p) })));
+      function W(p, k = 1) { const n = norm(p); let c = 0; for (const w of PAL) if (w.n === n && ++c === k) return w.a; throw new Error("falta la palabra " + p + " #" + k); }
+      const LINEA = (q, k = 1) => T.lineas.filter((l) => l.quien === q)[k - 1];
+      const boca = (t, q) => { const l = T.lineas.find((l) => t >= l.ini && t <= l.fin); return l && l.quien === q ? T.boca[Math.min(T.boca.length - 1, Math.round(t * T.fps))] || 0 : 0; };
+
+      // recorte de papel: dibuja aparte, borde blanco y sombra
+      const capas = {};
+      function recorte(ctx, id, w, h, ox, oy, dibujar, x, y, rot = 0, esc = 1, fx = 1) {
+        let c = capas[id];
+        if (!c) { c = capas[id] = { a: document.createElement("canvas"), b: document.createElement("canvas") }; c.a.width = c.b.width = w; c.a.height = c.b.height = h; }
+        const a = c.a.getContext("2d"), b = c.b.getContext("2d");
+        a.clearRect(0, 0, w, h); a.save(); a.translate(ox, oy); a.lineJoin = a.lineCap = "round"; dibujar(a); a.restore();
+        b.globalCompositeOperation = "source-over"; b.clearRect(0, 0, w, h); b.drawImage(c.a, 0, 0);
+        b.globalCompositeOperation = "source-in"; b.fillStyle = PAPEL; b.fillRect(0, 0, w, h);
+        ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(esc * fx, esc); ctx.translate(-ox, -oy);
+        ctx.shadowColor = "rgba(40,20,10,.35)"; ctx.shadowBlur = 20; ctx.shadowOffsetX = 8; ctx.shadowOffsetY = 14;
+        ctx.drawImage(c.b, 0, 0); ctx.shadowColor = "transparent";
+        for (let k = 0; k < 12; k++) { const an = (k / 12) * Math.PI * 2; ctx.drawImage(c.b, Math.cos(an) * 8, Math.sin(an) * 8); }
+        ctx.drawImage(c.a, 0, 0); ctx.restore();
+      }
+      function forma(g, fill, path, lw = 5) { g.beginPath(); path(g); g.fillStyle = fill; g.fill(); g.lineWidth = lw; g.strokeStyle = INK; g.stroke(); }
+      function palito(g, x, y, rot = 0, largo = 520) { g.save(); g.translate(x, y); g.rotate(rot); forma(g, "#8a5a32", (p) => p.roundRect(-10, 0, 20, largo, 8), 4); g.restore(); }
+

@@ -1,0 +1,14 @@
+# 019. La ola de melaza que arrasó Boston · Boston (EE. UU.), 15 de enero de 1919
+# Fuentes: 1) Wikipedia «Great Molasses Flood» (tanque de 15 m con 2,3 millones de galones = 8,7 millones de litros; ola de 25 pies ≈ 8 m a 35 mph = 56 km/h; 21 muertos, unos 150 heridos, varios caballos; la empresa USIA dijo que fueron anarquistas; el auditor Hugh Ogden, tras 3 años de audiencias, la halló responsable: 628.000 dólares; el tanque goteaba tanto que lo pintaron de marrón; el tesorero Arthur Jell, sin experiencia en ingeniería ni arquitectura, no hizo pruebas básicas como llenarlo de agua; décadas de olor a melaza en días de calor)  2) City of Boston, «100 years ago today, molasses crashes through Boston's North End» (boston.gov, 15/01/2019) y CBS Boston (aniversario): la tesis de los anarquistas, el fallo de Ogden y los 628.000 dólares.
+# Fotos: Wikimedia Commons, dominio público (Boston Public Library, City of Boston Archives, The Boston Post 16/01/1919).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Esta ola de ocho metros arrasó un barrio de Boston... y no era de agua.
+NARRADOR [tension]: Enero de mil novecientos diecinueve. Junto al puerto había un tanque gigante con casi nueve millones de litros de *melaza*.
+NARRADOR [alarma]: Al mediodía, el tanque *reventó*. La ola salió a cincuenta y seis kilómetros por hora y se llevó casas, caballos y los rieles del tren.
+NARRADOR [solemne]: Murieron veintiuna personas.
+NARRADOR [indignado]: La empresa dueña del tanque dio su versión... una *bomba*. Según ellos, unos anarquistas lo hicieron explotar.
+NARRADOR [misterio]: Pero en el juicio, que duró tres años, salió la otra versión.
+NARRADOR [indignado]: El tanque goteaba tanto, que lo habían pintado de *marrón*... para que no se notara.
+NARRADOR [burla]: Nunca lo probaron con agua. Y la obra la dirigió el tesorero, que no sabía nada de ingeniería.
+NARRADOR [resignado]: La empresa pagó seiscientos veintiocho mil dólares.
+NARRADOR [cierre]: Y durante décadas, en los días de calor... el barrio todavía olía a *melaza*.

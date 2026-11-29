@@ -1,0 +1,15 @@
+# 020. El dedo que costó millones · Mizuho Securities y J-Com, Bolsa de Tokio, 8 de diciembre de 2005
+# Fuentes: 1) The Japan Times, «Mizuho Securities mars J-Com's market debut» (09/12/2005) y «TSE to blame for trading error: court» (05/12/2009)  2) NBC News / AP, «Botched stock trade costs Japan firm $225M» (09/12/2005) y Al Jazeera, «$224m typo shakes Tokyo exchange» (09/12/2005). Apoyo: The Globe and Mail, «Two investors reap millions from bungled J-Com trade» (2005); ANN News (04/12/2009: pérdida de unos 40.700 millones de yenes).
+# Nadie habla con frases inventadas: solo el narrador. El operador no tiene nombre (las fuentes no lo dan). El joven de 27 años sin trabajo es el que cuenta The Globe and Mail: no se dice su nombre.
+# Cifras: la orden fue de 610.000 acciones a 1 yen; J-Com tenía 14.500 acciones (unas 42 veces). Pérdida final de Mizuho: unos 40.000 millones de yenes (ANN: 40.700; Japan Times: 40.000), más de 300 millones de dólares. Tribunal de Tokio, 2009: la Bolsa tenía parte de la culpa (pagó unos 10.700 millones de yenes).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Este hombre quiso vender una acción... y por un dedo, puso en venta cuarenta y dos veces la empresa entera.
+NARRADOR [tension]: Tokio, dos mil cinco. Una empresa nueva sale a la bolsa.
+NARRADOR [confidencial]: Un operador de Mizuho debe vender *una* acción, a seiscientos diez mil yenes.
+NARRADOR [asombro]: Y lo escribe al revés... seiscientas diez mil acciones, a *un* yen.
+NARRADOR [indignado]: La empresa solo tenía catorce mil quinientas. Y la bolsa aceptó la orden igual.
+NARRADOR [tension]: Mizuho intenta cancelarla... pero el sistema de la bolsa *falla*.
+NARRADOR [asombro]: Pierden unos cuarenta mil millones de yenes. Más de trescientos millones de dólares.
+NARRADOR [burla]: Y un joven de veintisiete años, sin trabajo, ganó con ese error más de dos mil millones de yenes.
+NARRADOR [cierre]: Años después, un tribunal dijo que parte de la culpa... era de la *bolsa*.
+NARRADOR [confidencial]: ¿Y tú a quién culpas, al dedo o a la bolsa?

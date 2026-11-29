@@ -1,0 +1,14 @@
+# 021. Los hipopótamos que dejó Escobar · Colombia, 1981-2026
+# Fuentes: 1) BBC News Mundo, «Por qué el gobierno de Colombia sacrificará a 80 de los hipopótamos de Pablo Escobar» (14/04/2026; censo de 2022: al menos 169; proyección de mil para 2035; ninguna traslocación fue aceptada, según la ministra Irene Vélez)  2) Portafolio, «Decisión del nuevo gobierno de no aplicar eutanasia a hipopótamos de Pablo Escobar…» (14/07/2026; el ministro designado Fabio Arjona: «no habrá control letal»; más de 300 según Pares)
+# Apoyo: Wikipedia, «Hipopótamos de Pablo Escobar» (4 hipopótamos en la Hacienda Nápoles en los 80; en 1993 los otros animales se reubicaron y los hipopótamos se quedaron por lo difícil de moverlos; especie invasora en 2022). Récord (19/11/2026): cerca de 260 según Cornare.
+# Formato: QUIEN [emoción]: texto  ·  «...» = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Este río de Colombia tiene la manada de hipopótamos más grande fuera de África... y todo empezó con *cuatro*.
+NARRADOR [misterio]: En los años ochenta, Pablo Escobar armó un zoológico en su Hacienda Nápoles. Jirafas, cebras, elefantes... y cuatro hipopótamos.
+NARRADOR [solemne]: En mil novecientos noventa y tres murió Escobar, y el gobierno se llevó a los animales a otros zoológicos.
+NARRADOR [confidencial]: Menos a los hipopótamos. Pesaban toneladas... y nadie supo cómo *moverlos*.
+NARRADOR [asombro]: Así que se quedaron. Y en el río Magdalena encontraron el paraíso, agua todo el año... y ningún depredador.
+NARRADOR [tension]: En dos mil veintidós ya eran ciento sesenta y nueve. Y Colombia los declaró especie *invasora*.
+NARRADOR [indignado]: Intentaron esterilizarlos, y no alcanzó. Buscaron zoológicos en otros países... y ninguno los aceptó.
+NARRADOR [alarma]: En abril, el gobierno anunció que iba a sacrificar a *ochenta*.
+NARRADOR [burla]: En julio llegó un gobierno nuevo... y su ministro de Ambiente prometió que no habrá control letal.
+NARRADOR [cierre]: Hoy son más de doscientos, siguen sueltos en el río... y si nadie los detiene, en dos mil treinta y cinco podrían ser *mil*.
