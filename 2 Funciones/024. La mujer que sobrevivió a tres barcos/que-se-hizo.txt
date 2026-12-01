@@ -5,60 +5,90 @@ QUÉ SE HIZO · 024. La mujer que sobrevivió a tres barcos
 Número: 024
 Título: La mujer que sobrevivió a tres barcos
 Nombre en el panel: 024. La mujer que sobrevivió a tres barcos
-Creado: 2026-11-30
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-11-30 (tarea 1 de la PC, video 2 del 02/12, hecho con adelanto)
+Hora programada: 2026-12-02 08:40 (Ecuador · miércoles) · franja mañana (7-10)
+Duración (s): 60.4 (voz 59.2 s + 1,2 s de cierre quieto)
+Tipo: persona increíble
+Tema en una frase: Violet Jessop (nacida en 1887 cerca de Bahía Blanca, Argentina), camarera de barcos, iba en el Olympic cuando chocó con el buque de guerra HMS Hawke (20/09/1911, sin muertos); al año la pasaron al Titanic, gemelo nuevo del Olympic: cuatro días después de zarpar (14/04/1912) chocó con el iceberg; la subieron al bote 16 y, justo antes de bajarlo, le pusieron un bebé en los brazos (el bebé se reencontró con su madre en el Carpathia). En la Primera Guerra fue enfermera (VAD) en el Britannic, el tercer gemelo, que una mina hundió el 21/11/1916 en 55 minutos (30 muertos); las hélices seguían girando y destrozaban los botes: ella saltó al agua, se golpeó la cabeza y otro bote la sacó viva. Esa vez, antes de saltar, agarró su cepillo de dientes, que tanto había extrañado después del Titanic.
+Por qué debería enganchar: el dato imposible (tres barcos gemelos, tres desastres, la misma mujer) se entiende en un segundo y cada barco es un giro; arranque argentino; remate cotidiano e irónico (el cepillo de dientes).
+Fuentes: 1) Wikipedia, «Violet Jessop» (consultada 30/11/2026)  2) Mental Floss, Stacy Conradt, «The Unsinkable Violet Jessop» (30/12/2020). Las dos cuentan Olympic/Hawke, Titanic y Britannic con las hélices; Wikipedia da Argentina, el bote 16 y el bebé, los 55 minutos y los 30 muertos; Mental Floss da el bote 16, el bebé y el cepillo de dientes.
+Datos con cuidado: Violet no dice ninguna frase (solo narrador). «Chocó contra un buque de guerra» sin decir de quién fue la culpa. Las cruces rojas son del barco hospital (símbolo humanitario, nada religioso). El clip de British Pathé está rotulado «Titanic» en Commons, pero el barco del muelle puede ser el Olympic (eran casi iguales): por eso solo dice «Video: British Pathé (1911-1912)».
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Esta
+Gancho (primera frase, literal): «Esta mujer sobrevivió al Titanic... y también a sus dos barcos gemelos.»
+Tipo de gancho: dato imposible
+Estructura: gancho en un muelle: Violet cae de golpe y detrás salen los tres gemelos con sus años 1911 · 1912 · 1916 (0-3,9 s) · Argentina: su foto real sube del agua, cartel BAHÍA BLANCA · ARGENTINA, la cofia y la bandeja de camarera (3,9-9,5 s) · el Olympic con sello 1911; el HAWKE entra y ¡CRASH! en «guerra» (9,7-16,2 s) · la foto real del daño (16,2-17,4 s) · el Titanic: la cámara entra en un ojo de buey y por él se ve el clip real de British Pathé, cae la noche, sello 1912 y ¡CRAC! con el iceberg (17,4-21,6 s) · el bote 16 baja con Violet y le aparece el bebé en los brazos; foto real de los botes desde el Carpathia en «Los dos se salvaron» (21,7-28,6 s) · en otro muelle se vuelve enfermera (velo y cruz) y sube la foto real del Britannic (28,6-32,9 s) · el Britannic, sello 1916, la mina, ¡BUM!, sello 55 MIN, el barco se inclina y salen las hélices girando junto al bote de Violet (33-42 s) · salta, la cabeza con estrellitas en el agua, el otro bote con dos marineros la saca (42,3-48,7 s) · cierre: «¿?» en «agarró», globo con el Titanic de noche en «Titanic», el cepillo de dientes con un resaltador amarillo en «cepillo» (48,9-55,5 s) · llamado: corazón de papel LIKE (55,8-60,4 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 4 · el choque del Olympic · el Titanic · «Cualquiera habría dejado el mar. Ella no» y el Britannic · el remate del cepillo
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Eso sí, esta vez, antes de saltar, agarró algo que en el Titanic extrañó mucho... su cepillo de dientes.»
+Llamado (literal, PRUEBA): «Dale like... por la mujer que no se hundía.»
+Palabras totales: 162
+Emociones usadas en la voz: asombro, misterio, confidencial, tension, solemne, asombro, alarma, tension, cierre, cierre
+Ritmo de la voz: medio (PRUEBA)
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): un solo mar de papel de izquierda a derecha, con la costa verde de la pampa al fondo al principio: muelle del gancho → muelle de Argentina (cartel) → el Olympic → la foto del daño en su poste → el Titanic (de noche) → el iceberg → la foto de los botes → muelle de la enfermera y foto del Britannic → el Britannic que se hunde → el bote que la rescata.
+Lugares y cómo se entra a cada uno: la cámara viaja de lado (≈1 s) de un lugar al siguiente; la única entrada es al Titanic, donde la cámara se mete en un ojo de buey (zoom ×7) y sale con el iceberg.
+Personajes dibujados (y a quién se parecen): Violet Jessop (pelo oscuro con raya al medio y moño, cara redonda, como en su foto de 1915; primero camarera con cofia y delantal blanco, después enfermera VAD con velo y cruz roja), dos marineros genéricos, un bebé envuelto.
+Fotos reales (cuántas, de dónde, en qué segundo): 4 · Violet con el uniforme VAD (Wikimedia Commons, dominio público) en «Jessop» (~5 s) · el casco del Olympic roto tras el choque (Robert Welch, 1911, Wikimedia) en «guerra»+0,9 (~16,7 s) · botes del Titanic desde el Carpathia (The New York Times, 1912, Wikimedia) en «dos» (~27,2 s) · el Britannic barco hospital (Wikimedia, 1915-16) en «Britannic» (~32 s). Todas suben del agua en su poste, con la fuente chiquita abajo.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · «Titanic Disaster - Genuine Footage (1911-1912)», British Pathé, Wikimedia Commons (dominio público), segundo 7-10,5: la proa del barco en el muelle; se ve por un ojo de buey del Titanic de papel (18,7-21,7 s).
+Subtítulos (estilo, tamaño, posición): PRUEBA «en caja de papel»: hasta 3 palabras en Lilita 80 px color tinta dentro de una tarjeta de papel #f5efe2 con borde tinta y sombra, un poco torcida (cada grupo distinto), la palabra que suena con resaltador amarillo #ffd23f detrás; y=1580; sin «...», «:» ni punto final.
+Música (cuál y a qué volumen): historia.mp3 al 32 % con sidechain a la voz.
+Efectos de sonido (cuántos y en qué palabras): 47 · papel al abrir, cartón cuando cae Violet, pop en cada gemelo, whoosh en cada viaje, golpe-grave + metal en «guerra», whoosh-cine al entrar al ojo de buey, riser + golpe-grave + metal en «iceberg», pop en «bebé», golpe-grave + subdrop en «hundió», papel-aletea en «botes», cartón-cae en el salto, metal en «golpeó», pops en «viva», «cepillo» y «like».
+Audio original de los clips: bajito (35 %), el sonido del noticiero de British Pathé mientras se ve por el ojo de buey.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado entre lugares, paneo suave con respiración, sacudida en «guerra», «iceberg» y «hundió»; cambia cada 2-3 s.
+El primer segundo (qué se ve y qué se mueve): Violet cae de golpe desde arriba sobre el muelle (rebote) con cara de sorpresa.
+Portada (escena y titular): el clímax (40,0 s): Violet enfermera en el bote, el Britannic inclinado y la hélice girando al lado; placas «SOBREVIVIÓ AL TITANIC» (amarilla) y «¿Y A SUS DOS GEMELOS?» (tinta). portada_ms 40000.
+Texto de la publicación: «Sobrevivió al Titanic y también a sus dos barcos gemelos» + «Nació en Argentina, fue camarera y enfermera, y el mar no pudo con ella. Lo que agarró al final no te lo esperas.» + «Fuentes: Wikipedia · Mental Floss» + #titanic #violetjessop #argentina #historiasreales #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: ritmo, llamado, subtitulos
+Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · ★ Llamado al público: pide like
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · ★ Subtítulos: en caja de papel · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mañana (7-10)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 004 (Lustig, 0,91) y 009 (Midgley, 0,90): gancho «dato imposible» con «Esta», cronológico con 3+ giros, cierre «dato que remata», sello o cifra en cada giro (1911, 1912, 1916, 55 MIN), 4-5 reales en mezcla, muchos efectos, 50-60 s.
+Lo nuevo que se probó en este video:
+- Pausas de la voz (ritmo) · rapido → medio · el 009, el segundo mejor, fue el único con ritmo medio: ver si es el ritmo o fue la historia.
+- Llamado al público (llamado) · no → pide like («Dale like... por la mujer que no se hundía.», con un corazón LIKE de papel) · nunca probado.
+- Subtítulos (subtitulos) · Lilita 84 px abajo → en caja de papel (tarjeta con resaltador amarillo) · nunca probado; más «papel» y más legible sobre el mar.
+Hipótesis (qué espero que pase): tres barcos famosos y una sola mujer retienen hasta el final porque cada barco es un giro esperado («¿y el tercero?»); el cepillo de dientes debería dar comentarios. El llamado a like puede subir likes sin bajar retención (va después del remate). Riesgo: la franja de mañana y el tema «persona increíble», que va abajo.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 024. La mujer que sobrevivió a tres barcos · Olympic 1911, Titanic 1912, Britannic 1916
+# Fuentes: 1) Wikipedia, «Violet Jessop» (consultada 30/11/2026)  2) Mental Floss, Stacy Conradt, «The Unsinkable Violet Jessop» (30/12/2020)
+NARRADOR [asombro]: Esta mujer sobrevivió al Titanic... y también a sus dos barcos *gemelos*.
+NARRADOR [misterio]: Se llamaba Violet Jessop, nació en Argentina y trabajaba de camarera en barcos.
+NARRADOR [confidencial]: En mil novecientos once iba en el Olympic, el más grande del mundo... y chocó contra un buque de *guerra*.
+NARRADOR [tension]: Al año la pasaron a su gemelo nuevo, el *Titanic*. Cuatro días después... el iceberg.
+NARRADOR [solemne]: La subieron al bote dieciséis, y justo antes de bajar, alguien le puso un *bebé* en los brazos. Los dos se salvaron.
+NARRADOR [asombro]: Cualquiera habría dejado el mar. Ella no. En la guerra fue enfermera en el Britannic... el tercer *gemelo*.
+NARRADOR [alarma]: En mil novecientos dieciséis, una mina lo hundió en cincuenta y cinco minutos. Y sus hélices seguían girando... y destrozaban los botes.
+NARRADOR [tension]: Violet saltó al agua, se golpeó la cabeza... y otro bote la sacó *viva*.
+NARRADOR [cierre]: Eso sí, esta vez, antes de saltar, agarró algo que en el Titanic extrañó mucho... su *cepillo de dientes*.
+NARRADOR [cierre]: Dale like... por la mujer que no se hundía.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #2 de hoy.md del 02/12 (la escribió la tarea 3, que hizo el video 1). ya_hecho.py: nuevo. Las 3 tareas arrancaron a la vez (30/11 22:14): esta sesión reservó DIA 2026-12-02 VIDEO 2 y además hizo el paso 1 del 30/11, igual que la tarea 3 (se juntaron los aprendizajes en un solo bloque).
+2. Plan: el primer --carpeta se pidió con el número equivocado (023 en vez de 024: la tarea 2 creó la 023 antes); con 024 dio las pruebas ritmo, llamado y subtítulos (distintas de 022 y 023). El laboratorio le puso franja «mediodía», que ya tenía la 023: se cambió a «mañana (7-10)», la que quedaba libre y la que decía hoy.md para la #2.
+3. Fuentes: Wikipedia (API) y Mental Floss (curl). National Geographic, BBC Mundo e Infobae dieron 404 con direcciones adivinadas.
+4. Material: 4 fotos de Wikimedia (thumb.wikimedia.org con User-Agent propio, sin 429) y el noticiero de British Pathé de Commons (54 MB, webm 480×360); 3,5 s a fotogramas (fps=30) en clips/barco.
+5. Voz: voces.py qwen medio 1.07 → 59,2 s. Esperó ~25 min la tarjeta (las otras dos tareas hacían su voz). El reparto de palabras salió bien solo.
+6. Película: plantilla.html nueva (mar de papel continuo). Mientras la voz esperaba se probó con tiempos falsos + hyperframes snapshot (3 vueltas). Arreglos vistos en fotogramas: el texto HAWKE salía al revés (el barco estaba espejado: se dibujó con la proa a la izquierda); el bebé tapaba la cara de Violet; el iceberg encima de la proa; sellos cortados en los bordes; el cartel ARGENTINA cortado (letra más chica, cámara más a la derecha); W("gemelo") tomaba el «gemelo» de la línea 4 y no el de la 6; la foto del Olympic quedaba pegada al Hawke (todo desde el Titanic se corrió 400 px); el bote 16 empezaba encima de la cubierta; el final quedaba 6 s quieto (se agregaron el «¿?» y el globo con el Titanic); el globo y el «¿?» cortados o encima de un marinero.
+7. Render: hyperframes 0.8.33 (2 renders, 1,5-2 min cada uno). revisar_celeste: 1811 cuadros, 0 vacíos. ffmpeg sin errores, 60,37 s. −14,2 LUFS. 5 hojas revisadas: quedan solo cortes de medio segundo en los viajes de cámara (un sello que sale del cuadro, el borde del Hawke al irse).
+8. Portada: snapshot del segundo 40,0 con SUBS = false y portada.py.
+9. Programado con --probar y después en firme: miércoles 02/12 08:40 (IG + TikTok + YouTube).
