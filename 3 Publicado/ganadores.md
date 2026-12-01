@@ -1,29 +1,8 @@
-# Ganadores · 2026-11-29 13:41
+# Ganadores · 2026-11-30 22:14
 
-8 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+12 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
-
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.934
-- Palancas:
-  Modo: explorar · Pruebas: desarrollo, musica, ritmo
-  Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: lista de 3 · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: mediodía (11-13)
-- Tipo: inventos y ciencia
-- Tema en una frase: Thomas Midgley Jr., químico de Estados Unidos, en 1921 encontró que el plomo (tetraetilo de plomo) en la gasolina evitaba que los motores golpearan; el plomo es veneno, murieron obreros de las fábricas y en 1924, frente a la prensa, él se echó el compuesto en las manos y respiró sus vapores para mostrar que era seguro, cuando él mismo ya se había enfermado de plomo (1923); después inventó el freón para las neveras, lo respiró y apagó una vela para mostrar que era seguro; décadas después el mexicano Mario Molina descubrió que esos gases rompían la capa de ozono (Nobel de Química 1995); en 1940 la polio lo dejó sin caminar, armó un sistema de cuerdas y poleas para salir de la cama y en 1944 murió enredado en esas cuerdas. Un historiador (J. R. McNeill) escribió que ningún ser vivo en la historia de la Tierra dañó tanto la atmósfera.
-- Duración (s): 58.7
-- Primera palabra: Este
-- Tipo de gancho: dato imposible
-- Estructura: gancho en el laboratorio: Midgley y sobre la mesa los tres inventos con su número (bidón GAS 1, nevera 2, poleas 3); en «Dos» aparece un planeta de papel que se ensucia con el humo del 1 y el 2 y le sale un hueco; en «tercero» el 3 se pone rojo y se sacude; en «él» la cámara va a su cara asustada (0-6.9 s) · «ESTADOS UNIDOS 1921» baja del techo y su foto real se levanta en «Midgley» (7.2-11.2 s) · INVENTO 1: la calle, un auto que golpea («¡TOC!», humo), el surtidor de vidrio; en «plomo» una botella PLOMO se vacía en el vidrio y la cámara se mete por el vidrio: clip real del compuesto rojo cayendo en un tanque (13.4-16.4 s) · sale: el auto anda liso y se va, se levanta la foto real del cartel «ETHYL» (16.4-17.4 s) · la fábrica: humo verde y una calavera de papel en «veneno»; dos obreros se ponen grises y se hunden, quedan sus gorras (17.4-19.9 s) · «CONFERENCIA DE PRENSA 1924»: dos periodistas con flash, Midgley sonríe, se echa plomo en las manos (flash) y se las lleva a la cara para respirar el vapor (flash) (19.9-23.8 s) · giro 1: la cámara se acerca y se pone verde y mareado en «enfermado» (23.9-27 s) · INVENTO 2: la casa; la cámara entra por la ventana de la cocina: lata FREÓN con manguera, lo respira, sopla y apaga la vela, sonríe en «seguro» (27-33 s) · sube por la chimenea al cielo: los gases suben a la CAPA DE OZONO; foto real de Mario Molina en una nube en «Molina»; un satélite con el clip real del agujero (NASA, 1982-1987) y la capa se rompe en «rompía» (33.2-39.2 s) · INVENTO 3: baja y entra por la ventana del cuarto (de noche): la cama, silla de ruedas en «caminar», poleas y cuerdas en «cuerdas», se levanta con la barra en «salir» (39.2-46.1 s) · 1944: la luz se apaga, la barra se balancea, él ya no está y se levanta su foto con cinta negra (46.3-50.3 s) · cierre: la cámara se aleja y se ve todo el mundo (surtidor, fábrica, casa) con humo y la capa rota arriba; en «como él» vuelve a entrar al cuarto, a su foto (50.5-58.7 s)
-- Narrador en: tercera persona
-- Ritmo de la voz: medio (PRUEBA)
-- Cierre (estilo): dato que remata
-- Frase de cierre (literal): «Según un historiador, ningún ser vivo en la historia de la Tierra dañó tanto la atmósfera... como él.»
-- Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
-- Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
 ### 004. El hombre que vendió la Torre Eiffel · puntaje 0.911
 - Palancas:
@@ -46,7 +25,28 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.697
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.9
+- Palancas:
+  Modo: explorar · Pruebas: desarrollo, musica, ritmo
+  Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: lista de 3 · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: mediodía (11-13)
+- Tipo: inventos y ciencia
+- Tema en una frase: Thomas Midgley Jr., químico de Estados Unidos, en 1921 encontró que el plomo (tetraetilo de plomo) en la gasolina evitaba que los motores golpearan; el plomo es veneno, murieron obreros de las fábricas y en 1924, frente a la prensa, él se echó el compuesto en las manos y respiró sus vapores para mostrar que era seguro, cuando él mismo ya se había enfermado de plomo (1923); después inventó el freón para las neveras, lo respiró y apagó una vela para mostrar que era seguro; décadas después el mexicano Mario Molina descubrió que esos gases rompían la capa de ozono (Nobel de Química 1995); en 1940 la polio lo dejó sin caminar, armó un sistema de cuerdas y poleas para salir de la cama y en 1944 murió enredado en esas cuerdas. Un historiador (J. R. McNeill) escribió que ningún ser vivo en la historia de la Tierra dañó tanto la atmósfera.
+- Duración (s): 58.7
+- Primera palabra: Este
+- Tipo de gancho: dato imposible
+- Estructura: gancho en el laboratorio: Midgley y sobre la mesa los tres inventos con su número (bidón GAS 1, nevera 2, poleas 3); en «Dos» aparece un planeta de papel que se ensucia con el humo del 1 y el 2 y le sale un hueco; en «tercero» el 3 se pone rojo y se sacude; en «él» la cámara va a su cara asustada (0-6.9 s) · «ESTADOS UNIDOS 1921» baja del techo y su foto real se levanta en «Midgley» (7.2-11.2 s) · INVENTO 1: la calle, un auto que golpea («¡TOC!», humo), el surtidor de vidrio; en «plomo» una botella PLOMO se vacía en el vidrio y la cámara se mete por el vidrio: clip real del compuesto rojo cayendo en un tanque (13.4-16.4 s) · sale: el auto anda liso y se va, se levanta la foto real del cartel «ETHYL» (16.4-17.4 s) · la fábrica: humo verde y una calavera de papel en «veneno»; dos obreros se ponen grises y se hunden, quedan sus gorras (17.4-19.9 s) · «CONFERENCIA DE PRENSA 1924»: dos periodistas con flash, Midgley sonríe, se echa plomo en las manos (flash) y se las lleva a la cara para respirar el vapor (flash) (19.9-23.8 s) · giro 1: la cámara se acerca y se pone verde y mareado en «enfermado» (23.9-27 s) · INVENTO 2: la casa; la cámara entra por la ventana de la cocina: lata FREÓN con manguera, lo respira, sopla y apaga la vela, sonríe en «seguro» (27-33 s) · sube por la chimenea al cielo: los gases suben a la CAPA DE OZONO; foto real de Mario Molina en una nube en «Molina»; un satélite con el clip real del agujero (NASA, 1982-1987) y la capa se rompe en «rompía» (33.2-39.2 s) · INVENTO 3: baja y entra por la ventana del cuarto (de noche): la cama, silla de ruedas en «caminar», poleas y cuerdas en «cuerdas», se levanta con la barra en «salir» (39.2-46.1 s) · 1944: la luz se apaga, la barra se balancea, él ya no está y se levanta su foto con cinta negra (46.3-50.3 s) · cierre: la cámara se aleja y se ve todo el mundo (surtidor, fábrica, casa) con humo y la capa rota arriba; en «como él» vuelve a entrar al cuarto, a su foto (50.5-58.7 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: medio (PRUEBA)
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Según un historiador, ningún ser vivo en la historia de la Tierra dañó tanto la atmósfera... como él.»
+- Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
+- Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
+
+### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.768
 - Palancas:
   Modo: explorar · Pruebas: gancho, cierre, tono
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · ★ Tono: tierno
@@ -69,28 +69,28 @@
 
 ## Los que menos (evitar)
 
-### 002. El presidente que enterró su pierna · puntaje 0.496
+### 012. El astronauta que bajó a una cueva de Ecuador · puntaje 0.375
 - Palancas:
-  Modo: explorar · Pruebas: voces
-  Historia: Tema: latinoamérica · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · ★ Quién habla: narrador + objeto o animal que habla · Frase final: bucle al gancho · Llamado al público: no
-  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: noche tarde (21-23)
+  Modo: explorar · Pruebas: giros, audio_real, velocidad
+  Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · ★ Giros: 1 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · ★ Audio original del clip: no · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.00 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: noche (18-20)
 - Tipo: latinoamérica
-- Tema en una frase: Antonio López de Santa Anna (México) pierde la pierna izquierda por un cañonazo francés en Veracruz (1838), en la «Guerra de los Pasteles», que empezó en parte por el reclamo de un pastelero francés de Tacubaya al que unos oficiales mexicanos no le pagaron (1832); entierra la pierna con honores militares; al caer del poder (1844) una turba la desentierra y la arrastra por las calles; en Cerro Gordo (1847) soldados de Illinois le quitan la pierna de corcho cuando huye; desde 1922 está en el Museo Militar de Illinois (Springfield) y, según NPR, ningún funcionario mexicano la ha pedido formalmente.
-- Duración (s): 58.4
+- Tema en una frase: En 1976, siete años después de pisar la Luna, Neil Armstrong fue el presidente de honor de una expedición británico-ecuatoriana de más de cien personas (militares, científicos, helicópteros; la pagaron los dos gobiernos) a la Cueva de los Tayos, en Morona Santiago: un pozo de unos 70 m lleno de tayos (guácharos, pájaros que solo salen de noche). Buscaban la «biblioteca de metal» que el explorador Juan Moricz decía haber visto (hojas de metal con la historia de la humanidad) y de la que habló el libro «El oro de los dioses» de Von Däniken (extraterrestres). Lo bajaron hasta el fondo. No había ninguna biblioteca: encontraron tarántulas gigantes, cerámica y conchas de miles de años. Vistazo cuenta que, antes de bajar, Armstrong pisó una piedra mojada y se resbaló unos tres metros en un pie (lo grabó una cinta de video).
+- Duración (s): 59.63
 - Primera palabra: Este
 - Tipo de gancho: dato imposible
-- Estructura: gancho con su foto real (0-5 s) · Tacubaya 1832, oficiales que no pagan (5-11 s) · Francia cobra con barcos, Veracruz (11-20 s) · cañonazo y tijera (20-25 s) · la entierra con honores (25-29 s) · la pierna habla (29-30 s) · turba la desentierra y arrastra (30-36 s) · pierna de corcho, Cerro Gordo, huye y la pierna se queda (36-46 s) · museo de Illinois con el clip real y el buzón vacío de México (46-52 s) · cierre en bucle en la pastelería (52-58 s)
+- Estructura: gancho en la Luna: Armstrong en el traje (visor dorado levantado) da saltitos encima del disco de la Luna que gira, con la bandera y la Tierra atrás (0-2.5 s) · en «siete» la cámara se aleja y se ve la Luna entera; cae por el cielo entre nubes de papel (2.5-4 s) · en «bajó» llega a la selva: lomas, helechos y la boca del pozo con su escalera de soga (4-6.6 s) · en «biblioteca» sale de la boca la biblioteca de metal brillando, punteada, con un «?» (6.6-8.2 s) · «Mil novecientos setenta y seis»: sube el cartel CUEVA DE LOS TAYOS · MORONA SANTIAGO · 1976 (8.2-13.6 s) · «hueco de setenta metros»: la cámara se aleja hasta ver todo el pozo y la sala de abajo; baja una cinta amarilla y la etiqueta «70 m» (13.6-15.7 s) · «pájaros»: los tayos salen volando del pozo; en «noche» se hace de noche con estrellas y la Luna (15.7-18 s) · «Un explorador»: un explorador sin nombre (sombrero, barba) señala el pozo (18.1-19.7 s) · «allá abajo»: la cámara baja a la sala y en la pared brilla la biblioteca punteada con su «?» (19.7-23.4 s) · «un libro famoso»: un libro morado sube y se abre; en «extraterrestres» sale un platillo volador con su rayo (23.4-26.4 s) · el campamento: suben la bandera de Ecuador (en «Ecuador») y la del Reino Unido (en «Reino»), carpas; en «cien» aparecen 16 personitas (científicos y soldados) detrás de las carpas; en «militares» tres soldados; en «helicópteros» aterriza un helicóptero del ejército ecuatoriano (26.4-34.2 s) · «presidente de honor»: Armstrong con chaqueta roja y camisa celeste baja del helicóptero; se levanta la foto real de Armstrong de chaqueta roja en Ecuador; en «Neil» saluda; los soldados hacen el saludo (34.2-36.6 s) · la cámara vuelve a la boca de la cueva y en «Bajó» se mete por el hueco: clip real del pozo visto desde abajo, con la soga (37.9-40.3 s) · «hasta el fondo»: Armstrong con traje azul de espeleólogo, arnés rojo y casco con lámpara llega abajo; se levanta la foto real de Armstrong en la cueva (40.3-42 s) · giro (el único): «Y la biblioteca de metal...»: la biblioteca brilla en la pared con la luz de su lámpara... en «no estaba» se deshace en pedazos y polvo (42-44.6 s) · «tarántulas gigantes»: una tarántula baja del techo por su hilo, Armstrong se asusta (45-47.2 s) · «vasijas de hace miles de años»: suben dos vasijas y una concha del piso y la foto real de los hallazgos (47.3-49.5 s) · «ni una sola hoja de metal»: la lámpara barre la pared vacía (49.5-51.5 s) · cierre: la cámara sube a la superficie; un camarógrafo de 1976 con su cámara en trípode; en «video» la cámara entra por el lente al clip real de Armstrong llegando a Quito (52.8-55.9 s) · «el primer hombre que caminó en la Luna»: Armstrong (casco y traje de la cueva) camina hacia la piedra mojada; en «resbaló» se desliza en un pie con los brazos al aire y saltan gotas; en «mojada» recupera el equilibrio (55.9-58 s) · cola sin voz: la cámara se aleja hacia arriba y en el cielo de día está la Luna (58-59.6 s).
 - Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): bucle al gancho + ironía
-- Frase de cierre (literal): «Perdió una pierna por unos pasteles... y la de repuesto, por salir corriendo.»
-- Mundo (lugar de papel): un solo camino de papel de México a Illinois, con volcanes nevados a lo lejos: pastelería francesa de Tacubaya (toldo azul y blanco, letrero «PÂTISSERIE» en Rye, mesa con 3 pasteles) → playa de Veracruz con el mar y barcos franceses → cementerio (muro, cipreses, lápida «Q.E.P.D.» con la pierna, bandera de México) → lomas verdes de Cerro Gordo → fachada del «MUSEO MILITAR DE ILLINOIS» con vitrina «SPRINGFIELD» → vuelta a la pastelería.
-- Portada (escena y titular): el entierro en el segundo 29.3 sin subtítulos: Santa Anna a la izquierda, la pierna con cara saliendo del ataúd, lápida Q.E.P.D. y un soldado; placas «LE HIZO UN FUNERAL» (amarilla) y «¿A SU PIERNA?» (tinta).
+- Ritmo de la voz: rapido (base)
+- Cierre (estilo): dato que remata (con ironía)
+- Frase de cierre (literal): «Eso sí, hay un video de ese viaje: el primer hombre que caminó en la Luna... se resbaló en una piedra mojada.»
+- Mundo (lugar de papel): uno solo y VERTICAL: arriba en el espacio la Luna (disco de papel gris con cráteres que gira despacio, bandera de EE. UU., la Tierra), abajo el cielo con nubes de papel, la selva de Morona Santiago (dos capas de cordillera verde con neblina, árboles, helechos) y, cortados como una maqueta, la tierra con sus capas, el pozo de 70 m con su escalera de soga y la gran sala de abajo de paredes rectas (como las de los Tayos). De izquierda a derecha en la superficie: el libro, el explorador, la boca de la cueva con el cartel, la piedra mojada y el camarógrafo, el campamento (banderas, carpas, gente, soldados) y el helipuerto.
+- Portada (escena y titular): el clímax (42,7 s, sin subtítulo: index.html armado con «construir.py qwen sin-subs» y hyperframes snapshot): Armstrong con el casco y la luz de su lámpara sobre la biblioteca punteada con el «?»; placas «ARMSTRONG BAJÓ A ESTA CUEVA» (amarilla) y «¿QUÉ HABÍA ADENTRO?» (tinta): afirmación + pregunta (base). portada_ms 42700.
 
-### 005. Dos bombas atómicas y un solo hombre · puntaje 0.291
+### 005. Dos bombas atómicas y un solo hombre · puntaje 0.362
 - Palancas:
   Modo: explorar · Pruebas: tono
   Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Asia · ★ Tono: serio con respeto
@@ -111,7 +111,7 @@
 - Mundo (lugar de papel): un solo paisaje de Japón de papel (montes verdes, pasto) que va de izquierda a derecha: los calendarios → Hiroshima (casitas de techo japonés) → la vía del tren → Nagasaki (mar, letrero, edificio de la oficina) → el lugar de 2009 (letrero, él de viejo, televisor).
 - Portada (escena y titular): el gancho (segundo 3.4): Yamaguchi sorprendido entre los calendarios 6 HIROSHIMA y 9 NAGASAKI con la flecha «3 DÍAS»; escena subida 250 px; placas «LE CAYERON DOS BOMBAS» (amarilla) y «¿Y SOBREVIVIÓ?» (tinta). portada_ms 3400.
 
-### 001. El robo que terminó en un supermercado · puntaje 0.238
+### 001. El robo que terminó en un supermercado · puntaje 0.296
 - Palancas:
   Modo: explorar · Pruebas: —
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: latinoamérica · Tono: chistoso
@@ -133,24 +133,24 @@
 - Lo nuevo que se probó en este video: noticia de hace horas (llegar a tiempo); una persona real habla con su frase literal y voz propia (REHEN, voz nueva en voces.py); un «giro de la investigación» (armas de juguete) justo antes del cierre.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 2 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.697) · peor «001. El robo que terminó en un supermercado» (0.238)
-- historia absurda: sin piezas todavía
-- persona increíble: 2 piezas · mejor «006. El soldado que no se rindió en 29 años» (0.496) · peor «005. Dos bombas atómicas y un solo hombre» (0.291)
-- error de millones: sin piezas todavía
+- noticia/tendencia: 2 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.768) · peor «001. El robo que terminó en un supermercado» (0.296)
+- historia absurda: 1 piezas · mejor «010. El pollo que vivió sin cabeza» (0.396) · peor «010. El pollo que vivió sin cabeza» (0.396)
+- persona increíble: 2 piezas · mejor «006. El soldado que no se rindió en 29 años» (0.526) · peor «005. Dos bombas atómicas y un solo hombre» (0.362)
+- error de millones: 1 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.634) · peor «011. Los 8.000 bitcoins que se fueron a la basura» (0.634)
 - golpe/estafa: 1 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.911) · peor «004. El hombre que vendió la Torre Eiffel» (0.911)
-- política: 1 piezas · mejor «008. El primer ministro que se fue a nadar» (0.577) · peor «008. El primer ministro que se fue a nadar» (0.577)
-- crimen: sin piezas todavía
-- inventos y ciencia: 1 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.934) · peor «009. El inventor que dañó el planeta dos veces» (0.934)
-- latinoamérica: 1 piezas · mejor «002. El presidente que enterró su pierna» (0.496) · peor «002. El presidente que enterró su pierna» (0.496)
+- política: 1 piezas · mejor «008. El primer ministro que se fue a nadar» (0.598) · peor «008. El primer ministro que se fue a nadar» (0.598)
+- crimen: 1 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.448) · peor «007. El robo perfecto que arruinó un sándwich» (0.448)
+- inventos y ciencia: 1 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.9) · peor «009. El inventor que dañó el planeta dos veces» (0.9)
+- latinoamérica: 2 piezas · mejor «002. El presidente que enterró su pierna» (0.469) · peor «012. El astronauta que bajó a una cueva de Ecuador» (0.375)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 017. El hombre que fue presidente 45 minutos
+- 016. La nave que salvaron con cinta
+- 018. Siete minutos para robar el Louvre
+- 015. El espía que inventó 27 espías
 - 013. El país que nunca existió
 - 014. El jefe que volvió en 11 días
-- 011. Los 8.000 bitcoins que se fueron a la basura
-- 012. El astronauta que bajó a una cueva de Ecuador
-- 010. El pollo que vivió sin cabeza
-- 007. El robo perfecto que arruinó un sándwich

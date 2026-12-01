@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-11-30 (día 7 · lo escribió la tarea 3 a las 22:20, que hace el video 1 del 02/12)
+- Ya hay 12 piezas con 48 h. Arriba siguen **004 Lustig 0,91** y **009 Midgley 0,90**, después 003 hipopótama 0,77 y 011 bitcoins 0,63. Abajo: **012 Armstrong en la cueva 0,38** (1 solo giro, sin audio de los clips, voz a 1.00), 005 bombas 0,36 y 001 robo 0,30.
+- Se confirma: menos giros = peor (1 giro 0,38 · 2 giros 0,55 · 3 o más 0,64). Voz a 1.00 y sin audio real también quedan abajo. Latinoamérica sigue siendo el tema más flojo (0,42 de media con 2 piezas): cuando salga, que tenga 3 giros y una imagen imposible.
+- Primera palanca que **va ganando**: la hora **noche (18-20)**. Los mejores en «tono» son indignante (0,90) y tierno (0,77): historias que dan rabia o ternura, más que las «serias».
+- Para el 02/12 se prueban: gancho «final primero», música chistosa (pista nueva) y texto de la publicación en pregunta.
+
 ## 2026-11-29 (día 5 · lo escribió la tarea 1 a las 13:45, que hace el video 2 del 01/12)
 - Ya hay 8 piezas con 48 h. Arriba: **009 Midgley 0,93** (inventos y ciencia) y **004 Lustig 0,91** (estafa); después 003 hipopótama 0,70, 008 Holt 0,58. Abajo: 002 pierna 0,50, 006 Onoda 0,50, 005 bombas 0,29, 001 robo de Cartagena 0,24.
 - Los dos que ganan comparten: gancho «dato imposible», 3+ giros o lista de 3, cierre «dato que remata», cámara que entra por un objeto, paneo suave, 4-5 reales, 50-60 s. Lo distinto: 009 suspenso + ritmo medio; 004 música «historia» + 15+ efectos + ritmo rápido. La base del laboratorio ya toma «dato imposible», «dato que remata» y «3 o más giros».
