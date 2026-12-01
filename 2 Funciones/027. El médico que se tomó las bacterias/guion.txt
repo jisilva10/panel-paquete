@@ -1,0 +1,14 @@
+# 027. El médico que se tomó las bacterias · Barry Marshall y Robin Warren, Perth (Australia), 1981-2005
+# Fuentes: 1) NobelPrize.org, «The Nobel Prize in Physiology or Medicine 2005» (comunicado y entrevista a Barry Marshall)  2) Wikipedia, «Barry Marshall» (consultada 01/12/2026) · Apoyo: Discover Magazine (2010), Lasker Foundation «Gut feeling», Medical Journal of Australia (Marshall, 1985 y 2014).
+# Nadie dice frases inventadas: solo el narrador. Marshall habla con su voz real (entrevista de la Lasker Foundation, YouTube 1Eo6756rI58): «this is such an important experiment for me and for my patients… and I'll do it on myself». Va entre la línea 7 y la 8 (se mete en la mezcla, no la dice la voz IA).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Este médico se tomó un vaso lleno de bacterias... a propósito, y sin decirle a su esposa.
+NARRADOR [tension]: Australia, mil novecientos ochenta y uno. Barry Marshall, un médico joven de Perth.
+NARRADOR [confidencial]: El patólogo Robin Warren le muestra algo raro... bacterias vivas en estómagos enfermos.
+NARRADOR [indignado]: Pero los libros decían que la úlcera era por *estrés*... y que en el ácido del estómago nada vive.
+NARRADOR [asombro]: Intentan cultivarla, y nada. Hasta que en un feriado largo se olvidan las placas cinco días... y ahí está.
+NARRADOR [tension]: Casi nadie les cree. Prueban con cerdos... y los cerdos no se enferman.
+NARRADOR [confidencial]: Entonces Marshall dice esto.
+NARRADOR [asombro]: Se toma un caldo con la bacteria. Días después, vómitos, mal aliento... y el estómago lleno de *bacterias*.
+NARRADOR [tension]: Se cura con antibióticos. Y en dos mil cinco, él y Warren ganan el *Nobel* de Medicina.
+NARRADOR [cierre]: Hoy, la úlcera que antes duraba toda la vida... se cura con pastillas en dos semanas.
