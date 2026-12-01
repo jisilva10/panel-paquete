@@ -1,0 +1,13 @@
+# 023. La guerra por un cerdo
+# Fuentes: 1) Wikipedia, «Pig War (1859)»  2) National Park Service, San Juan Island National Historical Park, «The Pig War» (nps.gov/sajh)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Este cerdo casi manda a Estados Unidos e Inglaterra a la *guerra*.
+NARRADOR [confidencial]: Imagina que vives en una isla que Estados Unidos e Inglaterra se pelean.
+NARRADOR [tension]: Es mil ochocientos cincuenta y nueve. Un cerdo se mete en tu huerta... y le disparas.
+NARRADOR [burla]: Era de una compañía inglesa. Ofreces diez dólares... y te piden *cien*.
+NARRADOR [alarma]: Los ingleses amenazan con arrestarte. Y tu país manda sesenta y cuatro soldados.
+NARRADOR [tension]: Inglaterra trae cinco barcos de guerra, con más de dos mil hombres. Estados Unidos sube a cuatrocientos sesenta y uno... con catorce cañones.
+NARRADOR [solemne]: Pero el almirante inglés se niega. No va a meter a dos grandes naciones en una guerra... por una pelea por un cerdo.
+NARRADOR [asombro]: Así que se quedan los dos. Doce años compartiendo la isla... y los oficiales se juntan a tomar whisky.
+NARRADOR [burla]: Al final lo decide el emperador de *Alemania*. La isla es de Estados Unidos.
+NARRADOR [cierre]: Doce años de pelea... y la única víctima fue el cerdo.

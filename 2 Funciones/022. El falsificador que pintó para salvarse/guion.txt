@@ -1,0 +1,16 @@
+# 022. El falsificador que pintó para salvarse
+# Fuentes: 1) Wikipedia «Han van Meegeren»  2) Encyclopaedia Britannica «Han van Meegeren» · History Hit «Nazi Sympathiser or National Hero? The Strange Story of Han van Meegeren»
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+NARRADOR [asombro]: Este hombre se salvó de la pena de muerte... *pintando* un cuadro delante de la policía.
+NARRADOR [confidencial]: Holanda, años treinta. Van Meegeren es un pintor que los críticos desprecian.
+NARRADOR [burla]: Y se venga pintando como Vermeer, un genio de hace trescientos años.
+NARRADOR [asombro]: Hornea sus cuadros para que parezcan viejos. Un experto dice que es una *obra maestra*... y un museo lo compra.
+NARRADOR [tension]: Llega la guerra, y uno de sus Vermeer falsos lo compra *Hermann Göring*, el número dos de Hitler.
+NARRADOR [asombro]: A cambio da ciento treinta y siete cuadros de verdad.
+NARRADOR [alarma]: Termina la guerra y lo arrestan por venderles un tesoro holandés a los nazis. Podían condenarlo a *muerte*.
+NARRADOR [indignado]: Él jura que el cuadro es falso, que lo pintó él... y nadie le cree.
+NARRADOR [tension]: Así que pinta otro Vermeer... delante de testigos.
+NARRADOR [burla]: Y pasa de traidor a héroe: el hombre que engañó a Göring.
+NARRADOR [resignado]: Lo condenan a un año... y muere antes de pisar la cárcel.
+NARRADOR [cierre]: Ese año, una encuesta lo puso como el segundo hombre más popular de Holanda... después del primer ministro.

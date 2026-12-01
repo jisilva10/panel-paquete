@@ -1,0 +1,83 @@
+QUÉ SE HIZO · 022. El falsificador que pintó para salvarse
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 022
+Título: El falsificador que pintó para salvarse
+Nombre en el panel: 022. El falsificador que pintó para salvarse
+Creado: 2026-11-30 (tarea 3 de la PC, 22:14; el laboratorio le dio DIA 2026-12-02, VIDEO 1: hizo el paso 1 del 30/11 y hoy.md del 02/12)
+Hora programada: __HORA__
+Duración (s): 58.7 (voz 57,5 s + 1,2 s de cierre quieto)
+Tipo: golpe/estafa
+Tema en una frase: Han van Meegeren, pintor holandés despreciado por los críticos, se vengó pintando «Vermeers» falsos que horneaba para envejecerlos; un experto dijo que uno era una obra maestra y un museo de Róterdam lo compró; en la guerra le vendió otro a Hermann Göring, que dio a cambio 137 cuadros de verdad; en mayo de 1945 lo arrestaron por vender un tesoro nacional a los nazis (delito con pena de muerte); juró que era falso y nadie le creyó, así que pintó otro «Vermeer» delante de testigos; pasó de traidor a héroe (el que engañó a Göring); en 1947 lo condenaron a un año por falsificador y murió antes de entrar a la cárcel; ese año una encuesta lo puso como el segundo hombre más popular de Holanda, después del primer ministro.
+Por qué debería enganchar: el giro imposible (para salvarse de morir tiene que probar que es un estafador) se cuenta en la primera frase, y hay 4 giros claros (obra maestra falsa · Göring · pena de muerte · héroe) con un dato que remata (el segundo más popular del país).
+Fuentes: 1) Wikipedia «Han van Meegeren»  2) Encyclopaedia Britannica «Han van Meegeren» · History Hit «Nazi Sympathiser or National Hero? The Strange Story of Han van Meegeren»
+Ojo con las cifras: las fuentes dicen que Göring pagó 1,65 millones de florines y que dio 137 cuadros (a través de un intermediario, Alois Miedl); el video dice «a cambio da 137 cuadros de verdad». La fecha de la encuesta varía entre fuentes (comienzos u octubre de 1947): el video dice «ese año». Los cuadros religiosos de las falsificaciones no se nombran ni se muestran de cerca (regla: nada religioso); en el mundo de papel todos sus «Vermeer» son una joven con pañuelo azul y amarillo.
+
+== TEXTO ==
+Primera palabra: Este
+Gancho (primera frase, literal): «Este hombre se salvó de la pena de muerte... pintando un cuadro delante de la policía.»
+Tipo de gancho: final primero (se cuenta el desenlace y la cámara vuelve a los años 30)
+Estructura: gancho en la sala de La Haya 1945 con el final (0-5.2 s) · viaje de lado a Holanda años 30 y los críticos (5.3-10.3 s) · se venga pintando como Vermeer, foto real del Vermeer (10.4-14.8 s) · el horno y el experto, OBRA MAESTRA, el museo, VENDIDO (14.9-21.4 s) · giro 1: la guerra, Göring, N.º 2 DE HITLER (21.5-28.1 s) · 137 cuadros, contador (28.2-31.3 s) · giro 2: el noticiero real con los cuadros, el arresto, PENA DE MUERTE (31.4-36.5 s) · jura que es falso, nadie le cree (36.6-41.3 s) · giro 3: pinta otro Vermeer delante de testigos, foto real (41.5-44.6 s) · giro 4: de TRAIDOR a ¡HÉROE!, Göring de cartón que se dobla (44.7-47.7 s) · visor con el clip real del juicio de 1947, 1 AÑO, muere, NO LLEGÓ A LA CÁRCEL (47.8-51.2 s) · cierre: la encuesta, el podio, 2.º MÁS POPULAR (51.4-57.3 s) · final quieto (hasta 58.7 s)
+Desarrollo (cómo se cuenta): cronológico (después del gancho «final primero»)
+Giros (cuántos y cuáles): 4 · la obra maestra era falsa · se la compra Göring · lo acusan de traidor con pena de muerte · tiene que pintar delante de testigos y pasa a héroe
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Ese año, una encuesta lo puso como el segundo hombre más popular de Holanda... después del primer ministro.»
+Palabras totales: 171
+Emociones usadas en la voz: asombro, confidencial, burla, tension, alarma, indignado, resignado, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
+Voz: Whisper la oyó entera y bien (Van Meegeren sale «Vanmigeren», Göring bien, las cifras bien); «hornea» suena algo aspirada («jornea»).
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola calle de Holanda junto a un canal, con casas de fachada escalonada y molinos girando a lo lejos (parallax), de izquierda a derecha: el estudio (años 30) → el caballete del genio → el horno de ladrillo → el museo de columnas → la calle de la guerra (el cielo se pone gris) → el noticiero en la calle (arresto) → la sala de La Haya 1945 → el tribunal 1947 (madera oscura) → el podio de la encuesta.
+Lugares y cómo se entra a cada uno: viaje de lado (la cámara corre por la misma calle); arranca en la sala de 1945 (el final) y en «Holanda» corre hacia atrás hasta el principio de la calle; después avanza lugar por lugar; al clip del juicio se entra por el visor de la cámara de Polygoon.
+Personajes dibujados (y a quién se parecen): Van Meegeren (cara larga y flaca, pelo gris peinado para atrás, bigote fino, traje oscuro y corbata roja, como en las fotos de 1945-47) · Göring (cara ancha, uniforme gris claro, gorra de oficial, medallas) · dos críticos sin nombre · un experto sin nombre (barba blanca, lentes, lupa) · policías holandeses · un testigo · tres jueces con babero blanco · un primer ministro sin nombre con banda.
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · «La joven de la perla» de Vermeer (Mauritshuis, Wikimedia) se levanta del suelo en «Vermeer» (11,8 s) · retrato de Göring (Bundesarchiv Bild 102-13805, CC BY-SA 3.0 de) se levanta en «Göring» (25,8 s) · Van Meegeren pintando, 1945 (Koos Raucamp/Anefo, Nationaal Archief, CC0) cae colgada de un clavo en la pared de la sala en «pinta» (41,8-45 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 del noticiero «Proces van Meegeren» (Polygoon Hollands Nieuws, 1947, Beeld en Geluid, dominio público, Wikimedia) · los cuadros de prueba que bajan de un camión y entran al tribunal (desde el segundo 20,5 del original), 3,5 s en un televisor de papel en la calle (31,2-34,8 s) · Van Meegeren en el banquillo y su cara de cerca (desde el segundo 93,6), 2 s por el visor de la cámara de Polygoon (47,6-49,6 s).
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, 3 palabras, la que suena en amarillo.
+Música (cuál y a qué volumen): chistosa.mp3 (alex-morgan, «Funny Bouncy Cartoon Mischief», Pixabay 578469) al 32 % con sidechain a la voz.
+Efectos de sonido (cuántos y en qué palabras): 48 · papel y golpe seco cuando cae el caballete, pop en cada sello (PENA DE MUERTE, MALÍSIMO, 300 AÑOS, OBRA MAESTRA, VENDIDO, N.º 2, ¡A LOS NAZIS!, FALSO, TRAIDOR, ¡HÉROE!, 1 AÑO, 2.º MÁS POPULAR), whooshes en cada viaje, metal en la puerta del horno, pops del contador 137, golpe grave en «muerte», cartón que cae con Göring, whoosh-cine al entrar al televisor y al visor.
+Audio original de los clips: sí, bajito (35 %), con fundidos.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado por la misma calle; paneo suave con un plano nuevo cada 2-3 s (26 puntos de cámara en 58 s); iris del visor para el clip del juicio.
+El primer segundo (qué se ve y qué se mueve): Van Meegeren ya pintando en la sala «LA HAYA · 1945» y el caballete que cae de golpe desde arriba (arranque «algo cae o aparece de golpe»); en «muerte» el sello PENA DE MUERTE y en «pintando» una pincelada azul lo tacha.
+Portada (escena y titular): __PORTADA__
+Texto de la publicación: «¿Cómo te salvas de la pena de muerte pintando un cuadro falso?» (pregunta; también título de YouTube) + «Le vendió un falso Vermeer a Göring, y para probarlo tuvo que pintar otro delante de testigos.» + fuentes + #vanmeegeren #falsificador #historiareal #historiasreales #enserio
+
+== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): del 004 (Lustig, 0,91; también estafa): estafa con muchos giros, cierre «dato que remata» con un dato oficial irónico (allá el acta de defunción, aquí la encuesta), sello o cifra en cada giro, 15+ efectos, ritmo rápido a 1.07, 50-60 s, el poderoso engañado (allá Capone, aquí Göring). Del 009 (Midgley, 0,90): primera palabra «Este», tercera persona, 4-5 reales. Base del laboratorio: viaje de lado, arranque «algo cae de golpe», portada en el clímax con «afirmación + pregunta». Hora: noche (18-20), la primera palanca que va ganando.
+Lo nuevo que se probó en este video:
+- gancho · dato imposible → final primero · nunca probado: la primera frase es el desenlace («se salvó de la pena de muerte pintando un cuadro delante de la policía») y la cámara arranca en esa sala de 1945 y corre hacia atrás a los años 30.
+- musica · historia (la de siempre) → chistosa · nunca probada: pista nueva de dibujos animados (Funny Bouncy Cartoon Mischief) para una estafa que se burla de los expertos y de Göring; tono «chistoso».
+- texto_pub · afirmación que intriga → pregunta · probado 1 vez (019): «¿Cómo te salvas de la pena de muerte pintando un cuadro falso?»
+Hipótesis (qué espero que pase): contar el final primero engancha igual que el dato imposible pero deja la pregunta «¿cómo?» abierta todo el video (más retención); la música chistosa sube los compartidos en una estafa que da risa; el texto en pregunta sube los comentarios.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== CÓMO SE ARMÓ ==
+- Material: 9 fotos de Wikimedia (curl con User-Agent propio; se usaron 3) y el noticiero de Polygoon en 480p (/transcoded/…480p.vp9.webm, 7,8 MB).
+- Primero se quiso usar el clip de un hombre con sombrero llegando al tribunal (segundo 36 del noticiero), pero no se pudo confirmar que fuera él: se cambió por el de los cuadros que bajan del camión.
+- La película se probó dos veces con tiempos falsos y `hyperframes snapshot` mientras la voz esperaba la tarjeta (otras dos sesiones hacían el 023 y el 024 a la vez). Se arregló: primer cuadro vacío, letreros cortados en los bordes (HOLANDA, MALÍSIMO, 300 AÑOS, N.º 2, TESORO…), el televisor que se quedaba en negro, los títeres que tapaban el clip del televisor (ahora suben cuando el clip termina), la escena del héroe amontonada (los testigos se van, los diarios vuelan arriba), el visor que tapaba «1 año» y «muere» (ahora dura hasta «muere») y el podio (los títeres van detrás).
+- La voz esperó ~15 min la tarjeta.
+
+== GUION COMPLETO ==
+NARRADOR [asombro]: Este hombre se salvó de la pena de muerte... *pintando* un cuadro delante de la policía.
+NARRADOR [confidencial]: Holanda, años treinta. Van Meegeren es un pintor que los críticos desprecian.
+NARRADOR [burla]: Y se venga pintando como Vermeer, un genio de hace trescientos años.
+NARRADOR [asombro]: Hornea sus cuadros para que parezcan viejos. Un experto dice que es una *obra maestra*... y un museo lo compra.
+NARRADOR [tension]: Llega la guerra, y uno de sus Vermeer falsos lo compra *Hermann Göring*, el número dos de Hitler.
+NARRADOR [asombro]: A cambio da ciento treinta y siete cuadros de verdad.
+NARRADOR [alarma]: Termina la guerra y lo arrestan por venderles un tesoro holandés a los nazis. Podían condenarlo a *muerte*.
+NARRADOR [indignado]: Él jura que el cuadro es falso, que lo pintó él... y nadie le cree.
+NARRADOR [tension]: Así que pinta otro Vermeer... delante de testigos.
+NARRADOR [burla]: Y pasa de traidor a héroe: el hombre que engañó a Göring.
+NARRADOR [resignado]: Lo condenan a un año... y muere antes de pisar la cárcel.
+NARRADOR [cierre]: Ese año, una encuesta lo puso como el segundo hombre más popular de Holanda... después del primer ministro.

@@ -1,0 +1,13 @@
+# 024. La mujer que sobrevivió a tres barcos · Olympic 1911, Titanic 1912, Britannic 1916
+# Fuentes: 1) Wikipedia, «Violet Jessop» (consultada 30/11/2026)  2) Mental Floss, Stacy Conradt, «The Unsinkable Violet Jessop» (30/12/2020)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Esta mujer sobrevivió al Titanic... y también a sus dos barcos *gemelos*.
+NARRADOR [misterio]: Se llamaba Violet Jessop, nació en Argentina y trabajaba de camarera en barcos.
+NARRADOR [confidencial]: En mil novecientos once iba en el Olympic, el más grande del mundo... y chocó contra un buque de *guerra*.
+NARRADOR [tension]: Al año la pasaron a su gemelo nuevo, el *Titanic*. Cuatro días después... el iceberg.
+NARRADOR [solemne]: La subieron al bote dieciséis, y justo antes de bajar, alguien le puso un *bebé* en los brazos. Los dos se salvaron.
+NARRADOR [asombro]: Cualquiera habría dejado el mar. Ella no. En la guerra fue enfermera en el Britannic... el tercer *gemelo*.
+NARRADOR [alarma]: En mil novecientos dieciséis, una mina lo hundió en cincuenta y cinco minutos. Y sus hélices seguían girando... y destrozaban los botes.
+NARRADOR [tension]: Violet saltó al agua, se golpeó la cabeza... y otro bote la sacó *viva*.
+NARRADOR [cierre]: Eso sí, esta vez, antes de saltar, agarró algo que en el Titanic extrañó mucho... su *cepillo de dientes*.
+NARRADOR [cierre]: Dale like... por la mujer que no se hundía.
