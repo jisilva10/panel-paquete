@@ -1,0 +1,92 @@
+QUÉ SE HIZO · 025. La entrevista que costó 6.300 millones
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 025
+Título: La entrevista que costó 6.300 millones
+Nombre en el panel: 025. La entrevista que costó 6.300 millones
+Creado: 2026-12-01 (tarea 1 de la PC, 3:00-3:45, con adelanto: DIA 2026-12-03 VIDEO 1)
+Hora programada: 2026-12-03 15:40 (Ecuador · jueves) · franja tarde (14-17), la que dio el laboratorio
+Duración (s): 60.3 (la voz termina en 59,65 s; se cortó la cola a 0,65 s para quedar en ~60)
+Tipo: crimen
+Tema en una frase: En septiembre de 2026 a un ingeniero de Binance (no se sabe su nombre) le escriben por una página de empleos de una empresa que no existía; videollamada con una reclutadora falsa, segunda entrevista con el «jefe», que le pide una tarea de programación; él la baja en la computadora del trabajo y traía un programa espía; el 29-30/10 vacían las billeteras de Binance en unos 20 minutos (unos 6.300 millones de dólares, el robo cripto más grande de la historia); el FBI dice que fue Corea del Norte, que lo niega; Binance devolvió todo a sus clientes con su propia plata; ese año Binance ya había frenado 57 ataques sospechosos de Corea del Norte.
+Por qué debería enganchar: el robo más grande de las criptos empezó con algo que le pasa a cualquiera (una oferta de trabajo); el gancho en «tú» te mete en la silla del ingeniero; 4 giros (la empresa no existía · 20 minutos · Corea del Norte · Binance paga) y un dato final que remata.
+Fuentes: 1) NPR, «A Binance engineer thought he was interviewing for a job. Then the hackers pounced» (03/11/2026)  2) Axios, «Binance's $6.3 billion hack began with a fake job» (03/11/2026). Además: BleepingComputer (la entrevista y la tarea), Forbes 02/11/2026 («20 minutos»), RTÉ (6.300 millones), Analytics Insight / TechNext (los 57 ataques frenados que contó Binance el 03/11).
+
+== TEXTO ==
+Primera palabra: Esta
+Gancho (primera frase, literal): «Esta es la oferta de trabajo de tus sueños... y si la aceptas, desaparecen seis mil trescientos millones de dólares.»
+Tipo de gancho: tú (segunda persona) — PRUEBA
+Estructura: gancho en la casa: la carta OFERTA DE TRABAJO / PARA TI ★ cae de golpe al escritorio, estrellas en «sueños», se abre en «aceptas», las monedas salen volando por la ventana en «seis mil», sello «6.300 MILLONES DE DÓLARES» (0-7.7 s) · «Septiembre»: cae el calendario SEPTIEMBRE 2026 en la pared (7.8 s) · zoom rápido a la pantalla en «Binance»: clip del logo de Binance (ABC) (9.6-12.4 s) · notificación «1 mensaje nuevo · OFERTA DE TRABAJO» y botón ABRIR (13.7-16.5 s) · videollamada EN VIVO con la reclutadora que saluda (16.5-21.1 s) · el «jefe» de corbata y llega «tarea.zip» (21.1-25.5 s) · «Descargando tarea.zip» 0→100 %; zoom rápido hacia atrás en «computadora»: aparece la calcomanía BINANCE en la laptop y el sello «DEL TRABAJO» (25.5-28 s) · zoom rápido a la pantalla: la videollamada se rasga en dos y detrás hay una capucha negra, sellos «NO EXISTÍA» y «ELLA TAMPOCO» (28-31.7 s) · clip del hacker en el teclado (ABC) dentro de la pantalla con luz roja; un bicho «ESPÍA» sale de la pantalla al escritorio (31.7-33.7 s) · zoom rápido a la bóveda de Binance: montaña de monedas; reloj 20:00 que corre a 00:00; las monedas se van por el cielo en «vacían» (sacudida); sellos «20 MINUTOS» y «EL ROBO CRIPTO MÁS GRANDE DE LA HISTORIA» (33.7-42.1 s) · zoom rápido al edificio del FBI: su sello real se levanta del suelo; la cámara pasa a una tele de papel con el clip de Corea del Norte (ABC) y sello «COREA DEL NORTE»; «LO NIEGA» en azul (42.2-47.6 s) · zoom rápido a la bóveda (más abierta): tres clientes reciben monedas, arriba el clip de Richard Teng, co-director de Binance (ABC), sello «CON SU PROPIA PLATA» (47.7-52 s) · zoom rápido al muro: escudos verdes ✓ que se van contando «N FRENADOS» hasta 57; en «pasó» se abre un hueco y la carta OFERTA se cuela (52.1-58.3 s) · zoom rápido de vuelta a la casa: la carta cae otra vez en el escritorio y el ingeniero queda triste (58.4-60.3 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 4 · la empresa y la reclutadora no existían y la tarea era un programa espía · 20 minutos, el robo cripto más grande de la historia · el FBI dice Corea del Norte (que lo niega) · Binance devolvió todo con su propia plata
+Narrador en: tercera persona (solo el gancho en «tú»)
+Personajes que hablan: solo el narrador
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Ese año, Binance había frenado cincuenta y siete ataques de Corea del Norte... y el que pasó, entró por una entrevista de trabajo.»
+Palabras totales: 153
+Emociones usadas en la voz: confidencial, misterio, tension, tension, alarma, asombro, solemne, asombro, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola calle de noche (cielo azul-morado con luna y estrellas, edificios de papel con ventanas encendidas detrás), de izquierda a derecha: la casa del ingeniero (corte del cuarto: ventana, lámpara, calendario, escritorio con la laptop) → la bóveda de Binance (letrero amarillo, puerta redonda, monedas) → el edificio del FBI con su sello y una tele de papel → el muro de los 57 escudos.
+Lugares y cómo se entra a cada uno: PRUEBA «zoom rápido»: entre lugares la cámara no viaja de lado, se aleja y se vuelve a meter en 0,45 s (el zoom baja ~3 veces en el medio) con rayas blancas de velocidad desde el centro y un whoosh-corto. 8 zooms rápidos: pantalla (Binance), atrás (computadora), pantalla (empresa), bóveda (semanas), FBI, bóveda (devolvió), muro (Ese año), casa (entrevista). Dentro de cada lugar, paneos suaves.
+Personajes dibujados (y a quién se parecen): el ingeniero sin nombre (sudadera gris, pelo negro corto, lentes redondos; sonríe con la oferta, se asusta en «no existía», triste al final); la reclutadora falsa (pelo largo castaño, saco rosado, saluda); el «jefe» (traje gris, corbata roja, canoso); el hacker = capucha negra con solo dos ojos blancos; 3 clientes genéricos. Nadie real dibujado (los reales salen solo en sus clips).
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · sello del FBI (Wikimedia Commons, «Seal of the Federal Bureau of Investigation.svg», dominio público), se levanta del suelo en «El FBI» (~42.2 s) con «Foto: Wikimedia Commons · Sello del FBI».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4, todos de ABC News (Australia), «Binance attempts to recover funds after crypto hack, suspectedly by North Korea» (YouTube fRnJO0kI5Ek): (1) el logo animado de Binance, 1.6-4.1 s del original, en la pantalla de la laptop en «Binance» (~9.8 s, 2,5 s); (2) manos en un teclado con luz roja/azul, 25.0-27.6 s, en la pantalla en «traía» (~31.7 s, 2,6 s); (3) Kim Jong Un caminando con funcionarios, 28.2-30.0 s, en la tele de papel en «Corea» (~43.8 s, 1,8 s); (4) Richard Teng, co-director de Binance, hablando a cámara, 14.5-17.5 s, en una pantalla de papel sobre la bóveda en «devolvió» (~48.7 s, 3 s). Todos con «Video: ABC News (Australia)» chiquito abajo. Mezcla de entradas (pantalla, tele, pantalla colgada) + foto que se levanta.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 al 32 % desde su segundo 12, con sidechain a la voz, fade de 2 s al final.
+Efectos de sonido (cuántos y en qué palabras): 41 · papel-despliega al empezar y golpe-seco cuando cae la carta (0,32 s), pop en «sueños», papel-swish en «aceptas», 3 pops en «seis», carton-pone en «millones» (sello) y «septiembre», pops en «escriben», «videollamada», «tarea», carton-pone en «segunda», riser en «baja», carton-pone en «computadora» (sello), papel-aletea + golpe-grave en «existía», carton-pone en «tampoco», subdrop en «traía», metal en «veinte», golpe-seco en «vacían», carton-pone en «robo», papel-despliega en el FBI, carton-cae en «Corea», golpe-seco en «niega», 3 pops en «clientes», carton-pone en «propia», riser antes de «cincuenta», golpe-grave en «pasó», papel-swish en «entró», golpe-seco suave al caer la carta final, y 8 whoosh-corto (uno por zoom rápido). Nada de braam.
+Audio original de los clips: bajito (35 %) en los 4 clips (música de ABC; la voz de Teng muy por debajo del narrador).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): zoom rápido entre lugares (PRUEBA), paneo suave y respiración lenta dentro de cada lugar, sacudida corta en «vacían». Algo cambia cada 2-3 s.
+El primer segundo (qué se ve y qué se mueve): la casa de noche con el ingeniero; la carta OFERTA DE TRABAJO / PARA TI cae de golpe desde arriba y rebota sobre la laptop (con golpe seco).
+Portada (escena y titular): el clímax en la bóveda (38,8 s, sin subtítulos): BINANCE, el reloj en 02:01, sello «20 MINUTOS» y las monedas yéndose por el cielo; placas «LE ROBARON CON UNA ENTREVISTA» (amarilla) y «¿6.300 MILLONES EN 20 MINUTOS?» (tinta). portada_ms 38800. (Primero se probó 40,2 s, pero la placa tapaba el sello «DE LA HISTORIA».)
+Texto de la publicación: PRUEBA «frase del video» — «Esta es la oferta de trabajo de tus sueños… y si la aceptas, desaparecen 6.300 millones de dólares.» (99 caracteres, cabe entera como título de YouTube) + «Fuentes: NPR · Axios (noviembre de 2026)» + #binance #corea #cripto #historiasreales #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: texto_pub, gancho, transicion
+Historia: Tema: crimen · Época: últimos 10 años · Dónde pasó: Asia · Tono: suspenso
+Texto: ★ Tipo de gancho: tú (segunda persona) · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: ★ Transición: zoom rápido · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas)
+Lo que se repitió de los ganadores (y de cuál): de 004 (Lustig, 0,91): cronológico, 3 o más giros, sello o cifra en cada giro, muchos efectos, 4-5 reales en mezcla, cierre «dato que remata»; de 009 (Midgley, 0,87): primera palabra «Este/Esta», 50-60 s, velocidad 1.07; tono que da rabia.
+Lo nuevo que se probó en este video:
+- Gancho · dato imposible → tú (segunda persona) · nunca probado; «la oferta de trabajo de tus sueños» le pasa a cualquiera y mete al espectador en la historia desde el segundo 0 (la primera palabra sigue siendo «Esta», para no mover dos palancas del grupo A).
+- Transición · cámara entra por un objeto / viaje de lado → zoom rápido · nunca probado; 8 zooms de 0,45 s con rayas de velocidad: más energía entre lugares.
+- Texto de la publicación · afirmación que intriga → frase del video (el gancho literal) · solo 1 vez probado antes (017).
+Hipótesis (qué espero que pase): el gancho en «tú» retiene más en los primeros 3 s que el dato imposible; el zoom rápido hace que no se vayan en los cambios de lugar; el texto = gancho hace que en YouTube el título y el primer segundo digan lo mismo. Crimen actual + cifra gigante + Corea del Norte deberían dar compartidos. Ojo: sale en la tarde (14-17), la franja más baja hasta hoy (0,46): si le va bien igual, es por la historia.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 025. La entrevista que costó 6.300 millones · Binance, septiembre-octubre de 2026
+# Fuentes: 1) NPR, «A Binance engineer thought he was interviewing for a job. Then the hackers pounced» (03/11/2026)  2) Axios, «Binance's $6.3 billion hack began with a fake job» (03/11/2026) · BleepingComputer · Forbes (02/11/2026, «20 minutos»)
+# Nadie habla con frases inventadas: solo el narrador. El ingeniero no se nombra (Binance no dio su nombre). La autoría: «el FBI dice» + «Corea del Norte lo niega».
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [confidencial]: Esta es la oferta de trabajo de tus sueños... y si la aceptas, desaparecen *seis mil trescientos millones* de dólares.
+NARRADOR [misterio]: Septiembre. A un ingeniero de Binance, la casa de criptomonedas más grande del mundo, le escriben por una página de empleos.
+NARRADOR [tension]: Primera entrevista, una videollamada con una reclutadora muy amable. Segunda, con el jefe, que le pide una tarea de programación.
+NARRADOR [tension]: Y él la baja... en la computadora del trabajo.
+NARRADOR [alarma]: La empresa *no existía*. La reclutadora tampoco. Y la tarea traía un programa espía.
+NARRADOR [asombro]: Semanas después, en unos *veinte minutos*, vacían las billeteras de Binance. Es el robo de criptomonedas más grande de la historia.
+NARRADOR [solemne]: El FBI dice que fue *Corea del Norte*. Corea del Norte lo niega.
+NARRADOR [asombro]: Y Binance les devolvió todo a sus clientes... con su propia plata.
+NARRADOR [cierre]: Ese año, Binance había frenado cincuenta y siete ataques de Corea del Norte... y el que pasó, entró por una entrevista de trabajo.
+
+== CÓMO SE ARMÓ ==
+1. Historia: tarea 1 de la PC (01/12, 3:00). Reservó DIA 2026-12-03 VIDEO 1 (el 02/12 ya tenía sus 3). Hizo el paso 1 del 01/12 (ganadores.py, laboratorio --guardar, aprendizajes, estilo). Buscó en la web (WebSearch; el navegador no se usó): 10 candidatas. Eligió para el 03/12: #1 Binance (crimen), #2 los aficionados del planeta enano (noticia/tendencia), #3 Barry Marshall (inventos y ciencia); reservas la plaga del baile y el ajedrez en el Chimborazo. ya_hecho.py: Binance nuevo.
+2. Plan: laboratorio --video 1 → pruebas texto_pub, gancho, transicion; franja tarde ~15:30.
+3. Voz: voces.py qwen rapido 1.07 → 59,9 s de voz (9 líneas, ~1 min por línea; la tarjeta estaba libre). El reparto de palabras salió bien solo (Septiembre, FBI y cincuenta incluidos). tiempos-qwen.json salió en cp1252: se pasó a utf8 (construir.py lo abre con encoding utf8).
+4. Material: yt-dlp del noticiero de ABC News (Australia) a 480p; también se bajaron Bloomberg y FRANCE 24 pero no se usaron (Bloomberg es casi todo estudio). 4 trozos a fotogramas (fps=30, 640 px) en clips/logo, hacker, corea, teng. Sello del FBI de thumb.wikimedia.org con curl y User-Agent propio.
+5. Película: plantilla.html nueva entera (calle de noche, casa con laptop cuya pantalla cambia según la palabra, bóveda, FBI + tele, muro de escudos; persona() con lentes, pelo largo/corto, capucha, corbata, saludo; sello() genérico; zoom rápido en camara() con el zoom que baja en el medio y rayas()). construir.py: 33 efectos + 8 whoosh, 4 audios de clip al 35 %, la duración recortada a 60,3 s.
+6. Arreglos vistos en snapshots y hojas (3 renders): el clip del hacker duraba 1 s antes de irse a la bóveda y terminaba en la cara de Kim (se cortó a 2,6 s y empieza en «traía»); un keyframe de cámara quedaba fuera de orden (se borró); la pantalla de Teng salía cortada arriba (la bóveda se ve más abierta, zoom 0,86); la cámara final cortaba la cara del ingeniero (más a la izquierda); el texto «ESPÍA» del bicho salía al revés (se dibujó mirando a la izquierda sin espejar); el muro estaba vacío 2 s (los escudos empiezan en «Ese año»); la portada a 40,2 s tapaba el sello (se usó 38,8 s).
+7. Render: hyperframes 0.8.33 (~1 min 50 s cada uno). revisar_celeste: 1809 cuadros, 0 vacíos. ffmpeg sin errores, 60,3 s. −14,6 LUFS.
+8. Programado con --probar y después en firme: jueves 03/12 15:40 (IG + TikTok + YouTube).

@@ -1,0 +1,13 @@
+# 025. La entrevista que costó 6.300 millones · Binance, septiembre-octubre de 2026
+# Fuentes: 1) NPR, «A Binance engineer thought he was interviewing for a job. Then the hackers pounced» (03/11/2026)  2) Axios, «Binance's $6.3 billion hack began with a fake job» (03/11/2026) · BleepingComputer · Forbes (02/11/2026, «20 minutos»)
+# Nadie habla con frases inventadas: solo el narrador. El ingeniero no se nombra (Binance no dio su nombre). La autoría: «el FBI dice» + «Corea del Norte lo niega».
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [confidencial]: Esta es la oferta de trabajo de tus sueños... y si la aceptas, desaparecen *seis mil trescientos millones* de dólares.
+NARRADOR [misterio]: Septiembre. A un ingeniero de Binance, la casa de criptomonedas más grande del mundo, le escriben por una página de empleos.
+NARRADOR [tension]: Primera entrevista, una videollamada con una reclutadora muy amable. Segunda, con el jefe, que le pide una tarea de programación.
+NARRADOR [tension]: Y él la baja... en la computadora del trabajo.
+NARRADOR [alarma]: La empresa *no existía*. La reclutadora tampoco. Y la tarea traía un programa espía.
+NARRADOR [asombro]: Semanas después, en unos *veinte minutos*, vacían las billeteras de Binance. Es el robo de criptomonedas más grande de la historia.
+NARRADOR [solemne]: El FBI dice que fue *Corea del Norte*. Corea del Norte lo niega.
+NARRADOR [asombro]: Y Binance les devolvió todo a sus clientes... con su propia plata.
+NARRADOR [cierre]: Ese año, Binance había frenado cincuenta y siete ataques de Corea del Norte... y el que pasó, entró por una entrevista de trabajo.
