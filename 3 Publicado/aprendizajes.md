@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-01 (día 8 · lo escribió la tarea 1 a las 3:10, que hace el video 1 del 03/12)
+- Siguen 12 piezas con 48 h (las 013-018 todavía no llegan): arriba 004 Lustig 0,91, 009 Midgley 0,87, 003 hipopótama 0,77; abajo 005 bombas 0,36 y 001 robo 0,30. Sin cambios de fondo respecto del 30/11.
+- Lo que más suma hasta ahora: 3 o más giros (0,64), muchos efectos (0,64), tono indignante (0,87), lugar EE. UU./Europa (0,68/0,67). Lo que resta: 1 giro, voz a 1.00, audio real «no» (0,38), latinoamérica (0,38).
+- Hora: noche (18-20) sigue ganando; tarde (14-17) es la más baja (0,46) y solo tiene 2 piezas con 48 h: el 03/12 el video 1 va a la tarde para medirla mejor.
+- Para el 03/12 (video 1) se prueban: gancho en «tú» (nunca probado), transición «zoom rápido» (nunca probada) y texto de la publicación = frase del video. Temas del 03/12: los que hace más que no salen (noticia/tendencia, crimen, inventos y ciencia).
+
 ## 2026-11-30 (día 7 · lo escribió la tarea 3 a las 22:20, que hace el video 1 del 02/12)
 - Ya hay 12 piezas con 48 h. Arriba siguen **004 Lustig 0,91** y **009 Midgley 0,90**, después 003 hipopótama 0,77 y 011 bitcoins 0,63. Abajo: **012 Armstrong en la cueva 0,38** (1 solo giro, sin audio de los clips, voz a 1.00), 005 bombas 0,36 y 001 robo 0,30.
 - Se confirma: menos giros = peor (1 giro 0,38 · 2 giros 0,55 · 3 o más 0,64). Voz a 1.00 y sin audio real también quedan abajo. Latinoamérica sigue siendo el tema más flojo (0,42 de media con 2 piezas): cuando salga, que tenga 3 giros y una imagen imposible.

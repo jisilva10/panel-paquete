@@ -1,4 +1,4 @@
-# Ganadores · 2026-11-30 22:14
+# Ganadores · 2026-12-01 03:11
 
 12 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.9
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.872
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -136,11 +136,11 @@
 - noticia/tendencia: 2 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.768) · peor «001. El robo que terminó en un supermercado» (0.296)
 - historia absurda: 1 piezas · mejor «010. El pollo que vivió sin cabeza» (0.396) · peor «010. El pollo que vivió sin cabeza» (0.396)
 - persona increíble: 2 piezas · mejor «006. El soldado que no se rindió en 29 años» (0.526) · peor «005. Dos bombas atómicas y un solo hombre» (0.362)
-- error de millones: 1 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.634) · peor «011. Los 8.000 bitcoins que se fueron a la basura» (0.634)
+- error de millones: 1 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.661) · peor «011. Los 8.000 bitcoins que se fueron a la basura» (0.661)
 - golpe/estafa: 1 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.911) · peor «004. El hombre que vendió la Torre Eiffel» (0.911)
 - política: 1 piezas · mejor «008. El primer ministro que se fue a nadar» (0.598) · peor «008. El primer ministro que se fue a nadar» (0.598)
 - crimen: 1 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.448) · peor «007. El robo perfecto que arruinó un sándwich» (0.448)
-- inventos y ciencia: 1 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.9) · peor «009. El inventor que dañó el planeta dos veces» (0.9)
+- inventos y ciencia: 1 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.872) · peor «009. El inventor que dañó el planeta dos veces» (0.872)
 - latinoamérica: 2 piezas · mejor «002. El presidente que enterró su pierna» (0.469) · peor «012. El astronauta que bajó a una cueva de Ecuador» (0.375)
 - otro: sin piezas todavía
 
