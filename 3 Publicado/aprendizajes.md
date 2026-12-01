@@ -8,6 +8,13 @@ Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edici
 - Primera palanca que **va ganando**: la hora **noche (18-20)**. Los mejores en «tono» son indignante (0,90) y tierno (0,77): historias que dan rabia o ternura, más que las «serias».
 - Para el 02/12 se prueban: gancho «final primero», música chistosa (pista nueva) y texto de la publicación en pregunta.
 
+## 2026-11-30 (día 7 · lo escribió la tarea 1 a las 22:15, que hace el video 2 del 02/12)
+- 12 piezas con 48 h. Arriba siguen **004 Lustig 0,91** y **009 Midgley 0,90**, después 003 hipopótama 0,77 y 011 bitcoins 0,63. Abajo: 012 Armstrong en la cueva 0,38, 005 bombas 0,36, 001 robo 0,30, 010 pollo sin cabeza 0,40.
+- Por lugar, latinoamérica es lo más bajo (5 videos, 0,38) y EE. UU./Europa lo más alto (0,69/0,66): las historias latinas salen igual (es la cuenta), pero con gancho de cifra o giro fuerte, no de misterio.
+- Lo corto no ganó: el 010 (20-30 s, misterio al final) quedó abajo (0,40). Los de 50-60 s con 3+ giros siguen arriba.
+- Primera palanca que «va ganando»: la hora, noche (18-20). Lo demás sigue explorando; «muchos efectos» (0,64) y «3 o más giros» (0,64) siguen por delante de su rival.
+- Ojo: las 3 tareas volvieron a arrancar juntas (22:14) y el hook dio otra vez «Cannot rebase onto multiple branches»; `git fetch origin main` + `git rebase origin/main` funcionó.
+
 ## 2026-11-29 (día 5 · lo escribió la tarea 1 a las 13:45, que hace el video 2 del 01/12)
 - Ya hay 8 piezas con 48 h. Arriba: **009 Midgley 0,93** (inventos y ciencia) y **004 Lustig 0,91** (estafa); después 003 hipopótama 0,70, 008 Holt 0,58. Abajo: 002 pierna 0,50, 006 Onoda 0,50, 005 bombas 0,29, 001 robo de Cartagena 0,24.
 - Los dos que ganan comparten: gancho «dato imposible», 3+ giros o lista de 3, cierre «dato que remata», cámara que entra por un objeto, paneo suave, 4-5 reales, 50-60 s. Lo distinto: 009 suspenso + ritmo medio; 004 música «historia» + 15+ efectos + ritmo rápido. La base del laboratorio ya toma «dato imposible», «dato que remata» y «3 o más giros».
