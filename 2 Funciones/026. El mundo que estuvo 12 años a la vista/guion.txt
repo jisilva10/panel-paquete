@@ -1,0 +1,12 @@
+# 026. El mundo que estuvo 12 años a la vista · observatorio Vera Rubin (Chile), noviembre de 2026
+# Fuentes: 1) Scientific American, Tom Metcalfe, «Amateur astronomers and AI spot a potential dwarf planet» (29/11/2026)  2) Joshua Wolk, «Claude and I Found a Dwarf Planet Candidate» (joshuawolk.com, 11/11/2026) · ByteWire News (29/11/2026)
+# Nadie habla con frases inventadas: solo el narrador. «Probablemente es real» = Mario Jurić (Rubin) en Scientific American. Se dice «candidato»: la UAI todavía no lo reconoce.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú pudiste haber encontrado este mundo... estuvo *doce años* en fotos que cualquiera podía ver.
+NARRADOR [misterio]: En Chile, el observatorio Vera Rubin deja sus fotos del cielo gratis en internet.
+NARRADOR [confidencial]: Tres ingenieros, que no son astrónomos, buscaron ahí con ayuda de una inteligencia artificial.
+NARRADOR [tension]: Vieron un punto que se movía lento... pero en las fotos viejas no aparecía. Una semana sin pruebas.
+NARRADOR [asombro]: Hasta que una versión nueva de esa inteligencia artificial encontró un *error* en el código.
+NARRADOR [asombro]: Probaron *cincuenta mil millones* de caminos... y apareció. En trece fotos viejas, desde dos mil trece.
+NARRADOR [solemne]: Mide unos quinientos noventa kilómetros, el doble de lejos que Plutón, y un astrónomo del observatorio dice que *probablemente es real*.
+NARRADOR [cierre]: Todavía no tiene nombre... y ya sería uno de los cincuenta objetos más grandes del sistema solar.

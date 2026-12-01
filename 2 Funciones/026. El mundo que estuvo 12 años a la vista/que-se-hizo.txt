@@ -1,0 +1,93 @@
+QUÉ SE HIZO · 026. El mundo que estuvo 12 años a la vista
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 026
+Título: El mundo que estuvo 12 años a la vista
+Nombre en el panel: 026. El mundo que estuvo 12 años a la vista
+Creado: 2026-12-01 (tarea 2 de la PC, 4:15-4:50, con adelanto: DIA 2026-12-03 VIDEO 2)
+Hora programada: 2026-12-03 21:50 (Ecuador · jueves) · franja noche tarde (21-23), la que dio el laboratorio (~21:45)
+Duración (s): 50.4 (la voz dura 49,8 s; se dejó 0,6 s de cola. Queda en el borde alto de la prueba «40-50 s»)
+Tipo: noticia/tendencia
+Tema en una frase: Joshua Wolk y Luke Farritor (ingenieros de software) y Will DePue (investigador de IA), que no son astrónomos, buscaron con ayuda de una inteligencia artificial en las fotos públicas del observatorio Vera Rubin (Chile) y vieron un punto que se movía lento; durante una semana no lo encontraban en fotos viejas, hasta que un modelo nuevo de esa IA encontró un error en el código de las órbitas; probaron unos 50.000 millones de órbitas contra fotos viejas públicas y apareció en 13 fotos de 2013 a 2019; mide unos 590 km y está el doble de lejos que Plutón (entre 32 y 79 UA); Mario Jurić (Rubin, Universidad de Washington) revisó y dijo que probablemente es real; la UAI todavía no lo reconoce y no tiene nombre; Wolk lo pone como el ~50.º objeto más grande conocido del sistema solar.
+Por qué debería enganchar: «tú pudiste haberlo encontrado» (estuvo 12 años en fotos gratis); gente que no es astrónoma les gana a los profesionales; la IA encuentra el error; cifra gigante (50.000 millones) y cierre que remata (top 50 del sistema solar y sin nombre). Noticia de esta semana (Scientific American, 29/11).
+Fuentes: 1) Scientific American, Tom Metcalfe, «Amateur astronomers and AI spot a potential dwarf planet» (29/11/2026)  2) Joshua Wolk, «Claude and I Found a Dwarf Planet Candidate», joshuawolk.com (11/11/2026). Además: ByteWire News (29/11/2026), que resume la nota de SciAm. El modelo de IA que usaron es Claude (Anthropic); en el video se dice solo «una inteligencia artificial» (sin marca).
+Datos con cuidado: se dice «probablemente es real» (Jurić en SciAm) y «todavía no tiene nombre» (Wolk: registrado en el Minor Planet Center, sin nombre; la UAI no lo reconoce). «El doble de lejos que Plutón»: Wolk, «currently twice as far out as Pluto». «Doce años»: Wolk, estuvo en archivos públicos 12 años (fotos desde 2013). «Una semana sin pruebas»: Wolk. «Uno de los cincuenta objetos más grandes»: Wolk, «~50th largest known object». No se contó el hallazgo de Holman (Harvard) en la misma zona para que quepa en 40-50 s.
+
+== TEXTO ==
+Primera palabra: Tú — PRUEBA
+Gancho (primera frase, literal): «Tú pudiste haber encontrado este mundo... estuvo doce años en fotos que cualquiera podía ver.»
+Tipo de gancho: dato imposible (con la primera palabra «Tú»)
+Estructura: gancho en el escritorio: el mundo cae de golpe del cielo y rebota junto a la laptop, silla vacía con el cartel «¿TÚ?», sello «12 AÑOS», seis fotos del cielo salen volando de la laptop, tres personas cualquiera se asoman (0-6,7 s) · viaje de lado al cerro Pachón: cartel CHILE, la foto real del observatorio se levanta, pantalla de papel con el clip de galaxias de Rubin y sello «GRATIS» (6,8-11,4 s) · los tres ingenieros en una mesa larga con laptops: sello «NO SON ASTRÓNOMOS», pantalla con el clip de la franja llena de estrellas, aparece la IA (cabecita de papel «IA») (11,6-17 s) · la pantalla gigante: el punto amarillo que se mueve lento con círculo rojo, tres fotos viejas con X roja, calendario DÍA 1→7 y sello «1 SEMANA SIN PRUEBAS» (17,1-24 s) · la IA vuelve con «NUEVA», la pantalla pasa a una hoja de código, aparece un bicho, círculo rojo y sello «¡ERROR!» con zoom (24,2-29,5 s) · contador 0→50.000.000.000 CAMINOS PROBADOS con órbitas girando; en «apareció» sacudida y el mundo brilla con su órbita amarilla; 13 fotos viejas caen abajo; sello «DESDE 2013» (29,6-36,3 s) · el espacio: el mundo nuevo sube en su palito, regla y sello «590 KM»; la cámara se abre: SOL, línea ×1 hasta Plutón (foto real NASA) y ×2 hasta el mundo; Plutón baja y sello verde «PROBABLEMENTE REAL» (36,4-44,2 s) · cierre: cartel NOMBRE ¿??, sello «TOP 50 DEL SISTEMA SOLAR», la cámara se acerca despacio (44,3-50,4 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 4 · no son astrónomos · una semana sin pruebas · la IA encontró el error · 50.000 millones de caminos y apareció en 13 fotos desde 2013
+Narrador en: tercera persona (solo el gancho en «tú»)
+Personajes que hablan: solo el narrador
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Todavía no tiene nombre... y ya sería uno de los cincuenta objetos más grandes del sistema solar.»
+Palabras totales: 130
+Emociones usadas en la voz: asombro, misterio, confidencial, tension, asombro, asombro, solemne, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo desierto de papel de noche (Atacama, cerro Pachón): cielo azul-morado con estrellas que titilan, franja de la Vía Láctea, luna de papel y cordillera morada detrás; de izquierda a derecha: el escritorio con la silla «¿TÚ?» → el cerro con el observatorio → la mesa larga de los tres ingenieros → la pantalla gigante en dos palos → el «espacio» (Sol, Plutón y el mundo nuevo, cada uno en su palito).
+Lugares y cómo se entra a cada uno: viaje de lado (base), ~1 s entre lugares: escritorio→observatorio en «Chile», →ingenieros en «Tres», →pantalla en «Vieron», →espacio en «Mide». Dentro de cada lugar, paneos suaves; zoom a la hoja de código en «error»; la cámara se abre (zoom 0,72) en «doble» para ver Sol, Plutón y el mundo nuevo, y se acerca al mundo en «probablemente» y en el cierre.
+Personajes dibujados (y a quién se parecen): los tres ingenieros (Wolk, Farritor, DePue) como títeres genéricos (pelo corto, rizos, uno con capucha, uno con lentes): NO se dibujaron parecidos porque no se encontraron fotos confiables de ellos (no se nombran en el video). Tres personas cualquiera en el gancho. La IA es una cabecita de papel celeste con «IA» (sin marca). Nadie real habla.
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · el observatorio Rubin al atardecer (Wikimedia Commons «Rubin Observatory at sunset (noirlab-sunset-rubin-cc4).jpg», CC BY 4.0 Rubin Observatory/NSF/AURA), se levanta del suelo en «observatorio» (~7,8 s) · Plutón (Wikimedia Commons «Pluto in True Color - High-Res.jpg», NASA/JHUAPL/SwRI, dominio público), redonda en su palito, sube en «Plutón» (~39,7 s). Fuente chiquita en cada una.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2, del video «Behold! Rubin Observatory's first images are amazing!» (Space.com / VideoFromSpace, YouTube 7gGltfcBUtQ; crédito RubinObs/NOIRLab/SLAC/NSF/DOE/AURA): (1) galaxias del cúmulo de Virgo, segundos 33-36 del original, en una pantalla de papel junto al observatorio en «fotos del cielo» (~9,3-11,5 s); (2) la franja de polvo y estrellas de la Vía Láctea (la zona llena donde buscaron), segundos 108-111, en la pantalla detrás de los ingenieros en «buscaron» (~13,8-17 s). Se recorta el 16 % de abajo (marca de agua). Fuente «Video: Rubin Obs./NOIRLab/SLAC · Space.com». (Se bajaron también el vuelo alrededor del domo de NOIRLab y la transmisión «First Look», que no se usaron: la transmisión empieza con 8 min de cuenta regresiva.)
+Subtítulos (estilo, tamaño, posición): PRUEBA «más grandes al centro»: Lilita 118 px (antes 84) con borde de 22 px, en y=1235 (antes 1580; el mundo se bajó 130 px para que caras y letreros queden encima), hasta 3 palabras, la que suena en amarillo, sin «...» ni «:» (y sin el punto final).
+Música (cuál y a qué volumen): historia.mp3 al 32 % desde su segundo 12, con sidechain a la voz, fade de 2 s al final.
+Efectos de sonido (cuántos y en qué palabras): 43 · golpe-seco al caer el mundo (0,32 s), papel-despliega del cartel ¿TÚ?, carton-pone en «doce», papel-swish en «fotos», 2 pops en «cualquiera», whoosh-corto + carton-pone en «Chile», papel-despliega en «observatorio», pop en «fotos» (pantalla), carton-pone en «gratis», whoosh-corto y 3 pops en «Tres», carton-pone en «astrónomos», papel-despliega en «buscaron», pop en «inteligencia», whoosh-corto en «Vieron», pop en «punto», papel-aletea en «fotos viejas», golpe-seco en «aparecía», papel-swish en «semana», carton-pone en «pruebas», whoosh-corto en «Hasta», pop en «nueva», riser + golpe-seco en «error», metal en «cincuenta», whoosh-grave en «caminos», golpe-grave en «apareció», 3 pops en «trece», carton-pone en «dos mil trece», whoosh-corto + papel-despliega en «Mide», carton-pone en «quinientos», papel-swish en «doble», pop en «Plutón», carton-pone en «probablemente», papel-despliega en «nombre», carton-pone en «cincuenta» (final). Nada de braam ni golpe al final.
+Audio original de los clips: bajito (35 %) en los 2 clips (música de Space.com, muy por debajo de la voz).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado entre los 5 lugares; algo nuevo aparece cada 1-3 s (sellos, fotos, contador); sacudida al caer el mundo y en «apareció»; respiración lenta siempre.
+El primer segundo (qué se ve y qué se mueve): el escritorio de noche con la laptop y la silla vacía; el mundo (planeta de papel) cae de golpe desde arriba, rebota y queda flotando en su palito; el cartel «¿TÚ?» sube del suelo.
+Portada (escena y titular): el clímax en el espacio (43,4 s, sin subtítulos): el mundo nuevo brillando con «590 KM» y el sello verde «PROBABLEMENTE REAL»; placas «ESTUVO 12 AÑOS A LA VISTA» (amarilla) y «¿Y NADIE LO VIO?» (tinta). portada_ms 43400.
+Texto de la publicación: afirmación que intriga — «Un mundo estuvo 12 años en fotos que cualquiera podía ver… y lo hallaron 3 que no son astrónomos.» (99 caracteres, cabe entera como título de YouTube) + «Fuentes: Scientific American (29/11/2026) · Joshua Wolk (11/11/2026)» + #astronomia #planetaenano #ciencia #historiasreales #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: subtitulos, duracion, primera_palabra
+Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: latinoamérica · Tono: suspenso
+Texto: Tipo de gancho: dato imposible · ★ Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · ★ Subtítulos: más grandes al centro · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una de cada grupo)
+Lo que se repitió de los ganadores (y de cuál): de 004 (Lustig, 0,91): cronológico, 3 o más giros, sello o cifra en cada giro, muchos efectos, solo narrador, cierre «dato que remata»; de 009 (Midgley, 0,87): ciencia + «lo que nadie vio», velocidad 1.07, mundo continuo; de 025 (el más reciente): arranque «algo cae de golpe», lo real en mezcla (pantallas de papel + fotos que se levantan). Se evitó lo de 005 y 001 (pocos reales, tono serio sin giro).
+Lo nuevo que se probó en este video:
+- Primera palabra · este/esta → «Tú» · nunca probado; mete al que mira en la historia desde la primera sílaba («Tú pudiste haber encontrado este mundo»). El gancho sigue siendo «dato imposible» para mover una sola palanca del grupo A (el 025 ya probó el gancho «tú» con la primera palabra «Esta»).
+- Subtítulos · Lilita 84 px abajo (y=1580) → más grandes al centro (118 px, y=1235) · nunca probado; para ver si se leen mejor en el teléfono y retienen más. Para que no tapen nada, el mundo se bajó 130 px y los letreros quedan arriba.
+- Duración · 50-60 s → 40-50 s (50,4 s; 130 palabras en vez de ~155) · probado 1 sola vez antes; menos tiempo = más gente que llega al final y más vueltas.
+Hipótesis (qué espero que pase): «Tú» en el primer segundo + el mundo que cae de golpe retienen más los primeros 3 s; los subtítulos grandes al centro suben la retención en IG; al durar ~50 s la retención total sube. La noticia es de esta semana (IA + astronomía) y debería dar compartidos. Ojo: sale en noche tarde (21-23), franja de 0,47 hasta hoy.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 026. El mundo que estuvo 12 años a la vista · observatorio Vera Rubin (Chile), noviembre de 2026
+# Fuentes: 1) Scientific American, Tom Metcalfe, «Amateur astronomers and AI spot a potential dwarf planet» (29/11/2026)  2) Joshua Wolk, «Claude and I Found a Dwarf Planet Candidate» (joshuawolk.com, 11/11/2026) · ByteWire News (29/11/2026)
+# Nadie habla con frases inventadas: solo el narrador. «Probablemente es real» = Mario Jurić (Rubin) en Scientific American. Se dice «candidato»: la UAI todavía no lo reconoce.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú pudiste haber encontrado este mundo... estuvo *doce años* en fotos que cualquiera podía ver.
+NARRADOR [misterio]: En Chile, el observatorio Vera Rubin deja sus fotos del cielo gratis en internet.
+NARRADOR [confidencial]: Tres ingenieros, que no son astrónomos, buscaron ahí con ayuda de una inteligencia artificial.
+NARRADOR [tension]: Vieron un punto que se movía lento... pero en las fotos viejas no aparecía. Una semana sin pruebas.
+NARRADOR [asombro]: Hasta que una versión nueva de esa inteligencia artificial encontró un *error* en el código.
+NARRADOR [asombro]: Probaron *cincuenta mil millones* de caminos... y apareció. En trece fotos viejas, desde dos mil trece.
+NARRADOR [solemne]: Mide unos quinientos noventa kilómetros, el doble de lejos que Plutón, y un astrónomo del observatorio dice que *probablemente es real*.
+NARRADOR [cierre]: Todavía no tiene nombre... y ya sería uno de los cincuenta objetos más grandes del sistema solar.
+
+== CÓMO SE ARMÓ ==
+1. Historia: tarea 2 de la PC (01/12, 4:15). laboratorio --dia auto --reservar tarea2 → DIA 2026-12-03 VIDEO 2 (el 03/12 ya tenía el 025). Tomó la #2 de hoy.md (los aficionados del planeta enano, noticia/tendencia). ya_hecho.py: solo coincidencias en hoy.md y notas.md (no estaba hecha). Datos verificados con WebSearch y leyendo Scientific American y el texto de Wolk (Adafruit dio 403). La primera búsqueda mezclaba otro candidato (2026 ED138, de Holman/Rubin, octubre): no es el mismo y no se usó.
+2. Plan: laboratorio --video 2 → pruebas subtitulos, duracion, primera_palabra; franja noche tarde ~21:45.
+3. Voz: voces.py qwen rapido 1.07 → 49,8 s (8 líneas; la tarjeta estaba libre). tiempos-qwen.json salió en cp1252: se pasó a utf8 y se dejó dura 50,4.
+4. Material: yt-dlp de Space.com (7gGltfcBUtQ) a 720p, 2 trozos de 3,2 s a fotogramas (fps=30, 640 px) en clips/galaxias y clips/via; fotos de Wikimedia por su API con User-Agent propio (rubin.jpg, pluton.jpg, 960 px).
+5. Película: plantilla.html nueva entera (cielo de noche con estrellas que titilan, cordillera, suelo del desierto; escritorio, observatorio, mesa larga, pantalla gigante con 3 estados —cielo con el punto, hoja de código con el bicho, órbitas + contador—, espacio con Sol/Plutón/mundo; persona() con pelo corto/rizos/gorra, lentes y capucha; robot() «IA»; mundo(); fotoCielo(); clipEn() que corta la marca de agua; sello() con momento de salida). construir.py: 43 efectos, 2 audios de clip al 35 %, tiempos en utf8.
+6. Arreglos vistos en las hojas (3 renders): la escena quedaba muy arriba y sobraba suelo abajo (todo bajado 130 px, subtítulos a y=1235); el cartel «¿TÚ?», la gente del gancho, el calendario y la IA salían cortados por el borde (movidos adentro); restos del observatorio y de las fotos del gancho se colaban en la escena siguiente (lugares más separados y salen a tiempo); los sellos «1 SEMANA», «¡ERROR!» y el contador se quedaban pegados (ahora tienen momento de salida); en el espacio el ×2 no se veía y los letreros se amontonaban (línea ×1/×2 arriba, 590 KM sobre el mundo, PROBABLEMENTE REAL sale antes del NOMBRE); el Sol y el letrero PLUTÓN quedaban cortados (Sol más adentro, Plutón baja cuando la cámara se acerca; queda ~1 s cortado mientras se va).
+7. Render: hyperframes 0.8.33 (~1 min 22 s cada uno). revisar_celeste: 1512 cuadros, 0 vacíos. ffmpeg sin errores, 50,4 s. −14,2 LUFS.
+8. Portada: snapshot a 43,4 s con SUBS = false, portada.py con las dos placas.
+9. Programado con --probar y después en firme: jueves 03/12 21:50 (IG + TikTok + YouTube).
