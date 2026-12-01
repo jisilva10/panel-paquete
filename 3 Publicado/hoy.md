@@ -1,35 +1,36 @@
-# Hoy · 01/12/2026
+# Hoy · 02/12/2026
 
-Las 3 mejores historias del día, de 3 temas distintos (ninguno de los del 30/11: inventos y ciencia, política, crimen; ni del 29/11: golpe/estafa, noticia/tendencia, persona increíble). Van los tres que hace más que no salen (último el 28/11): historia absurda, error de millones y latinoamérica.
-La armó la tarea 2 el 29/11 (video 1 del 01/12, en cola con adelanto). Tres países distintos (EE. UU., Japón, Colombia).
-Candidatas revisadas: 10 (abajo). Ninguna noticia insólita de esta semana se sostenía con dos medios mejor que estas.
+Las 3 mejores historias del día, de 3 temas distintos (ninguno de los del 01/12: historia absurda, error de millones, latinoamérica). Van golpe/estafa y persona increíble (los que hace más que no salen, último el 29/11) y política (el que mejor quedó de los del 30/11). Tres países distintos (Países Bajos, el Atlántico con una protagonista nacida en Argentina, la frontera EE. UU.-Canadá).
+La armó la tarea 3 el 30/11 a las 22:20 (video 1 del 02/12, en cola con adelanto). No se encontró una noticia de esta semana que se sostuviera con dos medios mejor que estas (las búsquedas de virales dieron notas viejas o sin fuente) y el navegador no tuvo permiso en esta corrida.
+Candidatas revisadas: 10 (abajo).
 
-## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · La ola de melaza de Boston
-- Tema: historia absurda. 15/01/1919, 12:30, North End de Boston: revienta un tanque de 15 m con 8,7 millones de litros de melaza; una ola de unos 8 m a 56 km/h; 21 muertos y unos 150 heridos. La empresa (USIA) dijo que fueron anarquistas con una bomba; tras 3 años de audiencias, el auditor Hugh Ogden dijo que el tanque estaba mal hecho: goteaba tanto que lo pintaron de marrón para esconderlo, nunca lo probaron con agua y lo armó un tesorero sin experiencia en ingeniería. Pagaron 628.000 dólares. Décadas después, en días de calor, el barrio olía a melaza.
-- Por qué: «una ola de melaza mató a 21 personas» se entiende en un segundo y es imposible; y la prueba de desarrollo «dos versiones (lo que creían vs. lo que pasó)» calza perfecto (la bomba de anarquistas vs. la pintura marrón).
-- Fuentes: 1) Wikipedia «Great Molasses Flood»  2) City of Boston, «100 years ago today, molasses crashes through Boston's North End» (boston.gov, 2019) / CBS Boston.
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El falsificador que pintó para salvarse
+- Tema: golpe/estafa. Han van Meegeren, pintor holandés al que los críticos despreciaban, se vengó pintando «Vermeers» falsos: el experto más famoso del país dijo que uno era una obra maestra y un museo de Róterdam lo compró. En la guerra le vendió otro a Hermann Göring por 1,65 millones de florines (Göring pagó con 137 cuadros). En mayo de 1945 lo arrestan por vender un tesoro nacional a los nazis: pena de muerte. Para salvarse confiesa que lo pintó él; nadie le cree, y tiene que pintar un «Vermeer» nuevo delante de testigos. En 1947 lo condenan a un año por falsificador, y muere de un infarto antes de pisar la cárcel; en una encuesta salió entre las personas más populares del país. (No se nombran ni se muestran de cerca los temas de los cuadros: nada religioso.)
+- Por qué: el giro imposible (para no morir tiene que probar que es un estafador) y 3 giros claros; estafa = el tema que mejor rinde (004, 0,91).
+- Fuentes: 1) Wikipedia «Han van Meegeren»  2) Encyclopaedia Britannica «Han van Meegeren» / History Hit.
 
-## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · El error de dedo de Mizuho
-- Tema: error de millones. Tokio, 08/12/2005: un operador de Mizuho Securities quiso vender 1 acción de J-Com a 610.000 yenes y escribió 610.000 acciones a 1 yen (la empresa tenía unas 14.500 acciones en total). Perdieron unos 40.000 millones de yenes (≈ 340 millones de dólares); la bolsa no dejó cancelar. (Verificar cifras con dos medios.)
-- Por qué: un solo dedo, cifra gigante, y el sistema que no deja deshacer.
-- Fuentes: 1) Wikipedia «Mizuho Securities» / «J-Com» 2) BBC News / The New York Times (dic. 2005).
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 08:30) · La mujer que no se hundía
+- Tema: persona increíble. Violet Jessop, nacida en 1887 en Bahía Blanca (Argentina), camarera de barcos: estaba en el Olympic cuando chocó con el crucero Hawke (1911), en el Titanic (1912; en el bote 16 le dieron un bebé para cuidar) y de enfermera en el Britannic cuando se hundió (1916; saltó del bote que se iba hacia las hélices). Las tres veces, el mismo tipo de barco. Volvió a trabajar en el mar.
+- Por qué: tres naufragios = tres giros; arranque argentino; fotos reales.
+- Fuentes: 1) Wikipedia «Violet Jessop»  2) Encyclopedia Titanica / National Geographic / History.com.
 
-## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · Los hipopótamos de Escobar
-- Tema: latinoamérica. Pablo Escobar llevó 4 hipopótamos a la Hacienda Nápoles en los 80; tras su muerte quedaron sueltos y hoy son más de 150 en el Magdalena Medio; Colombia los declaró especie invasora y planea esterilizarlos y trasladarlos. (No repetir la forma del 003 de Fiona: aquí el giro es que se multiplicaron.)
-- Por qué: imagen imposible (hipopótamos en un río de Colombia), mucho video real, y sigue en las noticias.
-- Fuentes: 1) BBC Mundo  2) Wikipedia «Hipopótamos de Pablo Escobar» / El Tiempo.
+## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · La guerra por un cerdo
+- Tema: política. Isla San Juan, 15/06/1859: un granjero estadounidense (Lyman Cutlar) mata a un cerdo de un irlandés de la Compañía de la Bahía de Hudson que se comía sus papas. Termina en 461 soldados de EE. UU. con 14 cañones contra 5 barcos de guerra británicos con más de 2.000 hombres. El almirante Baynes se negó a empezar una guerra «por un cerdo». Ocuparon la isla juntos 12 años y lo decidió el káiser de Alemania (1872). La única víctima: el cerdo.
+- Por qué: absurdo total y fácil de dibujar en papel; cierre que remata («la única víctima fue el cerdo»).
+- Fuentes: 1) Wikipedia «Pig War (1859)»  2) National Park Service, San Juan Island National Historical Park.
 
-## Reserva 1 · El presidente al que declararon loco
-- Tema: latinoamérica (política). Ecuador, febrero de 1997: el Congreso destituye a Abdalá Bucaram por «incapacidad mental» tras 6 meses. Contar solo lo que dicen los medios, sin difamar.
-- Fuentes: 1) Wikipedia «Abdalá Bucaram»  2) El Universo / BBC Mundo.
+## Reserva 1 · El túnel del Chapo
+- Tema: crimen. Fuga de 2015 del penal del Altiplano por un túnel de 1,5 km con una moto en rieles. (Ojo: México ya salió el 30/11 con Lascuráin; no el mismo día que otra de México.)
+- Fuentes: 1) Wikipedia  2) BBC Mundo.
 
 ## Reserva 2 · El cohete que explotó por un número
-- Tema: error de millones. Ariane 5, vuelo 501 (Kurú, Guayana Francesa, 1996): explotó a los 37 segundos porque un número no cabía en el programa; unos 370 millones de dólares.
-- Fuentes: 1) Wikipedia «Ariane flight V88»  2) ESA, informe de la comisión de investigación.
+- Tema: error de millones (no el 02/12 si ya salió error de millones el 01/12… usar solo si cae otro día). Ariane 5, vuelo 501, 1996: 37 segundos y 370 millones de dólares.
+- Fuentes: 1) Wikipedia «Ariane flight V88»  2) ESA, informe de la comisión.
 
 ## Las otras candidatas (descartadas hoy)
-- La guerra del cerdo (1859): política, EE. UU. (mismo país que el #1).
-- Mars Climate Orbiter (libras vs. newtons, 1999): error de millones, EE. UU. (mismo país que el #1); otro día.
-- La plaga del baile (Estrasburgo, 1518): roza lo religioso; mejor no.
-- Ajedrez en el Chimborazo (récord): se queda corta para un minuto; al banco.
-- El Chapo y el túnel con moto: crimen y México (salieron el 30/11).
+- Los diarios falsos de Hitler (Stern, 1983): estafa buenísima, pero con Hitler de títere; otro día, si acaso.
+- El panadero del Titanic (Joughin): se cruza con Jessop; mejor uno.
+- Roy Sullivan, 7 rayos: persona increíble, pero menos giro.
+- Stanislav Petrov (1983): guerra y otra vez lo «serio»; abajo en los números.
+- Bucaram «incapacidad mental» (Ecuador 1997): política latina, riesgo de difamar; reserva para otro día.
+- Ajedrez en el Chimborazo: corta para un minuto.
