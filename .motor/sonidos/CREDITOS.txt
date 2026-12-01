@@ -3,4 +3,4 @@ Música: musica/historia.mp3 — leberch · History Documentary (589943)
 Efectos: ver nombres en 1 NOERION/…/lab-apolo-v3/CREDITOS.txt
 Música: musica/suspenso.mp3 — lNPLUSMUSIC · Suspense Tension - Suspenseful Tense (323181), Pixabay (59 s). Primer uso: 009 (27/11/2026, prueba «música: suspenso»).
 Música: musica/epica.mp3 — Grand_Project · Wonders of the Earth (550792), Pixabay (2:30). Primer uso: 021 (01/12/2026, prueba «música: épica»; desde el segundo 60).
-Música: musica/chistosa.mp3 — alex-morgan · Funny Bouncy Cartoon Mischief (578469), Pixabay (57 s). Primer uso: video 3 del 02/12/2026 (prueba «música: chistosa»).
+Música: musica/chistosa.mp3 — alex-morgan · Funny Bouncy Cartoon Mischief (578469), Pixabay (57 s). Primer uso: video 1 del 02/12/2026, «022. El falsificador que pintó para salvarse» (prueba «música: chistosa»).

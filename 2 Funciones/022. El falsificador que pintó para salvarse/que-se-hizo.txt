@@ -6,7 +6,7 @@ Número: 022
 Título: El falsificador que pintó para salvarse
 Nombre en el panel: 022. El falsificador que pintó para salvarse
 Creado: 2026-11-30 (tarea 3 de la PC, 22:14; el laboratorio le dio DIA 2026-12-02, VIDEO 1: hizo el paso 1 del 30/11 y hoy.md del 02/12)
-Hora programada: __HORA__
+Hora programada: 2026-12-02 19:10 (Ecuador · miércoles), en IG, TikTok y YouTube; franja noche (18-20), la que va ganando
 Duración (s): 58.7 (voz 57,5 s + 1,2 s de cierre quieto)
 Tipo: golpe/estafa
 Tema en una frase: Han van Meegeren, pintor holandés despreciado por los críticos, se vengó pintando «Vermeers» falsos que horneaba para envejecerlos; un experto dijo que uno era una obra maestra y un museo de Róterdam lo compró; en la guerra le vendió otro a Hermann Göring, que dio a cambio 137 cuadros de verdad; en mayo de 1945 lo arrestaron por vender un tesoro nacional a los nazis (delito con pena de muerte); juró que era falso y nadie le creyó, así que pintó otro «Vermeer» delante de testigos; pasó de traidor a héroe (el que engañó a Göring); en 1947 lo condenaron a un año por falsificador y murió antes de entrar a la cárcel; ese año una encuesta lo puso como el segundo hombre más popular de Holanda, después del primer ministro.
@@ -44,10 +44,16 @@ Audio original de los clips: sí, bajito (35 %), con fundidos.
 Silencios: no.
 Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado por la misma calle; paneo suave con un plano nuevo cada 2-3 s (26 puntos de cámara en 58 s); iris del visor para el clip del juicio.
 El primer segundo (qué se ve y qué se mueve): Van Meegeren ya pintando en la sala «LA HAYA · 1945» y el caballete que cae de golpe desde arriba (arranque «algo cae o aparece de golpe»); en «muerte» el sello PENA DE MUERTE y en «pintando» una pincelada azul lo tacha.
-Portada (escena y titular): __PORTADA__
+Portada (escena y titular): el clímax (44,4 s, sin subtítulos): Van Meegeren pintando el «Vermeer» nuevo delante del policía y el testigo, con la foto real de 1945 colgada en la pared; placas «PINTÓ UN CUADRO FALSO» (amarilla) y «¿PARA NO MORIR?» (tinta). portada_ms 44400.
 Texto de la publicación: «¿Cómo te salvas de la pena de muerte pintando un cuadro falso?» (pregunta; también título de YouTube) + «Le vendió un falso Vermeer a Göring, y para probarlo tuvo que pintar otro delante de testigos.» + fuentes + #vanmeegeren #falsificador #historiareal #historiasreales #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: texto_pub, gancho, musica
+Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+Texto: ★ Tipo de gancho: final primero · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · ★ Música: chistosa · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
+Publicación: Hora de subida: noche (18-20)
 
 == QUÉ SE PROBÓ ==
 Modo del laboratorio: explorar

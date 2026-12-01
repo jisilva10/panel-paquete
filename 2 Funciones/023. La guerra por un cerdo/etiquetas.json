@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "política",
+ "epoca": "antes de 1900",
+ "region": "EE. UU.",
+ "tono": "chistoso",
  "gancho": "dato imposible",
  "primera_palabra": "este/esta",
  "desarrollo": "cronológico",
@@ -22,7 +22,7 @@
  "musica": "historia (la de siempre)",
  "musica_vol": "media (≈32 %)",
  "efectos": "muchos (15 o más)",
- "audio_real": "bajito (≈35 %)",
+ "audio_real": "no",
  "silencio": "no",
  "duracion": "50-60 s",
  "ritmo": "rapido",
@@ -39,7 +39,9 @@
   "cortes"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "Isla de papel continua (cerdo → mapa con «TÚ» → huerta → trato → playa y mar con barcos → almirante → dos campamentos → káiser → lápida). Cortes rápidos: un plano nuevo cada 1-2 s (corte casi seco de 0,22 s dentro del lugar, viaje de lado de 0,42 s entre lugares). 4 fotos de Wikimedia + 1 clip en un catalejo. 54 efectos. Audio real: no (el clip solo trae la música del youtuber).",
  "dia": "2026-12-02",
- "hora_sugerida": "12:00"
+ "hora_sugerida": "12:00",
+ "portada_ms": 2600,
+ "hora": "2026-12-02 12:10"
 }

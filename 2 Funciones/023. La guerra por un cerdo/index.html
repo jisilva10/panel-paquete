@@ -433,14 +433,14 @@
           titere(g, "us" + i, { cara: ["#f1c49b", "#e2b088", "#d9a07a"][i % 3], ropa: "#2d3f78", sombrero: "kepi", botones: true, mira: 1, cinto: "#f0ead8" }, x, y, k, 0.42 - fila * 0.03, Math.sin(t * 2 + i) * 0.02, 1, 360);
         }
         cifra(g, "c64", "64", PLAYA_X - 20, GY - 520, sube(t, M.soldados - 0.05) * (1 - mas), AMA, "180px Bagel", 420);
-        cifra(g, "c461", "461", PLAYA_X - 20, GY - 560, sube(t, M.sube + 0.15) , AMA, "190px Bagel", 480);
+        cifra(g, "c461", "461", PLAYA_X - 20, GY - 560, sube(t, M.sube + 0.15) * (1 - prog(t, M.canones - 0.3, M.canones - 0.1)), AMA, "190px Bagel", 480);
         // 14 cañones que caen en fila
         for (let i = 0; i < 14; i++) {
           const a = M.canones - 0.2 + i * 0.03, k = eOut(prog(t, a, a + 0.25)); if (k <= 0) continue;
           const x = PLAYA_X - 330 + (i % 7) * 100 + Math.floor(i / 7) * 50, y = GY + 120 + Math.floor(i / 7) * 45 - (1 - k) * 1000;
           recorte(g, "can" + i, 240, 160, 120, 110, (c) => { forma(c, "#3a3a40", (p) => p.roundRect(-30, -64, 130, 34, 12), 4); forma(c, "#7a4a2b", (p) => p.arc(-10, -20, 30, 0, 7), 4); forma(c, "#5a3a22", (p) => p.arc(-10, -20, 8, 0, 7), 3); }, x, y, -0.1, 0.85);
         }
-        if (t > M.canones) cifra(g, "c14", "14 CAÑONES", PLAYA_X - 20, GY - 760, sube(t, M.canones + 0.05), PAPEL, "96px Bagel", 720);
+        if (t > M.canones) cifra(g, "c14", "14 CAÑONES", PLAYA_X + 20, GY - 540, sube(t, M.canones + 0.05), PAPEL, "96px Bagel", 720);
       }
       function barco(c, grande) {
         const L0 = grande ? 380 : 280;
@@ -524,11 +524,11 @@
       // ---------- 9. el káiser decide ----------
       function kaiser(g, t) {
         if (t < M.l9 - 0.8 || t > M.l10 + 1) return;
-        const kk = sube(t, M.emperador - 0.25);
+        const kk = sube(t, M.l9 + 0.25);
         const hk = 0;
         titere(g, "kaiser", KAISER(hk, { mira: 1 }), KAISER_X - 230, GY + 165, kk, 0.82);
         if (t < M.isla3 - 0.5) fotoPoste(g, "fkaiser", IM["kaiser.jpg"], KAISER_X + 60, GY + 120, sube(t, M.emperador + 0.05), 240, "Retrato: Wikimedia Commons");
-        cifra(g, "aleman", "ALEMANIA", KAISER_X - 180, GY - 600, sube(t, M.alemania - 0.1) * (1 - prog(t, M.isla3 - 0.3, M.isla3 - 0.1)), PAPEL, "92px Rye", 700);
+        if (false) cifra(g, "aleman", "ALEMANIA", KAISER_X - 180, GY - 600, sube(t, M.alemania - 0.1) * (1 - prog(t, M.isla3 - 0.3, M.isla3 - 0.1)), PAPEL, "92px Rye", 700);
         sello(g, "s1872", "1872", KAISER_X + 200, GY - 700, prog(t, M.alemania + 0.1, M.alemania + 0.3), ROJO, 0.08, "140px Bagel", 460);
         // las banderas: baja la inglesa, sube la de EE. UU.
         const cambio = prog(t, M.isla3 - 0.2, M.isla3 + 0.8);

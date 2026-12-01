@@ -45,7 +45,13 @@ El primer segundo (qué se ve y qué se mueve):
 Portada (escena y titular):
 Texto de la publicación:
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: portada_escena, narrador, cortes
+Historia: Tema: política · Época: antes de 1900 · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 3 o más · ★ Narrador: segunda persona «tú» · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · ★ Cada cuánto cambia la imagen: rápido (1-2 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · ★ Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mediodía (11-13)
 
 == QUÉ SE PROBÓ ==
 Modo del laboratorio: (explorar | ganador | rival | nuevo)
