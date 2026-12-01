@@ -5,45 +5,46 @@ QUÉ SE HIZO · 023. La guerra por un cerdo
 Número: 023
 Título: La guerra por un cerdo
 Nombre en el panel: 023. La guerra por un cerdo
-Creado: 2026-11-30
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-11-30 (por la tarea 2 de la PC, con adelanto: es el video 3 del 02/12/2026)
+Hora programada: 2026-12-02 12:10 (Ecuador · miércoles)
+Duración (s): 58.8
+Tipo: política
+Tema en una frase: Isla San Juan (entre EE. UU. y la Columbia Británica, que los dos países reclamaban), 15/06/1859: el granjero estadounidense Lyman Cutlar mata a un cerdo de la Compañía de la Bahía de Hudson que se metía en su huerta; ofrece 10 dólares y le piden 100; los ingleses amenazan con arrestarlo; EE. UU. manda 64 soldados (cap. George Pickett) que suben a 461 con 14 cañones; Inglaterra trae 5 barcos de guerra con más de 2.000 hombres; el almirante Baynes se niega a meter a «dos grandes naciones» en una guerra «por una pelea por un cerdo»; ocupan la isla juntos 12 años (los oficiales hasta tomaban whisky juntos); en 1872 decide el káiser Guillermo I de Alemania y la isla queda para EE. UU. La única víctima fue el cerdo.
+Por qué debería enganchar: el absurdo se entiende en el primer segundo (dos potencias casi en guerra por un cerdo), escalada clara con cifras (10 → 100 → 64 → 461 → 2.000) y un remate con humor.
+Fuentes: 1) Wikipedia, «Pig War (1859)» (consultada 30/11/2026)  2) National Park Service, San Juan Island National Historical Park, «The Pig War» (nps.gov/sajh).
+Datos con cuidado: 64 soldados es la cifra del NPS (Wikipedia dice 66). Los 5 barcos y los 2.140 hombres son de Wikipedia (NPS solo nombra 3 barcos y 52 cañones): se dijo «cinco barcos... más de dos mil hombres». La frase de Baynes va en estilo indirecto, traducida de «would not involve two great nations in a war over a squabble about a pig» (las dos fuentes). Los 10 y 100 dólares son de Wikipedia. El diálogo de las papas («keep your potatoes out of my pig») es leyenda según Wikipedia: NO se usó. Cutlar y Griffin no tienen fotos: títeres genéricos (TÚ = Cutlar, o sea el espectador; Griffin sin nombre y sin hablar). Los oficiales en misa en un barco (NPS) no se cuentan (nada religioso). El whisky juntos: NPS.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Este
+Gancho (primera frase, literal): «Este cerdo casi manda a Estados Unidos e Inglaterra a la guerra.»
+Tipo de gancho: dato imposible
+Estructura: gancho: el cerdo cae y suben las dos banderas, sello ¿GUERRA? (0-3.4 s) · «Imagina que vives…»: el mapa real se levanta, círculo en San Juan, banderitas clavadas que tiran, títere TÚ (3.5-7.8) · 1859, el cerdo entra a la huerta, ¡PUM! (7.9-13.0) · el trato $10 vs $100 (13.1-18.5) · amenaza de arresto (esposas) y 64 soldados (18.6-23.4) · 5 barcos, +2.000, 461 y 14 cañones (23.5-32.1) · el almirante en su barco con su foto, ¡NO!, nube con el cerdo (32.2-41.5) · dos campamentos, 12 AÑOS, catalejo con el clip de hoy, brindis ¡CHIN! (41.6-48.5) · el káiser con su retrato, sello 1872, baja la bandera inglesa y sube la de EE. UU., foto de la evacuación de 1872 (48.6-53.7) · cierre: lápida «AQUÍ YACE EL CERDO 1859 · ÚNICA VÍCTIMA» y su retrato con cinta negra (53.8-58.8)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 5 — 10 contra 100 dólares · la amenaza de arresto · la escalada (64 → 461 + barcos) · el almirante se niega · 12 años juntos y decide el emperador de Alemania
+Narrador en: segunda persona «tú» (PRUEBA): el espectador es el granjero («vives», «le disparas», «ofreces», «arrestarte», «tu país»); desde el almirante vuelve a tercera.
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Doce años de pelea... y la única víctima fue el cerdo.»
+Palabras totales: 156
+Emociones usadas en la voz: asombro, confidencial, tension, burla, alarma, tension, solemne, asombro, burla, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola isla de papel que la cámara recorre de izquierda a derecha, con montes azules y el mar al fondo: el cerdo y dos mástiles → el mapa en su poste → la cabaña y la huerta de papas → el cartel de la Compañía de la Bahía de Hudson → la playa (arena) → el mar delante con los barcos → los dos campamentos (carpa roja inglesa y azul de EE. UU.) → el káiser → la lápida del cerdo.
+Lugares y cómo se entra a cada uno: viaje de lado (0,42 s) al empezar cada línea; dentro de cada lugar, cortes casi secos (0,22 s) a otro encuadre cada 1-2 s (36 planos en 59 s).
+Personajes dibujados (y a quién se parecen): el cerdo (rosado, cola enroscada; patas arriba con ojos en X después del disparo); TÚ = granjero con sombrero de paja (Cutlar, sin foto conocida); el inglés de la compañía (bombín y bigote, genérico); soldados de EE. UU. (kepis azules, 21 títeres); almirante Robert L. Baynes (pelo y patillas blancas, casaca azul marino con charreteras, bicornio), parecido a su grabado; káiser Guillermo I (calvo, patillas y bigote blancos, uniforme oscuro, banda naranja, medallas), parecido a su retrato; oficial inglés (casaca roja, chacó) y oficial de EE. UU. (kepi) que brindan.
+Fotos reales (cuántas, de dónde, en qué segundo): 4, todas de Wikimedia Commons, se levantan del suelo en un poste con la fuente chiquita: mapa de las fronteras reclamadas (Kmusser, CC BY-SA; 3.5 s) · grabado del almirante Baynes (dominio público; ~33 s, en la cubierta) · retrato de Guillermo I, 1879 (dominio público; ~49.6 s) · tropas británicas dejando la isla, 1872 (dominio público; ~52 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · BACK ROADZ RIDER, YouTube «A PIG WAR (almost) - The English Camp at San Juan Island» (EX7EVtiq7MI), del segundo 80,1 al 83,6: la bandera británica que todavía ondea en el English Camp; entra por un catalejo dorado que se abre sobre negro (44.3-47.5 s) con el letrero «EL CAMPO INGLÉS, HOY» y la fuente abajo.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 (la de siempre) desde el segundo 12, 32 %, con sidechain a la voz; se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 54 — whoosh al empezar cada lugar, golpe-seco cuando cae el cerdo (0,36 s) y en ¡PUM! («disparas», + subdrop), carton-pone en cada bandera y títere, golpe-grave en «guerra», «cien» y «niega», metal en las esposas, los cañones y el ¡CHIN!, pops en los soldados, riser antes de «hombres», whoosh-cine al abrir el catalejo, papel-aletea con las banderas que tiran y las que cambian. Mezcla final −14,2 LUFS, pico −1,5 dBFS.
+Audio original de los clips: no (el clip solo trae la música de fondo del youtuber: riesgo de derechos). Cambio de la base («bajito») anotado; no era una prueba.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado entre lugares; cortes rápidos (PRUEBA) de 1-2 s con micro-movimiento de 0,22 s; sacudidas en «guerra», ¡PUM!, «cien» y «cañones».
+El primer segundo (qué se ve y qué se mueve): primer plano: el cerdo cae del cielo de golpe y aplasta el pasto (algo cae de golpe).
+Portada (escena y titular): la cara del protagonista (PRUEBA): el cerdo de frente entre la bandera de EE. UU. y la inglesa (2,6 s del video, subida 260 px para que la cara quede encima del titular) · «CASI HAY GUERRA» / «¿POR UN CERDO?» (afirmación + pregunta).
+Texto de la publicación: afirmación que intriga — «Estados Unidos e Inglaterra casi se van a la guerra por un cerdo» / «Mandaron soldados, cañones y barcos de guerra. Y la única víctima fue el cerdo.» + fuentes + #historia #cerdo #guerra #historiasreales #enserio
 
 == PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
 Modo: explorar · Pruebas: portada_escena, narrador, cortes
@@ -54,17 +55,39 @@ Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Veloc
 Publicación: Hora de subida: mediodía (11-13)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 004 (Torre Eiffel, 0,91): gancho «dato imposible» con primera palabra «Este», un giro por línea y el cierre que remata con un papel (allá el acta, aquí la lápida); de 009 (0,90): cifras gigantes en pantalla y escalada; de la base: cronológico, viaje de lado, 4-5 reales, sellos y cifras en cada giro, algo que cae en el primer segundo, muchos efectos, 50-60 s, voz rápida 1.07.
+Lo nuevo que se probó en este video:
+- narrador · tercera persona → segunda persona «tú» · nunca probado: el espectador ES el granjero (cartel amarillo «TÚ» sobre el títere); a ver si meter a la gente en la historia sube la retención.
+- cortes · medio (2-3 s) → rápido (1-2 s) · nunca probado: 36 planos en 59 s, cortes casi secos dentro de cada lugar.
+- portada_escena · el clímax → la cara del protagonista · el cerdo de frente entre las dos banderas.
+- (Nota: el laboratorio primero dio música chistosa / texto en pregunta / gancho final primero, pero la sesión del video 1 del mismo día pidió su plan a la vez y se quedó con esas tres; el plan de este video se rehízo al crear la carpeta. Se bajó igual .motor/musica/chistosa.mp3 para quien la use.)
+Hipótesis (qué espero que pase): el «tú» y los cortes rápidos suben la retención de los primeros 10 s; la portada con el cerdo de frente da más clics que una escena llena.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 023. La guerra por un cerdo
+# Fuentes: 1) Wikipedia, «Pig War (1859)»  2) National Park Service, San Juan Island National Historical Park, «The Pig War» (nps.gov/sajh)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Este cerdo casi manda a Estados Unidos e Inglaterra a la *guerra*.
+NARRADOR [confidencial]: Imagina que vives en una isla que Estados Unidos e Inglaterra se pelean.
+NARRADOR [tension]: Es mil ochocientos cincuenta y nueve. Un cerdo se mete en tu huerta... y le disparas.
+NARRADOR [burla]: Era de una compañía inglesa. Ofreces diez dólares... y te piden *cien*.
+NARRADOR [alarma]: Los ingleses amenazan con arrestarte. Y tu país manda sesenta y cuatro soldados.
+NARRADOR [tension]: Inglaterra trae cinco barcos de guerra, con más de dos mil hombres. Estados Unidos sube a cuatrocientos sesenta y uno... con catorce cañones.
+NARRADOR [solemne]: Pero el almirante inglés se niega. No va a meter a dos grandes naciones en una guerra... por una pelea por un cerdo.
+NARRADOR [asombro]: Así que se quedan los dos. Doce años compartiendo la isla... y los oficiales se juntan a tomar whisky.
+NARRADOR [burla]: Al final lo decide el emperador de *Alemania*. La isla es de Estados Unidos.
+NARRADOR [cierre]: Doce años de pelea... y la única víctima fue el cerdo.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la tarea 2 corrió el 30/11 a las 22:14 junto con las tareas 1 y 3 (la PC no corrió a las 4:15); el laboratorio le dio DIA 2026-12-02, VIDEO 3, y tomó la #3 de hoy.md (la armó la tarea 3). ya_hecho.py dio coincidencias falsas (solo menciones en listas de candidatas). Se tachó en el banco.
+2. Fuentes: Wikipedia y NPS leídas; cifras cruzadas (ver «Datos con cuidado»).
+3. Voz: voces.py . qwen rapido 1.07 → 57,6 s de voz, 58,8 con el final; Whisper la oyó entera bien. La tarjeta estaba libre.
+4. Material: 6 fotos de Wikimedia por la API (se usaron 4; Pickett y la foto del campo inglés quedaron fuera). La API dio 429 por las otras sesiones: una sola consulta con varios títulos y reintentos. Clip con yt-dlp a 480p, hojas cada 4 s para elegir, fotogramas a 30 fps en clips/bandera (105).
+5. Película: plantilla nueva (no la de los emús): mundo-isla, cerdo(), persona() con bicornio/kepi/chacó/bombín, mastil() con banderas de EE. UU. e Inglaterra, sello(), cifra(), fotoPoste(), catalejo() con el clip. Cámara con keyframes atados a palabras: corte de 0,22 s si es el mismo lugar, viaje de 0,42 s si es otro.
+6. Fallas vistas en snapshots y arregladas: las banderas salían fuera de su recorte (se dibujaban hacia arriba); «TÚ», «1859», el cartel de la compañía y «¡ARRESTO!» cortados por el borde; mapa demasiado grande; un plano que volvía a la huerta ya en la línea 4 (el keyframe disparas+0,9 caía después del cambio de línea); los cañones caían detrás del suelo de delante; el ¡NO! se quedaba encima de la nube; whisky demasiado cerca; foto del káiser fuera de cuadro; retrato del cerdo cortado arriba; «14 CAÑONES» fuera por arriba; «ALEMANIA» quitado (siempre quedaba cortado). 3 renders.
+7. Revisión: 5 hojas (1 fotograma por segundo) miradas todas; revisar_celeste: 1764 cuadros, 0 vacíos; ffmpeg sin errores; 58,8 s = largo de la voz. Mezcla: el loudnorm de una pasada dejaba −15,0: se agregó +1,1 dB y limitador → −14,2 LUFS.

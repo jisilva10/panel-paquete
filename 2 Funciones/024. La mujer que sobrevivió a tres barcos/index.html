@@ -261,7 +261,7 @@
         const nombres = [["OLYMPIC", "1911", M.dos - 0.05], ["TITANIC", "1912", M.titanic1 - 0.1], ["BRITANNIC", "1916", M.gemelos - 0.05]];
         nombres.forEach(([n, a, t0], i) => {
           const k = eBack(prog(t, t0, t0 + 0.35)); if (k <= 0) return;
-          const x = GAN + 30 + i * 230, y = GY + 30 + (1 - Math.min(1, k)) * 300;
+          const x = GAN - 30 + i * 210, y = GY + 30 + (1 - Math.min(1, k)) * 300;
           recorte(g, "mini" + i, 1300, 720, 650, 560, (c) => barco(c, { nombre: "", blanco: i === 2, casco: i === 2 ? "#f6f1e4" : "#222" }), x, y, Math.sin(t * 1.5 + i) * 0.02, 0.2);
           sello(g, "aMini" + i, a, x, GY - 170, t, t0 + 0.15, -0.1 + i * 0.1, "#b3262f", 0.55);
         });
@@ -397,14 +397,14 @@
             // lo que extrañó: «¿?» en «agarró» y un globo con el Titanic de noche en «Titanic»
             if (t > M.agarro - 0.2 && t < M.cepillo - 0.05) {
               const kq = eBack(prog(t, M.agarro - 0.15, M.agarro + 0.2));
-              sello(g, "sQ", "¿?", rx + 170, ry - 260, t, M.agarro - 0.15, 0.12, "#3b5ba8", 0.8, M.titanic3 - 0.1);
+              sello(g, "sQ", "¿?", rx + 260, ry - 400, t, M.agarro - 0.15, 0.12, "#3b5ba8", 0.8, M.titanic3 - 0.1);
               const kg = eBack(prog(t, M.titanic3 - 0.15, M.titanic3 + 0.25));
               if (kg > 0) recorte(g, "globo", 560, 440, 280, 260, (c) => {
                 for (const [x, y, r] of [[-170, 150, 16], [-130, 110, 24]]) forma(c, "#fffdf6", (p) => p.arc(x, y, r, 0, 7), 4);
                 forma(c, "#1d2a55", (p) => p.ellipse(30, -40, 230, 150, 0, 0, 7), 6);
                 c.save(); c.translate(30, -10); c.scale(0.3, 0.3); barco(c, { nombre: "" }); c.restore();
                 c.fillStyle = PAPEL; for (let i = 0; i < 9; i++) { c.beginPath(); c.arc(-140 + i * 38, -130 + rnd(i) * 40, 4, 0, 7); c.fill(); }
-              }, rx + 200, ry - 470, 0, Math.min(1, kg) * 0.8);
+              }, rx + 110, ry - 500, 0, Math.min(1, kg) * 0.68);
             }
             // el cepillo de dientes
             const kc = eBack(prog(t, M.cepillo - 0.15, M.cepillo + 0.3));
