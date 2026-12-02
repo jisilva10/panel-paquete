@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-01 03:11
+# Ganadores · 2026-12-02 03:11
 
-12 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+15 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.911
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.885
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.872
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.856
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.768
+### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.704
 - Palancas:
   Modo: explorar · Pruebas: gancho, cierre, tono
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · ★ Tono: tierno
@@ -69,7 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 012. El astronauta que bajó a una cueva de Ecuador · puntaje 0.375
+### 012. El astronauta que bajó a una cueva de Ecuador · puntaje 0.367
 - Palancas:
   Modo: explorar · Pruebas: giros, audio_real, velocidad
   Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso
@@ -90,7 +90,7 @@
 - Mundo (lugar de papel): uno solo y VERTICAL: arriba en el espacio la Luna (disco de papel gris con cráteres que gira despacio, bandera de EE. UU., la Tierra), abajo el cielo con nubes de papel, la selva de Morona Santiago (dos capas de cordillera verde con neblina, árboles, helechos) y, cortados como una maqueta, la tierra con sus capas, el pozo de 70 m con su escalera de soga y la gran sala de abajo de paredes rectas (como las de los Tayos). De izquierda a derecha en la superficie: el libro, el explorador, la boca de la cueva con el cartel, la piedra mojada y el camarógrafo, el campamento (banderas, carpas, gente, soldados) y el helipuerto.
 - Portada (escena y titular): el clímax (42,7 s, sin subtítulo: index.html armado con «construir.py qwen sin-subs» y hyperframes snapshot): Armstrong con el casco y la luz de su lámpara sobre la biblioteca punteada con el «?»; placas «ARMSTRONG BAJÓ A ESTA CUEVA» (amarilla) y «¿QUÉ HABÍA ADENTRO?» (tinta): afirmación + pregunta (base). portada_ms 42700.
 
-### 005. Dos bombas atómicas y un solo hombre · puntaje 0.362
+### 005. Dos bombas atómicas y un solo hombre · puntaje 0.364
 - Palancas:
   Modo: explorar · Pruebas: tono
   Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Asia · ★ Tono: serio con respeto
@@ -111,7 +111,7 @@
 - Mundo (lugar de papel): un solo paisaje de Japón de papel (montes verdes, pasto) que va de izquierda a derecha: los calendarios → Hiroshima (casitas de techo japonés) → la vía del tren → Nagasaki (mar, letrero, edificio de la oficina) → el lugar de 2009 (letrero, él de viejo, televisor).
 - Portada (escena y titular): el gancho (segundo 3.4): Yamaguchi sorprendido entre los calendarios 6 HIROSHIMA y 9 NAGASAKI con la flecha «3 DÍAS»; escena subida 250 px; placas «LE CAYERON DOS BOMBAS» (amarilla) y «¿Y SOBREVIVIÓ?» (tinta). portada_ms 3400.
 
-### 001. El robo que terminó en un supermercado · puntaje 0.296
+### 001. El robo que terminó en un supermercado · puntaje 0.311
 - Palancas:
   Modo: explorar · Pruebas: —
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: latinoamérica · Tono: chistoso
@@ -133,24 +133,24 @@
 - Lo nuevo que se probó en este video: noticia de hace horas (llegar a tiempo); una persona real habla con su frase literal y voz propia (REHEN, voz nueva en voces.py); un «giro de la investigación» (armas de juguete) justo antes del cierre.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 2 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.768) · peor «001. El robo que terminó en un supermercado» (0.296)
-- historia absurda: 1 piezas · mejor «010. El pollo que vivió sin cabeza» (0.396) · peor «010. El pollo que vivió sin cabeza» (0.396)
-- persona increíble: 2 piezas · mejor «006. El soldado que no se rindió en 29 años» (0.526) · peor «005. Dos bombas atómicas y un solo hombre» (0.362)
-- error de millones: 1 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.661) · peor «011. Los 8.000 bitcoins que se fueron a la basura» (0.661)
-- golpe/estafa: 1 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.911) · peor «004. El hombre que vendió la Torre Eiffel» (0.911)
-- política: 1 piezas · mejor «008. El primer ministro que se fue a nadar» (0.598) · peor «008. El primer ministro que se fue a nadar» (0.598)
-- crimen: 1 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.448) · peor «007. El robo perfecto que arruinó un sándwich» (0.448)
-- inventos y ciencia: 1 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.872) · peor «009. El inventor que dañó el planeta dos veces» (0.872)
-- latinoamérica: 2 piezas · mejor «002. El presidente que enterró su pierna» (0.469) · peor «012. El astronauta que bajó a una cueva de Ecuador» (0.375)
+- noticia/tendencia: 3 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.704) · peor «001. El robo que terminó en un supermercado» (0.311)
+- historia absurda: 1 piezas · mejor «010. El pollo que vivió sin cabeza» (0.415) · peor «010. El pollo que vivió sin cabeza» (0.415)
+- persona increíble: 3 piezas · mejor «015. El espía que inventó 27 espías» (0.614) · peor «005. Dos bombas atómicas y un solo hombre» (0.364)
+- error de millones: 1 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.624) · peor «011. Los 8.000 bitcoins que se fueron a la basura» (0.624)
+- golpe/estafa: 2 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.885) · peor «013. El país que nunca existió» (0.678)
+- política: 1 piezas · mejor «008. El primer ministro que se fue a nadar» (0.548) · peor «008. El primer ministro que se fue a nadar» (0.548)
+- crimen: 1 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.454) · peor «007. El robo perfecto que arruinó un sándwich» (0.454)
+- inventos y ciencia: 1 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.856) · peor «009. El inventor que dañó el planeta dos veces» (0.856)
+- latinoamérica: 2 piezas · mejor «002. El presidente que enterró su pierna» (0.442) · peor «012. El astronauta que bajó a una cueva de Ecuador» (0.367)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 021. Los hipopótamos que dejó Escobar
+- 020. El dedo que costó millones
+- 019. La ola de melaza que arrasó Boston
 - 017. El hombre que fue presidente 45 minutos
 - 016. La nave que salvaron con cinta
 - 018. Siete minutos para robar el Louvre
-- 015. El espía que inventó 27 espías
-- 013. El país que nunca existió
-- 014. El jefe que volvió en 11 días
