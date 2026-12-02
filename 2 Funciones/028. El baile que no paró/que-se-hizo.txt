@@ -1,0 +1,87 @@
+QUÉ SE HIZO · 028. El baile que no paró
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 028
+Título: El baile que no paró
+Nombre en el panel: 028. El baile que no paró
+Creado: 2026-12-02
+Hora programada: 2026-12-04 12:07 (Ecuador · viernes) · franja mediodía (11-13) · IG + TikTok + YouTube
+Duración (s): 58,8
+Tipo: historia absurda
+Tema en una frase: Estrasburgo, julio de 1518: Frau Troffea baila sola en la calle días sin parar; se le suman decenas y hasta unos 400 (según algunas cuentas); las autoridades creen que hay que bailar para curarse y abren salones, arman un escenario y contratan músicos; según los cronistas algunos mueren de cansancio; después prohíben la música y sacan a los bailarines de la ciudad; el baile se apaga y la causa sigue sin resolverse (hongo en el centeno o estrés de una ciudad con hambre).
+Por qué debería enganchar: Empieza ya con la multitud bailando y la pregunta imposible «¿por qué no pueden parar?»; el giro de que las autoridades pagan la música es absurdo y real; cierre con ironía seca.
+Fuentes: 1) Britannica «Dancing plague of 1518»  2) History.com (Evan Andrews) «What Was the Dancing Plague of 1518?»; apoyo Wikipedia, National Geographic, Public Domain Review
+
+== TEXTO ==
+Primera palabra: Esta
+Gancho (primera frase, literal): «Esta calle de Estrasburgo lleva días llena de gente bailando... y nadie puede parar.»
+Tipo de gancho: en medio del lío
+Estructura: gancho con la multitud ya bailando (0-4,5 s) · Julio 1518, Troffea empieza sola, foto de Estrasburgo (4,7-12,9) · días 1-2-3 (13-17) · decenas y hasta 400, grabado de Hondius (17,2-23) · autoridades, «¡MÁS BAILE!», escenario y músicos (23,2-33) · caen los primeros, mueren según cronistas (33-37,8) · cambian de idea, prohíben la música y los sacan por la muralla (37,9-43) · se apaga, causa desconocida: hongo (foto) o estrés y hambre (43-50) · cierre: 1518 · 2026 y los músicos otra vez (50,6-58,8)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 4: las autoridades contratan músicos; algunos mueren de cansancio; prohíben la música y los sacan; nadie sabe la causa
+Narrador en: tercera persona
+Personajes que hablan: solo narrador (nadie con frases inventadas)
+Cierre (estilo): dato que remata (ironía seca)
+Frase de cierre (literal): «Quinientos años después, sigue sin respuesta... y lo único seguro es que la ciudad les puso la música.»
+Palabras totales: ≈150
+Emociones usadas en la voz: misterio, tension, asombro, indignado, solemne, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.00 (prueba; sonó natural, sin comerse palabras)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola calle de Estrasburgo: casas de entramado en papel al fondo (parallax), adoquines, cielo gris azulado; todo en un solo mundo continuo con muralla y puerta al final
+Lugares y cómo se entra a cada uno: la cámara viaja de lado por la calle: multitud (0-4), cartel JULIO 1518 y foto (5-8), Troffea (8-17), plano abierto de la multitud (21-24), autoridades y escenario (24-33), los caídos (33-37), muralla (41-44), calle vacía, cartel «?» y foto del hongo (44-47), el hombre con hambre y tormenta (47-50), plano abierto y escenario final (50-58)
+Personajes dibujados (y a quién se parecen): Frau Troffea (vestido rojo y cofia blanca), multitud de 24 bailarines de papel (gorros, boinas, faldas), autoridad con sombrero alto y golilla, 3 músicos, un hombre sin nombre con tormenta y tazón vacío; todos sin parecido real (no hay retrato de ninguno)
+Fotos reales (cuántas, de dónde, en qué segundo): 3: Estrasburgo hoy (Wikimedia, Matthias Ripp, CC BY-SA, a los 5,5 s), grabado «Dancing mania» de Hondius 1642 (Wellcome, CC BY, a los 19,5 s), cornezuelo del centeno (Wikimedia, CC BY, a los 46 s); todas se levantan del suelo con la fuente chiquita abajo
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0 (no hay video real de 1518; la búsqueda de un 4.º recurso en Wikimedia falló por límite de peticiones)
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, 3 palabras, la que suena en amarillo
+Música (cuál y a qué volumen): TRISTE (prueba): acordes la-fa-do-sol en menor y notas sueltas tipo piano, SINTETIZADA en la PC con numpy (musica/triste.mp3, sin descargas); 32 % con sidechain bajo la voz
+Efectos de sonido (cuántos y en qué palabras): 43: papel y cartón en cada cartel, pops en las multitudes, golpe seco en «cuatrocientos», «más» y «prohíben», subdrop en «terminaron», risers en «cuatrocientos» y «estrés»
+Audio original de los clips: no hay
+Silencios: ninguno
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado (paneo por la calle), zooms de plano abierto a primer plano, cambio de imagen cada 2-3 s
+El primer segundo (qué se ve y qué se mueve): la multitud ya bailando con brazos moviéndose y rebotando; a los 0,5 s cae el sello ESTRASBURGO
+Portada (escena y titular): el clímax (32,6 s: autoridad y músicos con notas) · «NADIE PUDO PARAR» / «¿QUÉ LOS HIZO BAILAR?» (afirmación + pregunta, sin número)
+Texto de la publicación: «Bailaron días sin parar… y las autoridades contrataron músicos.» + fuentes + 5 hashtags (afirmación que intriga)
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: velocidad, gancho, musica
+Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: suspenso
+Texto: ★ Tipo de gancho: en medio del lío · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 2-3 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: triste · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.00 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): cámara que viaja por un mundo continuo y sellos en cada giro (009 y 004), cierre «dato que remata», 3 o más giros, duración 50-60 s, ritmo rápido, efectos 15+
+Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
+- gancho · dato imposible → en medio del lío · la multitud ya bailando desde el cuadro 0, sin explicar antes.
+- musica · historia → triste · pieza sintetizada en la PC (no había en el banco).
+- velocidad · 1.07 → 1.00 · voz más natural; no se trabó.
+Hipótesis (qué espero que pase): un gancho que ya empieza en medio del lío retiene más que el dato imposible; la música triste puede sentirse rara en una historia absurda, pero da tono de misterio. Velocidad 1.00 mantiene claridad.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 028. El baile que no paró · Estrasburgo, 1518
+# Fuentes: 1) Britannica, «Dancing plague of 1518»  2) History.com, Evan Andrews, «What Was the Dancing Plague of 1518?» (apoyo: Wikipedia, National Geographic, Public Domain Review)
+# Nadie habla con frases inventadas: solo el narrador. Las cifras («hasta cuatrocientos») y las muertes se dan como «según las cuentas» de los cronistas; la causa sigue sin resolverse.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Esta calle de Estrasburgo lleva días llena de gente bailando... y nadie puede *parar*.
+NARRADOR [tension]: Julio de mil quinientos dieciocho. Una mujer, Frau Troffea, sale a la calle y empieza a bailar. Sola, sin música.
+NARRADOR [asombro]: Baila un día. Dos días. Tres días... y no se detiene.
+NARRADOR [tension]: A la semana, ya son decenas. A fines de agosto, según algunas cuentas, hasta cuatrocientos bailando.
+NARRADOR [indignado]: Y las autoridades toman una decisión... *terrible*. Si bailan, que bailen más. Abren salones, arman un escenario y contratan músicos.
+NARRADOR [solemne]: Según los cronistas, algunos terminaron muertos de puro cansancio.
+NARRADOR [asombro]: Entonces cambian de idea. Prohíben la música... y sacan a los bailarines de la ciudad.
+NARRADOR [misterio]: Poco a poco, el baile se apaga. ¿La causa? Un hongo en el pan de centeno, o el estrés de una ciudad con hambre. Nadie lo sabe.
+NARRADOR [cierre]: Quinientos años después, sigue sin respuesta... y lo único seguro es que la ciudad les puso la *música*.
+
+
+== CÓMO SE ARMÓ ==
+Plantilla nueva de cero (calle de Estrasburgo) sobre el motor base; construir.py sin visor ni audio de clips y con música triste desde el segundo 0. Multitud: 18 bailarines A (desde el cuadro 0 a la derecha, entran los de la izquierda en «cuatrocientos»), 6 bailarines B alrededor de Troffea que caen en «terminaron» y se hunden en «sacan»; los A marchan hacia la muralla. Fallas: la búsqueda de un 4.º recurso real en Wikimedia (cuadro de Bruegel) dio error por límite de peticiones, por eso quedan 3 reales (valor «2-3» en vez de 4-5); los caídos tapaban el suelo y se subieron. La música triste se sintetizó con numpy (acordes la-fa-do-sol) porque no había en el banco. Revisión: 5 hojas de fotogramas sin cortes, revisar_celeste 0 vacíos, archivo sano y 58,83 s.
+Portada: fotograma 32,6 s renderizado con los subtítulos apagados en una copia de index.html.

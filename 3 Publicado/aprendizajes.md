@@ -2,6 +2,10 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-02 (día 8 de producción)
+- Paso 1 del 02/12 hecho: 15 piezas con 48 h o más; sigue explorando. Tono «chistoso» va ganando (10 videos, 0,55); inventos y ciencia (0,86) y golpe/estafa (0,78) lideran por tema; la hora «mediodía» (0,63) sube.
+- 028 (plaga del baile, 04/12) prueba por primera vez el gancho «en medio del lío», la música «triste» (sintetizada en la PC) y la velocidad 1.00 de la voz.
+- Lo que faltaba medir: épocas antes de 1900 y Europa ya están probadas; falta latinoamérica con giro fuerte (Bucaram sale el 04/12).
 ## 2026-12-01 (día 8 · lo escribió la tarea 1 a las 3:10, que hace el video 1 del 03/12)
 - Siguen 12 piezas con 48 h (las 013-018 todavía no llegan): arriba 004 Lustig 0,91, 009 Midgley 0,87, 003 hipopótama 0,77; abajo 005 bombas 0,36 y 001 robo 0,30. Sin cambios de fondo respecto del 30/11.
 - Lo que más suma hasta ahora: 3 o más giros (0,64), muchos efectos (0,64), tono indignante (0,87), lugar EE. UU./Europa (0,68/0,67). Lo que resta: 1 giro, voz a 1.00, audio real «no» (0,38), latinoamérica (0,38).

@@ -1,0 +1,13 @@
+# 028. El baile que no paró · Estrasburgo, 1518
+# Fuentes: 1) Britannica, «Dancing plague of 1518»  2) History.com, Evan Andrews, «What Was the Dancing Plague of 1518?» (apoyo: Wikipedia, National Geographic, Public Domain Review)
+# Nadie habla con frases inventadas: solo el narrador. Las cifras («hasta cuatrocientos») y las muertes se dan como «según las cuentas» de los cronistas; la causa sigue sin resolverse.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Esta calle de Estrasburgo lleva días llena de gente bailando... y nadie puede *parar*.
+NARRADOR [tension]: Julio de mil quinientos dieciocho. Una mujer, Frau Troffea, sale a la calle y empieza a bailar. Sola, sin música.
+NARRADOR [asombro]: Baila un día. Dos días. Tres días... y no se detiene.
+NARRADOR [tension]: A la semana, ya son decenas. A fines de agosto, según algunas cuentas, hasta cuatrocientos bailando.
+NARRADOR [indignado]: Y las autoridades toman una decisión... *terrible*. Si bailan, que bailen más. Abren salones, arman un escenario y contratan músicos.
+NARRADOR [solemne]: Según los cronistas, algunos terminaron muertos de puro cansancio.
+NARRADOR [asombro]: Entonces cambian de idea. Prohíben la música... y sacan a los bailarines de la ciudad.
+NARRADOR [misterio]: Poco a poco, el baile se apaga. ¿La causa? Un hongo en el pan de centeno, o el estrés de una ciudad con hambre. Nadie lo sabe.
+NARRADOR [cierre]: Quinientos años después, sigue sin respuesta... y lo único seguro es que la ciudad les puso la *música*.
