@@ -1,0 +1,12 @@
+# 030. La nave que se perdió por una unidad · Mars Climate Orbiter (NASA/JPL), 23/09/1999
+# Fuentes: 1) NASA, comunicado 99-134 «Mars Climate Orbiter Failure Board Releases Report» e informe de la junta, Fase I (10/11/1999)  2) NASA/JPL, comunicado 99-113 (30/09/1999) y Wikipedia «Mars Climate Orbiter» (cifras: 669 millones de km, 226 km previstos, 110 km un día antes, 80 km mínimo, 57 km calculado después, 327,6 millones de dólares). Los dos navegantes: Wikipedia citando a la NASA («no siguieron las reglas del formulario»).
+# Nadie dice frases inventadas: solo el narrador.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Esta nave de la NASA viajó seiscientos sesenta y nueve millones de kilómetros... y se perdió justo al llegar.
+NARRADOR [tension]: Veintitrés de septiembre de mil novecientos noventa y nueve. Debía pasar a doscientos veintiséis kilómetros de Marte.
+NARRADOR [confidencial]: Pero un día antes, los cálculos ya decían ciento diez. Y con ochenta... ya no sobrevivía.
+NARRADOR [indignado]: Dos navegantes avisaron que algo no cuadraba... pero no llenaron bien el *formulario*. Y nadie les hizo caso.
+NARRADOR [tension]: La sonda entró. La señal se cortó... y nunca volvió. Había pasado a cincuenta y siete kilómetros.
+NARRADOR [asombro]: ¿La causa? Un equipo de Colorado calculó el empuje en *libras*... y el de California lo leyó como si fueran *newtons*.
+NARRADOR [indignado]: Una libra de fuerza son casi cuatro veces y media un newton. Todo, por no convertir unidades.
+NARRADOR [cierre]: Una nave de trescientos veintisiete millones de dólares... perdida por una multiplicación que nadie hizo.

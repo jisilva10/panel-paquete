@@ -1,0 +1,94 @@
+QUÉ SE HIZO · 030. La nave que se perdió por una unidad
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 030
+Título: La nave que se perdió por una unidad
+Nombre en el panel: 030. La nave que se perdió por una unidad
+Creado: 2026-12-02 (tarea 3 de la PC, 5:30, con adelanto: es el video 3 del 04/12/2026)
+Hora programada: 2026-12-04 15:40 (Ecuador · viernes; franja tarde 14-17, sugerida 15:30 ±20; el 01/12 la de esta franja fue 15:15)
+Duración (s): 52.6
+Tipo: error de millones
+Tema en una frase: La sonda Mars Climate Orbiter de la NASA (lanzada el 11/12/1998, 669 millones de km de viaje) se pierde el 23/09/1999 al llegar a Marte: debía pasar a unos 226 km, un día antes los cálculos ya decían 110 (80 era el mínimo que aguantaba), dos navegantes avisaron y no los escucharon por no llenar bien el formulario; entró, se cortó la señal y se calculó después que pasó a 57 km. Causa raíz: un equipo (Lockheed Martin, Colorado) dio el empuje de los motores en libras-fuerza y el equipo de navegación (JPL, California) lo leyó como newtons (1 libra de fuerza = 4,45 newtons). Costo total: 327,6 millones de dólares.
+Por qué debería enganchar: el gancho promete un misterio (viaja 669 millones de km y se pierde «justo al llegar») y la causa se guarda para el final; cada giro corto trae un sello y una cifra; el remate es absurdo y entendible para cualquiera (una conversión de unidades).
+Fuentes: 1) NASA, comunicado 99-134 «Mars Climate Orbiter Failure Board Releases Report» (10/11/1999: la causa raíz fue la traducción fallida de unidades inglesas a métricas en un software de navegación en tierra)  2) NASA/JPL, comunicado 99-113 (30/09/1999) y Wikipedia «Mars Climate Orbiter» (consultada 02/12/2026; cifras de altura y costo, y los dos navegantes). Apoyo: IEEE Spectrum «Why the Mars Probe went off course».
+Datos con cuidado: «226 km» = altura prevista para la inserción en órbita; «110 km» = el cálculo 24 h antes; «80 km» = el mínimo que se creía que aguantaba; «57 km» = lo que se calculó después del fallo (la nave se destruyó en la atmósfera o rebotó). Lo de los navegantes: Wikipedia, citando a la NASA, dice que sus dudas se descartaron porque no siguieron las reglas del formulario de anomalías. «Colorado» = Lockheed Martin (Denver) y «California» = JPL (Pasadena). «Casi cuatro veces y media» = 4,45. 327,6 millones = desarrollo 193,1 + operaciones 91,7 + lanzamiento 42,8 (Wikipedia). Los navegantes, el jefe y los equipos son figuras sin nombre y no hablan; nadie dice frases inventadas (solo el narrador).
+
+== TEXTO ==
+Primera palabra: Esta
+Gancho (primera frase, literal): «Esta nave de la NASA viajó seiscientos sesenta y nueve millones de kilómetros... y se perdió justo al llegar.»
+Tipo de gancho: dato imposible
+Estructura: gancho en el espacio: la nave (con carita) vuela hacia Marte, foto real del lanzamiento de 1998 que se levanta del suelo (0.8-1.7 s), contador de kilómetros que corre hasta «669.000.000 KM» y en «perdió» un «¿?» (0-6.8 s) · sello «23 · SEP · 1999» y la nave llega al aro verde «226 KM», con la foto real de Marte que se levanta (7-13.3 s) · aro naranja «110 KM» y aro rojo «MÍNIMO 80 KM»; la nave se asusta en «sobrevivía» (13.4-19.4 s) · viaja a la sala de NAVEGACIÓN: dos navegantes se asustan, sello «¡ALGO NO CUADRA!», el formulario se llena y le cae una cruz roja, entra un jefe con ceño, sello «¡NO!» y el formulario se arruga (19.5-25.7 s) · vuelve a Marte: la nave entra al aro de 57 km, sacudida, humo, sello «SIN SEÑAL» y sale rebotando fuera de cuadro (25.8-31.6 s) · aro rojo con «57 KM» (30-31.6 s) · viaja a COLORADO (cuarto naranja con la foto real de la nave en pruebas) y la persona manda una nota «LIBRAS» que vuela a CALIFORNIA (cuarto celeste), donde la nota cambia a «NEWTONS» con sello «¡OTRA UNIDAD!» (31.7-38.2 s) · un bloque naranja «1 LIBRA de fuerza» cae junto a cuatro cubitos azules «N» y medio, sello «CASI 4,5 VECES» y después «SIN CONVERTIR» (38.4-43.6 s) · viaja al dinero: foto real (arte NASA/JPL) de la nave, pila de monedas con sello «327 MILLONES DE DÓLARES» que se desploma en «perdida», calculadora con «× _» que se apaga en «hizo» y sello «NADIE LA HIZO» (43.7-52.6 s)
+Desarrollo (cómo se cuenta): misterio que se revela al final (PRUEBA): se da el resultado (nave perdida) y las pistas (altura, formulario, 57 km); la causa (libras contra newtons) recién en la línea 6 de 8
+Giros (cuántos y cuáles): 5 · un día antes el cálculo ya decía 110 km · los navegantes avisaron y no los oyeron por un formulario · la señal se corta y se calcula 57 km · la causa: libras contra newtons · todo por una multiplicación que nadie hizo
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Una nave de trescientos veintisiete millones de dólares... perdida por una multiplicación que nadie hizo.»
+Palabras totales: 150
+Emociones usadas en la voz: misterio, tension, confidencial, indignado, tension, asombro, indignado, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07 (sin problemas; 52.6 s)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un diorama continuo en el espacio: cielo azul noche con estrellas de papel que titilan, suelo de polvo morado (dos capas, la de adelante tapa los palitos) y la franja de izquierda a derecha: espacio abierto → Marte (disco rojo con cráteres y casquete) con aros de altura → sala NAVEGACIÓN (pared celeste, escritorio) → cuarto COLORADO (naranja) y cuarto CALIFORNIA (celeste) → fondo del dinero (monedas, calculadora).
+Lugares y cómo se entra a cada uno: la cámara VIAJA DE LADO por la franja (tramos de ≤1 s): espacio → Marte en «veintitrés» (sigue a la nave) → sala de navegación en «navegantes» → regreso a Marte en «sonda» (con un acercamiento al aro de 57 km en «cincuenta») → Colorado en «Colorado» → California en «California» → centro de los dos cuartos en «libra» (zoom out a 0,9) → dinero en «nave» (segunda vez).
+Personajes dibujados (y a quién se parecen): la nave (caja dorada con panel solar, antena y carita; se asusta en «sobrevivía» y al entrar a Marte), dos navegantes (uno con lentes y pelo oscuro, otro rubio, con gafete verde), un jefe con ceño (todos sin nombre), una persona de Colorado (camisa naranja) y una de California (camisa azul, lentes). Nadie es una persona real con nombre.
+Fotos reales (cuántas, de dónde, en qué segundo): 4, todas NASA en Wikimedia Commons (dominio público): lanzamiento «Delta II launches with Mars Climate Orbiter» (0.8-1.7 s, se levanta del suelo) · Marte «Mars Valles Marineris» (12.9-15.4 s) · la nave en pruebas «Mars Climate Orbiter during tests» (33.2-36 s, junto a COLORADO) · el arte NASA/JPL de la nave «artist depiction» (43.9-47.2 s). Miniaturas de 800 px por la API de Commons. Pie de foto chiquito en cada una.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): ninguno (no hay video de la pérdida; se usaron fotos que se levantan del suelo).
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena resaltada con el color de SU personaje (PRUEBA «color por personaje»): amarillo #ffd23f la sonda y el narrador, verde #7be495 los navegantes, naranja #ff9a3d Colorado y libras, celeste #6fc3ff California y newtons; borde tinta, y=1580, sin «...», «:», coma ni punto final.
+Música (cuál y a qué volumen): historia.mp3 (la de siempre) al 32 % con sidechain a la voz; se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 64 · papel-despliega al levantarse cada foto, pop y carton-pone con cada sello (seiscientos, veintitrés, doscientos, ciento, ochenta, avisaron, formulario, nadie, señal, cincuenta, Colorado, newtons, media, todo, trescientos), whoosh en cada viaje, riser antes de «ochenta», subdrop y metal al entrar a Marte, golpe-seco en «perdió», «ochenta» y «señal», carton-cae con cada bloque (libra, cuatro×4, media), subdrop en «perdida». Sin braam ni golpe al final.
+Audio original de los clips: no hay clips (audio_real = no).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado entre lugares, paneo suave con respiración, cambia cada 2-3 s (sellos, fotos y objetos que aparecen); acercamiento en «cincuenta» y sacudida chica al entrar a Marte.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la nave vuela con estela de puntitos y empieza el viaje.
+Portada (escena y titular): el clímax (la nave asustada pegada a Marte justo al entrar, 26.95 s, snapshot sin subtítulos y antes del sello «SIN SEÑAL»); PRUEBA titular «solo pregunta» en dos placas: «¿UNA NAVE PERDIDA?» (amarilla) y «¿POR UNA SOLA UNIDAD?» (tinta). portada_ms 26950.
+Texto de la publicación: «Una nave de 327 millones de dólares se perdió por no convertir unidades.» (72 caracteres; es el título de YouTube) + «Fuentes: NASA (informe de la junta, 10/11/1999) · NASA/JPL · Wikipedia «Mars Climate Orbiter» · fotos: NASA» + #NASA #Marte #historiareal #ciencia #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: desarrollo, subtitulos, portada_titular
+Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · ★ Subtítulos: color por personaje · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · ★ Titular de portada: solo pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): de 009 y 004 (los mejores): gancho «dato imposible» con «Esta», giros seguidos y cortos, sello o cifra en cada giro, solo narrador, tono indignante, música al 32 %, muchos efectos, 4 fotos reales que se levantan, voz rápida 1.07, 52 s. Se evitó lo de 001/005 (los peores): nada de arranque lento ni explicación larga antes del giro.
+Lo nuevo que se probó en este video:
+- desarrollo · cronológico → misterio que se revela al final · probado 1 vez antes: el gancho da el resultado y la causa (libras contra newtons) se guarda hasta la línea 6; las pistas (altura, formulario, 57 km) van delante.
+- subtitulos · Lilita 84 px abajo → color por personaje · nunca probado: la palabra que suena se pinta del color de quien protagoniza el tema (naranja Colorado/libras, celeste California/newtons, verde navegantes, amarillo sonda).
+- portada_titular · afirmación + pregunta → solo pregunta · probado 1 vez: «¿UNA NAVE PERDIDA?» / «¿POR UNA SOLA UNIDAD?».
+Nota: «audio_real» quedó en «no» y «clip_entra» en «foto que se levanta» porque no existe video de la pérdida (no se pudo seguir esa palanca de la base).
+Hipótesis (qué espero que pase): el misterio sostiene la retención hasta el final (la gente espera saber la causa) y el remate absurdo sube los compartidos; el color por personaje ayuda a seguir quién es quién en la parte de Colorado/California. Riesgo: si el resultado se da en el gancho, quien no se interese por la NASA se va; la portada de pregunta puede dar menos clics que una afirmación.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 030. La nave que se perdió por una unidad · Mars Climate Orbiter (NASA/JPL), 23/09/1999
+# Fuentes: 1) NASA, comunicado 99-134 «Mars Climate Orbiter Failure Board Releases Report» e informe de la junta, Fase I (10/11/1999)  2) NASA/JPL, comunicado 99-113 (30/09/1999) y Wikipedia «Mars Climate Orbiter» (cifras: 669 millones de km, 226 km previstos, 110 km un día antes, 80 km mínimo, 57 km calculado después, 327,6 millones de dólares). Los dos navegantes: Wikipedia citando a la NASA («no siguieron las reglas del formulario»).
+# Nadie dice frases inventadas: solo el narrador.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Esta nave de la NASA viajó seiscientos sesenta y nueve millones de kilómetros... y se perdió justo al llegar.
+NARRADOR [tension]: Veintitrés de septiembre de mil novecientos noventa y nueve. Debía pasar a doscientos veintiséis kilómetros de Marte.
+NARRADOR [confidencial]: Pero un día antes, los cálculos ya decían ciento diez. Y con ochenta... ya no sobrevivía.
+NARRADOR [indignado]: Dos navegantes avisaron que algo no cuadraba... pero no llenaron bien el *formulario*. Y nadie les hizo caso.
+NARRADOR [tension]: La sonda entró. La señal se cortó... y nunca volvió. Había pasado a cincuenta y siete kilómetros.
+NARRADOR [asombro]: ¿La causa? Un equipo de Colorado calculó el empuje en *libras*... y el de California lo leyó como si fueran *newtons*.
+NARRADOR [indignado]: Una libra de fuerza son casi cuatro veces y media un newton. Todo, por no convertir unidades.
+NARRADOR [cierre]: Una nave de trescientos veintisiete millones de dólares... perdida por una multiplicación que nadie hizo.
+
+== CÓMO SE ARMÓ ==
+1. Historia: tarea 3 de la PC (02/12, 5:30). laboratorio --dia auto --reservar tarea3 → DIA 2026-12-04 VIDEO 3. Tomó la #3 de hoy.md del 04/12 (error de millones). ya_hecho.py con «Mars Climate Orbiter» «Marte» «libras newtons sonda» → solo coincidencias genéricas («Marte», «nave» de Apollo 13): no estaba hecha. Instagram, TikTok y YouTube conectados (npm run estado, con actividad al día).
+2. Plan: laboratorio --video 3 → pruebas desarrollo, subtitulos, portada_titular; franja tarde (~15:30).
+3. Cifras: comunicados de la NASA 99-113 y 99-134 (curl a nssdc.gsfc.nasa.gov) y Wikipedia por su API (669 millones de km, 226 km previstos, 110 km un día antes, 80 km mínimo, 57 km calculado después, 327,6 millones). El PDF de seguridad de la NASA no se pudo bajar (3 KB, bloqueado); no hizo falta. 4 fotos de Commons por su API (miniaturas 800 px, con User-Agent propio).
+4. Voz: voces.py . qwen rapido 1.07 → 52.6 s a la primera (tardó ~4 min). tiempos-qwen.json sale en cp1252 (así lo lee construir.py).
+5. Película: plantilla.html nueva entera (diorama espacial: cielo con estrellas, Marte, aros punteados, nave con carita, sala de navegación, cuartos Colorado/California, bloques libra/newton, monedas y calculadora; sellos con recorte(), fotos que se levantan, subtítulos con color por personaje). construir.py: 64 efectos, sin clips de audio.
+6. Arreglos vistos en las hojas (3 renders): el contador de kilómetros salía cortado (la placa se medía con el número del primer cuadro: ahora con «669.000.000 KM»); la foto del lanzamiento y la de Marte se cortaban en los bordes (más adentro); «MÍNIMO 80 KM» cortado a la derecha (la ranura de los letreros se corrió a x=1700); el rótulo COLORADO/CALIFORNIA quedaba tapado por la ventana (ventana a la derecha); la nota LIBRAS/NEWTONS tapaba la cara de la persona de California (vuela más abajo y se desvanece en «libra»); el formulario tapaba las caras de los navegantes (más separados y más chico); el sello CASI 4,5 VECES duraba menos de un segundo (ahora hasta «todo»).
+7. Render: hyperframes 0.8.33 (~1 min 25 s). revisar_celeste: 1578 cuadros, 0 vacíos, todo bien. ffmpeg sin errores, 52.6 s. ~−14,6 LUFS. Se miraron las hojas de todos los segundos.
+8. Portada: snapshot a 26.95 s con SUBS = false (el index.html se editó solo para el snapshot), portada.py con las dos placas. Primer intento con «¿UNA NAVE DE 327 MILLONES?» y el sello «SIN SEÑAL» encima: se cambió porque la portada va sin número y sin letreros.
+9. Programado con --probar y después en firme (ver la hora arriba).
