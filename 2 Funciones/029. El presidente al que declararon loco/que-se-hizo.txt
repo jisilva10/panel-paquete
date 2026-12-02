@@ -1,0 +1,88 @@
+QUÉ SE HIZO · 029. El presidente al que declararon loco
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 029
+Título: El presidente al que declararon loco
+Nombre en el panel: 029. El presidente al que declararon loco
+Creado: 2026-12-02 (video 2 del 04/12, hecho con adelanto)
+Hora programada: 2026-12-04 08:24 (Ecuador · viernes) · franja mañana (7-10) · IG + TikTok + YouTube
+Duración (s): 53,7
+Tipo: latinoamérica (política)
+Tema en una frase: Ecuador, 6-7/2/1997: tras protestas por el alza del gas y los escándalos, el Congreso destituye al presidente Abdalá Bucaram, «El Loco», por «incapacidad mental» (art. 100), con 44 votos contra 34 y dos abstenciones, sin ningún dictamen médico (a los diputados los apodaron «los psiquiatras»); por unos días hay dos presidentes en disputa; Bucaram sale en helicóptero militar y se exilia en Panamá; hoy pide 200 millones de dólares y en agosto de 2025 la CIDH pidió al Estado ecuatoriano justificar la destitución.
+Por qué debería enganchar: el gancho se entiende en un segundo («echaron a un presidente por loco... y ningún médico lo examinó»), cada línea trae un giro (el voto, «los psiquiatras», dos presidentes, los 200 millones, la CIDH) y el cierre vuelve a la palabra «loco».
+Fuentes: 1) El Comercio, «Un Presidente de Ecuador fue declarado con incapacidad mental y salió del poder el 7 de febrero de 1997» (2026) + Wikipedia «Abdalá Bucaram»  2) Primicias (reparación de 200 millones y la CIDH, 2026) y Roanoke Times 7/2/1997 (voto 44-34, dos abstenciones). Primicias solo se leyó por el resumen de búsqueda (la página no dio texto limpio).
+Datos con cuidado: nadie de verdad dice nada (solo narrador). Se cuenta lo confirmado: 44 votos de 82 posibles, 44-34 y dos abstenciones; el motivo oficial fue «incapacidad mental»; no hubo dictamen médico (El Comercio). Wikipedia en inglés dice que el cargo detallado hablaba también de mal manejo económico y conducta indigna: no se contó para no alargar. Bucaram asumió el 10/8/1996 («seis meses»). «Subió el precio del gas» sale de El Comercio. La segunda presidenta (Rosalía Arteaga) no se nombra: es un títere genérico con faja. Bucaram vive: se evitó lo de sus procesos judiciales (sin difamar).
+
+== TEXTO ==
+Primera palabra: El
+Gancho (primera frase, literal): «El Congreso de Ecuador echó a su presidente por loco... y ningún médico lo examinó.»
+Tipo de gancho: dato imposible
+Estructura: gancho en el Congreso: Bucaram con la faja, sello LOCO, el médico con «SIN MÉDICO» (0-5,1 s) · Bucaram y su nombre, la pantalla con los carteles reales de la protesta («OYE LOQUITO…»), sello EL LOCO, «6 MESES», el balón de gas con la flecha de precio (5,2-12,5) · Quito, febrero de 1997: cartel, el diario «EL DIARIO» con la marcha real, la multitud, la foto del palacio (12,8-19,6) · otra vez el Congreso: «INCAPACIDAD MENTAL», tablero 44-34, «SIN EXAMEN MÉDICO», los tres diputados que se vuelven «LOS PSIQUIATRAS» (19,7-33,5) · dos presidentes con la silla y el sello (33,6-37,4) · helicóptero militar y foto de Panamá (37,5-41,8) · «US$ 200 MILLONES» y billetes (42,0-45,8) · la CIDH frente al Congreso, signo de pregunta y sello LOCO (45,9-53,7)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 5: ningún médico; «los psiquiatras»; dos presidentes a la vez; pide 200 millones; la CIDH le pide al Estado que explique
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): dato que remata (vuelve a «loco», como bucle suave)
+Frase de cierre (literal): «Y casi treinta años después, la CIDH le pidió a Ecuador... que explique por qué lo sacó... por loco.»
+Palabras totales: ≈135
+Emociones usadas en la voz: asombro, misterio, tension, burla, asombro, tension, resignado, burla, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07 (la de siempre; sonó natural)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola calle de papel de Quito con casitas de colores en las lomas: el Congreso Nacional (con bandera) → zona de Bucaram con la pantalla y el balón de gas → Quito, febrero (cartel, diario, multitud, foto del palacio) → de vuelta al Congreso → dos presidentes con una silla roja → helicóptero y Panamá → de vuelta al Congreso. Es el primer video en el que la cámara vuelve dos veces al mismo edificio (inicio-votación y final).
+Lugares y cómo se entra a cada uno: viaje de lado (la cámara corre) del Congreso a Bucaram (en «examinó»), al gas (en «subido»), a Quito (en «febrero»), al palacio (en «palacio») y de golpe de vuelta al Congreso (en «Congreso»); luego al lado de los presidentes (en «semana»), a Panamá (en «Panamá») y otra vez al Congreso (en «treinta»).
+Personajes dibujados (y a quién se parecen): Abdalá Bucaram (pelo negro con copete, bigote grueso, traje azul oscuro, corbata roja y faja tricolor; dibujo genérico, sin foto histórica libre disponible), una presidenta genérica con faja, un médico con bata y estetoscopio, 3 diputados que se visten de psiquiatras (bata, lentes, estetoscopio), un títere de la CIDH (traje azul, sin cara real) y una multitud de siluetas con ollas.
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · Palacio de Carondelet, Quito (Wikimedia Commons, Cayambe, CC BY-SA 3.0) se levanta en «palacio» (~17,5 s); skyline de Ciudad de Panamá (Wikimedia Commons, JurriaanH, CC BY-SA 3.0) en «Panamá» (~41,3 s). Fuente chiquita abajo de cada una.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · «Protests against President Abdalá Bucaram - Ministry of National Defense Collection - 1997» (Cinemateca Nacional del Ecuador, YouTube, KNAm52VXuQ4): segundo 0-3,2 (señoras con ollas y carteles) dentro de la foto del diario «EL DIARIO» (14,6-16,8 s, hasta que la cámara se va) y segundo 30,6-33,8 (carteles «OYE LOQUITO…» y «PUEBLO LEVÁNTATE») en una pantalla sobre patas (7,5-10,8 s). Audio original al 35 %. Fuente chiquita en el diario y en la pantalla. (El clip trae el logo de la Cinemateca en una esquina.)
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo, borde tinta, y=1580, sin «...» ni «:».
+Música / efectos: historia.mp3 al 32 % con sidechain a la voz; 43 efectos (carton-pone en cada títere, papel-despliega en carteles/fotos/diario, golpe-seco en cada sello, pop en cifras y plazas, whoosh-cine en los viajes largos, whoosh-grave en el helicóptero, papel-swish en los billetes, riser antes del «?», golpe-grave al final en «loco»). −14,3 LUFS.
+Portada (escena y titular): el voto (segundo 28,9): Bucaram asustado frente al Congreso con «INCAPACIDAD MENTAL» y «44–34», sin subtítulo; placas «LO ECHARON POR LOCO» (amarilla) y «¿SIN NINGÚN MÉDICO?» (tinta). portada_ms 28900.
+Texto de la publicación: «44 votos contra 34 y ningún médico: así Ecuador echó a su presidente por «loco».» + «Fuentes: El Comercio · Primicias · Roanoke Times (1997)» + #Ecuador #Bucaram #historiareal #política #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: clip_entra, texto_pub, primera_palabra
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · ★ Primera palabra: el/la + cosa · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · ★ Cómo entra lo real: diario o pantalla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): la forma de 004 (dato imposible, cronológico, 3 o más giros, solo narrador, cierre con dato, mundo continuo, sellos o cifras en cada giro, música y volumen de siempre, 50-60 s, ritmo rápido 1.07), con lo real dentro del mundo y la fuente chiquita.
+Lo nuevo que se probó en este video:
+  1. clip_entra · mezcla → diario o pantalla: los dos clips reales entran dentro de un diario y de una pantalla sobre patas (nunca probado).
+  2. texto_pub · afirmación que intriga → cifra: «44 votos contra 34 y ningún médico…» abre con números.
+  3. primera_palabra · este/esta → el/la + cosa: «El Congreso de Ecuador…» (en vez de «Este hombre…»).
+  Extra no medido: cierre que vuelve a «loco» con un sello grande sobre el Congreso (bucle suave) y primer video con la cámara volviendo dos veces al mismo edificio.
+Hipótesis (qué espero que pase): empezar por la institución y no por el hombre da un gancho más de escándalo; la cifra en el texto atrae a quien lee antes de ver; la pantalla y el diario con la protesta real le dan peso de noticia. Riesgo: la política de Ecuador pesa menos fuera de Ecuador, y los dos viajes largos de la cámara pueden marear.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 029. El presidente al que declararon loco · Quito, Ecuador, febrero de 1997
+# Fuentes: 1) El Comercio, «Un Presidente de Ecuador fue declarado con incapacidad mental y salió del poder el 7 de febrero de 1997» (2026) + Wikipedia «Abdalá Bucaram»  2) Primicias, «Abdalá Bucaram… reparación por destitución» (2026) y Roanoke Times (7/2/1997, voto 44-34, dos abstenciones)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El Congreso de Ecuador echó a su presidente por *loco*... y ningún médico lo examinó.
+NARRADOR [misterio]: Se llamaba Abdalá Bucaram, y todos le decían el Loco. Llevaba solo seis meses en el cargo... y había subido el precio del gas.
+NARRADOR [tension]: En febrero de mil novecientos noventa y siete, miles de personas marcharon hacia el palacio de gobierno, en Quito.
+NARRADOR [burla]: Y el Congreso encontró la salida: la Constitución permitía destituir al presidente por incapacidad *mental*.
+NARRADOR [asombro]: Votaron cuarenta y cuatro contra treinta y cuatro. Sin ningún examen médico... y a los diputados les apodaron *los psiquiatras*.
+NARRADOR [tension]: Esa misma semana, Ecuador llegó a tener dos *presidentes* a la vez.
+NARRADOR [resignado]: Bucaram salió del palacio en un helicóptero militar... y se exilió en Panamá.
+NARRADOR [burla]: Hoy pide doscientos millones de dólares de reparación.
+NARRADOR [cierre]: Y casi treinta años después, la CIDH le pidió a Ecuador... que *explique* por qué lo sacó... por loco.
+
+== CÓMO SE ARMÓ ==
+1. Historia: hoy.md del 04/12 (tarea 1) traía la #2 «El presidente al que declararon loco»; ya_hecho.py solo dio coincidencias falsas («Ecuador» en otras). Se confirmaron los datos en El Comercio, Wikipedia (es/en), Roanoke Times y el resumen de Primicias.
+2. Material: yt-dlp (node) del video de la Cinemateca Nacional del Ecuador a 480p; se cortaron dos tramos de 3,2 s a fotogramas 640x360 (clips/protesta y clips/cartel) y su audio. Las dos fotos vienen de Wikimedia Commons (miniaturas de 1280 px). Se descartó la única foto de Bucaram en Commons (reciente, con una persona desenfocada y de baja resolución): el personaje es un dibujo genérico con faja.
+3. Voz: voces.py qwen rapido 1.07 → 53,7 s (9 líneas).
+4. Película: plantilla.html reescrita sobre la base: congreso(), titere() con persona() ampliada (pelo, faja, bata, lentes, estetoscopio, corbata), placa() y poste() para sellos y carteles, pantalla() y diario() con el clip adentro, fotoPoste(), multitud(), helicoptero(), billetes(). La cámara es una lista de puntos y se mueve hasta 1,1 s. construir.py: 43 efectos y audio de los clips al 35 %.
+5. Lo que se vio mal y se arregló: Bucaram y el médico cortados en los bordes (se alejó la cámara a z 0,72 y se acercaron); «EL LOCO» pisaba la pantalla (se subió); «6 MESES» y «EL LOCO» se tocaban (6 MESES sobre la cabeza); el Bucaram del viaje salía junto a la presidenta mientras la cámara corría (los dos presidentes y la silla se hunden antes del viaje y Bucaram sube después); restos diminutos de sellos al irse (umbral de 0,06).
+6. Render: hyperframes 0.8.33, ~1 min 28 s, 1612 cuadros, revisar_celeste 0 vacíos, ffmpeg sin errores, duración 53,73 s, −14,3 LUFS. Se miraron las 5 hojas (un fotograma por segundo) y la hoja de 33 a 45 s otra vez tras el último arreglo.
+7. Portada: snapshot del segundo 28,9 con subs() comentado en index.html y portada.py (sin subir la escena).
+8. Programado: npm run programar --probar y luego real, viernes 4/12 08:24.

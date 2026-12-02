@@ -1,0 +1,12 @@
+# 029. El presidente al que declararon loco · Quito, Ecuador, febrero de 1997
+# Fuentes: 1) El Comercio, «Un Presidente de Ecuador fue declarado con incapacidad mental y salió del poder el 7 de febrero de 1997» (2026) + Wikipedia «Abdalá Bucaram»  2) Primicias, «Abdalá Bucaram… reparación por destitución» (2026) y Roanoke Times (7/2/1997, voto 44-34, dos abstenciones)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El Congreso de Ecuador echó a su presidente por *loco*... y ningún médico lo examinó.
+NARRADOR [misterio]: Se llamaba Abdalá Bucaram, y todos le decían el Loco. Llevaba solo seis meses en el cargo... y había subido el precio del gas.
+NARRADOR [tension]: En febrero de mil novecientos noventa y siete, miles de personas marcharon hacia el palacio de gobierno, en Quito.
+NARRADOR [burla]: Y el Congreso encontró la salida: la Constitución permitía destituir al presidente por incapacidad *mental*.
+NARRADOR [asombro]: Votaron cuarenta y cuatro contra treinta y cuatro. Sin ningún examen médico... y a los diputados les apodaron *los psiquiatras*.
+NARRADOR [tension]: Esa misma semana, Ecuador llegó a tener dos *presidentes* a la vez.
+NARRADOR [resignado]: Bucaram salió del palacio en un helicóptero militar... y se exilió en Panamá.
+NARRADOR [burla]: Hoy pide doscientos millones de dólares de reparación.
+NARRADOR [cierre]: Y casi treinta años después, la CIDH le pidió a Ecuador... que *explique* por qué lo sacó... por loco.
