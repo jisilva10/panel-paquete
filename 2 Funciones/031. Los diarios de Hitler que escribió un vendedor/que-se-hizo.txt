@@ -5,60 +5,88 @@ QUÉ SE HIZO · 031. Los diarios de Hitler que escribió un vendedor
 Número: 031
 Título: Los diarios de Hitler que escribió un vendedor
 Nombre en el panel: 031. Los diarios de Hitler que escribió un vendedor
-Creado: 2026-12-03
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-03 (tarea 1 de la PC, con adelanto: DIA 2026-12-05, VIDEO 1)
+Hora programada: 2026-12-05 19:10 (Ecuador · sábado) · franja noche (18-20), sugerida 19:00
+Duración (s): 58.3
+Tipo: golpe/estafa
+Tema en una frase: En 1983 la revista alemana Stern pagó 9,3 millones de marcos por 60 cuadernos «escritos por Hitler»; los había escrito Konrad Kujau, un vendedor de recuerdos de la guerra de Stuttgart, con cuadernos baratos, té para envejecerlos y golpes contra la mesa; el periodista Gerd Heidemann se los compró; el historiador Hugh Trevor-Roper dijo que eran verdaderos («¿quién falsificaría sesenta, si con seis bastaba?»); el laboratorio del Archivo Federal encontró que el papel brillaba con luz ultravioleta como papel moderno y que las tapas tenían un hilo de poliéster que no se fabricaba antes de 1953; en la tapa, las iniciales decían «FH» en vez de «AH» (letras de plástico mal elegidas); los dos fueron presos más de cuatro años y Kujau, al salir, abrió una galería para vender cuadros falsos de Dalí y Miró firmados con su propio nombre.
+Por qué debería enganchar: «la revista pagó 9 millones por los diarios de Hitler y los escribió un vendedor» se entiende en un segundo; estafa en Europa contada en tono chistoso (las dos cosas van ganando en el laboratorio); remate con una ironía real (firma con su propio nombre).
+Fuentes: 1) Wikipedia «Hitler Diaries» (con Robert Harris, «Selling Hitler», 1986)  2) Britannica «Hitler Diaries». Fotos: Hugh Trevor-Roper 1975 (Rob Mieremet / Anefo, Nationaal Archief, CC BY-SA, Wikimedia), Kujau en su galería 1992 (Achim Necker, CC BY-SA, Wikimedia). Clips: rueda de prensa y cuadernos de Stern 1983 y Kujau firmando en TV 1985 (archivo de la ZDF subido a YouTube: 9a8MJl5duss y pRd39N0sxTc).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Esta
+Gancho (primera frase, literal): «Esta revista pagó nueve millones de marcos por los diarios secretos de Hitler... y los había escrito un vendedor de Stuttgart.»
+Tipo de gancho: dato imposible
+Estructura: gancho en Hamburgo (0-7,6 s) · Kujau en su tienda de Stuttgart: cuadernos, la letra, el té y los golpes (7,8-19,1 s) · el periodista compra hasta 60 (19,2-24,5 s) · la cámara entra por un cuaderno al estudio del historiador: «verdaderos» y 60 contra 6 (24,6-30,5 s) · GIRO: el laboratorio con luz ultravioleta y el hilo de 1953, sello FALSOS (30,7-38,4 s) · la tapa gigante: AH fantasma → FH con círculo rojo (38,5-44,5 s) · cárcel, +4 AÑOS (44,6-48,6 s) · cierre en la galería (49,0-56,8 s) · final quieto hasta 58,3 s
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 1 (PRUEBA) · el laboratorio prueba que son falsos (papel moderno + hilo de 1953) y la tapa decía FH. La cárcel y la galería son consecuencia y remate, no giros nuevos.
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador (cita, traducida, la frase real de Trevor-Roper: «¿Quién iba a falsificar sesenta, si con seis bastaba?»). Los títeres no hablan.
+Cierre (estilo): dato que remata (ironía real)
+Frase de cierre (literal): «Y al salir, Kujau abrió una galería... para vender cuadros falsos de Dalí y Miró, firmados con su propio nombre.»
+Palabras totales: 155 (en la voz final; el guion original tenía 175)
+Emociones usadas en la voz: misterio, confidencial, burla, confidencial, asombro, alarma, burla, resignado, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola calle de papel que va de Hamburgo a Stuttgart y sigue: edificio de la revista Stern (cortado, se ve la oficina; letrero rojo con estrella) → tienda «RECUERDOS · KUJAU» (estante con casco viejo, radio y medallas, sin símbolos; escritorio) → estudio del historiador (biblioteca de colores) → laboratorio «ARCHIVO FEDERAL» → la tapa gigante del cuaderno → la cárcel → «GALERÍA KUJAU».
+Lugares y cómo se entra a cada uno: arranca en el cielo y CAE a la revista (prueba) → paneo a la tienda en «Stuttgart» → la cámara se mete por la tapa negra de un cuaderno del escritorio y sale por otro cuaderno en el estudio del historiador → paneo al laboratorio → la tapa → la cárcel → la galería (paneos suaves de ~1 s).
+Personajes dibujados (y a quién se parecen): Konrad Kujau como en la TV de 1985 (calvo arriba con los costados canosos, bigote gris, chaqueta de cuero marrón, suéter rojo y cuello blanco); Gerd Heidemann como en la rueda de prensa de 1983 (pelo castaño con entradas, anteojos gruesos negros, traje gris, corbata bordó); Hugh Trevor-Roper como en su foto de 1975 (pelo rizado gris claro, anteojos gruesos, traje oscuro); el jefe de la revista (sin nombre, traje azul). A Hitler no se lo dibuja y no hay ningún símbolo nazi: solo los cuadernos negros con el sello rojo (como los de verdad) y las letras doradas.
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · Trevor-Roper 1975 (Anefo/Wikimedia) se levanta en «historiador» (~25,5-30,6 s) · Kujau en su galería 1992 (A. Necker/Wikimedia) se levanta en «galería» (~51,9 s hasta el final).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · Kujau imitando firmas con un marcador en la TV de 1985 (3,3 s, 12,3-15,2 s, en «letra»; recortado dentro del borde de TV del que lo subió) · los cuadernos negros de verdad sobre la mesa de Stern, 1983 (1,65 s del original a 0,7× = 2,35 s, en «sesenta»). Los dos entran como foto que se levanta del suelo en su estaca, con la fuente chiquita abajo. Total reales: 4.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...», «:» ni asteriscos.
+Música (cuál y a qué volumen): historia.mp3 (la de siempre) desde su segundo 12, al 32 %, se aparta de la voz (sidechain) y cae en los 2 s finales.
+Efectos de sonido (cuántos y en qué palabras): 14 · whoosh-grave al caer (0 s), papel-despliega al aterrizar, carton-pone en «nueve», papel-aletea en «Stuttgart», papel-despliega al levantarse el clip de la firma, golpe-seco en «golpeó» y en «mesa», whoosh-cine al entrar por el cuaderno, carton-pone en «verdaderos», riser antes de «brillaba», golpe-grave con el sello FALSOS, pop en «efe», carton-pone en «presos», papel-aletea en «galería».
+Audio original de los clips: bajito (35 %) en el clip de la firma (el estudio de TV de 1985). El clip de los cuadernos va mudo: su audio era la narración en alemán de un documental, no el original.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con respiración; una entrada por objeto (zoom ×9,5 a la tapa negra de un cuaderno en Stuttgart → sale de otro cuaderno en Inglaterra, 24,3 s); sacudidas cortas cuando golpea los cuadernos contra la mesa. Planos nuevos cada 2-4 s.
+El primer segundo (qué se ve y qué se mueve): PRUEBA «cámara que cae al lugar»: en 0 s se ve cielo con nubes y el edificio chiquito abajo; en 0,85 s la cámara cae (zoom 0,45 → 1,1, las nubes suben) y aterriza sobre la oficina de la revista con un saltito; el jefe ya está detrás del escritorio.
+Letreros: DM 9.300.000 (sello en «nueve»), contador de cuadernos 1→60, VERDADEROS ✓, 60 y 6, PAPEL MODERNO, HILO DE 1953 (no existía en la guerra), sello FALSOS, AH→FH en la tapa, +4 AÑOS, FIRMA: KUJAU, y las firmas «Kujau» que se escriben en los cuadros. Son más que «pocos»: quedó anotado «sello o cifra en cada giro».
+Portada (escena y titular): el clímax: la tapa gigante con «FH» y el círculo rojo en la F (43,45 s, index sin subtítulos y hyperframes snapshot). No hay caras en esa escena: las placas van debajo de la tapa. PRUEBA titular «dos afirmaciones»: «PAGARON 9 MILLONES» (amarilla) y «Y LOS ESCRIBIÓ UN VENDEDOR» (tinta). portada_ms 43450.
+Texto de la publicación: «Una revista pagó 9 millones por los diarios secretos de Hitler. Los había escrito un vendedor.» (afirmación que intriga, 93 caracteres; es el título de YouTube), más la línea de fuentes y 5 hashtags.
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: portada_titular, giros, arranque
+Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · ★ Giros: 1 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · ★ El primer segundo: cámara que cae al lugar · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · ★ Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: noche (18-20)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 004 (Lustig, 0,89, el mejor): estafa en Europa contada en tono chistoso, «Este/Esta» + dato imposible, cronológico, cierre «dato que remata» con ironía documental (el acta de Lustig → la firma de Kujau), sellos y cifras en pantalla, voz rápida a 1.07, 50-60 s, noche. De 009 (Midgley, 0,87): un objeto que se repite toda la historia (el cuaderno negro) y la cámara que entra por un objeto.
+Lo nuevo que se probó en este video:
+- giros · 2 → 1 · la única vez (012) quedó abajo, pero con una historia floja: aquí un solo giro fuerte (el laboratorio + la tapa FH) en una historia que ya gana por tema. ¿Un solo giro grande alcanza o hacen falta varios?
+- arranque · algo cae o aparece de golpe → cámara que cae al lugar · nunca probado: la cámara cae del cielo al edificio en 0,85 s. ¿Un movimiento de cámara en el primer segundo retiene más que un objeto que cae?
+- portada_titular · afirmación + pregunta → dos afirmaciones · solo 004 la usó (0,89). ¿Dos afirmaciones secas venden mejor el clic que una pregunta?
+Sin querer (no es prueba): la voz salió de 67 s; para quedar en 50-60 se cortó de la grabación la línea de la rueda de prensa («En abril de 1983, la revista los anunció al mundo», con su clip) y la frase «Kujau compró letras de plástico y agarró la equivocada». Letreros quedaron en «sello o cifra en cada giro» en vez de «pocos».
+Hipótesis (qué espero que pase): estafa + Europa + chistoso, con una cifra clara en el gancho, debería quedar arriba con 004; si queda abajo, el «1 giro» es el primer sospechoso (o el tema Hitler en YouTube, que ya frenó la guerra en 005).
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 031. Los diarios de Hitler que escribió un vendedor · Konrad Kujau, Gerd Heidemann y la revista Stern · Stuttgart → Hamburgo (abril-mayo de 1983)
+# Fuentes: 1) Wikipedia «Hitler Diaries» (con Robert Harris, «Selling Hitler», 1986): 60 cuadernos falsificados por Konrad Kujau (1981-1983), comprados por Stern por 9,3 millones de marcos; Kujau vendía recuerdos nazis en Stuttgart; cuadernos baratos de Berlín Este, té para envejecerlos y golpes contra el escritorio; letras de plástico «FH» en vez de «AH»; Trevor-Roper dijo que eran auténticos y luego «¿quién falsificaría sesenta volúmenes si seis bastaban?»; rueda de prensa del 25/4/1983; el Bundesarchiv: papel con un blanqueador fluorescente y poliéster en las tapas que no se fabricaba antes de 1953 (6/5/1983); julio de 1985: 4 años y 8 meses para Heidemann, 4 años y 6 meses para Kujau; al salir abrió una galería en Stuttgart y vendía «falsificaciones» de Dalí y Miró firmadas con su propio nombre.  2) Britannica «Hitler Diaries»: 9,3 millones de marcos, las iniciales «FH» en vez de «AH», Kujau 4 años y medio de cárcel.
+# (La voz salió de 67 s: se cortaron de la grabación la línea de la rueda de prensa y la frase «Kujau compró letras de plástico y agarró la equivocada» para quedar en 58 s.)
+# Solo narrador. La única frase real citada es la de Trevor-Roper (traducida tal cual). A Hitler no se lo dibuja ni se muestra ningún símbolo nazi: solo sus cuadernos.
+NARRADOR [misterio]: Esta revista pagó *nueve millones* de marcos por los diarios secretos de Hitler... y los había escrito un vendedor de Stuttgart.
+NARRADOR [confidencial]: Konrad Kujau vendía recuerdos de la guerra. Compró cuadernos baratos, copió la letra... y se puso a escribir.
+NARRADOR [burla]: Para que se vieran viejos, les echó *té*... y los golpeó contra la mesa.
+NARRADOR [confidencial]: Un periodista de la revista Stern se los fue comprando... hasta juntar *sesenta* cuadernos.
+NARRADOR [asombro]: Y un historiador famoso dijo que eran *verdaderos*. ¿Quién iba a falsificar sesenta, si con seis bastaba?
+NARRADOR [alarma]: Pero en el laboratorio, el papel brillaba como papel moderno... y las tapas tenían un hilo que no existía antes de mil novecientos cincuenta y tres.
+NARRADOR [burla]: Y en la tapa, las iniciales de Hitler no decían a, hache... decían *efe*, hache.
+NARRADOR [resignado]: Los dos terminaron presos, más de cuatro años cada uno.
+NARRADOR [cierre]: Y al salir, Kujau abrió una galería... para vender cuadros falsos de Dalí y Miró, firmados con su propio nombre.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: laboratorio --dia auto --reservar tarea1 → DIA 2026-12-05 VIDEO 1. Paso 1 del 03/12 hecho aquí (ganadores, laboratorio --guardar, aprendizajes, estilo) y hoy.md del 05/12 (#2 túnel del Chapo, crimen; #3 Petrov, persona increíble; reservas Knight Capital y ajedrez en el Chimborazo). ya_hecho: Poyais (013) y Garbo (015) ya estaban hechos → descartados y tachados en el banco; Kujau, Chapo y Petrov nuevos. Datos de Wikipedia leídos por la API y confirmados en Britannica (FH, 9,3 millones, 4 años y medio).
+2. Material: fotos por la API de Commons (curl con User-Agent propio; el primer intento a thumb.wikimedia.org devolvió HTML, el segundo a upload.wikimedia.org/…/thumb anduvo). yt-dlp necesitó «--js-runtimes node» (sin eso: «Requested format is not available»). El noticiero de la WDR del 25/4/1983 era una foto fija con radio: no sirvió como clip. El video de «Kylt.» (ZDF) tiene texto quemado abajo («Sensationsautor…») y el logo arriba: se recortó crop=460:210:85:55. Su audio es narración de documental → mudo. El de Gottschalk 1985 trae un borde de TV del que lo subió: crop=490:280:55:35.
+3. Voz: la tarjeta estaba ocupada por un juego (Rainbow Six, 4,4 GB): voces.py con QWEN_DISPOSITIVO=cpu, ~3 min por línea (≈30 min). Salió de 67,3 s. Se cortó a mano la línea 6 entera y la segunda frase de la línea 8 (numpy + soundfile, con fundido de 15 ms), se corrieron los tiempos de las palabras y la boca. Ojo: la alineación de la línea 8 estaba corrida (Whisper oyó «Kujau compró…» después del primer corte): se buscó el silencio con la energía en ventanas de 50 ms y se volvió a cortar en 44,72-45,50 s; se comprobó con Whisper que dice «…decían FH. Los dos terminaron presos». tiempos-qwen.json salió otra vez en cp1252 (construir.py lo lee en los dos).
+4. Película: plantilla.html nueva entera: muneco() genérico con parecidos (KUJAU, HEIDE, TREVOR, JEFE), cuaderno(), bolsaPlata(), sello(), real() (foto o clip que se levanta con la fuente chiquita, que se achica sola si no cabe), luzUV() que oscurece todo el mundo y deja brillar la hoja. Se probó primero con tiempos falsos y hyperframes snapshot (2 tandas) mientras la voz se generaba.
+5. Arreglos vistos en snapshots y hojas (2 renders): los carteles de ciudad en estaca salían cortados en el borde → se pasaron a la fachada; la foto de Trevor-Roper tapaba su brazo → más a la derecha; «60» y «6» pegados → separados y VERDADEROS se va antes; el laboratorio amontonado (PAPEL MODERNO + lupa + HILO + FALSOS) → FALSOS se estampa sobre la hoja y PAPEL MODERNO se va al entrar la lupa; los barrotes tapaban el letrero CÁRCEL; el clip de los cuadernos tapaba al periodista → a TIENDA+820; en la tapa asomaba el borde del laboratorio → todo lo de después corrido 300 px.
+6. Revisión final: 5 hojas (1 fotograma por segundo) limpias, revisar_celeste.py: 1749 cuadros, 0 vacíos; ffmpeg sin errores; 58,3 s; −14,6 LUFS. Programado con --probar y después de verdad: IG + TikTok + YouTube, sábado 05/12 19:10.

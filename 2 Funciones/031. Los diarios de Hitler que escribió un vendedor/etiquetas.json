@@ -16,7 +16,7 @@
  "camara": "paneo suave",
  "reales": "4-5",
  "clip_entra": "foto que se levanta",
- "texto_pantalla": "pocos",
+ "texto_pantalla": "sello o cifra en cada giro",
  "arranque": "cámara que cae al lugar",
  "subtitulos": "Lilita 84 px abajo",
  "musica": "historia (la de siempre)",
@@ -38,8 +38,10 @@
   "giros",
   "arranque"
  ],
- "novedad": "",
+ "novedad": "la voz salió de 67 s y se recortó la grabación (sin la línea de la rueda de prensa ni la frase de las letras de plástico); letreros: quedaron 9 (más que «pocos»)",
  "edicion": "una calle de papel de Hamburgo a Stuttgart: la cámara cae del cielo a la revista, entra por la tapa negra de un cuaderno al estudio del historiador; laboratorio con luz ultravioleta; la tapa gigante con «FH»; cierre en la galería de Kujau",
  "dia": "2026-12-05",
- "hora_sugerida": "19:00"
+ "hora_sugerida": "19:00",
+ "portada_ms": 43450,
+ "duracion_s": 58.3
 }
