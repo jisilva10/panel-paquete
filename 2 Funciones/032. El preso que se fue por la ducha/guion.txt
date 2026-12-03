@@ -1,0 +1,12 @@
+# 032. El preso que se fue por la ducha · México, 11/7/2015
+# Fuentes: 1) PBS Frontline, «Drug Kingpin "El Chapo" Guzmán Escapes Prison For a Second Time» (12/7/2015) + NPR (16/7/2015, la cámara con dos puntos ciegos por privacidad)  2) Al Jazeera, «Mexican kingpin in brazen escape via elaborate tunnel» (13/7/2015) + BBC Mundo vía El Mostrador (13/7/2015). Recaptura y la película: NBC News y El Universal (9/1/2016, la procuradora Arely Gómez).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Dos mil quince. Un preso entra a bañarse en la cárcel más segura de México... y sale a un kilómetro y medio de ahí.
+NARRADOR [misterio]: Era Joaquín Guzmán, el Chapo, uno de los narcos más buscados del mundo, encerrado en el penal del Altiplano.
+NARRADOR [confidencial]: Una cámara lo vigilaba día y noche. Bueno, casi... la ducha no se veía, para darle privacidad.
+NARRADOR [tension]: La noche del once de julio, se agachó detrás del muro de la ducha... y nunca volvió a salir.
+NARRADOR [asombro]: Debajo había un hueco de cincuenta centímetros, una escalera de diez metros... y un túnel con luz, aire y una *moto* sobre rieles.
+NARRADOR [burla]: Se fue en moto por debajo de la tierra, hasta una casa en obra. Cuando los guardias entraron, solo encontraron el *hueco*.
+NARRADOR [asombro]: Y no era su primera fuga. En dos mil uno ya se había escapado de otra cárcel... escondido en un carrito de ropa sucia.
+NARRADOR [tension]: Esta vez lo buscaron casi seis meses, hasta que lo atraparon en Los Mochis, Sinaloa.
+NARRADOR [cierre]: Y según la procuradora, una pista importante fue que quería hacer... una *película* de su vida.

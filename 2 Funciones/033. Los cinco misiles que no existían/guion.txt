@@ -1,0 +1,11 @@
+# 033. Los cinco misiles que no existían · Serpujov-15 (cerca de Moscú), 26 de septiembre de 1983
+# Fuentes: 1) BBC News, Pavel Aksenov, «Stanislav Petrov: The man who may have saved the world» (26/09/2013, entrevista del Servicio Ruso de la BBC)  2) Wikipedia, «1983 Soviet nuclear false alarm incident» y «Stanislav Petrov» (consultadas 03/12/2026)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [tension]: Este hombre tenía cinco misiles nucleares en la pantalla... y dijo que era un *error*.
+NARRADOR [misterio]: Unión Soviética, mil novecientos ochenta y tres. De madrugada, Stanislav Petrov vigila la alarma de misiles.
+NARRADOR [alarma]: Suena la sirena. Estados Unidos lanzó un misil... otro... hasta *cinco*.
+NARRADOR [tension]: Si él levantaba el teléfono y confirmaba, podía empezar una guerra nuclear.
+NARRADOR [confidencial]: Contó que se sentía sentado en una sartén caliente... y reportó una *falla* del sistema.
+NARRADOR [asombro]: Tenía razón. Era el sol, reflejado en las nubes.
+NARRADOR [cierre]: ¿Y su premio? Un regaño... por errores en el *cuaderno* de guardia.
+NARRADOR [confidencial]: Síguenos, que aquí hay más historias así.

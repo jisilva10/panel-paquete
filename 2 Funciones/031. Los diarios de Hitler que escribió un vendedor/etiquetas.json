@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "golpe/estafa",
+ "epoca": "siglo XX",
+ "region": "Europa",
+ "tono": "chistoso",
  "gancho": "dato imposible",
  "primera_palabra": "este/esta",
  "desarrollo": "cronológico",
@@ -39,7 +39,7 @@
   "arranque"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "una calle de papel de Hamburgo a Stuttgart: la cámara cae del cielo a la revista, entra por la tapa negra de un cuaderno al estudio del historiador; laboratorio con luz ultravioleta; la tapa gigante con «FH»; cierre en la galería de Kujau",
  "dia": "2026-12-05",
  "hora_sugerida": "19:00"
 }

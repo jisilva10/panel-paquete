@@ -1,5 +1,13 @@
-# 031. Los diarios de Hitler que escribió un vendedor
-# Fuentes: 1) …  2) …
-# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
-# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
-NARRADOR [misterio]: …
+# 031. Los diarios de Hitler que escribió un vendedor · Konrad Kujau, Gerd Heidemann y la revista Stern · Stuttgart → Hamburgo (abril-mayo de 1983)
+# Fuentes: 1) Wikipedia «Hitler Diaries» (con Robert Harris, «Selling Hitler», 1986): 60 cuadernos falsificados por Konrad Kujau (1981-1983), comprados por Stern por 9,3 millones de marcos; Kujau vendía recuerdos nazis en Stuttgart; cuadernos baratos de Berlín Este, té para envejecerlos y golpes contra el escritorio; letras de plástico «FH» en vez de «AH»; Trevor-Roper dijo que eran auténticos y luego «¿quién falsificaría sesenta volúmenes si seis bastaban?»; rueda de prensa del 25/4/1983; el Bundesarchiv: papel con un blanqueador fluorescente y poliéster en las tapas que no se fabricaba antes de 1953 (6/5/1983); julio de 1985: 4 años y 8 meses para Heidemann, 4 años y 6 meses para Kujau; al salir abrió una galería en Stuttgart y vendía «falsificaciones» de Dalí y Miró firmadas con su propio nombre.  2) Britannica «Hitler Diaries»: 9,3 millones de marcos, las iniciales «FH» en vez de «AH», Kujau 4 años y medio de cárcel.
+# Solo narrador. La única frase real citada es la de Trevor-Roper (traducida tal cual). A Hitler no se lo dibuja ni se muestra ningún símbolo nazi: solo sus cuadernos.
+NARRADOR [misterio]: Esta revista pagó *nueve millones* de marcos por los diarios secretos de Hitler... y los había escrito un vendedor de Stuttgart.
+NARRADOR [confidencial]: Konrad Kujau vendía recuerdos de la guerra. Compró cuadernos baratos, copió la letra... y se puso a escribir.
+NARRADOR [burla]: Para que se vieran viejos, les echó *té*... y los golpeó contra la mesa.
+NARRADOR [confidencial]: Un periodista de la revista Stern se los fue comprando... hasta juntar *sesenta* cuadernos.
+NARRADOR [asombro]: Y un historiador famoso dijo que eran *verdaderos*. ¿Quién iba a falsificar sesenta, si con seis bastaba?
+NARRADOR [tension]: En abril de mil novecientos ochenta y tres, la revista los anunció al mundo.
+NARRADOR [alarma]: Pero en el laboratorio, el papel brillaba como papel moderno... y las tapas tenían un hilo que no existía antes de mil novecientos cincuenta y tres.
+NARRADOR [burla]: Y en la tapa, las iniciales de Hitler no decían a, hache... decían *efe*, hache. Kujau compró letras de plástico y agarró la equivocada.
+NARRADOR [resignado]: Los dos terminaron presos, más de cuatro años cada uno.
+NARRADOR [cierre]: Y al salir, Kujau abrió una galería... para vender cuadros falsos de Dalí y Miró, firmados con su propio nombre.
