@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-03 (día 10 · lo escribió la tarea 1, que hace el video 1 del 05/12)
+- 19 piezas con 48 h (sigue explorando). Arriba siguen 004 Lustig 0,89, 009 Midgley 0,87 y 003 hipopótama 0,75; abajo 017 Lascuráin 0,22 y 019 melaza 0,18 (la de «dos versiones» y hoja que pasa).
+- Ya van ganando dos palancas de historia: lugar **Europa** (0,69 contra 0,50 de EE. UU.) y tono **chistoso** (0,60). Por tema manda golpe/estafa (0,81) y error de millones (0,69); latinoamérica y política siguen abajo (0,49 / 0,40).
+- Lo poco probado que salió alto con 1 video: titular «dos afirmaciones» (0,89, el de Lustig), música suspenso (0,87), lista de 3 (0,87), ritmo medio (0,87). Lo que salió bajo: «dos versiones», hoja que pasa, texto en pregunta (0,18), pide compartir (0,22), silencio antes del giro (0,22).
+- La hora se emparejó (6 usos cada franja); noche tarde (21-23) es la más baja (0,45).
+- Por eso el 05/12 abre con una estafa europea en tono chistoso (los diarios falsos de Hitler) y prueba titular «dos afirmaciones», 1 solo giro (la vez anterior, 012, quedó abajo: se mide otra vez con una historia fuerte) y «cámara que cae al lugar» (nunca probada).
+
 ## 2026-12-02 (día 8 de producción)
 - Paso 1 del 02/12 hecho: 15 piezas con 48 h o más; sigue explorando. Tono «chistoso» va ganando (10 videos, 0,55); inventos y ciencia (0,86) y golpe/estafa (0,78) lideran por tema; la hora «mediodía» (0,63) sube.
 - 028 (plaga del baile, 04/12) prueba por primera vez el gancho «en medio del lío», la música «triste» (sintetizada en la PC) y la velocidad 1.00 de la voz.

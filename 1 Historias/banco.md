@@ -18,9 +18,9 @@ Columnas: tipo · por qué engancha · fuentes por confirmar. Se tacha cuando sa
 - ~~**El funeral de una pierna** · política · Santa Anna (México) enterró su pierna con honores militares. · Wikipedia, INAH~~ · video 2 del 25/11/2026
 - **El soldado que siguió peleando 29 años** · historia · Hiroo Onoda en la selva de Filipinas hasta 1974. · Wikipedia, NYT (obituario)
 - ~~**Sobrevivió a las dos bombas atómicas** · historia · Tsutomu Yamaguchi. · Wikipedia, The Guardian~~ · video 1 del 26/11/2026
-- **La plaga del baile (1518)** · misterio · cientos bailaron sin parar en Estrasburgo. · Wikipedia, History.com
+- ~~**La plaga del baile (1518)** · misterio · cientos bailaron sin parar en Estrasburgo. · Wikipedia, History.com~~ (028)
 - ~~**La inundación de melaza (Boston, 1919)** · absurdo trágico · una ola de melaza a 55 km/h. · Wikipedia, Smithsonian~~ (019, video 1 del 01/12)
-- **El espía que inventó 27 espías** · historia · Juan Pujol «Garbo», español, engañó a Hitler. · Wikipedia, MI5
+- ~~**El espía que inventó 27 espías** · historia · Juan Pujol «Garbo», español, engañó a Hitler. · Wikipedia, MI5~~ (015, 29/11)
 - ~~**Mike, el pollo sin cabeza** · absurdo · vivió 18 meses (1945-47). · Wikipedia, Smithsonian~~ (video 1 del 28/11)
 
 - ~~**El robo del siglo y el sándwich** · crimen · Amberes 2003, Notarbartolo; lo delató un sándwich con su ADN. · Wikipedia, National Geographic~~ · video 1 del 27/11/2026
@@ -32,8 +32,8 @@ Columnas: tipo · por qué engancha · fuentes por confirmar. Se tacha cuando sa
 ## Latinoamérica
 - ~~**Los hipopótamos de Escobar** · crimen + hoy · de 4 a más de 150 en Colombia. · Wikipedia, BBC Mundo~~ (video 3 del 01/12/2026)
 - ~~**Neil Armstrong en la Cueva de los Tayos (1976)** · Ecuador · el astronauta en una expedición a una cueva de Morona Santiago. · Wikipedia, El Comercio~~ (012, video 3 del 28/11)
-- **El presidente al que declararon loco** · política Ecuador · Bucaram, 1997, «incapacidad mental» votada por el Congreso. · Wikipedia, El Universo
-- **El Chapo y el túnel con moto** · crimen · fuga de 2015 por un túnel de 1,5 km. · Wikipedia, BBC
+- ~~**El presidente al que declararon loco** · política Ecuador · Bucaram, 1997, «incapacidad mental» votada por el Congreso. · Wikipedia, El Universo~~ (029)
+- **El Chapo y el túnel con moto** · crimen · fuga de 2015 por un túnel de 1,5 km. · Wikipedia, BBC · (elegida #2 del 05/12)
 
 ## Por buscar siempre
 - Tendencias del día: lo más buscado (Telemundo, Google Trends), UPI Odd News, noticias raras de Latinoamérica.
