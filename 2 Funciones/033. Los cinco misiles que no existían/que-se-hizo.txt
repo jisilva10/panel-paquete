@@ -6,59 +6,85 @@ Número: 033
 Título: Los cinco misiles que no existían
 Nombre en el panel: 033. Los cinco misiles que no existían
 Creado: 2026-12-03
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: 2026-12-05 08:37 (Ecuador) · sábado
+Duración (s): 38.8
+Tipo: persona increíble
+Tema en una frase: El 26/09/1983, en el búnker de alerta temprana Serpujov-15 (cerca de Moscú), el sistema soviético dice que Estados Unidos lanzó un misil y después cuatro más; el teniente coronel Stanislav Petrov, de turno, no lo confirma como ataque y reporta una falla del sistema; tenía razón (los satélites confundieron el sol reflejado en nubes altas con lanzamientos); días después lo regañaron oficialmente, no por la decisión sino por errores en el cuaderno de guardia; calló 10 años.
+Por qué debería enganchar: «cinco misiles nucleares en la pantalla... y dijo que era un error» se entiende en un segundo; el remate (lo regañaron por el cuaderno) es una ironía real y corta.
+Fuentes: 1) BBC News, Pavel Aksenov, «Stanislav Petrov: The man who may have saved the world» (26/09/2013, entrevista del Servicio Ruso de la BBC)  2) Wikipedia «1983 Soviet nuclear false alarm incident» y «Stanislav Petrov» (consultadas 03/12/2026).
+Datos con cuidado: Petrov no «apretó» ni dejó de apretar un botón: su trabajo era informar arriba por teléfono; se dice «si levantaba el teléfono y confirmaba». No avisó «a nadie» es falso (reportó una falla al cuartel), por eso el gancho dice «dijo que era un error». La frase de la sartén la dijo él a la BBC («I felt like I was sitting on a hot frying pan»); la cuenta el narrador, sin ponérsela en la boca al títere. El regaño (por errores en el registro, no por la decisión) está en la BBC. Él mismo dijo después que estaba 50-50: «Tenía razón» se refiere a que de verdad era una falsa alarma.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Este
+Gancho (primera frase, literal): «Este hombre tenía cinco misiles nucleares en la pantalla... y dijo que era un error.»
+Tipo de gancho: dato imposible
+Estructura: gancho en la sala: destello, cinco misiles de papel cruzan de golpe la pantalla de EE. UU. a la URSS, Petrov asustado, sello «¿ERROR?» (0-4.2 s) · afuera: la noche, el búnker de concreto con pasto, estrella roja y antena, cartel SERPUJOV-15; cuelga «UNIÓN SOVIÉTICA 1983» en «ochenta» y la foto real de Petrov (2016) se levanta en «Petrov» (4.3-9.3 s) · la cámara se mete por la ventanita de la puerta del búnker en «vigila» y queda frente a Petrov (9.3-11.3 s) · la sirena: baliza roja, la sala se tiñe de rojo, el televisor de la sala muestra la pantalla real soviética «ВРЕМЯ СТАРТА» en «lanzó»; misiles de uno en uno en «misil», «otro» y hasta «cinco» (11.4-16.7 s) · el teléfono rojo suena en «teléfono»; Petrov suda y frunce el ceño en «guerra nuclear» (16.8-21.1 s) · «sartén»: Petrov sube, se sienta en una sartén con fuego y tiembla; en «reportó» levanta el auricular; sello «FALLA» en «falla» (21.2-26.7 s) · giro 1: «Tenía razón» → la cámara sube al espacio: el sol, la Tierra con nubes y un satélite soviético que es un televisor viejo con paneles solares; el rayo del sol rebota en una nube y llega al satélite, que muestra las nubes reales (27.1-30.1 s) · giro 2 y cierre: vuelve a la sala; un dedo de jefe regaña a Petrov triste en «regaño» y aparece el cuaderno de guardia con errores en rojo en «cuaderno» (30.2-34.9 s) · llamado: el televisor muestra a Petrov de verdad (BBC News 2013) y un dedo aprieta el botón rojo «+ SEGUIR» en «Síguenos» (35.1-38.8 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · era el sol reflejado en las nubes · el único «premio» fue un regaño por el cuaderno de guardia
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «¿Y su premio? Un regaño... por errores en el cuaderno de guardia.» + llamado «Síguenos, que aquí hay más historias así.»
+Palabras totales: 97
+Emociones usadas en la voz: tension, misterio, alarma, tension, confidencial, asombro, cierre, confidencial
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07 (se entiende; 37.6 s de voz)
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): un solo lugar continuo: afuera la noche de Serpujov-15 (pinos, luna, búnker de concreto con pasto encima, estrella roja, antena parabólica, puerta con ventanita) · a su derecha el corte del búnker con la sala de control (paredes verde gris, tierra y pasto encima, baliza roja en el techo, la gran pantalla con el mapa de papel EE. UU.-URSS, un televisor viejo en la pared, mesa con panel de luces, teléfono rojo) · arriba, el espacio (la Tierra curva con nubes de papel, el sol, el satélite-televisor).
+Lugares y cómo se entra a cada uno: empieza dentro de la sala (gancho) → sale afuera en «Unión» → entra por la ventanita de la puerta en «vigila» (zoom ×6.5 y aparece la sala) → zoom al televisor en «lanzó» → al mapa en «misil» → al teléfono → a Petrov de cerca en «Contó» → sube al espacio en «razón» → baja a la sala en «premio» → se acerca al cuaderno → encuadre final del televisor, Petrov y el botón.
+Personajes dibujados (y a quién se parecen): Stanislav Petrov en 1983 (44 años): pelo castaño peinado de lado, bigote, cara alargada, orejas, uniforme azul gris de la Defensa Aérea con charreteras doradas y corbata (parecido a sus fotos de joven y al Petrov de la BBC, con pelo oscuro). Un brazo de jefe sin cara (el que regaña) y una mano genérica que aprieta el botón.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Petrov en la cocina de su casa en Fryazino, 03/07/2016 (Wikimedia Commons «Stanislaw-jewgrafowitsch-petrow-2016.jpg», CC BY-SA 4.0, Queery-54), se levanta del suelo afuera del búnker en «Petrov» (~8.9 s). Fuente «Foto: Wikimedia Commons · 2016».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3, todos por un TELEVISOR (prueba) · BBC Reel «The night the world almost ended» (quM5obcn8R0): s 54.5-57.5, el tablero soviético «ВРЕМЯ СТАРТА» (recortado para sacar el subtítulo quemado), en el televisor de la sala en «lanzó» (13.1-16.1 s) · BBC Reel, s 8-10.8, nubes vistas desde arriba (material del Centro Nuclear Federal Ruso), en el satélite-televisor en «nubes» (28.7-31 s) · BBC News «Stanislav Petrov, who averted possible nuclear war, dies at 77» (L7EmLf4Xlq0): s 1-4.5, Petrov de viejo hablando en su casa, en el televisor de la sala al final (35.3-38.8 s). Fuente chiquita debajo de cada televisor.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 al 32 % con sidechain a la voz.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega al inicio · pop en «cinco» · golpe-seco en «error», «cinco» (2.º) y «falla» · whoosh-corto en «Unión» · papel-despliega en «Petrov» · whoosh-cine al entrar por la ventanita · riser en «sirena» · pop en «misil» · cartón-pone en «sartén» · whoosh-grave al subir al espacio · cartón-cae en «cuaderno» · pop cuando se aprieta «+ SEGUIR». Sin golpes de cine al final. −14.8 LUFS.
+Audio original de los clips: bajito (35 %): solo el de Petrov (BBC News) al final, su voz en ruso debajo del narrador; los clips de BBC Reel no traen audio útil (narración en inglés), van mudos.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): la cámara entra por un objeto (la ventanita de la puerta del búnker) y viaja dentro de un solo mundo; un cambio de encuadre cada 2-3 s; paneo suave con respiración; temblor corto en «sirena» y en «sartén»; la sala se tiñe de rojo con la baliza mientras suena la alarma.
+El primer segundo (qué se ve y qué se mueve): destello blanco y los cinco misiles aparecen de golpe y cruzan el mapa, Petrov con ojos enormes.
+Portada (escena y titular): el clímax (Petrov sentado en la sartén con fuego, sudando, los misiles en la pantalla y el teléfono sonando, 23.9 s, snapshot sin subtítulos); placas «CINCO MISILES EN LA PANTALLA» (amarilla) y «¿Y DIJO QUE ERA UN ERROR?» (tinta). portada_ms 23900.
+Texto de la publicación: «En 1983 la pantalla marcó cinco misiles nucleares... y un solo hombre dijo que era un error.» + «Síguenos para más historias que no te vas a creer.» + fuentes + #StanislavPetrov #GuerraFria #historiareal #1983 #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: llamado, clip_entra, duracion
+Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · ★ Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · ★ Cómo entra lo real: televisor · Letreros en pantalla: pocos · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 30-40 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mañana (7-10)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): de 004 (Lustig, 0.89) y 009 (Midgley, 0.87): gancho «dato imposible» con «Este», cronológico, solo narrador, cierre «dato que remata» con ironía documentada (como el acta de Lustig), 2 giros, mundo de papel continuo con la cámara que entra por objetos, 4-5 reales, ritmo rápido 1.07, portada en el clímax. Se evitó lo de 017 y 019 (silencio antes del giro, dos versiones, hoja que pasa).
+Lo nuevo que se probó en este video:
+- llamado · no → pide seguir · probado 1 vez: «Síguenos, que aquí hay más historias así.» con un botón rojo «+ SEGUIR» que se aprieta (el único botón apretado de una historia sobre no confirmar un ataque).
+- clip_entra · foto que se levanta → televisor · nunca probado: los 3 clips entran por televisores viejos de papel (uno en la pared de la sala y el satélite que es un televisor).
+- duracion · 50-60 s → 30-40 s · probado 1 vez: 97 palabras, 38.8 s (el más corto de esta semana).
+Hipótesis (qué espero que pase): al ser corto, la retención media sube y el bucle (volver a verlo) también; el llamado a seguir debería subir seguidores frente a los videos sin llamado; los televisores ordenan lo real dentro del mundo sin tapar a los títeres. Riesgo: 38 s pueden dejar poco espacio para el «¿en serio?» del final.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 033. Los cinco misiles que no existían · Serpujov-15 (cerca de Moscú), 26 de septiembre de 1983
+# Fuentes: 1) BBC News, Pavel Aksenov, «Stanislav Petrov: The man who may have saved the world» (26/09/2013, entrevista del Servicio Ruso de la BBC)  2) Wikipedia, «1983 Soviet nuclear false alarm incident» y «Stanislav Petrov» (consultadas 03/12/2026)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [tension]: Este hombre tenía cinco misiles nucleares en la pantalla... y dijo que era un *error*.
+NARRADOR [misterio]: Unión Soviética, mil novecientos ochenta y tres. De madrugada, Stanislav Petrov vigila la alarma de misiles.
+NARRADOR [alarma]: Suena la sirena. Estados Unidos lanzó un misil... otro... hasta *cinco*.
+NARRADOR [tension]: Si él levantaba el teléfono y confirmaba, podía empezar una guerra nuclear.
+NARRADOR [confidencial]: Contó que se sentía sentado en una sartén caliente... y reportó una *falla* del sistema.
+NARRADOR [asombro]: Tenía razón. Era el sol, reflejado en las nubes.
+NARRADOR [cierre]: ¿Y su premio? Un regaño... por errores en el *cuaderno* de guardia.
+NARRADOR [confidencial]: Síguenos, que aquí hay más historias así.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #3 de hoy.md del 05/12 (la armó la tarea 1). Esta sesión (tarea 3, 03/12 a las 13:00, con adelanto) esperó a que llegara hoy.md por git (las 3 tareas arrancaron a la vez). ya_hecho.py: nuevo. Título cambiado de «El hombre que no apretó el botón» a «Los cinco misiles que no existían» (no hubo botón: era un teléfono).
+2. Material: BBC News 2013 (texto completo, con sus frases); clips con yt-dlp a 480p; el de BBC Reel trae subtítulos en inglés quemados, se usaron solo dos tramos recortados sin texto; foto de Commons.
+3. Voz: voces.py qwen rapido 1.07 → 37.6 s. Tardó ~1 h porque las 3 sesiones generaron voz a la vez y la tarjeta estaba ocupada por un juego abierto (Rainbow Six); voces.py esperó la tarjeta solo.
+4. Película: plantilla.html nueva (sala de control, afuera, espacio); persona() con pelo de raya al lado, orejas, charreteras, sudor; televisor() de papel que sirve para la sala y para el satélite; misiles por arcos con línea punteada; sartén con fuego; cuaderno; dedo que regaña; botón «+ SEGUIR». construir.py: 14 efectos y el audio de la BBC al 35 %.
+5. Lo que se vio mal en los fotogramas y se arregló: todo quedaba en la mitad de arriba con el piso vacío abajo (cámara más cerca, z 1.1-1.5); Petrov casi tapado por la mesa (subido 200 px); el cartel de 1983 tapaba «SERPUJOV-15» (cartel a la izquierda, luna a la derecha); la sartén y su fuego quedaban detrás de la mesa y detrás de la sartén (se pintan después); el cuaderno tapaba la cara de Petrov (a la derecha y más chico); la fuente de los televisores pisaba las perillas (debajo del televisor); el botón «+ SEGUIR» chocaba con el teléfono y al final Petrov salía cortado (botón más chico, cámara final más abierta).
+6. Render: hyperframes 0.8.33, ~1 min 15 s. revisar_celeste.py: 1165 cuadros, 0 vacíos. ffmpeg sin errores, 38.83 s. −14.8 LUFS. Se miraron las 4 hojas (2 fotogramas por segundo) en cada render.
+7. Portada: snapshot a 23.9 s con SUBS = false (solo para el snapshot) y portada.py.

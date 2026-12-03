@@ -92,8 +92,8 @@
           [M.entra - 0.01, 745, GY - 370, 4.2],      // se mete por la ventana de la celda
           [M.entra, 720, 860, 1.45],                 // (adentro ya se ve la celda en corte)
           [M.priv + 0.2, 790, 860, 1.6],
-          [M.clipCelda, 1060, 870, 1.18],
-          [M.nunca + 0.2, 1060, 870, 1.18],
+          [M.clipCelda, 1090, 870, 1.18],
+          [M.nunca + 0.2, 1090, 870, 1.18],
           [M.debajo + 0.1, 1000, 1250, 1.35],
           [M.escalera + 0.1, 1000, 1500, 1.25],
           [M.tunel + 0.1, 1200, 1560, 1.0],
@@ -330,7 +330,7 @@
           c.lineWidth = 3; c.strokeStyle = INK; c.strokeRect(-W0 / 2, -H0 - 72, W0, H0);
           c.font = "26px Lilita"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#6b5a52"; c.fillText("Foto: DEA · 2017", 0, -36);
           c.restore();
-        }, 1300, GY + 160, 0, 1, 1, Math.min(1, k));
+        }, 1300, GY + 40, 0, 1, 1, Math.min(1, k));
       }
       // el preso que sale en la casa (gancho) y otra vez al final del túnel
       function casa(g, t) {
@@ -375,7 +375,7 @@
         const k = eOut(prog(t, 0, 0.32)), sale = prog(t, M.sale - 0.3, M.sale);
         if (sale >= 1) return;
         const y = lerp(GY - 1500, GY + 30, k) + Math.sin(prog(t, 0.32, 0.7) * Math.PI) * -26;
-        recorte(g, "anio", 640, 520, 320, 480, (c) => { forma(c, "#8a5a32", (p) => p.rect(-14, -200, 28, 200)); forma(c, "#fff3d6", (p) => p.roundRect(-280, -420, 560, 250, 24)); texto(c, "MÉXICO", 0, -372, "50px Lilita", INK); texto(c, "2015", 0, -268, "128px Bagel", "#b3262f"); }, 1290, y, Math.sin(prog(t, 0.32, 0.8) * 9) * 0.04 * (1 - prog(t, 0.32, 0.8)), 1, 1, 1 - sale);
+        recorte(g, "anio", 640, 520, 320, 480, (c) => { forma(c, "#8a5a32", (p) => p.rect(-14, -200, 28, 200)); forma(c, "#fff3d6", (p) => p.roundRect(-280, -420, 560, 250, 24)); texto(c, "MÉXICO", 0, -372, "50px Lilita", INK); texto(c, "2015", 0, -268, "128px Bagel", "#b3262f"); }, PRISION - 250, y, Math.sin(prog(t, 0.32, 0.8) * 9) * 0.04 * (1 - prog(t, 0.32, 0.8)), 1, 1, 1 - sale);
       }
 
       function frente(g, t) {
@@ -400,7 +400,7 @@
         }, x, y + s * 900, 0, 1, 1, Math.min(1.05, k));
       }
       function clips(g, t) {
-        clipFoto(g, t, "cCelda", CL.camara, M.clipCelda, M.nunca + 0.1, 1290, GY + 150, 400, "Video: CNS · Noticieros Televisa (2015)", 0.02);
+        clipFoto(g, t, "cCelda", CL.camara, M.clipCelda, M.nunca + 0.1, 1270, GY + 60, 400, "Video: CNS · Noticieros Televisa (2015)", 0.02);
         clipFoto(g, t, "cHueco", CL.hueco, M.hueco - 0.1, M.escalera - 0.15, 1150, GY + 470, 360, "Video: Foro TV (2015)", -0.02);
         clipFoto(g, t, "cPozo", CL.pozo, M.escalera - 0.05, M.tunel + 0.4, 1180, GY + 600, 360, "Video: Foro TV (2015)", 0.02);
         clipFoto(g, t, "cMoto", CL.moto, M.moto - 0.05, M.moto2 - 0.2, 1500, TY - TH - 12, 420, "Video: Foro TV (2015)", -0.02);
@@ -448,19 +448,19 @@
 
       // ---------- la película ----------
       function cine(g, t) {
-        const k = eBack(prog(t, M.pista - 0.3, M.pista + 0.2)); if (k <= 0) return;
+        const k = eBack(prog(t, M.procu - 0.35, M.procu + 0.15)); if (k <= 0) return;
         // focos
         for (const s of [-1, 1]) { const x = CINE + s * 380; g.save(); g.globalAlpha = 0.18 * Math.min(1, k); g.fillStyle = "#fff1c2"; g.beginPath(); g.moveTo(x, GY - 700); g.lineTo(CINE - 160, GY); g.lineTo(CINE + 160, GY); g.closePath(); g.fill(); g.restore();
           recorte(g, "foco" + s, 260, 760, 130, 720, (c) => { c.strokeStyle = INK; c.lineWidth = 8; c.beginPath(); c.moveTo(0, 0); c.lineTo(0, -560); c.moveTo(-70, 0); c.lineTo(0, -260); c.lineTo(70, 0); c.stroke(); forma(c, "#3a3230", (p) => p.roundRect(-60, -660, 120, 110, 16)); forma(c, "#fff1c2", (p) => p.arc(0, -605, 40, 0, 7), 4); }, x, GY + 10, -s * 0.2, Math.min(1, k)); }
         // silla de director
-        recorte(g, "silla", 520, 560, 260, 520, (c) => { c.strokeStyle = "#8a5a32"; c.lineWidth = 14; c.beginPath(); c.moveTo(-150, 0); c.lineTo(150, -260); c.moveTo(150, 0); c.lineTo(-150, -260); c.moveTo(-150, -260); c.lineTo(-150, -470); c.moveTo(150, -260); c.lineTo(150, -470); c.stroke(); forma(c, "#b3262f", (p) => p.rect(-170, -290, 340, 40)); forma(c, "#b3262f", (p) => p.rect(-170, -470, 340, 110)); texto(c, "EL CHAPO", 0, -414, "58px Lilita", PAPEL); }, CINE + 150, GY + 10, 0, Math.min(1, k));
+        recorte(g, "silla", 520, 560, 260, 520, (c) => { c.strokeStyle = "#8a5a32"; c.lineWidth = 14; c.beginPath(); c.moveTo(-150, 0); c.lineTo(150, -260); c.moveTo(150, 0); c.lineTo(-150, -260); c.moveTo(-150, -260); c.lineTo(-150, -470); c.moveTo(150, -260); c.lineTo(150, -470); c.stroke(); forma(c, "#b3262f", (p) => p.rect(-170, -290, 340, 40)); forma(c, "#b3262f", (p) => p.rect(-170, -470, 340, 110)); texto(c, "EL CHAPO", 0, -414, "58px Lilita", PAPEL); }, CINE + 230, GY + 10, 0, Math.min(1, k));
         // la claqueta cae y aplaude en «película»
-        const kc = eOut(prog(t, M.procu - 0.1, M.procu + 0.3)), ap = prog(t, M.peli - 0.15, M.peli + 0.05) * (1 - prog(t, M.peli + 0.2, M.peli + 0.5));
+        const kc = eOut(prog(t, M.procu, M.procu + 0.4)), ap = prog(t, M.peli - 0.15, M.peli + 0.05) * (1 - prog(t, M.peli + 0.2, M.peli + 0.5));
         recorte(g, "claqueta", 620, 560, 310, 480, (c) => {
           forma(c, "#2b2b2e", (p) => p.rect(-260, -300, 520, 300));
           c.save(); c.translate(-260, -300); c.rotate(-0.45 * (1 - ap)); forma(c, "#2b2b2e", (p) => p.rect(0, -70, 520, 70)); c.fillStyle = PAPEL; for (let i = 0; i < 6; i++) { c.beginPath(); c.moveTo(30 + i * 90, -70); c.lineTo(80 + i * 90, -70); c.lineTo(50 + i * 90, 0); c.lineTo(0 + i * 90, 0); c.closePath(); c.fill(); } c.restore();
           texto(c, "MI VIDA", 0, -200, "84px Bagel", PAPEL); texto(c, "ESCENA 1 · TOMA 1", 0, -90, "40px Lilita", "#ffd23f");
-        }, CINE - 230, lerp(GY - 1400, GY - 260, kc), 0.04, 0.9);
+        }, CINE - 270, lerp(GY - 1400, GY - 250, kc), 0.04, 0.78);
       }
 
       // ---------- subtítulos: tres palabras, la que suena en amarillo ----------
@@ -488,11 +488,12 @@
         g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * cam.z, 960 - cam.y * cam.z);
         tierra(g, t);
         tunel(g, t);
-        prision(g, t); celda(g, t); presentacion(g, t); anio(g, t);
+        prision(g, t); celda(g, t);
         casa(g, t); puente(g, t); mochis(g, t); cine(g, t);
+        frente(g, t);
+        presentacion(g, t); anio(g, t);
         motoTunel(g, t);
         clips(g, t);
-        frente(g, t);
         distancia(g, t);
         g.setTransform(1, 0, 0, 1, 0, 0);
         const v = g.createRadialGradient(540, 900, 520, 540, 960, 1250); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(20,10,30,.30)"); g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);

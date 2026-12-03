@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "persona increíble",
+ "epoca": "siglo XX",
+ "region": "Europa",
+ "tono": "suspenso",
  "gancho": "dato imposible",
  "primera_palabra": "este/esta",
  "desarrollo": "cronológico",
@@ -38,8 +38,11 @@
   "clip_entra",
   "duracion"
  ],
- "novedad": "",
- "edicion": "",
+ "novedad": "el único botón que se aprieta en el video es el de «+ SEGUIR» (ironía con la historia del hombre que no confirmó el ataque)",
+ "edicion": "sala de control de papel dentro de un búnker; afuera la noche de Serpujov-15; arriba el espacio con un satélite-televisor; lo real entra por televisores",
  "dia": "2026-12-05",
- "hora_sugerida": "08:30"
+ "hora_sugerida": "08:30",
+ "portada_ms": 23900,
+ "hora": "2026-12-05 08:37",
+ "duracion_s": 38.8
 }

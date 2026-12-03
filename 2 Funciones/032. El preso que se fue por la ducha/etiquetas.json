@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "crimen",
+ "epoca": "2000-2015",
+ "region": "latinoamérica",
+ "tono": "suspenso",
  "gancho": "dato imposible",
  "primera_palabra": "año o número",
  "desarrollo": "cronológico",
@@ -38,8 +38,10 @@
   "velocidad",
   "primera_palabra"
  ],
- "novedad": "",
- "edicion": "",
+ "novedad": "mundo en corte (se ve la superficie y lo que hay debajo a la vez)",
+ "edicion": "corte de la tierra continuo: penal del Altiplano (fachada → celda en corte) → pozo → túnel con rieles, focos y tubo → casa en obra; Puente Grande 2001 a la izquierda, Los Mochis y el set de cine a la derecha",
  "dia": "2026-12-05",
- "hora_sugerida": "21:45"
+ "hora_sugerida": "21:45",
+ "portada_ms": 35900,
+ "hora": "2026-12-05 21:38"
 }

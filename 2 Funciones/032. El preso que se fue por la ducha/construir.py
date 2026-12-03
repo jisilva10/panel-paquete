@@ -32,7 +32,7 @@ mix = ['[voz]', '[mus]']
 # Audio original de los clips reales: (archivo, desde qué segundo del original, en qué segundo entra, cuánto dura).
 # Ejemplo de los emús: el noticiero de 1932 en material/movietone.mp4. Si el archivo no está, se salta.
 clipIn = W('julio') - .2
-CLIPS_AUDIO = [('material/aj.mp4', 11.05, clipIn, 1.65 * 1.4), ('material/XTJV16CfZXU.mp4', 77, W('escalera') - .05, 2.6)]
+CLIPS_AUDIO = [('material/aj.mp4', 11.05, clipIn, 2.3), ('material/XTJV16CfZXU.mp4', 77, W('escalera') - .05, 2.6)]
 for (arch, desde, entra, largo) in CLIPS_AUDIO:
     if not os.path.exists(arch) or largo <= 0: continue
     k = sum(1 for x in ins if x == "-i")
