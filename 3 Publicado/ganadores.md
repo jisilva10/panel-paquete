@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-02 03:11
+# Ganadores · 2026-12-03 13:00
 
-15 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+19 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.885
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.893
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.856
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.871
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.704
+### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.753
 - Palancas:
   Modo: explorar · Pruebas: gancho, cierre, tono
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · ★ Tono: tierno
@@ -69,88 +69,87 @@
 
 ## Los que menos (evitar)
 
-### 012. El astronauta que bajó a una cueva de Ecuador · puntaje 0.367
+### 016. La nave que salvaron con cinta · puntaje 0.278
 - Palancas:
-  Modo: explorar · Pruebas: giros, audio_real, velocidad
-  Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · ★ Giros: 1 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · ★ Audio original del clip: no · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.00 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Modo: explorar · Pruebas: velocidad, gancho, reales
+  Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: suspenso
+  Texto: ★ Tipo de gancho: frase del protagonista · Primera palabra: nombre propio · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · Llamado al público: no
+  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · ★ Fotos + clips reales: 6 o más · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
   Publicación: Hora de subida: noche (18-20)
-- Tipo: latinoamérica
-- Tema en una frase: En 1976, siete años después de pisar la Luna, Neil Armstrong fue el presidente de honor de una expedición británico-ecuatoriana de más de cien personas (militares, científicos, helicópteros; la pagaron los dos gobiernos) a la Cueva de los Tayos, en Morona Santiago: un pozo de unos 70 m lleno de tayos (guácharos, pájaros que solo salen de noche). Buscaban la «biblioteca de metal» que el explorador Juan Moricz decía haber visto (hojas de metal con la historia de la humanidad) y de la que habló el libro «El oro de los dioses» de Von Däniken (extraterrestres). Lo bajaron hasta el fondo. No había ninguna biblioteca: encontraron tarántulas gigantes, cerámica y conchas de miles de años. Vistazo cuenta que, antes de bajar, Armstrong pisó una piedra mojada y se resbaló unos tres metros en un pie (lo grabó una cinta de video).
-- Duración (s): 59.63
+- Tipo: inventos y ciencia
+- Tema en una frase: Apolo 13, abril de 1970: a unos 330.000 km de la Tierra explota un tanque de oxígeno; los tres astronautas se refugian en el módulo lunar (hecho para 2 personas y 2 días, necesitaban 4), a 3 °C y con un quinto del agua; el CO2 sube porque los filtros de repuesto de la nave grande son cuadrados y el hueco del módulo es redondo; en Houston arman un adaptador con lo que había a bordo (bolsas de plástico, tapas de los manuales y cinta adhesiva), se lo dictan por radio, funciona y el 17 de abril caen vivos en el Pacífico.
+- Duración (s): 52.8
+- Primera palabra: Houston (nombre propio: la obliga la prueba de gancho «frase del protagonista»; la base era «este/esta»)
+- Tipo de gancho: frase del protagonista
+- Estructura: gancho, Swigert habla junto a la nave (0-1.9 s) · quién lo dijo y dónde: foto real de la tripulación con Swigert marcado y letrero 330.000 KM, audio real de la radio bajito (2-8.3 s) · explota el tanque: estallido, panel que sale volando, oxígeno que se escapa, foto real del módulo roto (8.6-14.6 s) · viaje de lado a la cabina del módulo lunar: los tres entran, letrero «PARA 2 PERSONAS Y 2 DÍAS» y sello «3 Y 4» (14.7-21.5 s) · se apaga todo: velo azul, escarcha, termómetro 3 °C, botella 1/5 (21.7-26.1 s) · el aire: burbujas de CO2 (26.2-28 s) · giro 1, viaje a los filtros: el cuadrado LiOH choca con el hueco redondo (28-32.9 s) · viaje de lado a Houston (el cielo se vuelve de la Tierra): pantalla grande con la foto real del control y del adaptador, ingeniero, mesa con bolsa, tapa MANUAL y rollo de cinta (33-39.1 s) · giro 2, la radio: ondas desde la antena, otro ingeniero dicta, la pantalla muestra el adaptador real dentro de la nave y un visto verde (39.2-42.1 s) · el Pacífico: la cápsula cae con 3 paracaídas junto al barco IWO JIMA; el visor de la cámara del barco con 2 clips reales (cápsula flotando 43-45.6 s; los tres en la cubierta 45.6-48.3 s) · cierre en Houston (bucle): foto real del festejo en la pantalla, ingenieros saltando, la cinta en la mesa (48.3-52.8 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: rapido
+- Cierre (estilo): bucle al gancho
+- Frase de cierre (literal): «Houston tuvo un problema... y parte de la solución fue cinta adhesiva.»
+- Mundo (lugar de papel): uno solo y horizontal: el espacio (azul noche, estrellas de papel, la Tierra abajo a la izquierda y la Luna arriba a la derecha en parallax) con la nave de perfil (módulo lunar dorado · cápsula · módulo de servicio «UNITED STATES» · tobera) → la cabina del módulo lunar cortada para ver adentro → el filtro y el hueco flotando → el cielo se vuelve de día y aparece una loma verde → Houston (edificio cortado con letrero HOUSTON en Rye, antena, pantalla grande, consolas, mesa) → el mar del Pacífico con el barco IWO JIMA y su cámara de TV.
+- Portada (escena y titular): el clímax: el filtro cuadrado chocando con el hueco redondo (32.55 s, fotograma del video; las placas tapan los subtítulos); placas «SE QUEDABAN SIN AIRE» (amarilla) y «¿Y CINTA ADHESIVA?» (tinta).
+
+### 017. El hombre que fue presidente 45 minutos · puntaje 0.216
+- Palancas:
+  Modo: explorar · Pruebas: silencio, texto_pub, llamado
+  Historia: Tema: política · Época: siglo XX · Dónde pasó: latinoamérica · Tono: indignante
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · ★ Llamado al público: pide compartir
+  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · ★ Silencio antes del giro: sí (todo calla 0,5 s)
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
+  Publicación: Hora de subida: noche tarde (21-23)
+- Tipo: política
+- Tema en una frase: México, 19/02/1913 (Decena Trágica): el general Huerta traiciona y apresa a Madero con apoyo del embajador de EE. UU.; Madero renuncia y por ley asume el canciller Pedro Lascuráin, que en unos 45 minutos nombra a Huerta ministro de Gobernación y renuncia, así Huerta queda presidente «legal». Lascuráin pidió que respetaran la vida de Madero; Huerta lo prometió y tres días después (22/02) Madero y el vicepresidente Pino Suárez fueron asesinados afuera de la penitenciaría de Lecumberri. Lascuráin escribió en una carta «fui completamente engañado» y vivió hasta los 96 (murió en 1952).
+- Duración (s): 59.9
 - Primera palabra: Este
 - Tipo de gancho: dato imposible
-- Estructura: gancho en la Luna: Armstrong en el traje (visor dorado levantado) da saltitos encima del disco de la Luna que gira, con la bandera y la Tierra atrás (0-2.5 s) · en «siete» la cámara se aleja y se ve la Luna entera; cae por el cielo entre nubes de papel (2.5-4 s) · en «bajó» llega a la selva: lomas, helechos y la boca del pozo con su escalera de soga (4-6.6 s) · en «biblioteca» sale de la boca la biblioteca de metal brillando, punteada, con un «?» (6.6-8.2 s) · «Mil novecientos setenta y seis»: sube el cartel CUEVA DE LOS TAYOS · MORONA SANTIAGO · 1976 (8.2-13.6 s) · «hueco de setenta metros»: la cámara se aleja hasta ver todo el pozo y la sala de abajo; baja una cinta amarilla y la etiqueta «70 m» (13.6-15.7 s) · «pájaros»: los tayos salen volando del pozo; en «noche» se hace de noche con estrellas y la Luna (15.7-18 s) · «Un explorador»: un explorador sin nombre (sombrero, barba) señala el pozo (18.1-19.7 s) · «allá abajo»: la cámara baja a la sala y en la pared brilla la biblioteca punteada con su «?» (19.7-23.4 s) · «un libro famoso»: un libro morado sube y se abre; en «extraterrestres» sale un platillo volador con su rayo (23.4-26.4 s) · el campamento: suben la bandera de Ecuador (en «Ecuador») y la del Reino Unido (en «Reino»), carpas; en «cien» aparecen 16 personitas (científicos y soldados) detrás de las carpas; en «militares» tres soldados; en «helicópteros» aterriza un helicóptero del ejército ecuatoriano (26.4-34.2 s) · «presidente de honor»: Armstrong con chaqueta roja y camisa celeste baja del helicóptero; se levanta la foto real de Armstrong de chaqueta roja en Ecuador; en «Neil» saluda; los soldados hacen el saludo (34.2-36.6 s) · la cámara vuelve a la boca de la cueva y en «Bajó» se mete por el hueco: clip real del pozo visto desde abajo, con la soga (37.9-40.3 s) · «hasta el fondo»: Armstrong con traje azul de espeleólogo, arnés rojo y casco con lámpara llega abajo; se levanta la foto real de Armstrong en la cueva (40.3-42 s) · giro (el único): «Y la biblioteca de metal...»: la biblioteca brilla en la pared con la luz de su lámpara... en «no estaba» se deshace en pedazos y polvo (42-44.6 s) · «tarántulas gigantes»: una tarántula baja del techo por su hilo, Armstrong se asusta (45-47.2 s) · «vasijas de hace miles de años»: suben dos vasijas y una concha del piso y la foto real de los hallazgos (47.3-49.5 s) · «ni una sola hoja de metal»: la lámpara barre la pared vacía (49.5-51.5 s) · cierre: la cámara sube a la superficie; un camarógrafo de 1976 con su cámara en trípode; en «video» la cámara entra por el lente al clip real de Armstrong llegando a Quito (52.8-55.9 s) · «el primer hombre que caminó en la Luna»: Armstrong (casco y traje de la cueva) camina hacia la piedra mojada; en «resbaló» se desliza en un pie con los brazos al aire y saltan gotas; en «mojada» recupera el equilibrio (55.9-58 s) · cola sin voz: la cámara se aleja hacia arriba y en el cielo de día está la Luna (58-59.6 s).
+- Estructura: gancho en el Congreso con el reloj que corre 45 min y el sello «45 MIN» (0-4 s) · viaje a la calle de 1913, letrero «CIUDAD DE MÉXICO 1913», cañón y ¡BUM! (4-7 s) · visor de la cámara de cine con el clip real del cañón (7-9.7 s) · Palacio Nacional: Huerta traiciona (jaula sobre Madero), llega el embajador con la bandera de EE. UU. (8-14 s) · «Madero renuncia»: la hoja RENUNCIA vuela al Congreso (14-16 s) · Congreso: Lascuráin y su foto real, jura, el reloj empieza a correr, nombra a Huerta (hoja GOBERNACIÓN) (16-26 s) · «Y después...» SILENCIO 0,5 s · «renuncia» (27.5 s): la banda vuela de Lascuráin a Huerta (giro 1) · foto real de Huerta, «un golpe con todas las de la ley» (28-33.7 s) · la promesa: Huerta levanta la mano (33.8-39.5 s) · de noche, la penitenciaría: foto de Madero con cinta negra y el clip real en «EL DIARIO» (39.5-44.4 s, giro 2) · el despacho: Lascuráin viejo con la carta, «Fui completamente engañado» (44.5-49.8 s) · cierre de vuelta en el Congreso, el reloj vuelve a llegar a 45 (49.9-56 s) · llamado (56.3-58.9 s)
 - Narrador en: tercera persona
-- Ritmo de la voz: rapido (base)
-- Cierre (estilo): dato que remata (con ironía)
-- Frase de cierre (literal): «Eso sí, hay un video de ese viaje: el primer hombre que caminó en la Luna... se resbaló en una piedra mojada.»
-- Mundo (lugar de papel): uno solo y VERTICAL: arriba en el espacio la Luna (disco de papel gris con cráteres que gira despacio, bandera de EE. UU., la Tierra), abajo el cielo con nubes de papel, la selva de Morona Santiago (dos capas de cordillera verde con neblina, árboles, helechos) y, cortados como una maqueta, la tierra con sus capas, el pozo de 70 m con su escalera de soga y la gran sala de abajo de paredes rectas (como las de los Tayos). De izquierda a derecha en la superficie: el libro, el explorador, la boca de la cueva con el cartel, la piedra mojada y el camarógrafo, el campamento (banderas, carpas, gente, soldados) y el helipuerto.
-- Portada (escena y titular): el clímax (42,7 s, sin subtítulo: index.html armado con «construir.py qwen sin-subs» y hyperframes snapshot): Armstrong con el casco y la luz de su lámpara sobre la biblioteca punteada con el «?»; placas «ARMSTRONG BAJÓ A ESTA CUEVA» (amarilla) y «¿QUÉ HABÍA ADENTRO?» (tinta): afirmación + pregunta (base). portada_ms 42700.
+- Ritmo de la voz: rapido
+- Cierre (estilo): bucle al gancho
+- Frase de cierre (literal): «Fue presidente cuarenta y cinco minutos... y vivió hasta los noventa y seis explicándolos.»
+- Mundo (lugar de papel): una sola calle de papel de la Ciudad de México de 1913, con los dos volcanes nevados y una ciudad lejana en parallax, empedrado continuo: casas coloniales con cañón y cámara de cine en trípode → Palacio Nacional (tezontle rojo, bandera) → Congreso (columnas, frontón, «CONGRESO» en Rye y un gran reloj encima) → penitenciaría de Lecumberri de noche (muro de piedra, torre, farol, estrellas y luna) → despacho de Lascuráin (pared verde, libros, ventana, escritorio) → vuelta al Congreso.
+- Portada (escena y titular): el clímax (31.6 s): reloj en 45, sello «45 MIN», Huerta con la banda y su foto real, Lascuráin derrotado a la izquierda · «PRESIDENTE 45 MINUTOS» / «¿POR QUÉ RENUNCIÓ?» (afirmación + pregunta).
 
-### 005. Dos bombas atómicas y un solo hombre · puntaje 0.364
+### 019. La ola de melaza que arrasó Boston · puntaje 0.18
 - Palancas:
-  Modo: explorar · Pruebas: tono
-  Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Asia · ★ Tono: serio con respeto
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: Transición: destello · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 2-3 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
+  Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: ★ Transición: hoja de papel que pasa · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
   Publicación: Hora de subida: mediodía (11-13)
-- Tipo: persona increíble
-- Tema en una frase: Tsutomu Yamaguchi, ingeniero que diseñaba barcos para Mitsubishi, estaba de viaje de trabajo en Hiroshima el 6/8/1945 y quedó quemado y medio sordo a 3 km de la bomba; al otro día volvió en tren a su casa, en Nagasaki, y el 9/8, vendado, le estaba contando a su jefe lo que vio cuando cayó la segunda bomba, otra vez a 3 km. Sobrevivió de nuevo; en 2009 Japón lo reconoció como el único sobreviviente oficial de las dos; murió en 2010 a los 93.
-- Duración (s): 54.1
-- Primera palabra: A
+- Tipo: historia absurda
+- Tema en una frase: El 15 de enero de 1919, en el North End de Boston, reventó un tanque de 15 m con 8,7 millones de litros de melaza; una ola de unos 8 m a 56 km/h se llevó casas, caballos y dobló el tren elevado; murieron 21 personas. La empresa (USIA) dijo que unos anarquistas pusieron una bomba; tras 3 años de audiencias el auditor Hugh Ogden la declaró responsable (1925): el tanque goteaba tanto que lo pintaron de marrón para esconderlo, nunca lo llenaron de agua para probarlo y la obra la dirigió el tesorero, sin experiencia en ingeniería. Pagó 628.000 dólares. Durante décadas, en los días de calor, el barrio olía a melaza.
+- Duración (s): 54.7
+- Primera palabra: Esta
 - Tipo de gancho: dato imposible
-- Estructura: gancho con los dos calendarios (6 HIROSHIMA / 9 NAGASAKI) y la flecha «3 DÍAS» (0-3.6 s) · Hiroshima: quién era, el plano del barco, la maleta, el letrero (3.7-11 s) · destello blanco, la foto real de la nube se levanta, cae al suelo, vendas, «3 KM» (11-20 s) · el tren a Nagasaki con él vendado en la ventana; giro «su casa estaba en... Nagasaki» (20.4-25 s) · la oficina: la fachada se levanta, el jefe no le cree (26-33 s) · segundo destello: la cámara entra a la ventana y se ve el clip real de Nagasaki (35.5-39 s) · «sobrevivió»: se levanta y sonríe (39.5-41 s) · 2009: letrero «JAPÓN LO RECONOCE · 1 de 1», él de viejo y el televisor con su entrevista real (41.6-46.5 s) · cierre con la estrella «93 AÑOS» (46.8-54 s)
+- Estructura: gancho (0-3.7 s, flash-forward de la ola en la calle) · Boston 1919 y el tanque (3.9-12.3 s) · revienta y la ola (12.4-20.8 s) · 21 muertos (20.9-22.8 s) · VERSIÓN 1, la bomba (23.0-29.2 s) · el juicio de 3 años y la otra versión (29.3-32.7 s) · VERSIÓN 2: goteaba y lo pintaron (33.0-37.9 s) · nunca lo probaron, el tesorero (38.0-43.9 s) · el fallo, 628.000 dólares (44.1-47.6 s) · cierre, el olor (47.8-53.2 s) · final quieto hasta 54.7 s
 - Narrador en: tercera persona
 - Ritmo de la voz: rapido
 - Cierre (estilo): dato que remata
-- Frase de cierre (literal): «Las dos bombas más terribles de la historia no pudieron con él... vivió hasta los noventa y tres años.»
-- Mundo (lugar de papel): un solo paisaje de Japón de papel (montes verdes, pasto) que va de izquierda a derecha: los calendarios → Hiroshima (casitas de techo japonés) → la vía del tren → Nagasaki (mar, letrero, edificio de la oficina) → el lugar de 2009 (letrero, él de viejo, televisor).
-- Portada (escena y titular): el gancho (segundo 3.4): Yamaguchi sorprendido entre los calendarios 6 HIROSHIMA y 9 NAGASAKI con la flecha «3 DÍAS»; escena subida 250 px; placas «LE CAYERON DOS BOMBAS» (amarilla) y «¿Y SOBREVIVIÓ?» (tinta). portada_ms 3400.
-
-### 001. El robo que terminó en un supermercado · puntaje 0.311
-- Palancas:
-  Modo: explorar · Pruebas: —
-  Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: latinoamérica · Tono: chistoso
-  Texto: Tipo de gancho: dato imposible · Primera palabra: verbo · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · Llamado al público: no
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 2-3 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: noche tarde (21-23)
-- Tipo: noticia/tendencia
-- Tema en una frase: La toma de rehenes del supermercado Éxito de Cartagena (24-25/11/2026): unos hombres fallan el asalto a un carro de valores, se encierran unas 17 horas con decenas de personas, se emborrachan con el licor de la tienda, las fuerzas especiales entran a la 1:30 a. m. y todos los rehenes salen vivos; según la investigación tenían escopetas, pistolas traumáticas, réplicas de juguete y balas de salva.
-- Duración (s): 53.3 (versión 2; la primera duraba 68.3 y se cambió antes de salir)
-- Primera palabra: Querían
-- Tipo de gancho: dato imposible (en medio del lío)
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido (versión 2). La versión 1 tenía ritmo dramatico (hasta 0,45 s entre líneas y silencios largos en los «...»); JIS la sintió lenta y pidió rehacerla más rápida antes de que saliera.
-- Cierre (estilo): bucle al gancho + ironía
-- Frase de cierre (literal): «Querían un carro lleno de plata... y lo único que se llevaron fue el licor.»
-- Mundo (lugar de papel): una sola avenida de Cartagena (casas coloniales de colores con balcones y buganvillas en parallax, asfalto) que sigue hasta dentro del supermercado (pared crema, estantes de licor, piso de baldosas).
-- Portada (escena y titular): adentro, los 3 encapuchados con botellas delante de los estantes de licor (segundo 34, sin subtítulos); placas «17 HORAS DE SECUESTRO» (amarilla) y «¿CON ARMAS DE JUGUETE?» (tinta).
-- Lo nuevo que se probó en este video: noticia de hace horas (llegar a tiempo); una persona real habla con su frase literal y voz propia (REHEN, voz nueva en voces.py); un «giro de la investigación» (armas de juguete) justo antes del cierre.
+- Frase de cierre (literal): «Y durante décadas, en los días de calor... el barrio todavía olía a melaza.»
+- Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
+- Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 3 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.704) · peor «001. El robo que terminó en un supermercado» (0.311)
-- historia absurda: 1 piezas · mejor «010. El pollo que vivió sin cabeza» (0.415) · peor «010. El pollo que vivió sin cabeza» (0.415)
-- persona increíble: 3 piezas · mejor «015. El espía que inventó 27 espías» (0.614) · peor «005. Dos bombas atómicas y un solo hombre» (0.364)
-- error de millones: 1 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.624) · peor «011. Los 8.000 bitcoins que se fueron a la basura» (0.624)
-- golpe/estafa: 2 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.885) · peor «013. El país que nunca existió» (0.678)
-- política: 1 piezas · mejor «008. El primer ministro que se fue a nadar» (0.548) · peor «008. El primer ministro que se fue a nadar» (0.548)
-- crimen: 1 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.454) · peor «007. El robo perfecto que arruinó un sándwich» (0.454)
-- inventos y ciencia: 1 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.856) · peor «009. El inventor que dañó el planeta dos veces» (0.856)
-- latinoamérica: 2 piezas · mejor «002. El presidente que enterró su pierna» (0.442) · peor «012. El astronauta que bajó a una cueva de Ecuador» (0.367)
+- noticia/tendencia: 3 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.753) · peor «001. El robo que terminó en un supermercado» (0.378)
+- historia absurda: 2 piezas · mejor «010. El pollo que vivió sin cabeza» (0.479) · peor «019. La ola de melaza que arrasó Boston» (0.18)
+- persona increíble: 3 piezas · mejor «015. El espía que inventó 27 espías» (0.653) · peor «005. Dos bombas atómicas y un solo hombre» (0.42)
+- error de millones: 1 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.694) · peor «011. Los 8.000 bitcoins que se fueron a la basura» (0.694)
+- golpe/estafa: 2 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.893) · peor «013. El país que nunca existió» (0.733)
+- política: 2 piezas · mejor «008. El primer ministro que se fue a nadar» (0.593) · peor «017. El hombre que fue presidente 45 minutos» (0.216)
+- crimen: 2 piezas · mejor «018. Siete minutos para robar el Louvre» (0.636) · peor «007. El robo perfecto que arruinó un sándwich» (0.542)
+- inventos y ciencia: 2 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.871) · peor «016. La nave que salvaron con cinta» (0.278)
+- latinoamérica: 2 piezas · mejor «002. El presidente que enterró su pierna» (0.528) · peor «012. El astronauta que bajó a una cueva de Ecuador» (0.447)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 022. El falsificador que pintó para salvarse
+- 023. La guerra por un cerdo
+- 024. La mujer que sobrevivió a tres barcos
 - 021. Los hipopótamos que dejó Escobar
 - 020. El dedo que costó millones
-- 019. La ola de melaza que arrasó Boston
-- 017. El hombre que fue presidente 45 minutos
-- 016. La nave que salvaron con cinta
-- 018. Siete minutos para robar el Louvre
