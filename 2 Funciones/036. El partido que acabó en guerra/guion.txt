@@ -1,0 +1,11 @@
+# 036. El partido que acabó en guerra · Honduras y El Salvador, junio-julio de 1969
+# Fuentes: 1) Wikipedia «Football War» / «Guerra del Fútbol» (partidos 8/6 Tegucigalpa 1-0, 15/6 San Salvador 3-0, 27/6 Ciudad de México 3-2 en tiempo extra; El Salvador rompe relaciones la noche del 26/6; guerra 14-18/7/1969, alto el fuego de la OEA; ~300.000 salvadoreños en Honduras y la reforma agraria; Corsair y Mustang, últimos cazas de hélice en combatir entre sí; Mundial 1970: El Salvador 0-3 Bélgica, 0-4 México, 0-2 URSS, 0 goles)  2) El Heraldo (Honduras) «¿Cómo fue la Guerra de las 100 horas?» + BBC Mundo vía Yahoo «La guerra del fútbol: Honduras-El Salvador, el partido que detonó un conflicto que dejó más de 3000 muertos» (el fútbol fue la chispa, no la causa: tierra y migración).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [tension]: Esta guerra duró cien horas... y la llaman *la guerra del fútbol*.
+NARRADOR [triste]: Julio de mil novecientos sesenta y nueve. Honduras y El Salvador pelean con aviones de la Segunda Guerra Mundial... y mueren miles de personas.
+NARRADOR [misterio]: Para entenderlo, hay que volver un mes atrás... a una cancha.
+NARRADOR [tension]: Los dos se jugaban un cupo al Mundial de México. Cada uno ganó en su casa... y en las tribunas hubo golpes.
+NARRADOR [asombro]: La noche antes del desempate... El Salvador *rompió relaciones* con Honduras. Al día siguiente, ganó tres a dos.
+NARRADOR [triste]: Pero el fútbol fue solo la chispa. En Honduras vivían unos trescientos mil salvadoreños... y una reforma les quitaba la tierra.
+NARRADOR [tension]: Diecisiete días después, empezó la guerra. Cuatro días más tarde, la OEA logró pararla.
+NARRADOR [cierre]: ¿Y el Mundial? El Salvador jugó tres partidos... y no hizo *ni un solo gol*.

@@ -1,0 +1,89 @@
+QUÉ SE HIZO · 036. El partido que acabó en guerra
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 036
+Título: El partido que acabó en guerra
+Nombre en el panel: 036. El partido que acabó en guerra
+Creado: 2026-12-04 (tarea 3 de la PC, con adelanto: DIA 2026-12-06, VIDEO 3)
+Hora programada: 2026-12-06 21:51 (Ecuador · domingo)
+Duración (s): 60.8 (voz 59.6 + cola)
+Tipo: latinoamérica
+Tema en una frase: En junio de 1969 Honduras y El Salvador se jugaban un cupo al Mundial de México 70 en tres partidos (1-0 en Tegucigalpa, 3-0 en San Salvador, con peleas en las tribunas); la noche antes del desempate El Salvador rompió relaciones con Honduras y al día siguiente ganó 3-2 en tiempo extra en el Estadio Azteca; el fútbol fue la chispa, la causa era la tierra (unos 300.000 salvadoreños vivían en Honduras y la reforma agraria los sacaba); el 14 de julio empezó la guerra, la OEA logró el alto el fuego cuatro días después, murieron miles; y en el Mundial El Salvador perdió los tres partidos sin hacer un solo gol.
+Por qué debería enganchar: «una guerra por un partido» se entiende en un segundo y suena imposible; contarla desde el final (la guerra) y volver atrás a la cancha es la prueba; el remate (cero goles en el Mundial por el que todo estalló) es un dato real que nadie espera.
+Fuentes: 1) Wikipedia «Football War» y «Guerra del Fútbol» (+ «1970 FIFA World Cup Group 1» para los resultados: 0-3 Bélgica, 0-4 México, 0-2 URSS)  2) El Heraldo (Honduras) «¿Cómo fue la Guerra de las 100 horas?» y BBC Mundo (vía Yahoo) «La guerra del fútbol: Honduras-El Salvador, el partido que detonó un conflicto…». Britannica dio 403.
+Datos con cuidado: los muertos varían mucho entre fuentes (cifras oficiales de unos 200 militares; Wikipedia, más de 2.000 civiles; BBC, más de 3.000; El Heraldo, unos 5.000): se dijo «mueren miles de personas». Wikipedia en inglés dice que el nombre lo acuñó Vincent Cable y lo popularizó Kapuściński; no se nombró a ninguno. «Aviones de la Segunda Guerra Mundial»: Corsair y Mustang (Wikipedia: los últimos cazas de hélice que pelearon entre sí). Ningún personaje con nombre: los jugadores y la familia son genéricos (nadie dice nada inventado).
+
+== TEXTO ==
+Primera palabra: Esta
+Gancho (primera frase, literal): «Esta guerra duró cien horas... y la llaman la guerra del fútbol.»
+Tipo de gancho: dato imposible
+Estructura: gancho en la frontera: la pelota cae de golpe entre las dos banderas, 100 HORAS (0-3.7 s) · el final primero: JULIO 1969, aviones Corsair y Mustang dando vueltas, la foto real del Corsair hondureño, humo en los cerros (3.9-16.3 s) · la vuelta atrás: la cámara entra por la pelota a la cancha, UN MES ANTES JUNIO (16.5-20.8 s) · la cancha: los dos jugadores, el boleto MUNDIAL MÉXICO 70, banderitas de cada casa, el clip real de las tribunas, ¡PAF! (21.3-28.4 s) · el Estadio Azteca de noche: la cinta entre las dos banderas se rompe (¡RAS!), clip real del marcador HOND 2 3 SALV (28.7-36.6 s) · la chispa y la causa: campo hondureño, familia campesina, 40 siluetas chiquitas (300.000), el papel REFORMA AGRARIA, foto real de refugiados en San Miguel (36.8-45.4 s) · vuelta a la frontera: aviones, humo, cartel OEA ALTO EL FUEGO (45.6-52.0 s) · cierre: la cámara entra por una tele de 1970 al Mundial, tres placas 0-3 / 0-4 / 0-2, clip real del Mundial, la pelota rueda y no llega al arco, 0 GOLES (52.2-59.1 s) · final quieto (hasta 60.8 s)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (PRUEBA): abre con la guerra de julio y «hay que volver un mes atrás... a una cancha»; después cronológico hasta volver a la guerra (línea 7) y remata con el Mundial.
+Giros (cuántos y cuáles): 2 · la noche antes del desempate El Salvador rompe relaciones · el fútbol fue solo la chispa (la causa era la tierra). El remate (0 goles) es el cierre.
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «¿Y el Mundial? El Salvador jugó tres partidos... y no hizo ni un solo gol.»
+Palabras totales: 137
+Emociones usadas en la voz: tension, triste, misterio, tension, asombro, triste, tension, cierre
+Ritmo de la voz: dramatico (PRUEBA)
+Velocidad de la voz: 1.07
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de tierra de papel, de izquierda a derecha: la frontera (raya roja punteada, mástiles con las banderas de Honduras —5 estrellas— y El Salvador —escudo dorado— y sus nombres en Rye) → la cancha (tribuna gris con 16 hinchas de papel, pasto, dos arcos) → el Estadio Azteca de noche (muro curvo, torres de luz, letrero AZTECA, luna) → el campo hondureño (dos casitas, milpa detrás, cerro) → el Mundial de México 70 (pasto, tribuna amarilla, cartel MÉXICO 70, arco con red). La cámara vuelve a la frontera en la línea 7.
+Lugares y cómo se entra a cada uno: frontera desde el primer cuadro (la pelota cae de golpe y rebota en la raya; las banderas se levantan) → en «atrás» la cámara se mete en la pelota (zoom ×7 con un destello blanco) y sale en la cancha → en «noche» viaja al Azteca (el cielo se oscurece) → en «Honduras» (línea 6) viaja al campo → en «Diecisiete» vuelve a la frontera → en «¿Y el Mundial?» sube una tele de 1970 con MÉXICO 70 en la pantalla y la cámara entra por la tele (zoom ×6, destello verde) al Mundial.
+Personajes dibujados (y a quién se parecen): nadie real: un jugador hondureño genérico (camiseta blanca con franja azul, 9), uno salvadoreño genérico (camiseta azul, 10, bigote), una familia campesina salvadoreña genérica (papá con sombrero y bigote, mamá con pañuelo; tristes y con bultos tras «reforma»), un jugador salvadoreño de 1970 genérico (blanco, 7). Los hinchas son recortes chicos. Aviones de papel: Corsair azul con «FAH» y Mustang plateado con «FAS».
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · Corsair F4U-5NL FAH-609 en el Museo del Aire de Tegucigalpa (Wikimedia, Bernardo Moncada, CC BY-SA 3.0), se levanta en «aviones» (~11 s) hasta antes de «entenderlo» · refugiados salvadoreños en San Miguel, junio de 1969 (Wikimedia, Albert Coya, dominio público), se levanta en «tierra» (~45 s) hasta «Diecisiete».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3, todos en un cuadro en su poste que se levanta del suelo (foto que se levanta) · AP Archive en YouTube «Mexico City: Honduras v Salvador in soccer game» (O_45RyGuK50): seg. 55-57 + 67-69, las tribunas con banderas y la gente apretada, en la cancha desde «casa» hasta «noche» (~25.5-29 s) · el mismo clip, seg. 86.9-89.9, el marcador HOND 2 3 SALV, en el Azteca desde «siguiente» (~34.5-37 s) · Football Flashback 6 en YouTube «Belgium - El Salvador World Cup 1970» (hY2YabQUT_c), seg. 432.5-436, un salvadoreño de rodillas junto a un belga en el pasto (recortado sin el marcador ni el logo del canal), en el Mundial desde «jugó» hasta antes de «gol» (~54-57.6 s). Fuente chiquita abajo de cada cuadro.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...», «:» ni «*».
+Música (cuál y a qué volumen): historia.mp3 al 20 % (PRUEBA, antes 32 %) con sidechain a la voz, fade de 2 s al final.
+Efectos de sonido (cuántos y en qué palabras): 13 · golpe-seco (la pelota cae, 0.3 s) · pop en «cien» · whoosh-grave en «aviones» · whoosh-cine al entrar por la pelota · cartón en «cancha» · papel-aletea en «cupo» · golpe-seco en «golpes» · papel-swish en «rompió» · pop en «chispa» · papel-despliega en «reforma» · subdrop en «empezó» · whoosh-cine al entrar por la tele · pop en «partidos». Nada fuerte al final: cierra con la voz y la música.
+Audio original de los clips: al 35 % (tribunas, marcador, Mundial), con fundido de 0.3/0.4 s.
+Silencios: no (las pausas largas las pone la voz dramática).
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con respiración; zooms cortos a cada cosa nueva (cada 2-3 s); dos entradas por un objeto (pelota y tele) y tres viajes de lado; sacudida chica cuando cae la pelota y cuando «empezó la guerra».
+El primer segundo (qué se ve y qué se mueve): la pelota de papel cae de golpe desde arriba y rebota sobre la raya de la frontera mientras las dos banderas se levantan del suelo (golpe-seco).
+Portada (escena y titular): el clímax: el Azteca de noche en «rompió» (31.85 s), la cinta roja rota, ¡RAS!, los dos jugadores con los ojos grandes; placas «UN PARTIDO TERMINÓ EN GUERRA» (amarilla) y «¿QUIÉN GANÓ?» (tinta). portada_ms 31850.
+Texto de la publicación: «Honduras y El Salvador se jugaban un cupo al Mundial de 1970. Diecisiete días después del desempate, estaban en guerra.» + «Fuentes: Wikipedia «Guerra del Fútbol» · El Heraldo (Honduras) · BBC Mundo» + #GuerraDelFutbol #Honduras #ElSalvador #historiareal #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: desarrollo, musica_vol, ritmo
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: serio con respeto
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: final primero y vuelta atrás · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · ★ Volumen de música: baja (≈20 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: dramatico · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas)
+Lo que se repitió de los ganadores (y de cuál): de 004 (Torre Eiffel, puesto 1) y 009: gancho «dato imposible» en la primera frase, narrador solo en tercera persona, 2 giros, cierre «dato que remata» con un número real (como el acta de 004), la cámara entra por un objeto, lo real dentro del mundo con la fuente chiquita, 50-60 s. Base del laboratorio: «Esta» de primera palabra, 4-5 reales en cuadros que se levantan, algo que cae de golpe en el primer segundo, pocos letreros, efectos normales, audio real bajito. De 017 y 019 (los peores) se evitó: escenas largas sin cambio y el arranque lento.
+Lo nuevo que se probó en este video:
+- Desarrollo · cronológico → final primero y vuelta atrás · el gancho y la línea 2 son la guerra de julio; «hay que volver un mes atrás» lleva a la cancha; probado 1 sola vez (034 con 20-30 s), aquí en un video largo.
+- Volumen de música · media (≈32 %) → baja (≈20 %) · nunca probado; con voz dramática la música baja deja respirar las pausas.
+- Pausas de la voz · rapido → dramatico · probado 1 vez; tema serio (hubo miles de muertos), pide pausas más largas. Quedó en 59.6 s de voz.
+Hipótesis (qué espero que pase): empezar por la guerra y volver a la cancha engancha más que contar en orden (el espectador ya sabe adónde va y quiere ver cómo); la voz dramática con música baja puede subir la retención en un tema serio, pero el riesgo es que se sienta lenta (60.8 s, al borde de la franja).
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 036. El partido que acabó en guerra · Honduras y El Salvador, junio-julio de 1969
+# Fuentes: 1) Wikipedia «Football War» / «Guerra del Fútbol» (partidos 8/6 Tegucigalpa 1-0, 15/6 San Salvador 3-0, 27/6 Ciudad de México 3-2 en tiempo extra; El Salvador rompe relaciones la noche del 26/6; guerra 14-18/7/1969, alto el fuego de la OEA; ~300.000 salvadoreños en Honduras y la reforma agraria; Corsair y Mustang, últimos cazas de hélice en combatir entre sí; Mundial 1970: El Salvador 0-3 Bélgica, 0-4 México, 0-2 URSS, 0 goles)  2) El Heraldo (Honduras) «¿Cómo fue la Guerra de las 100 horas?» + BBC Mundo vía Yahoo «La guerra del fútbol: Honduras-El Salvador, el partido que detonó un conflicto que dejó más de 3000 muertos» (el fútbol fue la chispa, no la causa: tierra y migración).
+NARRADOR [tension]: Esta guerra duró cien horas... y la llaman *la guerra del fútbol*.
+NARRADOR [triste]: Julio de mil novecientos sesenta y nueve. Honduras y El Salvador pelean con aviones de la Segunda Guerra Mundial... y mueren miles de personas.
+NARRADOR [misterio]: Para entenderlo, hay que volver un mes atrás... a una cancha.
+NARRADOR [tension]: Los dos se jugaban un cupo al Mundial de México. Cada uno ganó en su casa... y en las tribunas hubo golpes.
+NARRADOR [asombro]: La noche antes del desempate... El Salvador *rompió relaciones* con Honduras. Al día siguiente, ganó tres a dos.
+NARRADOR [triste]: Pero el fútbol fue solo la chispa. En Honduras vivían unos trescientos mil salvadoreños... y una reforma les quitaba la tierra.
+NARRADOR [tension]: Diecisiete días después, empezó la guerra. Cuatro días más tarde, la OEA logró pararla.
+NARRADOR [cierre]: ¿Y el Mundial? El Salvador jugó tres partidos... y no hizo *ni un solo gol*.
+
+== CÓMO SE ARMÓ ==
+1. Día y número: laboratorio --dia auto --reservar tarea3 → DIA 2026-12-06 VIDEO 3 (con adelanto, corrida del 04/12 a las ~5:30). hoy.md del 06/12 daba la #3: la guerra del fútbol (latinoamérica). ya_hecho.py dio coincidencias solo por palabras sueltas (Honduras en 013 Poyais, 1969 en 012); no estaba hecha. GPU libre. La tarea programada coincidía con tarea-programada.md. revisar.py con el python del sistema dice FALTA (no tiene los paquetes): con el venv dice «Todo listo».
+2. Fuentes: Wikipedia en/es (la de BBC Mundo no se pudo abrir: se usó la copia de Yahoo y El Heraldo por la búsqueda). Material: 2 fotos por la API de Wikimedia (la miniatura de 900 px de la de refugiados dio error: se bajó la original). 3 clips con yt-dlp --js-runtimes node (720p), hojas de contacto para elegir tramos, pasados a fotogramas (fps=30) en clips/tribunas (120), clips/marcador (91) y clips/mundial (106, recortado para sacar el marcador y el logo del canal).
+3. Voz: voces.py . qwen dramatico 1.07 → 59.6 s (60.8 con la cola), un pelo sobre los 60: se dejó así (como el 035 con 60.1) para no rehacer la voz; la línea 2 quedó larga (12 s).
+4. Película: plantilla.html nueva entera sobre la base (utilidades, recorte, subtítulos y reloj): frontera() (banderas en mástil con su nombre, pelota que cae, 100 HORAS, JULIO 1969, aviones avion("C"/"M") dando vueltas, humo, OEA, la tele), cancha(), azteca() (cinta que se rompe, ¡RAS!), tierra(), mundial() (placas de resultados, 0 GOLES), cuadroReal() (poste que se levanta del suelo con foto o clip y la fuente), paso() (destello del color del objeto que tapa el salto al entrar por la pelota o la tele). window.SUBS para sacar la portada sin subtítulos.
+5. Lo que se vio mal en las hojas y se arregló (4 renders): 1.º el cartel 100 HORAS tapaba las banderas (más arriba); el humo eran pilas de círculos grises que tapaban los nombres (más claro, más chico y detrás de las banderas, en los cerros); la fuente de los cuadros quedaba debajo de los subtítulos (todos los cuadros 140 px más arriba); el clip de las tribunas salía cortado y tapaba a los jugadores (los jugadores bajan y el clip va al centro); en el Azteca las banderas tapaban el letrero y la segunda salía cortada; el marcador cortado por la derecha; la cámara se metía en la bandera en vez de la tele (y=1150); las placas de resultados cortadas y el clip del Mundial tapando al jugador y al cartel MÉXICO 70. 2.º el clip de las tribunas casi no se veía (entra en «casa» y se queda hasta «noche»); sol y luna a la vez; ESTADIO AZTECA cortado al moverse (letrero arriba, más chico); la chispa no se veía (la cámara espera hasta «Honduras»); la fuente de la foto de refugiados cortada. 3.º el letrero AZTECA cortado a la izquierda al ir al marcador; la familia salía de cuadro (ya no camina); el cartel OEA tapaba la bandera (va arriba). 4.º limpio.
+6. Render: hyperframes 0.8.33, ~1 min 42 s. revisar_celeste.py: 1824 cuadros, 0 vacíos. ffmpeg sin errores, 60.8 s. −14.6 LUFS.
+7. Portada: snapshot de hyperframes en 31.85 s con window.SUBS = false metido en index.html (y se devolvió); portada.py sin limpio.png (la escena ya no tiene subtítulos).
