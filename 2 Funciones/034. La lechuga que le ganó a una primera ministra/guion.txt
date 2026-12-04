@@ -1,0 +1,9 @@
+# 034. La lechuga que le ganó a una primera ministra · Londres, octubre de 2022
+# Fuentes: 1) Wikipedia «Liz Truss lettuce» (consultada 04/12/2026)  2) Al Jazeera, «Lettuce outlasts UK's Liz Truss in salad days for social media» (21/10/2022) · Euronews (21/10/2022)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+NARRADOR [asombro]: Esta lechuga le ganó a la primera ministra del Reino Unido.
+NARRADOR [confidencial]: Octubre de dos mil veintidós. Liz Truss lleva pocas semanas en el poder... y su plan ya hundió la libra.
+NARRADOR [burla]: Una revista escribe que su poder duró lo que dura una lechuga. Y un diario compra una... y la transmite en *vivo*.
+NARRADOR [tension]: Seis días después... Truss *renuncia*. La lechuga seguía ahí.
+NARRADOR [cierre]: Cuarenta y nueve días. Nadie gobernó tan poco en la historia del país.
