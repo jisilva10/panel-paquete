@@ -5,60 +5,92 @@ QUÉ SE HIZO · 035. El socio que vendió Apple por 800 dólares
 Número: 035
 Título: El socio que vendió Apple por 800 dólares
 Nombre en el panel: 035. El socio que vendió Apple por 800 dólares
-Creado: 2026-12-04
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-04 (tarea 2 de la PC, con adelanto: DIA 2026-12-06, VIDEO 2)
+Hora programada: 2026-12-06 15:42 (Ecuador · domingo) · franja tarde (14-17)
+Duración (s): 60.1 (voz 58.9)
+Tipo: error de millones
+Tema en una frase: El 1/4/1976 Ronald Wayne (41 años, compañero de Jobs en Atari) firma con Jobs y Wozniak la sociedad de Apple: escribe el contrato, dibuja el primer logo (Newton bajo el manzano) y se queda con el 10 %. Jobs pide 15.000 dólares prestados para venderle 50 computadoras a la Byte Shop, una tienda que pagaba tarde; Wayne era el único con bienes que los acreedores podían embargar. Doce días después vende su parte por 800 dólares y al año recibe 1.500 más por renunciar a todo. A comienzos de los 90 vende su copia del contrato por 500; en 2011 se subasta por 1,59 millones. En 2018 (cuando Apple llegó al billón) ese 10 % valía más de 95.000 millones. Dice que no se arrepiente; cuando lo visitó la BBC (2016) no tenía ningún producto de Apple.
+Por qué debería enganchar: «vendió Apple por 800 dólares» se entiende en el primer segundo; dos giros de cifras (el contrato por 500 → 1,6 millones; el 10 % → 95.000 millones) y un remate irónico (no tiene ni un aparato de Apple). Error de millones no salía desde el 04/12.
+Fuentes: 1) Wikipedia, «Ronald Wayne» (en y es, consultadas 04/12/2026)  2) CNBC, 02/08/2018, «Why Ronald Wayne sold his 10 percent stake in Apple for $800» (+ BBC News, «Apple's Forgotten Founder», 2016, en YouTube: vive en Pahrump y no tiene productos de Apple).
+Datos con cuidado: los montos de la subasta 2011 varían según la fuente (CNBC: 1,59 millones; Wikipedia en inglés cita una venta posterior de 2,51 millones): se dijo «un millón seiscientos mil» en 2011. El valor del 10 % es el de CNBC en 2018 (la BBC en 2016 decía 60.000 millones; la Wikipedia en español, 6.000-7.000 millones sin fecha): se dijo «en dos mil dieciocho». Wozniak dice que Wayne se fue después de unos meses; se contó lo de las dos fuentes (12 días). Wayne no dice ninguna frase: el narrador cuenta que «no se arrepiente» (Wikipedia/CNBC).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Este
+Gancho (primera frase, literal): «Este hombre fundó Apple con Steve Jobs... y vendió su parte por ochocientos dólares.»
+Tipo de gancho: dato imposible
+Estructura: gancho frente al garaje, cae la manzana y el cheque de $800 (0-4.8 s) · 1976 en Atari, Wayne y Jobs (4.9-10.8 s) · el garaje: la cámara entra por el portón; contrato (clip de las firmas), logo (foto), el pastel 45/45/10 (11.0-17.2 s) · la Byte Shop: préstamo de $15.000, cajas, el reloj que gira en «tarde» (17.3-22.4 s) · la casa de Wayne: cobradores, etiquetas rojas de embargo, Wayne suda (22.6-28.0 s) · vende: cheque $800, cheque $1.500, el 10 % se va volando (28.1-35.4 s) · giro 1: la copia del contrato se cambia por $500; viaje a la subasta, la cámara entra por el arco, martillazo y $1.600.000 (35.6-43.9 s) · giro 2: la torre, el clip del billón de Apple y «$95.000 MILLONES» (44.0-49.3 s) · cierre en el desierto de Pahrump: Wayne hoy, su foto, el clip de la BBC, la manzana tachada (49.4-55.6 s) · llamado: globo de comentario (55.8-58.8 s) · quieto hasta 60.1 s
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · el contrato que vendió por 500 se subastó por 1,6 millones · su 10 % valía 95.000 millones en 2018
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Él dice que no se arrepiente... y cuando la BBC lo visitó, no tenía ni un solo aparato de Apple.»
+Llamado (literal): «¿Tú habrías vendido? Te leo en los comentarios.»
+Palabras totales: 160
+Emociones usadas en la voz: asombro, misterio, admiracion, tension, alarma, resignado, burla, asombro, cierre, confidencial
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola calle de papel que va de California al desierto de Nevada, de izquierda a derecha: edificio de Atari (letrero ATARI en Rye, cartel CALIFORNIA 1976) → casa con garaje (portón que sube; dentro, paredes de madera, repisa y la mesa con la placa verde y la pantallita) → tienda BYTE SHOP (vitrina y reloj) → casa de Wayne con su auto amarillo → edificio SUBASTA con arco rojo → torre de vidrio → arena, cactus, montañas rojizas y la casita de Pahrump. Cerros verdes lejos (parallax 0,5) que se vuelven rojizos; cielo celeste que se vuelve atardecer en el desierto. Vereda gris y calle con líneas delante (tapa los palitos).
+Lugares y cómo se entra a cada uno: el garaje al empezar (la manzana cae al techo) → viaje de lado a Atari en «Mil novecientos» → vuelve al garaje y la cámara ENTRA por el portón que sube en «arman» (z 1,1×1,2) → viaje a la tienda en «Pero» → a la casa de Wayne en «Si salía» → acercamiento en «Wayne» → viaje a la subasta en «subastó» y la cámara ENTRA por el arco en «millón» (sacudida corta con el martillazo) → la torre en «En dos mil dieciocho» → el desierto en «Él dice» → acercamiento a Wayne en el llamado. Cada movimiento dura ≤0,75 s.
+Personajes dibujados (y a quién se parecen): Ronald Wayne en 1976 (pelo oscuro corto, lentes grandes, bigote, saco gris violáceo y camisa blanca); Wayne hoy (calvo con canas a los lados, lentes, chaleco gris oscuro y camisa blanca, como en la entrevista de la BBC); Steve Jobs joven (pelo largo y barba oscuros, ropa oscura); Steve Wozniak joven (pelo corto, barba y bigote castaños, camisa marrón); dos cobradores sin nombre (traje oscuro, cejas fruncidas); un subastador sin nombre (canoso, bigote, traje negro).
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · el primer logo de Apple (1976, Newton bajo el manzano; Wikimedia Commons «Apple first logo.png», dominio público) se levanta en «logo» (~14 s) y queda hasta la tienda · Ronald Wayne en 2026 (Wikimedia Commons «Ron Wayne (2026-03-21) (cropped).webp», Logg Tandy, CC BY 4.0) se levanta en «Él» (~49.6 s). Fuente chiquita bajo cada marco.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3, todos en marcos de papel que se levantan del suelo (foto que se levanta) · BBC News «Apple's Forgotten Founder: Ronald G Wayne» (YouTube bvWh8sh_wPY, 2016), segundo 8,6-11,8: las firmas de Wozniak, Jobs y Wayne en el contrato, en «contrato» (~12.6-13.9 s) · CBS Mornings «Apple co-founder Ronald Wayne sold 10% of company for $800 in '70s» (YouTube M3R50CA9ok8, 2018), segundo 9-12: la pantalla de $1,001,679,220,000 (recortada sin el cintillo de CBS), en «dieciocho» (~44.5-47.3 s) · el mismo video de la BBC, segundo 118,5-121,7: Wayne hablando en primer plano, en «BBC» (~52 s, 3 s).
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...» ni «:».
+Música (cuál y a qué volumen): NINGUNA (PRUEBA «sin música»).
+Efectos de sonido (cuántos y en qué palabras): 13 · papel-despliega al inicio, carton-cae cuando cae la manzana (0,3 s), pop en «ochocientos» (cheque), whoosh-corto al viajar a Atari, whoosh-cine al entrar por el portón («arman»), pop en «diez» (pastel), whoosh-corto al viajar a la tienda, golpe-seco en «Wayne» (los cobradores lo señalan), papel-swish en «renunciar» (el 10 % se va volando), whoosh-cine en «subastó», golpe-seco en «millón» (martillo), pop en «noventa» (la cifra), carton-pone en «aparato» (manzana tachada).
+Audio original de los clips: los 3 al 35 % (bajito) con fundido de 0,3 s; en el último se oye bajito la voz real de Wayne.
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): viajes de lado por la calle y la cámara entra por dos objetos (el portón del garaje y el arco de la subasta); imagen nueva cada 2-3 s; paneo suave (respira) y una sacudida corta con el martillazo.
+El primer segundo (qué se ve y qué se mueve): el garaje con Wayne y Jobs; una manzana roja de papel (mordida) CAE de golpe sobre el techo y rebota.
+Letreros: CALIFORNIA 1976, el pastel 45 %/45 %/10 %, la bolsa $15.000, cheques $800 y $1.500, billete $500, $1.600.000 y «$95.000 MILLONES» (una cifra en cada giro).
+Portada (escena y titular): el clímax de la venta (segundo 33.2: Wayne frente a su casa con los cheques de $800 y $1.500 y el 10 % arriba; snapshot con window.SUBS = false); PRUEBA «cifra gigante»: placa amarilla «VENDIÓ SU PARTE DE APPLE POR» y debajo la cifra «$800» en placa tinta de 280 px (PORTADA_CIFRA=1 en portada.py). portada_ms 33200.
+Texto de la publicación: «En 1976 fundó Apple con Steve Jobs. Doce días después vendió su parte por 800 dólares.» + «Fuentes: Wikipedia «Ronald Wayne» · CNBC (2018)» + #Apple #SteveJobs #historiareal #RonaldWayne #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: musica, portada_titular, llamado
+Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · ★ Llamado al público: pregunta para comentar el video
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · ★ Música: sin música · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · ★ Titular de portada: cifra gigante · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: tarde (14-17)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): la forma del 004 (el mejor: estafa con cada línea un giro, mundo continuo, cierre con dato real que remata con ironía) y del 009/003: gancho «dato imposible» con «Este…», cronológico, solo narrador, cámara que entra por un objeto, 4-5 reales, audio real bajito, voz rápida 1.07, 50-60 s, portada del clímax.
+Lo nuevo que se probó en este video:
+- Música (musica) · de «historia (la de siempre)» a «sin música» · nunca se había probado: ¿la voz sola, con efectos y el audio real, se siente más «noticia» y retiene igual o mejor?
+- Titular de portada (portada_titular) · de «afirmación + pregunta» a «cifra gigante» · solo 1 vez probado (013): una cifra enorme ($800) se lee en medio segundo en la grilla del perfil.
+- Llamado al público (llamado) · de «no» a «pregunta para comentar el video» («¿Tú habrías vendido? Te leo en los comentarios.», con un globo de comentario en pantalla) · solo 1 vez probado: la historia invita a opinar (¿vender o aguantar?) y busca comentarios.
+Hipótesis (qué espero que pase): una historia muy conocida de nombre (Apple) pero no de detalle, con cifras que crecen en cada giro, retiene bien y la pregunta final da comentarios. Riesgo: sin música, los tramos de viaje se sienten vacíos; si la retención cae frente a los videos con «historia», la música vuelve.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 035. El socio que vendió Apple por 800 dólares · California, 1976
+# Fuentes: 1) Wikipedia, «Ronald Wayne» (en y es, consultadas 04/12/2026)  2) CNBC, 02/08/2018, «Why Ronald Wayne sold his 10 percent stake in Apple for $800» (+ BBC News, «Apple's Forgotten Founder», 2016: vive en Pahrump y no tiene productos de Apple)
+# Lo que dice Wayne va contado por el narrador (no se inventa ninguna frase): «no se arrepiente» = Wikipedia/CNBC.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Este hombre fundó Apple con Steve Jobs... y vendió su parte por *ochocientos* dólares.
+NARRADOR [misterio]: Mil novecientos setenta y seis. Ronald Wayne trabaja en Atari, con Jobs.
+NARRADOR [admiracion]: Jobs y Wozniak arman Apple. Wayne escribe el contrato, dibuja el logo... y se queda con el *diez por ciento*.
+NARRADOR [tension]: Pero Jobs pide prestados quince mil dólares, para venderle a una tienda que pagaba *tarde*.
+NARRADOR [alarma]: Si salía mal, los cobradores irían por el único con algo para embargar... Wayne.
+NARRADOR [resignado]: Doce días después, vende su parte por ochocientos dólares. Al año, le dan mil quinientos más por renunciar a todo.
+NARRADOR [burla]: ¿Y su copia del contrato? La vendió por quinientos. En dos mil once, se subastó por *un millón seiscientos mil*.
+NARRADOR [asombro]: En dos mil dieciocho, ese diez por ciento ya valía más de *noventa y cinco mil millones*.
+NARRADOR [cierre]: Él dice que no se arrepiente... y cuando la BBC lo visitó, no tenía ni un solo aparato de *Apple*.
+NARRADOR [confidencial]: ¿Tú habrías vendido? Te leo en los comentarios.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Día y número: laboratorio --dia auto --reservar tarea2 → DIA 2026-12-06 VIDEO 2. hoy.md del 06/12 daba la #2: Ronald Wayne y Apple (error de millones). ya_hecho.py dio coincidencias solo por palabras sueltas (034 lo nombra como candidata); grep «wayne» confirmó que no estaba hecho. GPU libre (nvidia-smi).
+2. Fuentes: Wikipedia en/es y CNBC 2018 (Fortune 2016 dio 404). Material: fotos por la API de Wikimedia (logo de dominio público y la foto de 2026 CC BY 4.0; la de Macworld 2009 era de 258 px, no se usó). Clips con yt-dlp --js-runtimes node (720p): hojas de contacto para elegir tramos; recortados y pasados a 96 fotogramas (fps=30) en clips/firmas, clips/billon2 (16:9 sin el cintillo de CBS) y clips/wayne (centrado en la cara).
+3. Voz: voces.py . qwen rapido 1.07. La 1.ª voz dio 65,2 s (fuera de 50-60): se recortó el guion (sin la edad, «primer logo» → «logo», sin «de dólares» al final) y la 2.ª dio 58,9 s (60,1 con la cola).
+4. Película: plantilla.html nueva entera sobre la base (utilidades, recorte, subtítulos): calle continua con atari(), garaje() (portón que sube, mesa, pastel), manzanaGancho(), tienda(), casa() (cobradores, etiquetas de embargo, cheques, el 10 % que se va, la copia ↔ $500), subasta() (atril, martillo, $1.600.000), torre() ($95.000 MILLONES), desierto() (Wayne hoy, manzana tachada, globo de comentario) y cuadroReal() (marco en poste que se levanta del suelo, con foto o clip y la fuente chiquita). Fotogramas como <img> dentro de la página (como el 034) y decode() antes de empezar. persona() nueva con pelo corto/largo/canas, lentes, barba, bigote, chaleco y sudor. construir.py: sin la pista de música (solo voz, 13 efectos y 3 audios de clip al 35 %).
+5. Lo que se vio mal en las hojas y se arregló (4 renders): 1.º todo se veía lejos, con media pantalla de calle vacía (cámara ×1,2 y 40 px más abajo); en el garaje Wayne cortado y los marcos tapando caras (marcos 470 px más altos, títeres más juntos, cámara 20 px a la izquierda); cheques y la copia cortados por el borde izquierdo (arriba de Wayne); el letrero SUBASTA tapado por el arco (edificio más alto); la cifra de 95.000 millones casi no se veía (la cámara espera 0,35 s más). 2.º el letrero PAHRUMP salía cortado (se quitó). 3.º las fuentes del logo y de la foto de 2026 salían cortadas por el borde (más cortas). 4.º «$1.500» se salía de su cheque (cifras largas a 62 px).
+6. Render: hyperframes 0.8.33, ~1 min 40 s. revisar_celeste.py: 1803 cuadros, 0 vacíos. ffmpeg sin errores, 60,1 s. −14,6 LUFS.
+7. Portada: snapshot de hyperframes en 33,2 s con window.SUBS = false metido en index.html (y se devolvió); portada.py con PORTADA_CIFRA=1 (cambio nuevo del motor: la placa de abajo a 280 px para la prueba «cifra gigante»).
+8. Programado: npm run programar --probar y después de verdad, para el domingo 06/12 a las 15:42 (IG, TT, YT).

@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "error de millones",
+ "epoca": "siglo XX",
+ "region": "EE. UU.",
+ "tono": "chistoso",
  "gancho": "dato imposible",
  "primera_palabra": "este/esta",
  "desarrollo": "cronológico",
@@ -16,7 +16,7 @@
  "camara": "paneo suave",
  "reales": "4-5",
  "clip_entra": "foto que se levanta",
- "texto_pantalla": "pocos",
+ "texto_pantalla": "sello o cifra en cada giro",
  "arranque": "algo cae o aparece de golpe",
  "subtitulos": "Lilita 84 px abajo",
  "musica": "sin música",
@@ -38,8 +38,9 @@
   "portada_titular",
   "llamado"
  ],
- "novedad": "",
- "edicion": "",
+ "novedad": "sin música: solo voz, 13 efectos y el audio real de 3 clips; portada con la cifra enorme ($800, placa de 280 px)",
+ "edicion": "calle continua de California a Pahrump; la cámara entra por el portón del garaje y por el arco de la subasta; 2 fotos + 3 clips en marcos que se levantan del suelo",
  "dia": "2026-12-06",
- "hora_sugerida": "15:30"
+ "hora_sugerida": "15:30",
+ "portada_ms": 33200
 }
