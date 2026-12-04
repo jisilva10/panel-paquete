@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-04 (día 11 · lo escribió la tarea 1, que hace el video 1 del 06/12)
+- 21 piezas con 48 h (sigue explorando). Arriba siguen 004 Lustig 0,90, 009 Midgley 0,88 y 003 hipopótama 0,77; abajo 017 Lascuráin 0,23 y 019 melaza 0,23.
+- **Ya quedan fijas** (10+ videos en 3+ temas): solo narrador (0,57), cierre «dato que remata» (0,60), cámara que entra por un objeto (0,59) y audio real bajito (0,57). Lugar **Europa** sigue ganando (0,69 contra 0,52 de EE. UU.); el tono chistoso bajó a 0,57 y ya no saca 20 % a nadie.
+- Por tema manda golpe/estafa (0,83); política (0,41) e historia absurda (0,35) quedan abajo. La política europea con humor (Truss y la lechuga) mide si el problema era el tema o el lugar (017 y 029 eran latinoamericanos).
+- Hora: se dio vuelta; ahora la mañana (7-10) va arriba (0,60) y la noche tarde sigue última (0,45).
+- El 06/12 abre con la prueba más fuerte hasta ahora: 20-30 s (el único corto, 010, quedó en 0,48 pero con historia floja), gancho «final primero» y lo real entrando por ventanas (nunca probado).
+
 ## 2026-12-03 (día 10 · lo escribió la tarea 1, que hace el video 1 del 05/12)
 - 19 piezas con 48 h (sigue explorando). Arriba siguen 004 Lustig 0,89, 009 Midgley 0,87 y 003 hipopótama 0,75; abajo 017 Lascuráin 0,22 y 019 melaza 0,18 (la de «dos versiones» y hoja que pasa).
 - Ya van ganando dos palancas de historia: lugar **Europa** (0,69 contra 0,50 de EE. UU.) y tono **chistoso** (0,60). Por tema manda golpe/estafa (0,81) y error de millones (0,69); latinoamérica y política siguen abajo (0,49 / 0,40).

@@ -18,13 +18,15 @@ Estados: **explorando** (sin datos) · **va ganando** (gana con 3+ videos) · **
 
 Es la BASE que usa el laboratorio (`3 Publicado/laboratorio.md` tiene el detalle de cada palanca y se rehace cada día). Cuando una palanca pasa a «va ganando», se cambia aquí también.
 
+**Fijas desde el 04/12/2026** (ya no se prueban salvo en modo «nuevo»): solo narrador · cierre «dato que remata» · cámara que entra por un objeto · audio real bajito (≈35 %).
+
 | Grupo | Hoy se usa (la base) | Lo que más falta probar |
 |---|---|---|
-| Historia | Las mejores, de 3 temas distintos por día · **va ganando: Europa y tono chistoso** (03/12): cuando la historia lo deja, contarla con humor | todos los temas ya salieron 2+ veces · latinoamérica va abajo (0,38): contarla con cifra o giro fuerte |
+| Historia | Las mejores, de 3 temas distintos por día · **va ganando: Europa** (04/12; el tono chistoso bajó a 0,57 y quedó parejo): cuando la historia lo deja, contarla con humor | todos los temas ya salieron 2+ veces · latinoamérica va abajo (0,38): contarla con cifra o giro fuerte |
 | Texto | (30/11: 1 solo giro quedó abajo con 012 → siempre 3 o más) Gancho «dato imposible» en la primera frase (primera palabra «Este/Esta») · tercera persona · cronológico · 3 o más giros · cierre «dato que remata» · solo narrador · sin llamado (base del laboratorio, 29/11) | (28/11: 009 con «lista de 3» va primero sin 48 h; 30/11 video 3: gancho con la frase del protagonista) · (27/11: contradicción, lista de 3, giro final) · (28/11 video 1: misterio que se revela al final) · final primero (02/12) · gancho en «tú» (03/12) · cierre en pregunta, «cómo está hoy» · llamado (comentar el video, seguir, like) |
 | Edición y sonido | Mundo de papel continuo · cámara que entra por un objeto (009 y 004) · paneo suave · sello o cifra en cada giro · 4-5 fotos y clips reales · subtítulos Lilita 84 px abajo · música «historia» al 32 % · 15+ efectos · audio real bajito | (27/11: música alta 45 %, iris, música suspenso) · (28/11 video 1: foto que se levanta) · hoja que pasa · zoom rápido (03/12) · cortes rápidos o tranquilos · parallax · subtítulos al centro o en caja · música chistosa (02/12) o sin música · silencio antes del giro |
 | Voz, duración, portada | Ritmo rápido · velocidad 1.07 · 50-60 s · portada en el clímax con «afirmación + pregunta» | (27/11: velocidad 1.17, ritmo medio) · (28/11 video 1: 20-30 s) · velocidad 1.00 / 1.12 · 30-40 y 40-50 s · portada con la cara o el objeto clave · titular en pregunta sola o cifra |
-| Hora | Rota por franjas (3 distintas por día) · **va ganando: noche (18-20)** (30/11, sigue el 01/12) | tarde (14-17, 0,46) y noche tarde (21-23, 0,48) quedan abajo; el 03/12 se mide otra vez la tarde |
+| Hora | Rota por franjas (3 distintas por día) · sin ganadora (04/12: mañana 0,60 · mediodía 0,57 · tarde y noche 0,54 · noche tarde 0,45) | tarde (14-17, 0,46) y noche tarde (21-23, 0,48) quedan abajo; el 03/12 se mide otra vez la tarde |
 
 La raíz no se prueba: mundo de papel, títeres de papel con borde blanco en palito, boca con la voz, lo real dentro del mundo con la fuente chiquita, tipografías y colores.
 

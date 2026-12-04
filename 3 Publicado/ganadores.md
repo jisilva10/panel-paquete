@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-03 13:00
+# Ganadores · 2026-12-04 03:12
 
-19 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+21 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.893
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.903
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.871
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.884
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.753
+### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.769
 - Palancas:
   Modo: explorar · Pruebas: gancho, cierre, tono
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · ★ Tono: tierno
@@ -69,7 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 016. La nave que salvaron con cinta · puntaje 0.278
+### 016. La nave que salvaron con cinta · puntaje 0.283
 - Palancas:
   Modo: explorar · Pruebas: velocidad, gancho, reales
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: suspenso
@@ -90,7 +90,7 @@
 - Mundo (lugar de papel): uno solo y horizontal: el espacio (azul noche, estrellas de papel, la Tierra abajo a la izquierda y la Luna arriba a la derecha en parallax) con la nave de perfil (módulo lunar dorado · cápsula · módulo de servicio «UNITED STATES» · tobera) → la cabina del módulo lunar cortada para ver adentro → el filtro y el hueco flotando → el cielo se vuelve de día y aparece una loma verde → Houston (edificio cortado con letrero HOUSTON en Rye, antena, pantalla grande, consolas, mesa) → el mar del Pacífico con el barco IWO JIMA y su cámara de TV.
 - Portada (escena y titular): el clímax: el filtro cuadrado chocando con el hueco redondo (32.55 s, fotograma del video; las placas tapan los subtítulos); placas «SE QUEDABAN SIN AIRE» (amarilla) y «¿Y CINTA ADHESIVA?» (tinta).
 
-### 017. El hombre que fue presidente 45 minutos · puntaje 0.216
+### 017. El hombre que fue presidente 45 minutos · puntaje 0.231
 - Palancas:
   Modo: explorar · Pruebas: silencio, texto_pub, llamado
   Historia: Tema: política · Época: siglo XX · Dónde pasó: latinoamérica · Tono: indignante
@@ -111,7 +111,7 @@
 - Mundo (lugar de papel): una sola calle de papel de la Ciudad de México de 1913, con los dos volcanes nevados y una ciudad lejana en parallax, empedrado continuo: casas coloniales con cañón y cámara de cine en trípode → Palacio Nacional (tezontle rojo, bandera) → Congreso (columnas, frontón, «CONGRESO» en Rye y un gran reloj encima) → penitenciaría de Lecumberri de noche (muro de piedra, torre, farol, estrellas y luna) → despacho de Lascuráin (pared verde, libros, ventana, escritorio) → vuelta al Congreso.
 - Portada (escena y titular): el clímax (31.6 s): reloj en 45, sello «45 MIN», Huerta con la banda y su foto real, Lascuráin derrotado a la izquierda · «PRESIDENTE 45 MINUTOS» / «¿POR QUÉ RENUNCIÓ?» (afirmación + pregunta).
 
-### 019. La ola de melaza que arrasó Boston · puntaje 0.18
+### 019. La ola de melaza que arrasó Boston · puntaje 0.226
 - Palancas:
   Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
   Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -133,23 +133,24 @@
 - Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 3 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.753) · peor «001. El robo que terminó en un supermercado» (0.378)
-- historia absurda: 2 piezas · mejor «010. El pollo que vivió sin cabeza» (0.479) · peor «019. La ola de melaza que arrasó Boston» (0.18)
-- persona increíble: 3 piezas · mejor «015. El espía que inventó 27 espías» (0.653) · peor «005. Dos bombas atómicas y un solo hombre» (0.42)
-- error de millones: 1 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.694) · peor «011. Los 8.000 bitcoins que se fueron a la basura» (0.694)
-- golpe/estafa: 2 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.893) · peor «013. El país que nunca existió» (0.733)
-- política: 2 piezas · mejor «008. El primer ministro que se fue a nadar» (0.593) · peor «017. El hombre que fue presidente 45 minutos» (0.216)
-- crimen: 2 piezas · mejor «018. Siete minutos para robar el Louvre» (0.636) · peor «007. El robo perfecto que arruinó un sándwich» (0.542)
-- inventos y ciencia: 2 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.871) · peor «016. La nave que salvaron con cinta» (0.278)
-- latinoamérica: 2 piezas · mejor «002. El presidente que enterró su pierna» (0.528) · peor «012. El astronauta que bajó a una cueva de Ecuador» (0.447)
+- noticia/tendencia: 3 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.769) · peor «001. El robo que terminó en un supermercado» (0.391)
+- historia absurda: 2 piezas · mejor «010. El pollo que vivió sin cabeza» (0.483) · peor «019. La ola de melaza que arrasó Boston» (0.226)
+- persona increíble: 3 piezas · mejor «015. El espía que inventó 27 espías» (0.625) · peor «005. Dos bombas atómicas y un solo hombre» (0.416)
+- error de millones: 2 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.71) · peor «020. El dedo que costó millones» (0.55)
+- golpe/estafa: 2 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.903) · peor «013. El país que nunca existió» (0.761)
+- política: 2 piezas · mejor «008. El primer ministro que se fue a nadar» (0.586) · peor «017. El hombre que fue presidente 45 minutos» (0.231)
+- crimen: 2 piezas · mejor «018. Siete minutos para robar el Louvre» (0.608) · peor «007. El robo perfecto que arruinó un sándwich» (0.539)
+- inventos y ciencia: 2 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.884) · peor «016. La nave que salvaron con cinta» (0.283)
+- latinoamérica: 3 piezas · mejor «002. El presidente que enterró su pierna» (0.526) · peor «021. Los hipopótamos que dejó Escobar» (0.396)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 026. El mundo que estuvo 12 años a la vista
+- 027. El médico que se tomó las bacterias
+- 025. La entrevista que costó 6.300 millones
 - 022. El falsificador que pintó para salvarse
 - 023. La guerra por un cerdo
 - 024. La mujer que sobrevivió a tres barcos
-- 021. Los hipopótamos que dejó Escobar
-- 020. El dedo que costó millones
