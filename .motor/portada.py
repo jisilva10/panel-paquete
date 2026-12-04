@@ -24,5 +24,6 @@ def placa(txt, y, fondo, color, tam, rot):
     im.paste(sombra, (x+12, y+18), sombra); im.paste(capa, (x, y), capa)
     return y + capa.height
 fin = placa(arriba, 1265, '#ffd23f', '#2b1e2e', 96, 3)
-placa(abajo, fin - 30, '#2b1e2e', '#fff8ea', 120, -2)
+# titular «cifra gigante» (palanca portada_titular): PORTADA_CIFRA=1 hace la placa de abajo enorme (la cifra)
+placa(abajo, fin - 30, '#2b1e2e', '#fff8ea', 280 if os.environ.get('PORTADA_CIFRA') else 120, -2)
 im.save(salida, quality=92); print(salida)

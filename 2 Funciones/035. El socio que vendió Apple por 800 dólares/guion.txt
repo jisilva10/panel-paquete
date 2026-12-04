@@ -1,0 +1,14 @@
+# 035. El socio que vendió Apple por 800 dólares · California, 1976
+# Fuentes: 1) Wikipedia, «Ronald Wayne» (en y es, consultadas 04/12/2026)  2) CNBC, 02/08/2018, «Why Ronald Wayne sold his 10 percent stake in Apple for $800» (+ BBC News, «Apple's Forgotten Founder», 2016: vive en Pahrump y no tiene productos de Apple)
+# Lo que dice Wayne va contado por el narrador (no se inventa ninguna frase): «no se arrepiente» = Wikipedia/CNBC.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Este hombre fundó Apple con Steve Jobs... y vendió su parte por *ochocientos* dólares.
+NARRADOR [misterio]: Mil novecientos setenta y seis. Ronald Wayne trabaja en Atari, con Jobs.
+NARRADOR [admiracion]: Jobs y Wozniak arman Apple. Wayne escribe el contrato, dibuja el logo... y se queda con el *diez por ciento*.
+NARRADOR [tension]: Pero Jobs pide prestados quince mil dólares, para venderle a una tienda que pagaba *tarde*.
+NARRADOR [alarma]: Si salía mal, los cobradores irían por el único con algo para embargar... Wayne.
+NARRADOR [resignado]: Doce días después, vende su parte por ochocientos dólares. Al año, le dan mil quinientos más por renunciar a todo.
+NARRADOR [burla]: ¿Y su copia del contrato? La vendió por quinientos. En dos mil once, se subastó por *un millón seiscientos mil*.
+NARRADOR [asombro]: En dos mil dieciocho, ese diez por ciento ya valía más de *noventa y cinco mil millones*.
+NARRADOR [cierre]: Él dice que no se arrepiente... y cuando la BBC lo visitó, no tenía ni un solo aparato de *Apple*.
+NARRADOR [confidencial]: ¿Tú habrías vendido? Te leo en los comentarios.
