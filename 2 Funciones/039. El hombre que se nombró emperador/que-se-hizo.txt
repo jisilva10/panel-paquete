@@ -1,0 +1,97 @@
+QUÉ SE HIZO · 039. El hombre que se nombró emperador
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 039
+Título: El hombre que se nombró emperador
+Nombre en el panel: 039. El hombre que se nombró emperador
+Creado: 2026-12-05 (tarea 3 de la PC, ~5:30, con adelanto; DIA 2026-12-07 VIDEO 3)
+Hora programada: 2026-12-07 12:10 (Ecuador · lunes) · franja mediodía (11-13), sugerida 12:00
+Duración (s): 59.9
+Tipo: persona increíble
+Tema en una frase: Joshua Norton, comerciante rico de San Francisco, lo perdió todo al tratar de acaparar el arroz (1852-1856); en 1859 llevó una carta al Daily Evening Bulletin y se proclamó emperador de Estados Unidos; el diario la publicó como chiste, él ordenó disolver el Congreso (nadie obedeció), la ciudad le siguió el juego (restaurantes que aceptaban sus billetes), un guardia lo arrestó por loco en 1867 y el jefe de policía lo soltó y le pidió disculpas; desde entonces los policías lo saludaban. Murió pobre en 1880 y unas 10.000 personas fueron a despedirlo. Pidió un puente a Oakland: existe desde 1936.
+Por qué debería enganchar: el gancho es un objeto real con una cifra gigante (un billete de 10 dólares que hoy vale más de 10.000, firmado por un «emperador»); cada línea trae un «¿en serio?» (la ciudad le sigue el juego, la policía le pide perdón y lo saluda) y el final ata su orden más loca a algo que existe.
+Fuentes: 1) Wikipedia, «Emperor Norton» (consultada 05/12/2026)  2) Virtual Museum of the City of San Francisco (sfmuseum.org), «Norton I, Emperor of the United States» · apoyo: Coin World (2014). Smithsonian, Atlas Obscura y SFGate no se pudieron leer (403/redirección).
+Datos con cuidado: el funeral se cuenta como «diez mil personas van a despedirlo» (Chronicle 1880: unas 10.000 fueron a ver el cuerpo; sfmuseum: 10.000 en el funeral); no se usa la leyenda de las 30.000 ni el «cortejo de dos millas». «Cinco dólares» = «five or six dollars». «Hay restaurantes que aceptan sus billetes» = «accepted from him by some restaurants». No se pone ninguna frase en boca de Norton. La noticia de 2026 (el Senado de California votó 39-0 ponerle su nombre a un túnel del puente) solo la tenía una fuente leída: no se usó.
+
+== TEXTO ==
+Primera palabra: Este
+Gancho (primera frase, literal): «Este billete de diez dólares hoy vale más de diez mil... y lo firmó el emperador de Estados Unidos.»
+Tipo de gancho: cifra gigante (PRUEBA)
+Estructura: gancho con el billete real y la etiqueta HOY VALE +$10.000, Norton sube con «emperador» (0-5.6 s) · la cámara entra por el retrato del billete al puerto de 1852: Norton rico con chistera, bolsas de plata, sacos de ARROZ (5.6-13.2 s) · juicio (mazo ¡TOC!), EMBARGADO, QUIEBRA, Norton sin sombrero (13.2-17.6 s) · el Daily Evening Bulletin de 1859: Norton de uniforme con la carta, la fachada se levanta, la foto real se levanta en «emperador» (17.6-23.8 s) · los editores se ríen, el decreto vuela al Capitolio (23.8-29.2 s) · el decreto se cae, el guardia del Capitolio bosteza; vecinos que hacen reverencia y el restaurante donde el mozo acepta su billete (29.2-35.3 s) · la calle: el guardia lo esposa, vecinos enojados, el jefe lo suelta y se inclina (35.3-42.4 s) · dos policías lo saludan (42.4-45.5 s) · atardecer: la tapa real de The Wasp, sombrero y 5 monedas, LO DESPIDEN 10.000 y la multitud en las lomas (45.5-51.1 s) · la bahía: el puente de papel se arma hasta Oakland, Norton saluda, el noticiero de 1936 se levanta (51.1-59.9 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 — la ciudad le sigue el juego (aceptan sus billetes) · el jefe de policía le pide disculpas y desde ahí lo saludan
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Pero una de sus órdenes sí se cumplió... el puente hasta Oakland. Existe desde mil novecientos treinta y seis.»
+Palabras totales: 154
+Emociones usadas en la voz: asombro, misterio, resignado, solemne, burla, asombro, indignado, admiracion, resignado, cierre
+Ritmo de la voz: dramatico (PRUEBA)
+Velocidad de la voz: 1.07
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo San Francisco de papel con colinas de casitas al fondo, calle de tierra y vereda de madera delante (lisa, nada que estorbe), que termina en la bahía: subastas (BILL) → puerto con agua y barco → casa de Norton → Daily Evening Bulletin → el Capitolio en su loma → restaurante → Palace Hotel y saloon → el banco del funeral → la bahía con el puente y Oakland enfrente.
+Lugares y cómo se entra a cada uno: billete real que se levanta desde el segundo 0 → con «Unidos» la cámara entra por el retrato del billete (el billete se agranda en pantalla hasta llenarla y se desvanece sobre el puerto) → paneos suaves a lo largo de la calle; al diario se entra porque la fachada se levanta con «diario» y deja ver la imprenta → el decreto vuela y la cámara lo sigue al Capitolio → paneos al restaurante, la calle y el funeral (la luz baja con «Muere») → paneo a la bahía con «órdenes» (vuelve la luz).
+Personajes dibujados (y a quién se parecen): Joshua Norton como en sus fotos de H. W. Bradley: barba tupida castaña, bigote, levita azul con charreteras doradas y botones, sombrero de castor con plumas verdes y azules (en 1852, chistera y traje negro); dos editores (bombín, gorra), un guardia del Capitolio, tres vecinos con reverencia, un mozo de blanco, el guardia que lo arresta (gorra de policía, placa, bigote), tres vecinos enojados con el puño, el jefe de policía (bigote canoso), dos policías que saludan. Todos sin nombre salvo Norton (Barbier y Crowley no se nombran).
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · billete de 10 dólares del «Imperial Government of Norton I» (Wikimedia Commons «Nort10d.jpg», dominio público) se levanta en 0 s · retrato de Norton de uniforme, H. W. Bradley (Wikimedia «Emperor Joshua A. Norton I.jpg», dominio público) se levanta en «emperador» (~22.6 s) · tapa de The San Francisco Illustrated Wasp del 17/01/1880 con su retrato (Wikimedia, recortada sin la línea de abajo) se levanta en «Muere» (~45.5 s). Fuente chiquita abajo de cada una.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · British Pathé en YouTube «World's Wonder Bridge» (1936, up2LdeKfNlY): segundo 36.5-39 (el puente colgante visto entre árboles) desde «puente» (53.8-56.2 s) y segundo 69.6-72.5 (motos y autos cruzando en la inauguración) desde «Existe» hasta el final; recortados arriba para sacar el logo; dentro de una foto que se levanta del suelo con «Video: British Pathé · YouTube (1936)».
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...» ni «:» ni asteriscos.
+Música (cuál y a qué volumen): PRUEBA · triste.mp3 (Pixabay) desde el segundo 0, al 32 % con sidechain a la voz, fade de 2.2 s al final.
+Efectos de sonido (cuántos y en qué palabras): 13 · papel-despliega (0 s), pop en «diez» (etiqueta), cartón en «emperador», whoosh-cine al entrar por el billete, cartón-cae en «arroz», golpe-seco en «juicio», papel-swish en «terrenos», subdrop en «quiebra», papel-aletea en «diario», papel-swish en «ordena», metal en «arresta», pop en «saludan», whoosh-corto en «puente». Sin braam ni golpe al final.
+Audio original de los clips: el noticiero de 1936 al 35 % bajo la voz (53.9-59.9 s).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con respiración lenta; algo nuevo cada 2-3 s (sale/entra un títere, letrero, foto o clip); la entrada por el retrato del billete es la transición grande; la fachada del diario que se levanta es la segunda.
+El primer segundo (qué se ve y qué se mueve): la casa de subastas y el billete real que ya se está levantando del suelo, la cámara acercándose.
+Portada (escena y titular): la cara de Norton delante del RESTAURANTE con el mozo (segundo 33.9, sin subtítulos, escena subida 220 px para que las placas queden debajo de las caras); placas «SE NOMBRÓ EMPERADOR» (amarilla) y «¿Y LE HICIERON CASO?» (tinta). portada_ms 33900.
+Texto de la publicación: «En 1859 un hombre quebrado se nombró emperador de Estados Unidos. Y San Francisco le siguió el juego.» + Fuentes + #EmperadorNorton #SanFrancisco #historiareal #historia #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: gancho, musica, ritmo
+Historia: Tema: persona increíble · Época: antes de 1900 · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: ★ Tipo de gancho: cifra gigante · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: triste · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: dramatico · Velocidad de la voz: 1.07 · Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): de 004 (Lustig, 0.915): una sola calle continua que viaja de lugar en lugar, documentos reales que se levantan (aquí el billete y la tapa de The Wasp), cierre con dato que remata; de 009 y 003: tercera persona, solo narrador, 2 giros, ritmo de 2-3 s, 4-5 reales, cámara entra por un objeto. Base completa del laboratorio (primera palabra «Este», texto «afirmación que intriga», portada cara + afirmación y pregunta, 50-60 s). Se evitó lo de 019 y 024 (los peores): nada de narrar en lista larga, nada de 60+ s.
+Lo nuevo que se probó en este video:
+- gancho · dato imposible → cifra gigante · probado 1 vez; la cifra sale de un objeto real en pantalla (el billete y la etiqueta «HOY VALE +$10.000»), para ver si una cifra concreta engancha más que el dato imposible.
+- musica · historia (la de siempre) → triste · nunca se había usado con 48 h; la historia termina en un funeral y una orden que se cumple tarde: se nota la melancolía desde el principio, contra el tono chistoso del cuento.
+- ritmo · rapido → dramatico (voces.py dramatico 1.07: silencios de 0,65 s en los «...») · probado 2 veces; con menos palabras (154) para seguir dentro de 50-60 s.
+Hipótesis (qué espero que pase): la cifra del billete en el primer segundo debería subir la retención de los primeros 3 s; la música triste puede dar más guardados y comentarios al final (funeral + puente) pero arriesga que el tono chistoso del medio se sienta lento; las pausas dramáticas pueden perder gente si la mitad se siente lenta.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 039. El hombre que se nombró emperador · San Francisco (EE. UU.), 1852-1880
+# Fuentes: 1) Wikipedia, «Emperor Norton» (consultada 05/12/2026: de los ciudadanos más prósperos a fines de 1852; intenta acaparar el arroz en diciembre de 1852, pierde el juicio en la Corte Suprema de California en 1854, le embargan sus terrenos y se declara en quiebra en 1856; el 17/09/1859 lleva su carta al Daily Evening Bulletin y se proclama «Emperor of these United States»; el diario la publica «for humorous effect»; decretos para disolver el Congreso (1859-1860) que el Ejército y el Congreso ignoran; billetes propios de 50 centavos a 10 dólares que aceptaban algunos restaurantes, hoy se subastan por más de 10.000 dólares; 1867: el guardia Armand Barbier lo arresta para internarlo, la ciudad se indigna, el jefe de policía Patrick Crowley lo suelta y pide disculpas, y desde entonces los policías lo saludan en la calle; muere el 08/01/1880 con «five or six dollars» en el bolsillo; el Chronicle: unas 10.000 personas fueron a verlo; pidió en varios decretos un puente o túnel de San Francisco a Oakland, que se abrió en 1936)
+#           2) Virtual Museum of the City of San Francisco (sfmuseum.org), «Norton I, Emperor of the United States» (perdió su plata al tratar de acaparar el arroz; 17/09/1859 se declara emperador; decretos contra el Congreso; 21/01/1867 el arresto de Barbier, el jefe Crowley pide disculpas y todos los policías empiezan a saludarlo; los decretos del puente de 1869; 10.000 personas en el funeral) · apoyo: Coin World (2014), billetes y el arroz.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+NARRADOR [asombro]: Este billete de diez dólares hoy vale más de *diez mil*... y lo firmó el emperador de Estados Unidos.
+NARRADOR [misterio]: San Francisco, mil ochocientos cincuenta y dos. Joshua Norton se hizo rico... y lo apuesta todo al *arroz*.
+NARRADOR [resignado]: Pierde un juicio, pierde sus terrenos... y queda en *quiebra*.
+NARRADOR [solemne]: En mil ochocientos cincuenta y nueve le lleva una carta a un diario... y se nombra *emperador*.
+NARRADOR [burla]: El diario la publica como chiste. Y él ordena disolver el *Congreso*.
+NARRADOR [asombro]: Nadie le obedece... pero la ciudad le sigue el juego. Hay restaurantes que aceptan sus *billetes*.
+NARRADOR [indignado]: Un guardia lo arresta por loco. La ciudad se enoja... y el jefe de policía lo suelta y le pide *disculpas*.
+NARRADOR [admiracion]: Desde ese día, los policías lo saludan en la calle.
+NARRADOR [resignado]: Muere pobre, con cinco dólares... y diez mil personas van a despedirlo.
+NARRADOR [cierre]: Pero una de sus órdenes sí se cumplió... el puente hasta Oakland. Existe desde mil novecientos treinta y seis.
+
+== CÓMO SE ARMÓ ==
+1. Día y número: laboratorio --dia auto --reservar tarea3 → DIA 2026-12-07 VIDEO 3 (tarea 3 de la PC, 05/12 ~5:37, con adelanto). Se tomó la #3 de hoy.md (Norton, persona increíble). ya_hecho dio coincidencia solo por la palabra «emperador» del 023 y por las notas del 037 (candidata): no hay video.
+2. Fuentes: Wikipedia leída en crudo (action=raw); sfmuseum.org sí abrió; Smithsonian y Atlas Obscura 403, SFGate e History.com redirigen. El «30.000 en el funeral» de hoy.md era leyenda: se dijo 10.000 (Chronicle y sfmuseum).
+3. Material: 3 fotos de Wikimedia por la API (la de The Wasp a 960 px, recortada sin la línea «† EMPEROR NORTON»); el noticiero con yt-dlp (480x360), dos tramos a fotogramas fps=30 recortados arriba para sacar el logo de Pathé (el segundo tramo se acortó a 2,9 s porque a los 3,3 s cambiaba de toma).
+4. Voz: voces.py . qwen dramatico 1.07 → 61,5 s la primera vez (pasaba de 60): se acortaron tres frases («se hizo rico», «aceptan sus billetes», «con cinco dólares...») → 59,9 s a la segunda.
+5. Película: plantilla.html nueva sobre la base: persona() con barba, charreteras, placa, corbata, risa, saludo, mano que ofrece; sombreros emperador (castor con plumas), chistera, policía, bombín, gorra, mozo; fotoSube() para fotos y clips que se levantan; cartel(); edificio(); entrada por el retrato del billete en pantalla; multitud de siluetas en las lomas; puente de papel que se arma; luz de tarde sobre el funeral. construir.py con triste.mp3, 13 efectos, audio del noticiero al 35 % y la opción «sin-subs» para la portada.
+6. Lo que se vio mal y se arregló (3 tandas de snapshots + 2 renders): todo salía muy grande y cortado (cartel SAN FRANCISCO 1852, Norton al final del gancho, policías y vecinos en el borde): menos zoom y todo más al centro; el puerto estaba vacío 4 s (Norton ahora sube al empezar la línea); la fachada del diario tapaba a Norton (ahora más chica, se va del todo y Norton se pinta delante); editores, foto y Norton amontonados en el diario; el jefe inclinado tapaba a Norton; las esposas a la altura de las caras; el brazo del saludo quedaba detrás de la cara; el sombrero del funeral mostraba unos ojos; monedas y fuente de The Wasp cortadas; el clip del puente tapaba a Norton; 1 s de bahía vacía antes del puente (ahora se arma desde «órdenes»); el letrero RESTAURANTE quedaba detrás del sombrero (edificio más alto).
+7. Sonido: el render dejó −15,2 LUFS; se puso mezcla.wav directo en el mp4 con +1,4 dB y limitador → −14,0 LUFS, pico −1,2 dB.
+8. Revisión: 5 hojas (1 fotograma por segundo) + hoja del final a 2 fps; revisar_celeste 1797 cuadros, 0 vacíos; ffmpeg sin errores; 59,9 s. Transcripción con faster-whisper en CPU no imprimió resultado (se saltó; la voz se escuchó por los tiempos de cada palabra, que salieron completos).
+9. Portada: snapshot en 33,9 s con «construir.py qwen sin-subs», escena subida 220 px, portada.py.
+10. Programado con npm run programar (primero --probar) para el lunes 07/12 12:10 en IG, TikTok y YouTube.

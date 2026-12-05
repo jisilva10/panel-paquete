@@ -1,0 +1,15 @@
+# 039. El hombre que se nombró emperador · San Francisco (EE. UU.), 1852-1880
+# Fuentes: 1) Wikipedia, «Emperor Norton» (consultada 05/12/2026: de los ciudadanos más prósperos a fines de 1852; intenta acaparar el arroz en diciembre de 1852, pierde el juicio en la Corte Suprema de California en 1854, le embargan sus terrenos y se declara en quiebra en 1856; el 17/09/1859 lleva su carta al Daily Evening Bulletin y se proclama «Emperor of these United States»; el diario la publica «for humorous effect»; decretos para disolver el Congreso (1859-1860) que el Ejército y el Congreso ignoran; billetes propios de 50 centavos a 10 dólares que aceptaban algunos restaurantes, hoy se subastan por más de 10.000 dólares; 1867: el guardia Armand Barbier lo arresta para internarlo, la ciudad se indigna, el jefe de policía Patrick Crowley lo suelta y pide disculpas, y desde entonces los policías lo saludan en la calle; muere el 08/01/1880 con «five or six dollars» en el bolsillo; el Chronicle: unas 10.000 personas fueron a verlo; pidió en varios decretos un puente o túnel de San Francisco a Oakland, que se abrió en 1936)
+#           2) Virtual Museum of the City of San Francisco (sfmuseum.org), «Norton I, Emperor of the United States» (perdió su plata al tratar de acaparar el arroz; 17/09/1859 se declara emperador; decretos contra el Congreso; 21/01/1867 el arresto de Barbier, el jefe Crowley pide disculpas y todos los policías empiezan a saludarlo; los decretos del puente de 1869; 10.000 personas en el funeral) · apoyo: Coin World (2014), billetes y el arroz.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+NARRADOR [asombro]: Este billete de diez dólares hoy vale más de *diez mil*... y lo firmó el emperador de Estados Unidos.
+NARRADOR [misterio]: San Francisco, mil ochocientos cincuenta y dos. Joshua Norton se hizo rico... y lo apuesta todo al *arroz*.
+NARRADOR [resignado]: Pierde un juicio, pierde sus terrenos... y queda en *quiebra*.
+NARRADOR [solemne]: En mil ochocientos cincuenta y nueve le lleva una carta a un diario... y se nombra *emperador*.
+NARRADOR [burla]: El diario la publica como chiste. Y él ordena disolver el *Congreso*.
+NARRADOR [asombro]: Nadie le obedece... pero la ciudad le sigue el juego. Hay restaurantes que aceptan sus *billetes*.
+NARRADOR [indignado]: Un guardia lo arresta por loco. La ciudad se enoja... y el jefe de policía lo suelta y le pide *disculpas*.
+NARRADOR [admiracion]: Desde ese día, los policías lo saludan en la calle.
+NARRADOR [resignado]: Muere pobre, con cinco dólares... y diez mil personas van a despedirlo.
+NARRADOR [cierre]: Pero una de sus órdenes sí se cumplió... el puente hasta Oakland. Existe desde mil novecientos treinta y seis.
