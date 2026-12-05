@@ -1,0 +1,14 @@
+# 038. El físico que metió la cabeza en un acelerador · Protvino (Unión Soviética), 1978
+# Fuentes: 1) Wikipedia, «Anatoli Bugorski» (consultada 05/12/2026: Instituto de Física de Altas Energías de Protvino, sincrotrón U-70, el más grande de la URSS; revisaba un equipo que fallaba y fallaron los seguros; destello «más brillante que mil soles», sin dolor; siguió trabajando sin decir nada; lo llevan a una clínica de Moscú esperando su muerte; la mitad izquierda de la cara se hincha y se pela; pierde el oído izquierdo; la mitad izquierda se paraliza y no tiene arrugas; termina su doctorado; llega a coordinador de experimentos del mismo U-70)  2) Discover Magazine, Nathaniel Scharping, «If You Stuck Your Head in a Particle Accelerator» (04/12/2017: 13/07/1978, U-70, 2.000 gray de entrada y 3.000 de salida, unos 5 gray pueden matar, sin dolor, la cara izquierda se hincha, la piel se pela, pierde el oído izquierdo, termina el doctorado y vuelve al mismo lugar) · IFLScience, James Felton (07/08/2025: no le contó a nadie y terminó su jornada; clínica de Moscú; la mitad izquierda envejeció menos)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+NARRADOR [asombro]: Anatoli Bugorski metió la cabeza en un acelerador de partículas encendido... y no *murió*.
+NARRADOR [misterio]: Unión Soviética, mil novecientos setenta y ocho. El físico revisa una pieza del acelerador más grande del país.
+NARRADOR [tension]: Se asoma justo por donde pasa el haz de protones... y los seguros no funcionan.
+NARRADOR [asombro]: El haz le atraviesa la cabeza. Ve un destello más brillante que mil soles... y no siente *dolor*.
+NARRADOR [confidencial]: Sabe que es grave. Pero termina su trabajo... y no le cuenta a *nadie*.
+NARRADOR [tension]: Recibió unas cuatrocientas veces la dosis que mata. Los médicos lo internan en Moscú... para verlo *morir*.
+NARRADOR [asombro]: La mitad izquierda de la cara se le hincha, se le pela... y pierde el oído de ese lado.
+NARRADOR [misterio]: Con los años, esa mitad se le queda quieta... y deja de hacer *arrugas*.
+NARRADOR [asombro]: Pero no se muere. Termina su *doctorado*... y vuelve a trabajar ahí mismo.
+NARRADOR [cierre]: Y años después, quedó a cargo de los experimentos... del acelerador que le atravesó la *cabeza*.

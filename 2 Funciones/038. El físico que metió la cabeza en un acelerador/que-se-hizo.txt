@@ -1,0 +1,95 @@
+QUÉ SE HIZO · 038. El físico que metió la cabeza en un acelerador
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 038
+Título: El físico que metió la cabeza en un acelerador
+Nombre en el panel: 038. El físico que metió la cabeza en un acelerador
+Creado: 2026-12-05
+Hora programada: 2026-12-07 08:22 (Ecuador · lunes)
+Duración (s): 56.5
+Tipo: inventos y ciencia
+Tema en una frase: En 1978, en el Instituto de Física de Altas Energías de Protvino (URSS), el físico Anatoli Bugorski revisaba un equipo del U-70, el acelerador más grande del país, cuando fallaron los seguros y el haz de protones le atravesó la cabeza: vio un destello «más brillante que mil soles», no sintió dolor, terminó su trabajo sin decir nada; recibió unas 400 veces la dosis que mata (2.000 gray contra unos 5), lo internaron en Moscú esperando su muerte; la mitad izquierda de la cara se le hinchó y peló, perdió el oído izquierdo, esa mitad quedó paralizada y sin arrugas; no murió, terminó su doctorado y volvió al instituto, donde llegó a coordinador de experimentos del mismo U-70.
+Por qué debería enganchar: el dato imposible se entiende en un segundo (metió la cabeza en un acelerador encendido y no murió), dos giros (no le cuenta a nadie / no se muere y vuelve) y el cierre remata con la ironía real de volver a cargo del mismo acelerador.
+Fuentes: 1) Wikipedia, «Anatoli Bugorski» (consultada 05/12/2026)  2) Discover Magazine, Nathaniel Scharping, «If You Stuck Your Head in a Particle Accelerator» (04/12/2017) · apoyo: IFLScience, James Felton (07/08/2025).
+Datos con cuidado: la fecha cambia según la fuente (Wikipedia 3/6/1978, Discover 13/7/1978): se dice solo el año. «Más brillante que mil soles» es lo que se cuenta que vio (lo citan Wikipedia/Wired y Discover); se narra, no se pone en su boca. «Cuatrocientas veces»: 2.000 gray de entrada (Discover; Wikipedia: 2.000-3.000 Sv) contra unos 5 que matan. «Deja de hacer arrugas»: Wikipedia (citando a Wired) dice que el lado paralizado no tiene arrugas; IFLScience, que esa mitad envejeció menos. Bugorski no dice ninguna frase.
+
+== TEXTO ==
+Primera palabra: Anatoli (nombre propio · PRUEBA)
+Gancho (primera frase, literal): «Anatoli Bugorski metió la cabeza en un acelerador de partículas encendido... y no murió.»
+Tipo de gancho: dato imposible
+Estructura (11 tomas): gancho en la sala, la cabeza en el hueco del tubo y el haz pasando (0-5.4 s) · afuera: el instituto, cartel UNIÓN SOVIÉTICA 1978, su foto joven (5.5-9.3) · la cámara entra por la puerta: la sala, él revisa con una llave, clip real del U-70 (9.6-13.4) · se asoma al hueco, la lámpara de seguridad parpadea y en «seguros» se tacha (13.4-18.4) · el haz le atraviesa la cabeza (sacudida), sube el esquema real del recorrido, destello de mil soles, sonríe en «dolor» (18.4-24.2) · gotas de sudor, termina su tablilla, «shh» en «nadie» (giro 1, 24.2-28.5) · cartel ×400 con el trébol (28.5-31.2) · viaje a la clínica de Moscú: médicos, clip real del hospital (31.2-34.5) · primer plano: la mitad izquierda se hincha y se pela, ondas del oído tachadas (34.5-40.4) · los años: calendario que corre de 1978 a 2002, pasa a canas, foto real de hoy (40.5-45.1) · «no se muere»: el diploma DOCTOR (giro 2), viaje a la sala de control (45.1-49.6) · la cámara entra por la puerta: sala de control del U-70, él con tablilla, el haz en el ventanal brilla en «cabeza» (49.7-56.5)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · termina su trabajo y no le cuenta a nadie · no se muere, termina el doctorado y vuelve al mismo lugar
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Y años después, quedó a cargo de los experimentos... del acelerador que le atravesó la cabeza.»
+Palabras totales: 157
+Emociones usadas en la voz: asombro, misterio, tension, asombro, confidencial, tension, asombro, misterio, asombro, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.07 (Whisper entiende todo; «Bugorski» lo oye «Bugarski», «haz» lo oye «as»)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo mundo de papel: el Instituto de Física de Protvino (fachada con estrella roja; detrás, la sala del acelerador con el tubo gris, cuatro imanes azules con franjas rojas y un hueco en el medio) → la clínica de Moscú (pared verde, ventana con Moscú, cruz roja, cama y suero) → la sala de control del U-70 (fachada ACELERADOR, adentro el tablero con relojes y luces y un ventanal donde pasa el haz). Bosque de abedules detrás.
+Lugares y cómo se entra a cada uno: gancho ya adentro de la sala · en «Unión» la cámara sale y baja la fachada del instituto · en «físico» la cámara entra por la puerta y la fachada se levanta · en «médicos» viaje de lado a la clínica · en «vuelve» viaje a la fachada de la sala de control y en «Y» (L10) entra por su puerta.
+Personajes dibujados (y a quién se parecen): Anatoli Bugorski joven (pelo negro tupido, cejas gruesas, cara ancha, bata blanca, suéter azul oscuro) como en su foto de los 70; Bugorski mayor (canas, la misma cara, la mitad izquierda quieta: ojo a medio cerrar, ceja quieta, boca de lado) como en sus fotos de hoy; dos médicos genéricos.
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · Bugorski joven (cuadro del video de Komsomólskaya Pravda, 27/10/2026, YouTube dNr6KKjqgcc, s 12.5) se levanta en «mil» (~6.5-9.4 s) · esquema del recorrido del haz por la cabeza (mismo video, s 61.5; se tapó el logo) en «cabeza» (~19.4-24.1 s) · Bugorski mayor (mismo video, s 115.5) en «años» (~41.1-45.1 s). Fuente chiquita «KP (YouTube)». Commons no tiene fotos de él (solo el tablero del U-70, que no se usó).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · noticiero soviético «Nauka i Tekhnika» n.º 23 (1971), el anillo de imanes del U-70 (YouTube DoK5smHGC-8, s 18.6-22.2), en un cuadro que se levanta en «acelerador» (10.8-13.4 s) · la clínica (archivo dentro del video de KP, s 53.3-57.5), cuadro que se levanta en «internan» (32.1-34.4 s). Recortados para sacar logos, marcas de tiempo y subtítulos en ruso.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo, y=1580, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 al 32 % con sidechain a la voz.
+Efectos de sonido (cuántos y en qué palabras): 13 · papel-despliega al inicio, whoosh-corto + cartón-cae en «Unión», whoosh-cine al entrar en «físico», metal en «seguros», riser antes de «atraviesa», golpe-seco en «atraviesa», whoosh-grave en «destello», pop en «cuatrocientas», whoosh-corto al viajar a Moscú, papel-aletea en «años», papel-swish en «doctorado», whoosh-cine en «vuelve». Nada fuerte al final.
+Audio original de los clips: bajito (35 %): el noticiero de 1971 y la clínica (con la voz en ruso de KP, de fondo).
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): tomas largas de 4-6 s (PRUEBA cortes tranquilos), dentro de cada toma solo respira; los cambios duran hasta 0,6 s. La cámara entra por la puerta del instituto y por la de la sala de control; a Moscú viaja de lado. Sacudida en «atraviesa».
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la cabeza de Bugorski en el hueco del tubo y el haz amarillo corriendo a través de ella.
+Portada (escena y titular): la cara del protagonista con el haz cruzándole la cabeza (2,6 s, sin subtítulos); placas «¿METIÓ LA CABEZA» (amarilla) y «EN UN ACELERADOR?» (tinta): solo pregunta (PRUEBA). portada_ms 2600.
+Texto de la publicación: «En 1978 un físico soviético metió la cabeza en un acelerador de partículas encendido. Y volvió a trabajar ahí.» + Fuentes + #Bugorski #ciencia #historiareal #URSS #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: cortes, portada_titular, primera_palabra
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso
+Texto: Tipo de gancho: dato imposible · ★ Primera palabra: nombre propio · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · ★ Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: la cara del protagonista · ★ Titular de portada: solo pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): del 004 (Torre Eiffel) y el 009 (Midgley): dato imposible en la primera frase, cronológico con 2 giros, cierre «dato que remata» con ironía real, cámara que entra por un objeto (puerta), 5 reales que se levantan, música historia al 32 %, 50-60 s. Se evitó lo del 019/024 (perdedores): nada de «dos versiones» ni arranque lento.
+Lo nuevo que se probó en este video:
+- cortes · medio (2-3 s) → tranquilo (4-5 s): 11 tomas largas en 56 s, la cámara casi quieta en cada una · solo se probó 1 vez: ¿retiene igual si la imagen cambia menos?
+- portada_titular · afirmación + pregunta → solo pregunta («¿METIÓ LA CABEZA / EN UN ACELERADOR?») · probado 2 veces, iba 0,71
+- primera_palabra · este/esta → nombre propio («Anatoli Bugorski…») · solo 1 vez antes (0,34): se vuelve a medir con un gancho más fuerte
+Hipótesis (qué espero que pase): el gancho físico (cabeza + haz) se entiende sin leer, así que el nombre propio al inicio no debería costar vistas; las tomas tranquilas pueden bajar la retención en la mitad (clínica) — si no la bajan, «tranquilo» abarata los videos. La portada solo pregunta debería dar más toques en el perfil.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 038. El físico que metió la cabeza en un acelerador · Protvino (Unión Soviética), 1978
+# Fuentes: 1) Wikipedia, «Anatoli Bugorski» (consultada 05/12/2026: Instituto de Física de Altas Energías de Protvino, sincrotrón U-70, el más grande de la URSS; revisaba un equipo que fallaba y fallaron los seguros; destello «más brillante que mil soles», sin dolor; siguió trabajando sin decir nada; lo llevan a una clínica de Moscú esperando su muerte; la mitad izquierda de la cara se hincha y se pela; pierde el oído izquierdo; la mitad izquierda se paraliza y no tiene arrugas; termina su doctorado; llega a coordinador de experimentos del mismo U-70)  2) Discover Magazine, Nathaniel Scharping, «If You Stuck Your Head in a Particle Accelerator» (04/12/2017: 13/07/1978, U-70, 2.000 gray de entrada y 3.000 de salida, unos 5 gray pueden matar, sin dolor, la cara izquierda se hincha, la piel se pela, pierde el oído izquierdo, termina el doctorado y vuelve al mismo lugar) · IFLScience, James Felton (07/08/2025: no le contó a nadie y terminó su jornada; clínica de Moscú; la mitad izquierda envejeció menos)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+NARRADOR [asombro]: Anatoli Bugorski metió la cabeza en un acelerador de partículas encendido... y no *murió*.
+NARRADOR [misterio]: Unión Soviética, mil novecientos setenta y ocho. El físico revisa una pieza del acelerador más grande del país.
+NARRADOR [tension]: Se asoma justo por donde pasa el haz de protones... y los seguros no funcionan.
+NARRADOR [asombro]: El haz le atraviesa la cabeza. Ve un destello más brillante que mil soles... y no siente *dolor*.
+NARRADOR [confidencial]: Sabe que es grave. Pero termina su trabajo... y no le cuenta a *nadie*.
+NARRADOR [tension]: Recibió unas cuatrocientas veces la dosis que mata. Los médicos lo internan en Moscú... para verlo *morir*.
+NARRADOR [asombro]: La mitad izquierda de la cara se le hincha, se le pela... y pierde el oído de ese lado.
+NARRADOR [misterio]: Con los años, esa mitad se le queda quieta... y deja de hacer *arrugas*.
+NARRADOR [asombro]: Pero no se muere. Termina su *doctorado*... y vuelve a trabajar ahí mismo.
+NARRADOR [cierre]: Y años después, quedó a cargo de los experimentos... del acelerador que le atravesó la *cabeza*.
+
+== CÓMO SE ARMÓ ==
+1. Día y número: laboratorio --dia auto --reservar tarea2 → DIA 2026-12-07 VIDEO 2 (tarea 2 de la PC, 05/12 ~4:15, con adelanto). Se tomó la #2 de hoy.md (Bugorski). ya_hecho dio coincidencia solo por hoy.md y las notas del 037 (candidata), no hay video.
+2. Fuentes: Wikipedia leída entera; Atlas Obscura (403) y Wired (bloqueado) no se pudieron; Discover e IFLScience sí. La fecha exacta difiere entre fuentes: solo el año.
+3. Material: Commons no tiene fotos de Bugorski. yt-dlp: noticiero «Nauka i Tekhnika» 1971 (anillo del U-70), video de Komsomólskaya Pravda (fotos joven/mayor, esquema, clínica) y un documental largo (descartado: casi todo animación IA). Recortes con ffmpeg a pantalla completa (la primera vez se recortó sobre la hoja achicada y salió mal: medir siempre en el fotograma original).
+4. Voz: voces.py . qwen medio 1.07 → 56,5 s a la primera (157 palabras). Whisper (CPU: en GPU falta cublas64_12.dll) entiende todo.
+5. Película: plantilla.html nueva (base: la del 035): fachada() que baja y se levanta al entrar por la puerta, tubo() con hueco, imanes, haz() con destellos que corren, persona() con orejas, bata, mitad hinchada/pelada, «quieta», dedo «shh»; calendario que corre; clips con nombres de 4 cifras.
+6. Lo que se vio mal y se arregló (3 renders + 3 tandas de snapshots): la foto joven tapaba el letrero INSTITUTO; las fuentes del esquema y del clip de la clínica cortadas por el borde (fuente corta «KP (YouTube)» y cuadros más adentro); el clip del anillo traía una franja negra y la marca de tiempo; los médicos tapaban las ondas del oído (se van en «La mitad») y estaban amontonados; el calendario cortado; el letrero U-70 y Bugorski cortados al final; el títere se veía bajo la fachada al final del gancho; 1 s de sala vacía en «El físico»; al entrar a la sala de control se veía la tablilla gigante (la fachada ahora se levanta después).
+7. Sonido: hyperframes dejó el audio en −15,2 LUFS y el reescalado daba +5 dBTP; se reemplazó el audio del mp4 por mezcla.wav +1,3 dB con limitador → −14,0 LUFS, −1,1 dBTP.
+8. Revisión: 5 hojas (1 fotograma por segundo) sin fallas; revisar_celeste 1694 cuadros, 0 vacíos; ffmpeg sin errores; 56,46 s.
+9. Portada: snapshot en 2,6 s con «construir.py qwen sin-subs»; portada.py.
