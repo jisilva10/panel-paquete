@@ -1,0 +1,13 @@
+# 037. El zapatero que se hizo capitán
+# Fuentes: 1) Wikipedia «Wilhelm Voigt» / «Hauptmann von Köpenick» (16/10/1906; uniforme de segunda mano; soldados detenidos en la calle; ayuntamiento de Köpenick, alcalde Langerhans arrestado; caja de 4.002 marcos; buscaba un pasaporte y el ayuntamiento no tenía oficina de pasaportes; detenido el 26/10/1906; 4 años; indultado por Guillermo II el 16/08/1908; estatua de Spartak Babajan, 1996, en la escalera del ayuntamiento)  2) DW (Deutsche Welle), «The Captain of Köpenick» (centenario, 2006) · Berliner Gedenktafel (placa en el ayuntamiento)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+NARRADOR [asombro]: Este zapatero se compró un uniforme de capitán usado... y con él arrestó al alcalde de una ciudad.
+NARRADOR [confidencial]: Alemania, mil novecientos seis. Wilhelm Voigt ha pasado casi treinta años preso.
+NARRADOR [burla]: Arma el uniforme con piezas de segunda mano, para en la calle a un grupo de soldados... y le *obedecen*.
+NARRADOR [tension]: Se los lleva en tren a Kópenik, toma el ayuntamiento y arresta al *alcalde*.
+NARRADOR [asombro]: De paso, se lleva la caja... más de *cuatro mil* marcos.
+NARRADOR [misterio]: Pero él buscaba un pasaporte... y ahí no daban pasaportes.
+NARRADOR [burla]: Lo atrapan a los diez días. Le dan cuatro años... y el káiser lo *perdona* antes de dos.
+NARRADOR [cierre]: Hoy, en la puerta de ese ayuntamiento, hay una estatua suya... con el uniforme.
+NARRADOR [confidencial]: Mándaselo a ese amigo que le obedece a cualquiera con uniforme.
