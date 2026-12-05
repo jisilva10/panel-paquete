@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-04 03:12
+# Ganadores · 2026-12-05 03:11
 
-21 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+24 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.903
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.915
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.884
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.9
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.769
+### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.783
 - Palancas:
   Modo: explorar · Pruebas: gancho, cierre, tono
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · ★ Tono: tierno
@@ -69,28 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 016. La nave que salvaron con cinta · puntaje 0.283
-- Palancas:
-  Modo: explorar · Pruebas: velocidad, gancho, reales
-  Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: suspenso
-  Texto: ★ Tipo de gancho: frase del protagonista · Primera palabra: nombre propio · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · Llamado al público: no
-  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · ★ Fotos + clips reales: 6 o más · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: noche (18-20)
-- Tipo: inventos y ciencia
-- Tema en una frase: Apolo 13, abril de 1970: a unos 330.000 km de la Tierra explota un tanque de oxígeno; los tres astronautas se refugian en el módulo lunar (hecho para 2 personas y 2 días, necesitaban 4), a 3 °C y con un quinto del agua; el CO2 sube porque los filtros de repuesto de la nave grande son cuadrados y el hueco del módulo es redondo; en Houston arman un adaptador con lo que había a bordo (bolsas de plástico, tapas de los manuales y cinta adhesiva), se lo dictan por radio, funciona y el 17 de abril caen vivos en el Pacífico.
-- Duración (s): 52.8
-- Primera palabra: Houston (nombre propio: la obliga la prueba de gancho «frase del protagonista»; la base era «este/esta»)
-- Tipo de gancho: frase del protagonista
-- Estructura: gancho, Swigert habla junto a la nave (0-1.9 s) · quién lo dijo y dónde: foto real de la tripulación con Swigert marcado y letrero 330.000 KM, audio real de la radio bajito (2-8.3 s) · explota el tanque: estallido, panel que sale volando, oxígeno que se escapa, foto real del módulo roto (8.6-14.6 s) · viaje de lado a la cabina del módulo lunar: los tres entran, letrero «PARA 2 PERSONAS Y 2 DÍAS» y sello «3 Y 4» (14.7-21.5 s) · se apaga todo: velo azul, escarcha, termómetro 3 °C, botella 1/5 (21.7-26.1 s) · el aire: burbujas de CO2 (26.2-28 s) · giro 1, viaje a los filtros: el cuadrado LiOH choca con el hueco redondo (28-32.9 s) · viaje de lado a Houston (el cielo se vuelve de la Tierra): pantalla grande con la foto real del control y del adaptador, ingeniero, mesa con bolsa, tapa MANUAL y rollo de cinta (33-39.1 s) · giro 2, la radio: ondas desde la antena, otro ingeniero dicta, la pantalla muestra el adaptador real dentro de la nave y un visto verde (39.2-42.1 s) · el Pacífico: la cápsula cae con 3 paracaídas junto al barco IWO JIMA; el visor de la cámara del barco con 2 clips reales (cápsula flotando 43-45.6 s; los tres en la cubierta 45.6-48.3 s) · cierre en Houston (bucle): foto real del festejo en la pantalla, ingenieros saltando, la cinta en la mesa (48.3-52.8 s)
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): bucle al gancho
-- Frase de cierre (literal): «Houston tuvo un problema... y parte de la solución fue cinta adhesiva.»
-- Mundo (lugar de papel): uno solo y horizontal: el espacio (azul noche, estrellas de papel, la Tierra abajo a la izquierda y la Luna arriba a la derecha en parallax) con la nave de perfil (módulo lunar dorado · cápsula · módulo de servicio «UNITED STATES» · tobera) → la cabina del módulo lunar cortada para ver adentro → el filtro y el hueco flotando → el cielo se vuelve de día y aparece una loma verde → Houston (edificio cortado con letrero HOUSTON en Rye, antena, pantalla grande, consolas, mesa) → el mar del Pacífico con el barco IWO JIMA y su cámara de TV.
-- Portada (escena y titular): el clímax: el filtro cuadrado chocando con el hueco redondo (32.55 s, fotograma del video; las placas tapan los subtítulos); placas «SE QUEDABAN SIN AIRE» (amarilla) y «¿Y CINTA ADHESIVA?» (tinta).
-
-### 017. El hombre que fue presidente 45 minutos · puntaje 0.231
+### 017. El hombre que fue presidente 45 minutos · puntaje 0.263
 - Palancas:
   Modo: explorar · Pruebas: silencio, texto_pub, llamado
   Historia: Tema: política · Época: siglo XX · Dónde pasó: latinoamérica · Tono: indignante
@@ -111,7 +90,7 @@
 - Mundo (lugar de papel): una sola calle de papel de la Ciudad de México de 1913, con los dos volcanes nevados y una ciudad lejana en parallax, empedrado continuo: casas coloniales con cañón y cámara de cine en trípode → Palacio Nacional (tezontle rojo, bandera) → Congreso (columnas, frontón, «CONGRESO» en Rye y un gran reloj encima) → penitenciaría de Lecumberri de noche (muro de piedra, torre, farol, estrellas y luna) → despacho de Lascuráin (pared verde, libros, ventana, escritorio) → vuelta al Congreso.
 - Portada (escena y titular): el clímax (31.6 s): reloj en 45, sello «45 MIN», Huerta con la banda y su foto real, Lascuráin derrotado a la izquierda · «PRESIDENTE 45 MINUTOS» / «¿POR QUÉ RENUNCIÓ?» (afirmación + pregunta).
 
-### 019. La ola de melaza que arrasó Boston · puntaje 0.226
+### 019. La ola de melaza que arrasó Boston · puntaje 0.24
 - Palancas:
   Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
   Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -132,25 +111,46 @@
 - Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
 - Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
 
+### 024. La mujer que sobrevivió a tres barcos · puntaje 0.208
+- Palancas:
+  Modo: explorar · Pruebas: ritmo, llamado, subtitulos
+  Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · ★ Llamado al público: pide like
+  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · ★ Subtítulos: en caja de papel · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: mañana (7-10)
+- Tipo: persona increíble
+- Tema en una frase: Violet Jessop (nacida en 1887 cerca de Bahía Blanca, Argentina), camarera de barcos, iba en el Olympic cuando chocó con el buque de guerra HMS Hawke (20/09/1911, sin muertos); al año la pasaron al Titanic, gemelo nuevo del Olympic: cuatro días después de zarpar (14/04/1912) chocó con el iceberg; la subieron al bote 16 y, justo antes de bajarlo, le pusieron un bebé en los brazos (el bebé se reencontró con su madre en el Carpathia). En la Primera Guerra fue enfermera (VAD) en el Britannic, el tercer gemelo, que una mina hundió el 21/11/1916 en 55 minutos (30 muertos); las hélices seguían girando y destrozaban los botes: ella saltó al agua, se golpeó la cabeza y otro bote la sacó viva. Esa vez, antes de saltar, agarró su cepillo de dientes, que tanto había extrañado después del Titanic.
+- Duración (s): 60.4 (voz 59.2 s + 1,2 s de cierre quieto)
+- Primera palabra: Esta
+- Tipo de gancho: dato imposible
+- Estructura: gancho en un muelle: Violet cae de golpe y detrás salen los tres gemelos con sus años 1911 · 1912 · 1916 (0-3,9 s) · Argentina: su foto real sube del agua, cartel BAHÍA BLANCA · ARGENTINA, la cofia y la bandeja de camarera (3,9-9,5 s) · el Olympic con sello 1911; el HAWKE entra y ¡CRASH! en «guerra» (9,7-16,2 s) · la foto real del daño (16,2-17,4 s) · el Titanic: la cámara entra en un ojo de buey y por él se ve el clip real de British Pathé, cae la noche, sello 1912 y ¡CRAC! con el iceberg (17,4-21,6 s) · el bote 16 baja con Violet y le aparece el bebé en los brazos; foto real de los botes desde el Carpathia en «Los dos se salvaron» (21,7-28,6 s) · en otro muelle se vuelve enfermera (velo y cruz) y sube la foto real del Britannic (28,6-32,9 s) · el Britannic, sello 1916, la mina, ¡BUM!, sello 55 MIN, el barco se inclina y salen las hélices girando junto al bote de Violet (33-42 s) · salta, la cabeza con estrellitas en el agua, el otro bote con dos marineros la saca (42,3-48,7 s) · cierre: «¿?» en «agarró», globo con el Titanic de noche en «Titanic», el cepillo de dientes con un resaltador amarillo en «cepillo» (48,9-55,5 s) · llamado: corazón de papel LIKE (55,8-60,4 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: medio (PRUEBA)
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Eso sí, esta vez, antes de saltar, agarró algo que en el Titanic extrañó mucho... su cepillo de dientes.»
+- Mundo (lugar de papel): un solo mar de papel de izquierda a derecha, con la costa verde de la pampa al fondo al principio: muelle del gancho → muelle de Argentina (cartel) → el Olympic → la foto del daño en su poste → el Titanic (de noche) → el iceberg → la foto de los botes → muelle de la enfermera y foto del Britannic → el Britannic que se hunde → el bote que la rescata.
+- Portada (escena y titular): el clímax (40,0 s): Violet enfermera en el bote, el Britannic inclinado y la hélice girando al lado; placas «SOBREVIVIÓ AL TITANIC» (amarilla) y «¿Y A SUS DOS GEMELOS?» (tinta). portada_ms 40000.
+
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 3 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.769) · peor «001. El robo que terminó en un supermercado» (0.391)
-- historia absurda: 2 piezas · mejor «010. El pollo que vivió sin cabeza» (0.483) · peor «019. La ola de melaza que arrasó Boston» (0.226)
-- persona increíble: 3 piezas · mejor «015. El espía que inventó 27 espías» (0.625) · peor «005. Dos bombas atómicas y un solo hombre» (0.416)
-- error de millones: 2 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.71) · peor «020. El dedo que costó millones» (0.55)
-- golpe/estafa: 2 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.903) · peor «013. El país que nunca existió» (0.761)
-- política: 2 piezas · mejor «008. El primer ministro que se fue a nadar» (0.586) · peor «017. El hombre que fue presidente 45 minutos» (0.231)
-- crimen: 2 piezas · mejor «018. Siete minutos para robar el Louvre» (0.608) · peor «007. El robo perfecto que arruinó un sándwich» (0.539)
-- inventos y ciencia: 2 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.884) · peor «016. La nave que salvaron con cinta» (0.283)
-- latinoamérica: 3 piezas · mejor «002. El presidente que enterró su pierna» (0.526) · peor «021. Los hipopótamos que dejó Escobar» (0.396)
+- noticia/tendencia: 3 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.783) · peor «001. El robo que terminó en un supermercado» (0.438)
+- historia absurda: 2 piezas · mejor «010. El pollo que vivió sin cabeza» (0.502) · peor «019. La ola de melaza que arrasó Boston» (0.24)
+- persona increíble: 4 piezas · mejor «015. El espía que inventó 27 espías» (0.622) · peor «024. La mujer que sobrevivió a tres barcos» (0.208)
+- error de millones: 2 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.709) · peor «020. El dedo que costó millones» (0.562)
+- golpe/estafa: 3 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.915) · peor «022. El falsificador que pintó para salvarse» (0.55)
+- política: 3 piezas · mejor «008. El primer ministro que se fue a nadar» (0.618) · peor «017. El hombre que fue presidente 45 minutos» (0.263)
+- crimen: 2 piezas · mejor «018. Siete minutos para robar el Louvre» (0.605) · peor «007. El robo perfecto que arruinó un sándwich» (0.566)
+- inventos y ciencia: 2 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.9) · peor «016. La nave que salvaron con cinta» (0.337)
+- latinoamérica: 3 piezas · mejor «002. El presidente que enterró su pierna» (0.543) · peor «021. Los hipopótamos que dejó Escobar» (0.377)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 030. La nave que se perdió por una unidad
+- 028. El baile que no paró
+- 029. El presidente al que declararon loco
 - 026. El mundo que estuvo 12 años a la vista
 - 027. El médico que se tomó las bacterias
 - 025. La entrevista que costó 6.300 millones
-- 022. El falsificador que pintó para salvarse
-- 023. La guerra por un cerdo
-- 024. La mujer que sobrevivió a tres barcos

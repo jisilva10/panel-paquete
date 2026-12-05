@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-05 (día 12 · lo escribió la tarea 1, que hace el video 1 del 07/12)
+- 24 piezas con 48 h (sigue explorando). Arriba siguen 004 Lustig 0,92, 009 Midgley 0,90 y 003 hipopótama 0,78; abajo 019 melaza 0,24 y 024 Jessop 0,21 (persona increíble contada en lista de barcos, subtítulos en caja).
+- **Primera vez que un TEMA va ganando: golpe/estafa (0,75)**, con lugar Europa (0,62) todavía arriba. Inventos y ciencia (0,62) y error de millones (0,64) le siguen; historia absurda (0,37) y política (0,40) siguen abajo.
+- Lo de 1 solo video que salió alto: lista de 3 (0,90), música suspenso (0,90), primera palabra «año o número» (0,92), titular «dos afirmaciones» (0,92). Lo que salió bajo con 1 video: pide compartir (0,26), pide like (0,21), subtítulos en caja (0,21), silencio antes del giro (0,26). «Pide compartir» se mide otra vez hoy con una estafa fuerte, para no descartarla por una historia floja.
+- Hora: la noche (18-20) sube a 0,57 y la noche tarde (21-23) sigue última (0,47).
+- El 07/12 abre con lo que gana (estafa europea con humor: el falso capitán de Köpenick) y prueba 40-50 s, subtítulos palabra por palabra y pedir que lo compartan.
+
 ## 2026-12-04 (día 11 · lo escribió la tarea 1, que hace el video 1 del 06/12)
 - 21 piezas con 48 h (sigue explorando). Arriba siguen 004 Lustig 0,90, 009 Midgley 0,88 y 003 hipopótama 0,77; abajo 017 Lascuráin 0,23 y 019 melaza 0,23.
 - **Ya quedan fijas** (10+ videos en 3+ temas): solo narrador (0,57), cierre «dato que remata» (0,60), cámara que entra por un objeto (0,59) y audio real bajito (0,57). Lugar **Europa** sigue ganando (0,69 contra 0,52 de EE. UU.); el tono chistoso bajó a 0,57 y ya no saca 20 % a nadie.
