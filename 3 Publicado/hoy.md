@@ -1,23 +1,23 @@
-# Hoy · 07/12/2026
+# Hoy · 08/12/2026
 
-Las 3 historias del día, de 3 temas distintos (golpe/estafa · inventos y ciencia · persona increíble). Tres lugares distintos (Alemania 1906, Unión Soviética 1978, EE. UU. 1859).
-La armó la tarea 1 el 05/12 (video 1 del 07/12, en cola con adelanto). Franjas del laboratorio: video 1 noche (~19:00), video 2 mañana (~8:30), video 3 mediodía (~12:00).
-Candidatas miradas: el falso capitán de Köpenick, Anatoli Bugorski y el acelerador, el emperador Norton, la guerra del cubo (Módena y Bolonia, 1325), Knight Capital, el panadero del Titanic (Titanic ya salió en 024), la guerra de los pasteles (ya contada dentro del 002: descartada), el ajedrez en el Chimborazo (corta). Sin noticia fresca hoy: ninguna de esta semana ganaba a estas (noticia/tendencia es opcional).
+Las 3 historias del día, de 3 temas distintos (golpe/estafa · crimen · historia absurda). Tres lugares distintos (Canadá y Corea 1951, Londres 2015, Italia 1325).
+La armó la tarea 1 el 06/12 (video 1 del 08/12, en cola con adelanto). Franjas del laboratorio: video 1 tarde (~15:30), video 2 noche tarde (~21:45), video 3 noche (~19:00).
+Candidatas miradas: el falso cirujano Demara, los ladrones jubilados de Hatton Garden, la guerra del cubo (Módena y Bolonia), el ladrón del jugo de limón (Pittsburgh 1995), Knight Capital (440 millones en 45 minutos), la Mona Lisa robada en 1911 (Louvre ya salió en 018), Poyais y Onoda (ya hechos: 013 y 006). Noticias del 5-6/12 (tumbas mayas, robot en Nueva York, bosque renombrado por John Wayne): ninguna da para un «¿en serio?» de un minuto.
 
-## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El zapatero que se hizo capitán
-- Tema: golpe/estafa. Berlín, 16/10/1906: Wilhelm Voigt, zapatero de 57 años que pasó casi toda su vida en la cárcel, arma un uniforme de capitán con piezas de tiendas de segunda mano, para en la calle a un grupo de soldados y se los lleva en tren a Köpenick. Toma el ayuntamiento, arresta al alcalde y se lleva la caja: más de 4.000 marcos. Lo que buscaba era un pasaporte, y ahí no daban pasaportes. Lo atrapan a los 10 días, el káiser lo perdona en 1908 y se vuelve famoso vendiendo fotos suyas con el uniforme. Hoy tiene una estatua en la puerta de ese ayuntamiento.
-- Por qué: golpe/estafa va ganando (0,75) y Europa también; tono chistoso; se entiende en un segundo (un uniforme manda más que la ley).
-- Fuentes: 1) Wikipedia «Wilhelm Voigt» / «Hauptmann von Köpenick»  2) DW (Deutsche Welle), «The Captain of Köpenick» (centenario, 2006).
+## #1 · VIDEO 1 · franja tarde (14-17, cerca de las 15:30) · El cirujano que nunca estudió medicina
+- Tema: golpe/estafa. 1951: Ferdinand Waldo Demara, un estadounidense que ya había sido monje con nombre falso, toma el nombre y los títulos de un médico real, Joseph Cyr, y se enrola como cirujano en el destructor canadiense HMCS Cayuga en la guerra de Corea. Opera a soldados heridos: saca una bala a medio centímetro del corazón en diez minutos. La Marina publica sus hazañas y se descubre todo: lo echan con deshonra y lo cruzan a la frontera. Después fue hasta subdirector de una cárcel en Texas, hasta que un preso lo reconoció en la revista LIFE.
+- Por qué: golpe/estafa va ganando (0,77); se entiende en un segundo (un falso médico opera de verdad); hay fotos reales y la revista/diario sirven para la prueba «diario o pantalla».
+- Fuentes: 1) Time, «Medicine: All at Sea» (03/12/1951)  2) Wikipedia «Ferdinand Waldo Demara» (y «HMCS Cayuga»).
 
-## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · El hombre que metió la cabeza en un acelerador
-- Tema: inventos y ciencia. Protvino (URSS), 13/07/1978: el físico Anatoli Bugorski se asoma al acelerador de partículas U-70 que creía apagado y el haz de protones le atraviesa la cabeza (dosis decenas de veces la que mata). Vio un destello; la mitad de la cara se le hinchó, perdió el oído izquierdo y la mitad de la cara quedó quieta… pero sobrevivió, terminó su doctorado y siguió trabajando. Lo que dijo él (el destello) solo como lo citan las fuentes.
-- Por qué: inventos y ciencia va 0,62 y no sale desde el 03/12; Asia/URSS casi no salió; dato imposible puro.
-- Fuentes: 1) Wikipedia «Anatoli Bugorski»  2) Wired (1997, Masha Gessen) / Atlas Obscura «The Man Who Stuck His Head Inside a Particle Accelerator».
+## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · Los abuelos que vaciaron una bóveda
+- Tema: crimen. Londres, Semana Santa de 2015: una banda de ladrones de entre 60 y 76 años baja por el hueco del ascensor de Hatton Garden (el barrio de los joyeros), perfora con un taladro de diamante una pared de hormigón de medio metro y vacía 73 cajas de seguridad (unos 14 millones de libras). Los atrapan porque la policía les puso micrófonos en el auto y se oían jactándose. Mucho del botín nunca apareció.
+- Por qué: crimen no sale desde el 05/12; Europa va ganando; giro de los «abuelos» y de cómo se delataron solos.
+- Fuentes: 1) BBC News «Hatton Garden raid» (2015-2016)  2) The Guardian / Wikipedia «Hatton Garden safe deposit burglary».
 
-## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · El hombre que se nombró emperador
-- Tema: persona increíble. San Francisco, 1859: Joshua Norton, comerciante arruinado, manda una carta al diario San Francisco Bulletin y se declara «emperador de estos Estados Unidos». La ciudad le sigue el juego: imprime sus propios billetes y los negocios los aceptan, «ordena» disolver el Congreso y pide un puente a Oakland (hoy existe). Murió en 1880 y a su funeral fueron unas 30.000 personas.
-- Por qué: persona increíble sale cada 3 días; tono chistoso/tierno; EE. UU. siglo XIX casi no salió.
-- Fuentes: 1) Wikipedia «Joshua Norton»  2) Smithsonian Magazine / SFGate (San Francisco Chronicle) sobre el emperador Norton.
+## #3 · VIDEO 3 · franja noche (18-20, cerca de las 19:00) · La guerra por un balde
+- Tema: historia absurda. 1325: soldados de Módena se meten en Bolonia y se roban un balde de madera del pozo de la ciudad. Bolonia les declara la guerra (batalla de Zappolino), miles de soldados, Módena gana… y el balde sigue colgado hasta hoy en la torre Ghirlandina (en el museo, una copia).
+- Por qué: historia absurda va poco (2 en 7 días); chistoso; Europa.
+- Fuentes: 1) Wikipedia «Battle of Zappolino» / «War of the Bucket»  2) Atlas Obscura «The War of the Bucket».
 
-## Reserva 1 · La guerra por un cubo (historia absurda) — 1325, Módena contra Bolonia: soldados de Módena se roban un cubo de madera de un pozo de Bolonia; batalla de Zappolino, miles de muertos, y el cubo sigue en Módena (torre Ghirlandina). Fuentes: Wikipedia «Battle of Zappolino», Atlas Obscura. (Europa: no el mismo día que Köpenick si se puede.)
+## Reserva 1 · El ladrón del jugo de limón (crimen) — Pittsburgh, 1995: McArthur Wheeler robó dos bancos a cara descubierta, con jugo de limón en la cara porque creía que lo hacía invisible a las cámaras; de ahí salió el estudio del efecto Dunning-Kruger. Fuentes: Wikipedia «Dunning–Kruger effect», The New York Times (2010, Errol Morris). (EE. UU.)
 ## Reserva 2 · Knight Capital (error de millones) — 01/08/2012, 440 millones de dólares perdidos en 45 minutos por un programa viejo que se prendió solo. Fuentes: SEC (orden de 2013), Wikipedia «Knight Capital Group».
