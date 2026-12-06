@@ -5,60 +5,90 @@ QUÉ SE HIZO · 041. Los abuelos que vaciaron una bóveda
 Número: 041
 Título: Los abuelos que vaciaron una bóveda
 Nombre en el panel: 041. Los abuelos que vaciaron una bóveda
-Creado: 2026-12-06
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-06 (tarea 2 de la PC, ~4:15, con adelanto; DIA 2026-12-08 VIDEO 2)
+Hora programada: 2026-12-08 21:52 (Ecuador · martes) · franja noche tarde (21-23), sugerida 21:45
+Duración (s): 59.8 (voz 58.6)
+Tipo: crimen
+Tema en una frase: Semana Santa de 2015 (jueves 2 al sábado 4 de abril; el texto dice «abril de 2015» y un feriado): una banda de ladrones veteranos (Brian Reader 76, Kenny Collins 74, Terry Perkins 67, Danny Jones 60, más Carl Wood, William Lincoln y «Basil») entra al edificio 88-90 de Hatton Garden, el barrio de los joyeros de Londres, baja por el hueco de un ascensor que no se usaba desde los 70, taladra tres huecos superpuestos en una pared de 50 cm y entra a la bóveda de Hatton Garden Safe Deposit (996 cajas). La alarma avisó a la policía, que no fue. La primera noche la bomba hidráulica no logró tumbar los armarios atornillados al piso y al techo; se fueron, y Reader «had had enough» y no volvió. El sábado compraron otra pieza en Twickenham y volvieron (Perkins cumplía 67 ese sábado): abrieron 73 cajas, casi £14 millones. Su error: antes de entrar dieron una vuelta de reconocimiento en el Mercedes de Collins, que una cámara de Leather Lane grabó; la policía los siguió y grabó en secreto sus conversaciones en los autos. Cayeron todos (presos en marzo de 2016). Solo se recuperó un tercio; lo más caro y muchas piedras sueltas nunca aparecieron.
+Por qué debería enganchar: el primer segundo ya es la acción (abuelos colgados del hueco de un ascensor), y cada línea trae algo absurdo de abuelos: el jefe que se cansa, el cumpleaños 67 en pleno robo, el error tonto del auto y el final abierto (el botín sigue perdido).
+Fuentes: 1) Sentencia del juez Christopher Kinch, «R v Collins and others», Woolwich Crown Court, 09/03/2016 (judiciary.uk, PDF leído entero)  2) Wikipedia, «Hatton Garden safe deposit burglary» (consultada 06/12/2026).
+Datos con cuidado: «Suena la alarma y la policía no viene» = Wikipedia: «police were informed that the burglar alarm had been triggered, but did not respond». «Uno cumple 67 el sábado» = sentencia: Perkins «turned 67 on the Saturday». «El jefe ya no vuelve» = sentencia: «Brian Reader had had enough after this failure» (nunca se dice «jefe» por nombre; la sentencia lo pone entre los cabecillas). «Un tercio» = sentencia: «at best, approximately one third (approx £4.5m) … recovered»; Wikipedia: £4,3 M de £14 M. «Las piedras más caras nunca aparecieron» = sentencia: «higher value items and many loose precious stones are not among the property recovered». No se nombra a nadie ni se le pone ninguna frase. «Casi mil cajas» = 996. «El día que uno cumple 67» se dice del sábado del regreso (la sentencia: 5 de abril; Wikipedia: 4-5 de abril de madrugada). No se usó lo del pase de bus de Reader (solo en una nota de Sky que no se pudo leer).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Estos
+Gancho (primera frase, literal): «Estos abuelos están bajando por el hueco de un ascensor... de noche, debajo del barrio de los joyeros de Londres.»
+Tipo de gancho: en medio del lío (PRUEBA)
+Estructura: gancho en el hueco del ascensor: tres abuelos con casco y chaleco bajan colgados de cuerdas, la cámara baja con ellos; clip real del hueco (Policía Metropolitana) que se levanta del piso del sótano en «ascensor» (0-6.8 s) · en «Londres» la cámara se abre y se ve el corte entero: la calle de joyerías con el 88-90, el cartel HATTON GARDEN / LONDRES y el sótano bajo tierra (≈5.5-7 s) · en la vereda los cuatro abuelos suben del piso, cartel ABRIL 2015 en el farol, «76» junto al jefe (7-11 s) · en «bóveda» la cámara se mete por el hueco del ascensor (destello) y sale en la bóveda: tres armarios de cajas y «996 CAJAS» (11-13.5 s) · la pared: taladro naranja, dos abuelos, polvo, tres huecos que aparecen uno a uno en «tres», clip real del hueco en la pared, «50 cm» (13.7-18 s) · la campana roja suena en «alarma» y la cámara sube a la calle: el patrullero estacionado no se mueve, globito «…» en «viene» (18-20.4 s) · dentro de la bóveda: tornillos que brillan en «atornillados», la BOMBA roja empuja y en «rompe» ¡CRAC!, tuercas, humo y sacudida (20.5-26.7 s) · se van subiendo por el hueco, tristes; en la vereda el jefe se da vuelta y se va caminando (26.8-30.4 s) · cae la caja BOMBA NUEVA, calendario SÁBADO 4, clip real de la cámara de la bóveda (un ladrón con casco empujando un tacho azul) en «regresan», gorrito de fiesta y torta «67» en «sesenta» (30.7-36.4 s) · bóveda: el armario del medio cae en «abren», las cajas se abren, joyas que vuelan a dos tachos azules, «73», clip real de las cajas destrozadas, «£14 M» (36.5-43 s) · en «error» la cámara se mete por un diamante (destello) y sale en Leather Lane: el Mercedes blanco con dos abuelos pasa, la cámara de seguridad gira y prende REC en «grabó» (43.2-48.3 s) · el patrullero (cuadros amarillos y azules) los sigue, foto real de la policía en la puerta del 88-90 se levanta, micrófono con ondas dentro del auto en «hablaban», reja que cae sobre los cuatro en «cayeron» (48.5-52.7 s) · la mesa de la policía con las joyas: «1/3», dos tercios se vuelven contornos punteados, tres piedras grandes en «piedras» que se esfuman en «nunca» y quedan tres «?»; un policía sin nombre mira asombrado (52.9-59.8 s)
+Desarrollo (cómo se cuenta): cronológico (desde el gancho, que ya es la primera noche)
+Giros (cuántos y cuáles): 2 — la bomba se rompe y se van sin nada (y el jefe abandona) · cayeron por una vuelta en su propio auto
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Pero solo apareció un tercio del botín. Las piedras más caras... nunca aparecieron.»
+Palabras totales: 159
+Emociones usadas en la voz: tension, confidencial, tension, burla, resignado, asombro, asombro, burla, confidencial, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): un solo corte de Hatton Garden de noche (cielo azul oscuro con estrellas y luna, ciudad lejana con el Big Ben en parallax): arriba la vereda y la fila de joyerías (JOYERÍA en Rye, vitrinas con anillos) con el edificio 88-90 en el medio; abajo, tierra cortada con el hueco del ascensor que baja al sótano (pared clara), la pared de hormigón de la bóveda y la bóveda con tres armarios de cajas; a la derecha la calle sigue a Leather Lane (cámara de seguridad en su poste) y a la mesa de la policía.
+Lugares y cómo se entra a cada uno: el hueco del ascensor desde el segundo 0 (la cámara baja con los abuelos) → se abre al corte entero en «Londres» → paneo a la vereda → ENTRA por el hueco del ascensor en «bóveda» (zoom acelerado 0,45 s y destello de papel) → paneos dentro del sótano (pared, bóveda) y subida a la calle para el patrullero → bajada a la bóveda → subida por el hueco a la vereda → bóveda → ENTRA por un diamante en «error» y sale en Leather Lane → paneos a la policía y la mesa.
+Personajes dibujados (y a quién se parecen): cuatro abuelos sin nombre en pantalla: el jefe (calvo, pelo blanco a los lados, lentes, traje gris, como Brian Reader) y tres con casco amarillo y chaleco fosforescente (como se ven en las cámaras de la bóveda: pelo blanco, gris y castaño; uno con lentes); un policía de Londres sin nombre (casco alto, chaleco).
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · la policía en la puerta del 88-90 en 2015 (Wikimedia Commons «Hatton Garden Safe Deposit Ltd.jpg», Andrew Davidson, CC BY-SA 3.0), se levanta del suelo en «policía» (~48.5-52.5 s). Fuente chiquita abajo.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4, todos en una foto de papel que se levanta del piso con su palito: (1) el hueco del ascensor visto desde arriba (video de la Policía Metropolitana publicado por Daily Mail en YouTube, _F9tLSraj3I, s 79-82) en «ascensor» (~2-5 s); (2) los tres huecos en la pared de la bóveda (mismo video, s 152.5-155.5) en «tres» (~15-18 s); (3) la cámara de la bóveda con un ladrón de casco empujando un tacho azul (5 News en YouTube, GKZh6owKDhA, s 48.2-50.8) en «regresan» (~32-35 s); (4) las cajas destrozadas en el piso de la bóveda (5 News, s 27-30) en «cajas» (~38-41 s). Fuente chiquita abajo de cada uno.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...» ni «:» ni asteriscos.
+Música (cuál y a qué volumen): suspenso.mp3 (Pixabay, PRUEBA) al 32 % con sidechain a la voz, fade de 2 s al final.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0 s), whoosh-grave en «Londres», whoosh-cine al entrar por el ascensor («bóveda»), metal en «taladro», golpe-seco en «viene», metal en «atornillados», golpe-seco + metal en «rompe», cartón en «bomba» (la nueva), pop en «sesenta», golpe-grave en «abren» (cae el armario), whoosh-cine en «error», cartón-cae en «cayeron», papel-aletea en «nunca». Sin braam ni golpe al final.
+Audio original de los clips: los 4 clips al 35 % bajo la voz.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con respiración lenta; algo nuevo cada 2-3 s; dos entradas por objeto (el hueco del ascensor y un diamante) con zoom acelerado de 0,45 s y destello de papel; sacudidas en «rompe», «abren» y «cayeron».
+El primer segundo (qué se ve y qué se mueve): tres abuelos con casco colgados de cuerdas dentro del hueco del ascensor, bajando, y la cámara bajando con ellos.
+Portada (escena y titular): el objeto clave: la caja BOMBA NUEVA con tres abuelos de casco, uno con gorrito de fiesta y la torta «67» (segundo 35.8, sin subtítulos); placas «TENÍAN HASTA 76 AÑOS» (amarilla) y «VACIARON UNA BÓVEDA» (tinta) — dos afirmaciones (PRUEBA). portada_ms 35800.
+Texto de la publicación: «Eran abuelos y vaciaron la bóveda de los joyeros de Londres. Lo más caro nunca apareció.» + Fuentes + #HattonGarden #robo #historiareal #Londres #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: musica, portada_titular, gancho
+Historia: Tema: crimen · Época: 2000-2015 · Dónde pasó: Europa · Tono: chistoso
+Texto: ★ Tipo de gancho: en medio del lío · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el objeto clave · ★ Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: noche tarde (21-23)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): de 004 (Lustig, 0.924): un solo mundo de papel continuo por el que viaja la cámara, giros que suben y un remate con dato; de 009 y 003 y la base: tercera persona, solo narrador, 2 giros (fijo), 50-60 s (fijo), letreros pocos (fijo), efectos normales (fijo), arranque en movimiento (fijo), cámara entra por un objeto (fijo), cierre dato que remata (fijo), 4-5 reales, ritmo medio y 1.07. Tema crimen y Europa (va ganando). De 007 (el robo de Amberes) se evitó la forma del gancho (allí era «dato imposible» con la bóveda y el sándwich) y del cierre. Se evitó lo de 017 y 019 (los peores): nada de lista larga ni sellos en cada giro.
+Lo nuevo que se probó en este video:
+- gancho · dato imposible → en medio del lío · probado 1 vez sin 48 h; el video empieza dentro del robo (abuelos colgados del hueco del ascensor, de noche) en vez de decir un dato: para medir si la acción en el segundo 0 retiene más que la cifra imposible.
+- musica · historia → suspenso · probado 1 vez (0.91 con 1 video); se repite en un robo, que es donde el suspenso tiene más sentido, para ver si el 0.91 no fue suerte.
+- portada_titular · afirmación + pregunta → dos afirmaciones · probado 2 veces (0.92 con 1 video, el 004); «TENÍAN HASTA 76 AÑOS» / «VACIARON UNA BÓVEDA».
+Hipótesis (qué espero que pase): abrir en medio del robo engancha igual que un dato imposible y el tono de abuelos torpes da comentarios; la música de suspenso debería subir la retención en la mitad (la bóveda); dos afirmaciones en la portada deberían ganar clics sobre la pregunta.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 041. Los abuelos que vaciaron una bóveda · Hatton Garden, Londres, abril de 2015
+# Fuentes: 1) Sentencia del juez Christopher Kinch, «R v Collins and others», Woolwich Crown Court (09/03/2016, judiciary.uk)  2) Wikipedia, «Hatton Garden safe deposit burglary» (consultada 06/12/2026)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [tension]: Estos abuelos están bajando por el hueco de un ascensor... de noche, debajo del barrio de los joyeros de Londres.
+NARRADOR [confidencial]: El mayor tiene setenta y seis años. Abajo hay una bóveda... con casi mil cajas de seguridad.
+NARRADOR [tension]: Con un taladro gigante abren tres huecos en una pared de medio metro. Suena la alarma... y la policía no *viene*.
+NARRADOR [burla]: Pero adentro, los armarios están atornillados. Y la bomba para tumbarlos... se *rompe*.
+NARRADOR [resignado]: Se van con las manos vacías... y el jefe ya no vuelve.
+NARRADOR [asombro]: Los otros compran otra bomba y el sábado regresan... el día que uno cumple sesenta y siete.
+NARRADOR [asombro]: Esta vez sí. Abren setenta y tres cajas... casi *catorce millones* de libras en oro y joyas.
+NARRADOR [burla]: Su error... dar una vuelta antes en el Mercedes de uno. Una cámara lo grabó.
+NARRADOR [confidencial]: La policía los siguió, grabó lo que hablaban en sus autos... y cayeron todos.
+NARRADOR [cierre]: Pero solo apareció un tercio del botín. Las piedras más caras... nunca *aparecieron*.
 
-== CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+== CÓMO SE ARMÓ (y lo que falló) ==
+1. Día y número: laboratorio --dia auto --reservar tarea2 → DIA 2026-12-08 VIDEO 2 (corrida del 06/12 ~4:15, con adelanto). Se tomó la #2 de hoy.md (Hatton Garden, crimen). ya_hecho.py: solo coincide «bóveda» con 007 (Amberes 2003, otra historia); Hatton Garden nunca se hizo.
+2. Fuentes: Wikipedia leída por web-fetch; BBC, Guardian, Sky, Independent, Mirror, CNN y NYT no se pudieron leer. Segunda fuente: la sentencia del juez (PDF de judiciary.uk bajado con curl y leído entero con pypdf). Lo que solo estaba en notas no leídas (pase de bus de Reader, que el vigía se durmió) no se usó.
+3. Voz: voces.py . qwen medio 1.07 → la primera salió de 65.2 s (189 → 177 palabras); se acortó el guion a 159 palabras y la segunda dio 58.6 s (59.8 con la cola). Unos 4.5 min por corrida.
+4. Lo real: 3 fotos de Commons bajadas (se usó 1: la de la policía en la puerta); 2 videos de YouTube con yt-dlp --js-runtimes node a 480p (el recorrido de la Policía Metropolitana publicado por Daily Mail y la nota de 5 News de abril de 2015), hojas de contacto para elegir los segundos y 4 tramos de 2.6-3 s a fotogramas (fps=30, 640x360).
+5. Película: plantilla nueva entera (mundo vertical: calle arriba y sótano abajo; abuelo() con casco, chaleco, lentes, gorrito y torta; patrullero de Londres, Mercedes, cámara de seguridad, bomba, taladro, armarios con 32 cajas que se abren, tachos azules, reja y mesa de la policía; clipLevanta() para los clips en fotos que se levantan; destello en los dos saltos). construir.py con suspenso.mp3 y 14 efectos.
+6. Arreglos vistos en las hojas (2 renders de 1 m 43 s): el «76» tapaba el cartel ABRIL 2015 (se puso junto a la cabeza del jefe); los armarios tapaban la pared y no se veían los tres huecos (armarios más chicos y corridos a la derecha, huecos más grandes); el calendario SÁBADO salía cortado a la izquierda y chocaba con la torta (a la derecha y se va antes de la torta); la mesa final se metía en la reja y el policía salía cortado (la mesa más lejos, el policía a la izquierda y el «1/3» más arriba); el patrullero que «no viene» se veía muy poco (la cámara se queda más). El 2.º render salió limpio.
+7. Controles: 5 hojas de fotogramas (uno por segundo) en cada render; revisar_celeste.py: 1794 cuadros, 0 vacíos; ffmpeg sin errores; 59.8 s; −14.3 LUFS.
+8. Portada: snapshot de hyperframes en 35.8 s con los subtítulos apagados en index.html, portada.py.
+9. Programado: npm run programar --probar y luego de verdad: martes 08/12 21:52 en Instagram, TikTok y YouTube.

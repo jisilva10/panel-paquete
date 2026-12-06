@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "crimen",
+ "epoca": "2000-2015",
+ "region": "Europa",
+ "tono": "chistoso",
  "gancho": "en medio del lío",
  "primera_palabra": "este/esta",
  "desarrollo": "cronológico",
@@ -39,7 +39,8 @@
   "gancho"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "un solo corte de Hatton Garden de noche: la calle arriba y el sótano abajo (hueco del ascensor → bóveda) → Leather Lane con la cámara de seguridad → la mesa de la policía; la cámara entra por la puerta del ascensor y por un diamante",
  "dia": "2026-12-08",
- "hora_sugerida": "21:45"
+ "hora_sugerida": "21:45",
+ "portada_ms": 35800
 }
