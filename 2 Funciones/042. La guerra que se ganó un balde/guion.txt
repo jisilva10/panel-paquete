@@ -1,0 +1,11 @@
+# 042. La guerra que se ganó un balde · Módena y Bolonia, 1325
+# Fuentes: 1) Wikipedia, «Battle of Zappolino» y «War of the Bucket» (consultadas 06/12/2026)  2) Comune di Modena, Archivio Patrimonio Mondiale, «The municipal headquarters» (la Secchia rapita en el Camerino dei Confirmati) y folleto oficial del Palazzo Comunale (copia en la Ghirlandina).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Este balde de madera viejo... es el trofeo de una batalla con *dos mil* muertos.
+NARRADOR [misterio]: Italia, mil trescientos veinticinco. Módena contra Bolonia, dos ciudades vecinas que no se soportaban.
+NARRADOR [confidencial]: Y en esa guerra pasaron tres cosas que no te vas a creer.
+NARRADOR [asombro]: Uno. Bolonia llegó con unos treinta y dos mil hombres. Módena, con siete mil... y ganó Módena. En una sola tarde.
+NARRADOR [burla]: Dos. Los de Módena persiguieron a los de Bolonia hasta sus murallas... y ahí mismo hicieron una carrera de caballos, para burlarse. Y antes de irse, sacaron de un pozo... un *balde*.
+NARRADOR [tension]: Tres. Siempre se contó que la guerra empezó por ese balde. Pero no. Peleaban por un *castillo*. El balde era solo el recuerdo.
+NARRADOR [asombro]: Igual, un poeta le escribió un poema entero... y desde entonces la llaman la guerra del balde.
+NARRADOR [cierre]: Bolonia recuperó sus castillos. Pero el balde sigue en Módena, setecientos años después... guardado como un *tesoro*.

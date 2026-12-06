@@ -1,0 +1,90 @@
+QUÉ SE HIZO · 042. La guerra que se ganó un balde
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 042
+Título: La guerra que se ganó un balde
+Nombre en el panel: 042. La guerra que se ganó un balde
+Creado: 2026-12-06 (corrida de la tarea 3, con adelanto: DIA 2026-12-08, VIDEO 3)
+Hora programada: 2026-12-08 18:48 (Ecuador · martes)
+Duración (s): 60.2
+Tipo: historia absurda
+Tema en una frase: El 15 de noviembre de 1325, en Zappolino, Módena (unos 7.000 hombres) le ganó en una sola tarde a Bolonia (unos 32.000); los de Módena persiguieron a los de Bolonia hasta sus murallas, hicieron allí una carrera de caballos para burlarse (el palio «para vergüenza eterna de Bolonia») y se llevaron de un pozo un balde de madera como trofeo. Siempre se contó que la guerra empezó por el balde, pero no: peleaban por castillos (Monteveglio). Un poeta, Alessandro Tassoni, le escribió un poema entero («La secchia rapita», 1622) y desde entonces la llaman la guerra del balde. Bolonia recuperó sus castillos en la paz; el balde sigue en Módena (el original en el Palazzo Comunale, una copia en la torre Ghirlandina).
+Por qué debería enganchar: el «¿en serio?» está en la primera frase (un balde viejo es el trofeo de una batalla con 2.000 muertos), la lista de 3 promete tres datos y el tercero da vuelta la leyenda (no fue por el balde). Tono chistoso, Europa (va ganando), historia absurda (poco en la semana).
+Fuentes: 1) Wikipedia, «Battle of Zappolino» y «War of the Bucket» (consultadas 06/12/2026)  2) Comune di Modena, Archivio Patrimonio Mondiale, «The municipal headquarters» (la Secchia rapita en el Camerino dei Confirmati; «se dice que fue robada de un pozo de Bolonia») y folleto oficial del Palazzo Comunale (copia en la Ghirlandina).
+Datos con cuidado: las cifras de los ejércitos cambian según la fuente (Wikipedia da 30.000-35.000 contra 5.000-7.800): se usó «unos treinta y dos mil» y «siete mil» (War of the Bucket). Muertos: «unos 2.000» entre los dos bandos. Wikipedia dice que el cuento de «la guerra empezó por un balde» es «mayormente incorrecto» (la guerra fue por el castillo de Monteveglio y el balde fue trofeo): el video lo cuenta así, como el giro 2. No se usó nada religioso (el contexto papa/emperador güelfo-gibelino se dejó fuera). Nadie real habla: solo narrador.
+
+== TEXTO ==
+Primera palabra: Este
+Gancho (primera frase, literal): «Este balde de madera viejo... es el trofeo de una batalla con dos mil muertos.»
+Tipo de gancho: dato imposible
+Estructura: gancho en Módena: el balde de papel se balancea en el arco de la torre, la foto real del balde se levanta en «trofeo», sello 2.000 MUERTOS en «dos mil» (0-4.6 s) · la cámara se aleja: cartel ITALIA 1325 y el clip real de la torre hoy en una foto que se levanta; un modenés (amarillo y azul) en «Módena»; plano general en «Bolonia» con un boloñés (rojo y blanco) delante de su muralla; se ponen rojos en «soportaban» (4.7-11.8 s) · «tres cosas»: bajan colgadas tres tarjetas de papel con 1, 2 y 3 (11.9-15.1 s) · UNO: la tarjeta 1 viene al centro y la cámara entra por su ventana al campo de Zappolino: 27 boloñeses con «32.000», 4 modeneses con «7.000», en «ganó» los de Módena cargan y los de Bolonia huyen; en «una sola tarde» el cielo se pone naranja y se levanta la ilustración real de la batalla (15.2-22.9 s) · DOS: baja la tarjeta 2 y la cámara entra a Bolonia: los boloñeses corren a la puerta y la cierran en «murallas», suben enojados a la muralla; dos jinetes de Módena corren delante en «carrera de caballos», los de abajo se ríen y sacan la lengua en «burlarse» y los de arriba se ponen rojos; la cámara va al pozo: un modenés gira la soga y en «balde» lo levanta con chispas (23.0-36.6 s) · TRES: tarjeta 3 → un heraldo de Módena con el pergamino «LA GUERRA FUE POR [balde]»; en «no» una X roja; en «castillo» sube el castillo de Monteveglio en la loma con bandera de Módena; en «recuerdo» un balde chico con moño (36.7-44.3 s) · la cámara entra por la boca de un balde gigante y sale en Módena: Tassoni dibujado escribe con pluma, su retrato real se levanta en «poeta», el libro LA SECCHIA RAPITA en «poema», pancarta LA GUERRA DEL BALDE en «llaman» (44.4-50.9 s) · cierre: viaje al castillo, la bandera gira a la de Bolonia en «recuperó» y un boloñés salta feliz; viaje a la torre: el balde vuelve a colgar del arco en «balde», vitrina y cojín rojo en «guardado», la foto real del balde se levanta otra vez y brillos en «tesoro» (51.0-60.2 s)
+Desarrollo (cómo se cuenta): lista de 3 (PRUEBA): «tres cosas que no te vas a creer» → «Uno.» / «Dos.» / «Tres.», cada una con su tarjeta numerada por la que entra la cámara
+Giros (cuántos y cuáles): 2 · el ejército chico gana en una tarde · la guerra no fue por el balde (fue por un castillo)
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Bolonia recuperó sus castillos. Pero el balde sigue en Módena, setecientos años después... guardado como un tesoro.»
+Palabras totales: 151
+Emociones usadas en la voz: asombro, misterio, confidencial, asombro, burla, tension, asombro, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.07
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola llanura verde de papel (Emilia) con un camino de tierra: de izquierda a derecha, el poeta en Módena (x 0) → la torre Ghirlandina con casitas (600) → la loma con el castillo de Monteveglio (1450) → el campo de Zappolino (1900) → el pozo (2050) → la muralla de Bolonia con su puerta y las dos torres (2900). Colinas lejanas con parallax, nubes y sol de papel.
+Lugares y cómo se entra a cada uno: gancho en el arco de la torre → la cámara se aleja (ITALIA 1325) → plano general de las dos ciudades → la cámara entra por el hueco de la tarjeta 1 (campo), de la 2 (Bolonia/pozo) y de la 3 (heraldo/castillo) → entra por la boca de un balde gigante (poeta) → viaje al castillo → viaje a la torre.
+Personajes dibujados (y a quién se parecen): Alessandro Tassoni (calvo arriba con rizos blancos a los lados, bigote curvo y chivita blancos, jubón negro con cuello blanco y botones), parecido a su grabado de 1824; soldados genéricos con casco de hierro de ala, túnica amarilla con franja azul (Módena) o mitad roja y mitad blanca (Bolonia), lanza; un heraldo de Módena con gorro y pluma; dos jinetes de Módena en caballos con manta amarilla y azul.
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · el balde original (Wikimedia Commons «Secchia esposta in Palazzo Comunale (Modena).tif», Archivio fotografico del Museo Civico di Modena, CC BY-SA 3.0) se levanta en «trofeo» (1.9-4.8 s) y otra vez en «guardado» (56.6-60.2 s) · ilustración de Alberto Martini para «La secchia rapita» (1896, «Truppe al guado», dominio público) en «una sola tarde» (21.7-23.0 s) · retrato de Tassoni (grabado de 1824, dominio público) en «poeta» (45.2-48.7 s). Fuente chiquita abajo de cada una, en líneas cortas.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · Comune di Modena, «Modena - Drone Flying» (YouTube 9qt5owN5J9E), segundo 92-95: la Ghirlandina vista desde el dron, dentro de una foto que se levanta del suelo junto a la torre de papel (4.8-7.4 s). Fuente «La torre hoy · Video: Comune di Modena · YouTube». (Se miró «Discesa dalla Ghirlandina e sala della Secchia Rapita»: muy oscuro, descartado.)
+Subtítulos (estilo, tamaño, posición): PRUEBA «en caja de papel»: hasta 3 palabras en Lilita 80 px tinta dentro de una tarjeta #f5efe2 con borde tinta y sombra, un poco torcida (cada grupo distinto), la palabra que suena con un resaltador amarillo #ffd23f detrás; y=1580; sin «...», «:», «*» ni coma o punto final.
+Música (cuál y a qué volumen): historia.mp3 al 32 % con sidechain a la voz.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega al empezar, metal en «balde» (1), golpe-seco en «dos mil», carton-pone en «Módena» y «Bolonia», papel-aletea en «tres» (las tarjetas), whoosh-cine en «Uno», «Dos» y «Tres», golpe-grave en «ganó», metal en «balde» (2, el pozo), golpe-seco en la X de «no», whoosh-corto en «Igual» (balde gigante), metal en «balde» (6, vuelve a la torre).
+Audio original de los clips: el sonido del video del dron al 35 % mientras se ve (4.8-7.4 s).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con respiración lenta; cada tramo tarda a lo más 1,1 s; entra por objetos (tres tarjetas numeradas con ventana redonda y la boca de un balde): por la ventana se ve el lugar nuevo y la tarjeta crece hasta salir; dos viajes largos al final (poeta → castillo → torre); sacudida chica en «ganó». Cambios cada 2-3 s.
+El primer segundo (qué se ve y qué se mueve): el balde de papel ya se balancea colgado del arco de la torre, cámara cerrada (zoom 1.55) que empieza a abrir.
+Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
+Texto de la publicación: PRUEBA «pregunta»: «¿Ganaron una guerra con 2.000 muertos y lo que se llevaron de premio fue un balde de madera?» + «Fuentes: Wikipedia «Battle of Zappolino» · Comune di Modena (Palazzo Comunale)» + #Modena #Bolonia #historiareal #Italia #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
+Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: lista de 3 · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · ★ Subtítulos: en caja de papel · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): 004 (Torre Eiffel, 0.924): dato imposible en la primera frase, cierre «dato que remata» con algo real que todavía existe, cada línea con giro; 009 (inventor, 0.913, el único con lista de 3): el gancho promete y la lista se ordena con carteles numerados en el mundo; 003: tono chistoso. Base del laboratorio: este/esta, 2 giros, tercera persona, solo narrador, sin llamado, cámara entra por un objeto, cortes medios, 4-5 reales, foto que se levanta, letreros pocos, arranque en movimiento, música historia 32 %, efectos normales, audio real bajito, 50-60 s, ritmo medio 1.07, portada el objeto clave con afirmación + pregunta. Se evitó lo de 017 y 019 (sin cadenas largas de hojas que caen, sin 55 efectos).
+Lo nuevo que se probó en este video:
+- desarrollo · cronológico → lista de 3 · solo se había probado una vez (009, 0.91): «tres cosas que no te vas a creer» con tarjetas 1-2-3 que bajan colgadas y por las que entra la cámara; ¿la promesa retiene hasta el tercero?
+- subtitulos · Lilita 84 px abajo → en caja de papel · solo una vez (024, 0.28, con otras cosas cambiadas): tarjeta torcida con resaltador; se repite para ver si fue la caja o el resto del 024.
+- texto_pub · afirmación que intriga → pregunta · 2 veces antes (0.41): la primera línea (y título de YouTube) como pregunta que repite el gancho.
+Hipótesis (qué espero que pase): la lista de 3 sube la retención del último tercio (la gente espera el «tres») y el giro «no fue por el balde» da comentarios; la caja de papel se lee mejor sobre el pasto y el cielo. Riesgo: 60,2 s (un poco más que el tope de 60) y la caja puede tapar más escena que el texto suelto.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 042. La guerra que se ganó un balde · Módena y Bolonia, 1325
+# Fuentes: 1) Wikipedia, «Battle of Zappolino» y «War of the Bucket» (consultadas 06/12/2026)  2) Comune di Modena, Archivio Patrimonio Mondiale, «The municipal headquarters» (la Secchia rapita en el Camerino dei Confirmati) y folleto oficial del Palazzo Comunale (copia en la Ghirlandina).
+NARRADOR [asombro]: Este balde de madera viejo... es el trofeo de una batalla con *dos mil* muertos.
+NARRADOR [misterio]: Italia, mil trescientos veinticinco. Módena contra Bolonia, dos ciudades vecinas que no se soportaban.
+NARRADOR [confidencial]: Y en esa guerra pasaron tres cosas que no te vas a creer.
+NARRADOR [asombro]: Uno. Bolonia llegó con unos treinta y dos mil hombres. Módena, con siete mil... y ganó Módena. En una sola tarde.
+NARRADOR [burla]: Dos. Los de Módena persiguieron a los de Bolonia hasta sus murallas... y ahí mismo hicieron una carrera de caballos, para burlarse. Y antes de irse, sacaron de un pozo... un *balde*.
+NARRADOR [tension]: Tres. Siempre se contó que la guerra empezó por ese balde. Pero no. Peleaban por un *castillo*. El balde era solo el recuerdo.
+NARRADOR [asombro]: Igual, un poeta le escribió un poema entero... y desde entonces la llaman la guerra del balde.
+NARRADOR [cierre]: Bolonia recuperó sus castillos. Pero el balde sigue en Módena, setecientos años después... guardado como un *tesoro*.
+
+== CÓMO SE ARMÓ ==
+1. Día y número: laboratorio --dia auto --reservar tarea3 → DIA 2026-12-08 VIDEO 3 (corrida del 06/12 ~5:30, con adelanto). hoy.md era del 08/12: se tomó la #3 (la guerra del balde). ya_hecho.py: «Módena/Bolonia/balde» solo dio coincidencias de palabras sueltas en otros videos; «Zappolino/Ghirlandina/secchia» = nuevo. --lista revisado: el gancho evita la forma del 036 («Esta guerra duró... y la llaman la guerra del fútbol»).
+2. Fuentes: Wikipedia (Battle of Zappolino, War of the Bucket, it: Secchia rapita) por web-fetch; Atlas Obscura, Smithsonian, History Today y BBC dieron 403/bloqueo; comune.modena.it rechazó la conexión, pero archiviopatrimoniomondiale.comune.modena.it sí (y el folleto oficial salió en la búsqueda). Se corrigió el guion de hoy.md: la guerra NO empezó por el balde (Wikipedia), así que pasó a ser el giro 2.
+3. Voz: voces.py . qwen medio 1.07 → 60.2 s a la primera (151 palabras). Control con faster_whisper small: todo bien; «sigue en Módena» suena «sigue Módena» (la «en» se pega).
+4. Lo real: 4 imágenes de Commons por la API (licencias leídas) y el video del dron del Comune di Modena con yt-dlp (720p), 3,2 s a fotogramas (clips/torre).
+5. Película: plantilla nueva sobre la base: persona() con casco, túnica de dos colores, gorro con pluma, rizos de Tassoni, chivita, risa con lengua, cara roja; balde() como el real (duelas y aros de hierro); fotoSube() (la foto o el clip se levanta estirándose desde el suelo, fuente en varias líneas cortas con «|»); cartel() con el texto que se achica si no cabe; transiciones por el hueco de una tarjeta numerada o la boca de un balde (se pinta el mundo viejo y, recortado al hueco, el mundo nuevo); subtítulos en caja de papel.
+6. Lo que se vio mal en los fotogramas y se arregló (3 renders): una raya diagonal en las tarjetas y el balde gigante (el arco del hueco se unía con la esquina: faltaba moveTo); el número de las tarjetas tapado por el hueco; las fuentes de las fotos cortadas a los lados (ahora en 3-4 líneas cortas); la pancarta «LA GUERRA DEL BALDE» cortada (el texto ahora se ajusta); los de Módena que se burlaban quedaban detrás del pozo (pozo más a la izquierda, se paran delante de la muralla); el boloñés del cierre quedaba cortado al viajar a la torre (ahora se baja antes); los boloñeses de la muralla quedaban cortados en el plano del pozo (ahora se agachan detrás de la muralla); el pergamino se pisaba con el castillo (se va antes). Cuidado: un heredoc de bash convirtió «\\n» en salto de línea dentro de un texto JS (rompió la sintaxis): se usó «|» como separador.
+7. Controles: 5 hojas de fotogramas (uno por segundo) en cada render; revisar_celeste.py: 1805 cuadros, 0 vacíos; ffmpeg sin errores; 60.17 s; −14.6 LUFS. El 3.er render cayó de drawElement a screenshot (aviso de hyperframes) y salió bien.
+8. Portada: snapshot de hyperframes en 35.4 s con SUBS = false en una copia de index.html, portada.py con las dos placas.
