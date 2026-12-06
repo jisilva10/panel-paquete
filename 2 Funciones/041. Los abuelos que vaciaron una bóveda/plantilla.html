@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Lilita"; src: url("fuentes/LilitaOne-Regular.ttf"); }
+      @font-face { font-family: "Rye"; src: url("fuentes/Rye-Regular.ttf"); }
+      @font-face { font-family: "Bagel"; src: url("fuentes/BagelFatOne-Regular.ttf"); }
+      html, body { margin: 0; background: #1d2550; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #1d2550; }
+      canvas { position: absolute; inset: 0; }
+      .pre { position: absolute; left: -999px; font-size: 10px; }
+    </style>
+  </head>
+  <body>
+    <div class="pre" style="font-family: Lilita">a</div><div class="pre" style="font-family: Rye">a</div><div class="pre" style="font-family: Bagel">a</div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DURA__" data-width="1080" data-height="1920">
+      <canvas id="lienzo" class="clip" width="1080" height="1920" data-start="0" data-duration="__DURA__" data-track-index="1"></canvas>
+      <audio id="mezcla" src="mezcla.wav" data-start="0" data-duration="__DURA__" data-track-index="30" data-volume="1"></audio>
+    </div>
+    <script>
+      const T = __TIEMPOS__;
+      const SUBS = true;
+      // ================= utilidades =================
+      const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+      const prog = (t, a, b) => cl((t - a) / (b - a));
+      const eOut = (x) => 1 - Math.pow(1 - x, 3);
+      const eIO = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+      const eBack = (x) => { const c = 1.9; return x <= 0 ? 0 : 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+      const lerp = (a, b, k) => a + (b - a) * k;
+      const INK = "#2b1e2e", PAPEL = "#fff8ea";
+      function rnd(s) { s = Math.sin(s * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); }
+      const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
+      const PAL = T.lineas.flatMap((l) => l.palabras.map((w) => ({ ...w, n: norm(w.p) })));
+      function W(p, k = 1) { const n = norm(p); let c = 0; for (const w of PAL) if (w.n === n && ++c === k) return w.a; throw new Error("falta la palabra " + p + " #" + k); }
+
+      // recorte de papel: dibuja aparte, borde blanco y sombra
+      const capas = {};
+      function recorte(ctx, id, w, h, ox, oy, dibujar, x, y, rot = 0, esc = 1, fx = 1) {
+        let c = capas[id];
+        if (!c) { c = capas[id] = { a: document.createElement("canvas"), b: document.createElement("canvas") }; c.a.width = c.b.width = w; c.a.height = c.b.height = h; }
+        const a = c.a.getContext("2d"), b = c.b.getContext("2d");
+        a.clearRect(0, 0, w, h); a.save(); a.translate(ox, oy); a.lineJoin = a.lineCap = "round"; dibujar(a); a.restore();
+        b.globalCompositeOperation = "source-over"; b.clearRect(0, 0, w, h); b.drawImage(c.a, 0, 0);
+        b.globalCompositeOperation = "source-in"; b.fillStyle = PAPEL; b.fillRect(0, 0, w, h);
+        ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(esc * fx, esc); ctx.translate(-ox, -oy);
+        ctx.shadowColor = "rgba(10,5,20,.45)"; ctx.shadowBlur = 20; ctx.shadowOffsetX = 8; ctx.shadowOffsetY = 14;
+        ctx.drawImage(c.b, 0, 0); ctx.shadowColor = "transparent";
+        for (let k = 0; k < 12; k++) { const an = (k / 12) * Math.PI * 2; ctx.drawImage(c.b, Math.cos(an) * 8, Math.sin(an) * 8); }
+        ctx.drawImage(c.a, 0, 0); ctx.restore();
+      }
+      function forma(g, fill, path, lw = 5) { g.beginPath(); path(g); g.fillStyle = fill; g.fill(); g.lineWidth = lw; g.strokeStyle = INK; g.stroke(); }
+      function palito(g, x, y, rot = 0, largo = 520) { g.save(); g.translate(x, y); g.rotate(rot); forma(g, "#8a5a32", (p) => p.roundRect(-10, 0, 20, largo, 8), 4); g.restore(); }
+      // algo que se levanta del suelo (crece en vertical desde su base)
+      function levanta(g, k, x, y, f) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(1, Math.max(0.02, k)); g.translate(-x, -y); f(); g.restore(); }
+
+      // ================= el mundo: un corte de Hatton Garden, la calle arriba y el sótano abajo =================
+      const GY = 1000;                     // la vereda
+      const SH_X = 660;                    // el hueco del ascensor
+      const SOT_T = 1560, BY = 2300;       // techo y piso del sótano
+      const MURO = 1380, BOV = 1800;       // la pared de la bóveda y el centro de la bóveda
+      const CALLE = 2900, POLI = 3650;     // la calle de la cámara y la mesa de la policía
+      function clipFrames(n, k) { const a = []; for (let i = 1; i <= k; i++) { const im = new Image(); im.src = `clips/${n}/${String(i).padStart(3, "0")}.jpg`; a.push(im); } return a; }
+      const CL = { pozo: clipFrames("pozo", 90), hueco: clipFrames("hueco", 91), banda: clipFrames("banda", 78), cajas: clipFrames("cajas", 90) };
+      const FOTO = new Image(); FOTO.src = "fotos/policia.jpg";
+
+      const M = {};
+      function momentos() {
+        M.abuelos = W("abuelos"); M.ascensor = W("ascensor"); M.noche = W("noche"); M.londres = W("londres");
+        M.abril = W("londres") + 0.55; M.mayor = W("mayor"); M.abajo = W("abajo"); M.boveda = W("boveda"); M.mil = W("mil", 1); M.cajas1 = W("cajas", 1);
+        M.taladro = W("taladro"); M.tres = W("tres", 1); M.medio = W("medio"); M.alarma = W("alarma"); M.viene = W("viene");
+        M.adentro = W("adentro"); M.atornillados = W("atornillados"); M.bomba = W("bomba", 1); M.rompe = W("rompe");
+        M.van = W("van"); M.jefe = W("jefe"); M.vuelve = W("vuelve"); M.cansa = M.jefe + 0.1;
+        M.otra = W("otra"); M.sabado = W("sabado"); M.regresan = W("regresan"); M.sesenta = W("sesenta");
+        M.vez = W("vez"); M.abren2 = W("abren", 2); M.setenta2 = W("setenta", 2); M.cajas2 = W("cajas", 2); M.catorce = W("catorce"); M.oro = W("oro");
+        M.error = W("error"); M.vuelta = W("vuelta"); M.mercedes = W("mercedes"); M.camara = W("camara"); M.grabo = W("grabo", 1);
+        M.policia2 = W("policia", 2); M.siguio = W("siguio"); M.hablaban = W("hablaban"); M.cayeron = W("cayeron");
+        M.tercio = W("tercio"); M.piedras = W("piedras"); M.nunca = W("nunca"); M.fin = T.dura;
+        // clips (cada uno ~2,8 s)
+        M.cPozo = M.ascensor - 0.2; M.cHueco = M.tres + 0.5; M.cBanda = M.regresan - 0.3; M.cCajas = M.cajas2 - 0.6;
+      }
+
+      // ---------- la cámara ----------
+      // [segundo, x, y, zoom, salto] — salto=1: corte con destello (la cámara «entra» en un objeto)
+      let KF = [];
+      function armarCamara() {
+        KF = [
+          [0, SH_X + 40, 1500, 1.15],
+          [M.ascensor - 0.1, SH_X + 40, 1720, 1.15],
+          [M.cPozo + 0.5, SH_X + 290, 1880, 1.02],
+          [M.noche - 0.2, SH_X + 290, 1900, 1.02],
+          [M.londres - 0.1, 1250, 1350, 0.46],              // se abre: el corte entero de Londres
+          [M.abril + 0.6, 1250, 1350, 0.46],
+          [M.mayor - 0.2, SH_X - 120, 860, 1.05],            // los abuelos en la vereda
+          [M.abajo - 0.2, SH_X - 60, 860, 1.05],
+          [M.boveda - 0.15, SH_X + 20, 930, 3.6],            // entra por la puerta del ascensor
+          [M.boveda - 0.14, BOV + 30, 1840, 1.0, 1],          // … y sale en la bóveda
+          [M.mil + 0.3, BOV + 30, 1820, 0.95],
+          [M.taladro - 0.3, MURO - 230, 1900, 1.05],         // la pared
+          [M.medio + 0.4, MURO - 160, 1880, 1.0],
+          [M.alarma - 0.2, MURO - 100, 1780, 1.05],
+          [M.viene - 0.2, 980, GY - 120, 0.9],                // arriba, el patrullero no se mueve
+          [M.adentro - 0.2, BOV - 40, 1860, 1.02],           // dentro de la bóveda
+          [M.rompe + 0.25, BOV - 40, 1880, 1.12],
+          [M.van - 0.3, SH_X + 120, 1600, 0.62],             // se van por el hueco
+          [M.jefe - 0.1, SH_X - 200, 870, 1.0],
+          [M.vuelve + 0.3, SH_X - 420, 870, 0.95],
+          [M.otra - 0.3, SH_X + 40, 880, 1.0],
+          [M.sabado + 0.2, SH_X + 40, 880, 1.0],
+          [M.cBanda + 0.3, SH_X + 280, 880, 0.95],
+          [M.sesenta - 0.3, SH_X + 40, 860, 1.12],
+          [M.vez - 0.2, BOV - 60, 1870, 0.98],               // de vuelta en la bóveda
+          [M.cCajas + 0.3, BOV + 40, 1860, 0.95],
+          [M.catorce - 0.2, BOV - 40, 1840, 0.98],
+          [M.error - 0.15, BOV - 140, 1960, 3.4],             // entra por un diamante
+          [M.error - 0.14, CALLE - 380, GY - 160, 1.0, 1],     // … y sale a la calle
+          [M.camara - 0.2, CALLE - 40, GY - 260, 1.0],
+          [M.grabo + 0.3, CALLE + 30, GY - 300, 1.15],
+          [M.policia2 - 0.2, CALLE + 300, GY - 160, 0.92],
+          [M.hablaban + 0.3, CALLE + 360, GY - 120, 1.1],
+          [M.cayeron - 0.1, CALLE + 520, GY - 160, 0.9],
+          [M.tercio - 0.3, POLI + 60, GY - 140, 1.05],
+          [M.piedras + 0.2, POLI + 60, GY - 160, 1.25],
+          [M.nunca + 0.4, POLI + 60, GY - 160, 1.25],
+          [M.fin, POLI + 60, GY - 200, 1.12],
+        ];
+      }
+      function camara(t) {
+        const K = KF;
+        let i = 0; while (i < K.length - 1 && t > K[i + 1][0]) i++;
+        const a = K[i], b = K[Math.min(i + 1, K.length - 1)];
+        let x, y, z;
+        if (b[4] === 1 && b !== a) { x = a[1]; y = a[2]; z = a[3]; const kk = eIO(prog(t, a[0] - 0.45, b[0])); }
+        const dur = b[4] === 1 ? 0.45 : Math.min(1.1, Math.max(0.01, b[0] - a[0]));
+        const k = b === a ? 0 : (b[4] === 1 ? 1 : eIO(prog(t, b[0] - dur, b[0])));
+        // los saltos: la cámara acelera hacia el objeto (tramo anterior) y aparece del otro lado
+        x = lerp(a[1], b[1], b[4] === 1 ? 0 : k); y = lerp(a[2], b[2], b[4] === 1 ? 0 : k); z = Math.exp(lerp(Math.log(a[3]), Math.log(b[3]), b[4] === 1 ? 0 : k));
+        x += Math.sin(t * 0.5) * 6; y += Math.cos(t * 0.4) * 4;
+        // sacudida cuando se rompe la bomba y cuando cae el armario
+        for (const [s, f] of [[M.rompe, 1], [M.abren2, 0.8], [M.cayeron, 0.7]]) {
+          const sac = prog(t, s, s + 0.05) * (1 - prog(t, s + 0.05, s + 0.5)) * f;
+          x += Math.sin(t * 90) * 14 * sac; y += Math.cos(t * 77) * 10 * sac;
+        }
+        return { x, y, z };
+      }
+      function destello(g, t) {
+        for (const kf of KF) if (kf[4] === 1) {
+          const d = t - kf[0]; if (d < -0.12 || d > 0.35) continue;
+          const a = d < 0 ? prog(d, -0.12, 0) : 1 - prog(d, 0, 0.35);
+          g.fillStyle = `rgba(255,248,234,${0.9 * a})`; g.fillRect(0, 0, 1080, 1920);
+        }
+      }
+
+      // ---------- el fondo: noche ----------
+      function cielo(g, cam) {
+        const gr = g.createLinearGradient(0, 0, 0, 1920); gr.addColorStop(0, "#151a3f"); gr.addColorStop(0.6, "#2c3270"); gr.addColorStop(1, "#4b4785");
+        g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+        g.save(); g.translate(-cam.x * 0.06, -cam.y * 0.04);
+        g.fillStyle = "rgba(255,248,234,.85)";
+        for (let i = 0; i < 70; i++) { const x = rnd(i) * 1500 - 100, y = rnd(i + 50) * 1100; g.beginPath(); g.arc(x, y, 2 + rnd(i + 9) * 3, 0, 7); g.fill(); }
+        recorte(g, "luna", 260, 260, 130, 130, (c) => { forma(c, "#fff3c4", (p) => p.arc(0, 0, 90, 0, 7)); c.fillStyle = "#efe0a6"; for (const [x, y, r] of [[-30, -20, 16], [25, 30, 12], [30, -35, 9]]) { c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); } }, 820, 260);
+        g.restore();
+      }
+      function ciudadLejos(g, cam) {
+        g.save(); g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * 0.55 * cam.z, 960 - cam.y * cam.z);
+        g.fillStyle = "#3a3a6e"; g.strokeStyle = INK; g.lineWidth = 4;
+        g.beginPath(); g.moveTo(-1600, GY);
+        for (let i = 0; i < 40; i++) { const x = -1600 + i * 160, h = 260 + rnd(i * 3) * 260; g.lineTo(x, GY - h); g.lineTo(x + 150, GY - h); g.lineTo(x + 150, GY - 120); }
+        g.lineTo(5000, GY); g.closePath(); g.fill(); g.stroke();
+        // el Big Ben lejos, a la derecha (Londres)
+        g.fillStyle = "#34346a"; g.fillRect(2180, GY - 760, 110, 760); g.strokeRect(2180, GY - 760, 110, 760);
+        g.beginPath(); g.moveTo(2170, GY - 760); g.lineTo(2235, GY - 900); g.lineTo(2300, GY - 760); g.closePath(); g.fill(); g.stroke();
+        g.fillStyle = "#fff3c4"; g.beginPath(); g.arc(2235, GY - 680, 38, 0, 7); g.fill(); g.stroke();
+        g.fillStyle = "#ffd86b"; for (let i = 0; i < 60; i++) { const x = -1500 + rnd(i * 7) * 6200, y = GY - 120 - rnd(i * 11) * 300; g.fillRect(x, y, 16, 22); }
+        g.restore();
+      }
+
+      // ---------- la calle, el edificio 88-90 y el corte bajo tierra ----------
+      function tierra(g, t) {
+        // bajo la vereda: tierra cortada (el corte del mundo)
+        g.fillStyle = "#5a3f35"; g.fillRect(-1600, GY + 60, 7000, 3000);
+        g.fillStyle = "#4d352d"; for (let i = 0; i < 160; i++) { const x = -1500 + rnd(i) * 6800, y = GY + 120 + rnd(i + 3) * 1900; g.beginPath(); g.ellipse(x, y, 30 + rnd(i + 5) * 30, 12 + rnd(i + 6) * 10, 0, 0, 7); g.fill(); }
+        g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.moveTo(-1600, GY + 60); g.lineTo(5400, GY + 60); g.stroke();
+        // la vereda y la pista
+        g.fillStyle = "#9a93a8"; g.fillRect(-1600, GY, 7000, 60); g.strokeRect(-1600, GY, 7000, 60);
+        g.fillStyle = "#5d5870"; g.fillRect(2250, GY + 8, 3200, 44);
+        g.fillStyle = "#e9e2c6"; for (let x = 2300; x < 5400; x += 180) g.fillRect(x, GY + 26, 90, 8);
+        // el sótano: una sala recortada en la tierra
+        g.fillStyle = "#c9c2b0"; g.fillRect(280, SOT_T, MURO - 280, BY - SOT_T);
+        g.fillStyle = "#b9b2a0"; for (let x = 300; x < MURO; x += 120) g.fillRect(x, SOT_T, 4, BY - SOT_T);
+        g.fillStyle = "#d8cfba"; g.fillRect(MURO + 70, SOT_T, 2280 - MURO - 70, BY - SOT_T); // dentro de la bóveda
+        g.lineWidth = 6; g.strokeStyle = INK; g.strokeRect(280, SOT_T, 2280 - 280, BY - SOT_T);
+        g.fillStyle = "#7d7569"; g.fillRect(280, BY, 2000, 40); g.strokeRect(280, BY, 2000, 40);
+        // el hueco del ascensor: de la vereda al sótano
+        g.fillStyle = "#1c1820"; g.fillRect(SH_X - 110, GY - 260, 220, BY - GY + 260);
+        g.strokeStyle = "#4b4452"; g.lineWidth = 8; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(SH_X + s * 80, GY - 260); g.lineTo(SH_X + s * 80, BY); g.stroke(); }
+        g.strokeStyle = "#3a3440"; g.lineWidth = 4; for (let y = GY - 240; y < BY; y += 90) { g.beginPath(); g.moveTo(SH_X - 110, y); g.lineTo(SH_X + 110, y + 30); g.stroke(); }
+        g.strokeStyle = INK; g.lineWidth = 6; g.strokeRect(SH_X - 110, GY - 260, 220, BY - GY + 260);
+        // la pared de la bóveda: medio metro de hormigón
+        g.fillStyle = "#a9a7a2"; g.fillRect(MURO, SOT_T, 70, BY - SOT_T); g.strokeRect(MURO, SOT_T, 70, BY - SOT_T);
+        g.fillStyle = "#97948e"; for (let i = 0; i < 30; i++) { g.beginPath(); g.arc(MURO + 10 + rnd(i) * 50, SOT_T + 20 + rnd(i + 1) * 700, 4, 0, 7); g.fill(); }
+        // los tres huecos (aparecen uno a uno con «tres»)
+        for (let i = 0; i < 3; i++) {
+          const k = eOut(prog(t, M.tres - 0.05 + i * 0.28, M.tres + 0.25 + i * 0.28)); if (k <= 0) continue;
+          g.fillStyle = "#2a2226"; g.beginPath(); g.ellipse(MURO + 35, BY - 230 + (i - 1) * 50, 36 * k, 60 * k, 0, 0, 7); g.fill();
+        }
+        // letrero chico «50 cm» sobre la pared (con «medio»)
+        const km = eBack(prog(t, M.medio - 0.1, M.medio + 0.25));
+        if (km > 0 && t < M.adentro) recorte(g, "cm50", 300, 140, 150, 70, (c) => { forma(c, "#ffd23f", (p) => p.roundRect(-120, -50, 240, 100, 18)); c.font = "60px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = INK; c.fillText("50 cm", 0, 4); }, MURO + 35, SOT_T + 150, -0.05, km);
+      }
+      function edificio(g, t) {
+        // fila de joyerías de Hatton Garden, la del medio es 88-90 (con el ascensor)
+        const tiendas = [[-700, "#7a6aa8"], [-160, "#a86a6a"], [SH_X - 270, "#8a8478"], [SH_X + 300, "#6a8aa8"], [1500, "#a8946a"], [2040, "#7a6aa8"]];
+        for (const [x0, col] of tiendas) {
+          const w = x0 === SH_X - 270 ? 540 : 500, h = x0 === SH_X - 270 ? 820 : 640 + rnd(x0) * 120;
+          g.fillStyle = col; g.fillRect(x0, GY - h, w, h); g.lineWidth = 6; g.strokeStyle = INK; g.strokeRect(x0, GY - h, w, h);
+          g.fillStyle = "#ffd86b"; for (let r = 0; r < 3; r++) for (let q = 0; q < 3; q++) { if (rnd(x0 + r * 7 + q) < 0.3) continue; const wx = x0 + 50 + q * (w - 100) / 3, wy = GY - h + 60 + r * 130; if (wy > GY - 330) continue; g.fillRect(wx, wy, (w - 160) / 3, 80); g.lineWidth = 4; g.strokeRect(wx, wy, (w - 160) / 3, 80); }
+          if (x0 !== SH_X - 270) {
+            // vitrina de joyería con anillos brillando
+            g.fillStyle = "#2b2440"; g.fillRect(x0 + 40, GY - 250, w - 80, 190); g.strokeRect(x0 + 40, GY - 250, w - 80, 190);
+            for (let i = 0; i < 5; i++) { g.fillStyle = i % 2 ? "#ffd23f" : "#bfe8ff"; g.beginPath(); g.arc(x0 + 90 + i * (w - 180) / 4, GY - 120, 14, 0, 7); g.fill(); }
+            g.fillStyle = "#3b2d1c"; g.fillRect(x0 + 20, GY - 300, w - 40, 50); g.strokeRect(x0 + 20, GY - 300, w - 40, 50);
+            g.font = "34px Rye"; g.fillStyle = "#ffd23f"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("JOYERÍA", x0 + w / 2, GY - 274);
+          }
+        }
+        // el 88-90: puerta negra con los números y, a la vista, el hueco
+        g.fillStyle = "#18151c"; g.fillRect(SH_X - 260, GY - 330, 120, 330); g.lineWidth = 5; g.strokeRect(SH_X - 260, GY - 330, 120, 330);
+        g.font = "52px Rye"; g.fillStyle = "#e8c46a"; g.textAlign = "center"; g.fillText("88-90", SH_X, GY - 640);
+        // el letrero de la calle (con «Londres»)
+        const kl = eBack(prog(t, M.londres - 0.3, M.londres + 0.2));
+        if (kl > 0) recorte(g, "calle", 760, 260, 380, 130, (c) => {
+          forma(c, "#fffdf6", (p) => p.roundRect(-330, -95, 660, 190, 14)); c.lineWidth = 8; c.strokeStyle = "#b3262f"; c.strokeRect(-310, -78, 620, 156);
+          c.font = "84px Lilita"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = INK; c.fillText("HATTON GARDEN", 0, -12);
+          c.font = "38px Lilita"; c.fillStyle = "#b3262f"; c.fillText("LONDRES", 0, 50);
+        }, 1700, GY - 900, -0.03, 0.9 * kl);
+        // el farol con el cartel ABRIL 2015
+        palito(g, SH_X - 470, GY - 600, 0, 600);
+        recorte(g, "farol", 200, 200, 100, 100, (c) => { forma(c, "#3b3a40", (p) => p.roundRect(-50, -70, 100, 140, 10)); forma(c, "#ffe9a0", (p) => p.roundRect(-34, -50, 68, 90, 8)); }, SH_X - 460, GY - 640);
+        const ka = eBack(prog(t, M.abril - 0.25, M.abril + 0.2));
+        if (ka > 0 && t < M.boveda) recorte(g, "abril", 520, 260, 260, 130, (c) => {
+          forma(c, "#fff3d6", (p) => p.roundRect(-220, -100, 440, 200, 20));
+          c.textAlign = "center"; c.textBaseline = "middle"; c.font = "50px Lilita"; c.fillStyle = INK; c.fillText("ABRIL", 0, -46);
+          c.font = "96px Bagel"; c.fillStyle = "#b3262f"; c.fillText("2015", 0, 32);
+        }, SH_X - 470, GY - 470, 0.04, ka * 0.82);
+      }
+
+      // ---------- los abuelos ----------
+      // pelo blanco o gris, casco amarillo y chaleco fosforescente (como en las cámaras de la bóveda)
+      const ABUELOS = [
+        { id: "jefe", cara: "#f1c7a6", pelo: "#f2f0ea", calvo: 1, lentes: 1, casco: 0, chaleco: 0, ropa: "#4f5a6a" },
+        { id: "a2", cara: "#efbf9c", pelo: "#e8e6e0", calvo: 0, lentes: 1, casco: 1, chaleco: 1, ropa: "#2f3d6a" },
+        { id: "a3", cara: "#e9b48e", pelo: "#bdb8b2", calvo: 0, lentes: 0, casco: 1, chaleco: 1, ropa: "#2f3d6a" },
+        { id: "a4", cara: "#f3c9a4", pelo: "#6b5a4e", calvo: 0, lentes: 0, casco: 1, chaleco: 1, ropa: "#2f3d6a" },
+      ];
+      function abuelo(c, o, e = {}) {
+        // cuerpo
+        forma(c, o.ropa, (p) => { p.moveTo(-120, 0); p.lineTo(-96, -265); p.quadraticCurveTo(0, -300, 96, -265); p.lineTo(120, 0); p.closePath(); });
+        if (o.chaleco) {
+          forma(c, "#d7f04a", (p) => { p.moveTo(-104, -40); p.lineTo(-88, -258); p.lineTo(-30, -280); p.lineTo(-20, -40); p.closePath(); }, 4);
+          forma(c, "#d7f04a", (p) => { p.moveTo(104, -40); p.lineTo(88, -258); p.lineTo(30, -280); p.lineTo(20, -40); p.closePath(); }, 4);
+          c.fillStyle = "#e9e9e9"; c.fillRect(-100, -150, 78, 16); c.fillRect(22, -150, 78, 16);
+        }
+        if (e.brazos) for (const s of [-1, 1]) forma(c, o.ropa, (p) => p.roundRect(s * 70 - 20, -460, 40, 200), 4);
+        // cara
+        forma(c, o.cara, (p) => p.ellipse(0, -400, 118, 128, 0, 0, 7));
+        // pelo blanco a los lados (y arriba si no es calvo)
+        for (const s of [-1, 1]) forma(c, o.pelo, (p) => p.ellipse(s * 108, -410, 30, 62, s * 0.2, 0, 7), 4);
+        if (!o.calvo && !o.casco) forma(c, o.pelo, (p) => p.ellipse(0, -500, 104, 40, 0, 0, 7), 4);
+        // arrugas
+        c.lineWidth = 3; c.strokeStyle = "rgba(43,30,46,.6)"; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 86, -410); c.lineTo(s * 102, -404); c.moveTo(s * 86, -398); c.lineTo(s * 100, -390); c.stroke(); }
+        c.beginPath(); c.moveTo(-40, -478); c.quadraticCurveTo(0, -486, 40, -478); c.stroke();
+        const sor = e.sorpresa || 0, triste = e.triste || 0;
+        for (const s of [-1, 1]) {
+          forma(c, "#fff", (p) => p.ellipse(s * 44, -420, 25 + sor * 8, (triste ? 14 : 24) + sor * 10, 0, 0, 7), 4);
+          c.fillStyle = INK; c.beginPath(); c.arc(s * 44 + (e.mira || 0) * 7, -418, 11, 0, 7); c.fill();
+        }
+        if (o.lentes) { c.lineWidth = 6; c.strokeStyle = INK; for (const s of [-1, 1]) { c.beginPath(); c.arc(s * 44, -420, 36, 0, 7); c.stroke(); } c.beginPath(); c.moveTo(-8, -422); c.lineTo(8, -422); c.stroke(); }
+        if (triste) { c.lineWidth = 8; c.strokeStyle = INK; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 78, -452); c.lineTo(s * 16, -468); c.stroke(); } }
+        forma(c, "#e0957a", (p) => p.ellipse(0, -362, 30, 26, 0, 0, 7));
+        const ab = 8 + sor * 34 + (e.risa || 0) * 26;
+        forma(c, "#5a1a22", (p) => p.ellipse(0, -305 + ab * 0.25, 40, ab * 0.5, 0, 0, 7));
+        if (o.casco) {
+          forma(c, "#ffd23f", (p) => { p.moveTo(-124, -470); p.quadraticCurveTo(-118, -590, 0, -594); p.quadraticCurveTo(118, -590, 124, -470); p.closePath(); });
+          forma(c, "#f2c21f", (p) => p.roundRect(-150, -482, 300, 24, 10), 4);
+        }
+        if (e.fiesta) { // gorrito de cumpleaños
+          c.save(); c.translate(30, o.casco ? -590 : -520); c.rotate(0.2);
+          forma(c, "#e8577a", (p) => { p.moveTo(-50, 0); p.lineTo(0, -130); p.lineTo(50, 0); p.closePath(); });
+          c.fillStyle = "#ffd23f"; for (const [x, y] of [[-20, -30], [12, -60], [-4, -95]]) { c.beginPath(); c.arc(x, y, 9, 0, 7); c.fill(); }
+          forma(c, "#ffd23f", (p) => p.arc(0, -134, 16, 0, 7), 3);
+          c.restore();
+        }
+      }
+      function dibujaAbuelo(g, i, x, y, esc, extra = {}, rot = 0, fx = 1) {
+        const o = ABUELOS[i];
+        recorte(g, "ab" + o.id + (extra.k || ""), 600, 900, 300, 820, (c) => abuelo(c, o, extra), x, y, rot, esc, fx);
+      }
+
+      // el gancho: tres abuelos bajando por el hueco con cuerdas
+      function bajando(g, t) {
+        if (t > M.mayor - 0.2) return;
+        for (let i = 1; i <= 3; i++) {
+          const baja = eIO(prog(t, 0, M.londres + 0.4));
+          const y = 1260 + (i - 1) * 260 + baja * 520 - Math.sin(t * 3 + i) * 8;
+          g.strokeStyle = "#d9c79a"; g.lineWidth = 7; g.beginPath(); g.moveTo(SH_X + (i - 2) * 50, GY - 250); g.lineTo(SH_X + (i - 2) * 50, y - 700); g.stroke();
+          dibujaAbuelo(g, i, SH_X + (i - 2) * 50, y, 0.42, { brazos: 1, k: "cuerda" }, Math.sin(t * 2 + i) * 0.05);
+        }
+      }
+      // en la vereda: los cuatro (el jefe adelante)
+      function vereda(g, t) {
+        if (t < M.mayor - 0.3 || t > M.boveda + 0.1) return;
+        for (let i = 0; i < 4; i++) {
+          const a = M.mayor - 0.3 + i * 0.12, k = eBack(prog(t, a, a + 0.35));
+          const x = SH_X - 400 + i * 170, y = GY + 110 + (1 - Math.min(1, k)) * 700;
+          palito(g, x, y - 40);
+          dibujaAbuelo(g, i, x, y, i === 0 ? 0.62 : 0.5, { k: "v" }, Math.sin(t * 1.3 + i) * 0.03);
+        }
+        // «76» en una etiqueta del jefe
+        const k76 = eBack(prog(t, M.mayor + 0.1, M.mayor + 0.4));
+        if (k76 > 0) recorte(g, "e76", 220, 220, 110, 110, (c) => { forma(c, "#ffd23f", (p) => p.arc(0, 0, 80, 0, 7)); c.font = "78px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("76", 0, 6); }, SH_X - 520, GY - 520, -0.12, k76 * 0.85);
+      }
+
+      // ---------- la bóveda ----------
+      function armario(c, abierto, nAbiertas) {
+        forma(c, "#9aa2ab", (p) => p.rect(-170, -560, 340, 560));
+        let n = 0;
+        for (let r = 0; r < 8; r++) for (let q = 0; q < 4; q++) {
+          const x = -150 + q * 76, y = -540 + r * 66; const ab = n++ < nAbiertas;
+          forma(c, ab ? "#3a3340" : "#c3c9cf", (p) => p.rect(x, y, 66, 56), 3);
+          if (!ab) { c.fillStyle = INK; c.beginPath(); c.arc(x + 33, y + 28, 5, 0, 7); c.fill(); }
+          else { forma(c, "#c3c9cf", (p) => p.rect(x - 4, y + 56, 66, 18), 3); }
+        }
+        // los tornillos al piso y al techo
+        for (const s of [-1, 1]) for (const yy of [-568, 6]) forma(c, "#6b6f75", (p) => p.arc(s * 140, yy, 14, 0, 7), 4);
+      }
+      function boveda(g, t) {
+        // tres armarios atornillados del piso al techo
+        const cae = eOut(prog(t, M.abren2 - 0.5, M.abren2 + 0.1));
+        const nAb = Math.floor(cl((t - M.abren2) / 1.6) * 24);
+        for (let i = 0; i < 3; i++) {
+          const x = MURO + 230 + i * 290;
+          const rot = i === 1 ? -cae * 1.35 : 0, dx = i === 1 ? -cae * 60 : 0;
+          recorte(g, "arm" + i, 420, 680, 210, 620, (c) => armario(c, 0, i === 1 ? 0 : (i === 0 ? nAb : Math.max(0, nAb - 6))), x + dx, BY, rot, 1.32);
+        }
+        // tornillos que brillan con «atornillados»
+        const kt = prog(t, M.atornillados - 0.1, M.atornillados + 0.6);
+        if (kt > 0 && kt < 1) for (let i = 0; i < 3; i++) for (const s of [-1, 1]) for (const yy of [BY - 750, BY + 5]) {
+          const x = MURO + 230 + i * 290 + s * 185; g.strokeStyle = `rgba(255,210,63,${1 - kt})`; g.lineWidth = 6; g.beginPath(); g.arc(x, yy, 26 + kt * 40, 0, 7); g.stroke();
+        }
+        // la «mil» cajas: el número
+        const km = eBack(prog(t, M.mil - 0.1, M.mil + 0.3));
+        if (km > 0 && t < M.taladro - 0.3) recorte(g, "mil", 520, 200, 260, 100, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-220, -70, 440, 140, 20)); c.font = "70px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = INK; c.fillText("996 CAJAS", 0, 6); }, BOV + 40, SOT_T + 160, 0.03, km);
+      }
+      function taladro(g, t) {
+        if (t < M.taladro - 0.4 || t > M.van) return;
+        const k = eBack(prog(t, M.taladro - 0.3, M.taladro + 0.2));
+        const vib = t > M.taladro && t < M.medio + 0.6 ? Math.sin(t * 80) * 4 : 0;
+        recorte(g, "taladro", 560, 420, 280, 380, (c) => {
+          forma(c, "#6b6f75", (p) => p.rect(-200, -30, 300, 30));            // la base
+          forma(c, "#6b6f75", (p) => p.rect(-180, -340, 26, 320));           // la columna
+          forma(c, "#e8742a", (p) => p.roundRect(-150, -290, 220, 140, 20)); // el motor
+          forma(c, "#3a3440", (p) => p.rect(70, -250, 170, 60));              // la broca
+          forma(c, "#c3c9cf", (p) => p.rect(240, -246, 20, 52), 3);
+        }, MURO - 280 + vib, BY - 120, 0, k * 0.95);
+        // dos abuelos con casco al lado del taladro
+        for (const [i, dx] of [[2, -480], [3, -650]]) {
+          const kk = eBack(prog(t, M.taladro - 0.2 + i * 0.1, M.taladro + 0.2 + i * 0.1)); if (kk <= 0) continue;
+          const sor = prog(t, M.alarma - 0.1, M.alarma + 0.2) * (1 - prog(t, M.viene + 0.2, M.viene + 0.6));
+          const x = MURO + dx, y = BY + 80 + (1 - Math.min(1, kk)) * 700;
+          palito(g, x, y - 40, 0, 300);
+          dibujaAbuelo(g, i, x, y, 0.5, { sorpresa: sor, mira: 1, k: "t" }, Math.sin(t * 1.4 + i) * 0.03);
+        }
+        // polvo cuando taladra
+        if (t > M.taladro && t < M.medio + 0.6) { g.fillStyle = "rgba(220,214,200,.8)"; for (let i = 0; i < 8; i++) { const a = rnd(i + Math.floor(t * 12)) * 6.28; g.beginPath(); g.arc(MURO - 10 + Math.cos(a) * 40, BY - 230 + Math.sin(a) * 40, 10, 0, 7); g.fill(); } }
+      }
+      function alarma(g, t) {
+        // la campana roja en la pared del sótano
+        const on = t > M.alarma - 0.1 && t < M.viene + 1.2;
+        const sac = on ? Math.sin(t * 40) * 0.15 : 0;
+        recorte(g, "campana", 220, 220, 110, 110, (c) => { forma(c, "#c62b35", (p) => p.arc(0, 0, 70, 0, 7)); forma(c, "#e9e2c6", (p) => p.arc(0, 0, 18, 0, 7), 3); }, MURO - 120, SOT_T + 120, sac, 0.8);
+        if (on) { g.strokeStyle = "#ffd23f"; g.lineWidth = 8; for (let i = 0; i < 3; i++) { const r = 80 + ((t * 2 + i / 3) % 1) * 90; g.globalAlpha = 1 - ((t * 2 + i / 3) % 1); g.beginPath(); g.arc(MURO - 120, SOT_T + 120, r, -0.8, 0.8); g.stroke(); g.beginPath(); g.arc(MURO - 120, SOT_T + 120, r, Math.PI - 0.8, Math.PI + 0.8); g.stroke(); } g.globalAlpha = 1; }
+      }
+      function patrullero(c, sirena = 0) {
+        forma(c, "#f4f4f4", (p) => { p.moveTo(-230, 0); p.lineTo(-230, -90); p.lineTo(-150, -100); p.lineTo(-100, -170); p.lineTo(110, -170); p.lineTo(170, -100); p.lineTo(230, -90); p.lineTo(230, 0); p.closePath(); });
+        // cuadros amarillos y azules (los de la policía de Londres)
+        for (let i = 0; i < 12; i++) { c.fillStyle = i % 2 ? "#ffd23f" : "#2a56b8"; c.fillRect(-228 + i * 38, -70, 38, 34); }
+        c.lineWidth = 4; c.strokeStyle = INK; c.strokeRect(-228, -70, 456, 34);
+        forma(c, "#9fc9e8", (p) => { p.moveTo(-90, -160); p.lineTo(-10, -160); p.lineTo(-10, -104); p.lineTo(-140, -104); p.closePath(); }, 4);
+        forma(c, "#9fc9e8", (p) => { p.moveTo(10, -160); p.lineTo(100, -160); p.lineTo(150, -104); p.lineTo(10, -104); p.closePath(); }, 4);
+        forma(c, sirena ? "#5aa0ff" : "#2a56b8", (p) => p.roundRect(-30, -196, 60, 26, 8), 4);
+        for (const s of [-1, 1]) { forma(c, "#2b2b30", (p) => p.arc(s * 140, 0, 46, 0, 7)); forma(c, "#c3c9cf", (p) => p.arc(s * 140, 0, 18, 0, 7), 3); }
+        c.font = "30px Lilita"; c.textAlign = "center"; c.fillStyle = "#2a56b8"; c.fillText("POLICE", 60, -112 + 40);
+      }
+      function policiaQueNoViene(g, t) {
+        if (t < M.alarma || t > M.adentro) return;
+        // arriba, en la calle: el patrullero estacionado; el aviso llega… y no se mueve
+        recorte(g, "patrullaA", 560, 320, 280, 250, (c) => patrullero(c, 0), 1060, GY + 14, 0, 0.9);
+        const kb = eBack(prog(t, M.viene - 0.2, M.viene + 0.15));
+        if (kb > 0) recorte(g, "puntos", 300, 200, 150, 100, (c) => { forma(c, "#fffdf6", (p) => { p.ellipse(0, 0, 110, 60, 0, 0, 7); }); c.fillStyle = INK; for (const x of [-40, 0, 40]) { c.beginPath(); c.arc(x, 0, 12, 0, 7); c.fill(); } }, 1160, GY - 330, 0, kb);
+      }
+      function bomba(g, t) {
+        if (t < M.bomba - 0.4 || t > M.van) return;
+        const k = eBack(prog(t, M.bomba - 0.3, M.bomba + 0.1));
+        const roto = prog(t, M.rompe, M.rompe + 0.5);
+        const emp = t < M.rompe ? Math.sin(t * 20) * 6 : 0;
+        recorte(g, "bomba", 520, 360, 200, 300, (c) => {
+          forma(c, "#c62b35", (p) => p.roundRect(-150, -170, 220, 170, 18));
+          forma(c, "#6b6f75", (p) => p.rect(-120, -240, 40, 70));
+          c.lineWidth = 16; c.strokeStyle = "#2b2b30"; c.beginPath(); c.moveTo(70, -80); c.quadraticCurveTo(170, -40, 230 - roto * 60, -180 - roto * 40); c.stroke();
+          c.font = "40px Lilita"; c.fillStyle = PAPEL; c.textAlign = "center"; c.fillText("BOMBA", -40, -80);
+        }, BOV - 330 + emp, BY - 10, roto * 0.25, k * 0.95);
+        if (roto > 0 && roto < 1) {
+          // resorte y tuercas que saltan + humo
+          for (let i = 0; i < 6; i++) { const a = -1.2 - i * 0.35, d = roto * 260; recorte(g, "tuerca" + i, 80, 80, 40, 40, (c) => forma(c, "#9aa2ab", (p) => { for (let q = 0; q < 6; q++) { const an = q / 6 * 6.28; q ? p.lineTo(Math.cos(an) * 20, Math.sin(an) * 20) : p.moveTo(Math.cos(an) * 20, Math.sin(an) * 20); } p.closePath(); }, 3), BOV - 360 + Math.cos(a) * d, BY - 180 + Math.sin(a) * d + roto * roto * 300, roto * 8, 1); }
+          g.globalAlpha = 1 - roto; for (let i = 0; i < 4; i++) recorte(g, "humoB" + i, 200, 200, 100, 100, (c) => forma(c, "#e9e5df", (p) => p.arc(0, 0, 60, 0, 7), 4), BOV - 380 + i * 40, BY - 220 - i * 40 - roto * 80, 0, 0.5 + roto * 0.5); g.globalAlpha = 1;
+          recorte(g, "crac", 460, 220, 230, 110, (c) => { forma(c, "#ffd23f", (p) => { for (let a = 0; a < 16; a++) { const r = a % 2 ? 150 : 100, an = (a / 16) * Math.PI * 2; a ? p.lineTo(Math.cos(an) * r * 1.4, Math.sin(an) * r * 0.7) : p.moveTo(Math.cos(an) * r * 1.4, Math.sin(an) * r * 0.7); } p.closePath(); }); c.font = "80px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("¡CRAC!", 0, 6); }, BOV - 300, BY - 520, -0.08, eBack(prog(t, M.rompe, M.rompe + 0.25)) * (1 - prog(t, M.rompe + 0.9, M.rompe + 1.1)));
+        }
+        // un abuelo empujando la bomba, se asusta
+        const x = BOV - 600, y = BY + 80;
+        palito(g, x, y - 40, 0, 300);
+        dibujaAbuelo(g, 3, x, y, 0.5, { sorpresa: prog(t, M.rompe, M.rompe + 0.2), mira: 1, k: "b" }, Math.sin(t * 1.4) * 0.03);
+      }
+      // se van por el hueco, con las manos vacías
+      function seVan(g, t) {
+        if (t < M.van - 0.3 || t > M.jefe - 0.1) return;
+        const k = eIO(prog(t, M.van - 0.2, M.jefe - 0.2));
+        for (let i = 0; i < 4; i++) {
+          const y = BY - 40 - k * 1100 - i * 230;
+          g.strokeStyle = "#d9c79a"; g.lineWidth = 7; g.beginPath(); g.moveTo(SH_X + (i - 1.5) * 40, GY - 250); g.lineTo(SH_X + (i - 1.5) * 40, y - 700); g.stroke();
+          dibujaAbuelo(g, i, SH_X + (i - 1.5) * 40, y, 0.4, { brazos: 1, triste: 1, k: "sube" }, Math.sin(t * 2 + i) * 0.05);
+        }
+      }
+      // el jefe se cansa y se va caminando; los otros miran
+      function elJefe(g, t) {
+        if (t < M.jefe - 0.3 || t > M.otra - 0.1) return;
+        const va = eIO(prog(t, M.cansa + 0.2, M.vuelve + 0.3));
+        const x = SH_X - 300 - va * 900, y = GY + 110 - Math.abs(Math.sin(t * 9)) * 14 * (va > 0 && va < 1 ? 1 : 0);
+        palito(g, x, y - 40);
+        dibujaAbuelo(g, 0, x, y, 0.62, { triste: prog(t, M.cansa - 0.2, M.cansa), k: "j" }, Math.sin(t * 1.3) * 0.03, va > 0 ? -1 : 1);
+        for (let i = 1; i < 4; i++) { const xx = SH_X - 80 + i * 150, yy = GY + 110; palito(g, xx, yy - 40); dibujaAbuelo(g, i, xx, yy, 0.5, { mira: -1, k: "m" }, Math.sin(t * 1.4 + i) * 0.03); }
+      }
+      // compran otra bomba, vuelven el sábado; uno cumple 67
+      function sabado(g, t) {
+        if (t < M.otra - 0.3 || t > M.vez - 0.1) return;
+        const k = eBack(prog(t, M.otra - 0.2, M.otra + 0.2));
+        recorte(g, "caja", 360, 320, 180, 280, (c) => { forma(c, "#c9a06a", (p) => p.rect(-140, -230, 280, 230)); c.lineWidth = 5; c.strokeStyle = INK; c.beginPath(); c.moveTo(-140, -180); c.lineTo(140, -180); c.stroke(); c.font = "46px Lilita"; c.textAlign = "center"; c.fillStyle = INK; c.fillText("BOMBA", 0, -110); c.font = "34px Lilita"; c.fillStyle = "#b3262f"; c.fillText("NUEVA", 0, -60); }, SH_X - 230, GY + 70 - (1 - Math.min(1, k)) * 900, 0.05, k * 0.75);
+        for (let i = 1; i < 4; i++) {
+          const kk = eBack(prog(t, M.otra - 0.3 + i * 0.1, M.otra + i * 0.1)); const xx = SH_X - 40 + (i - 1) * 170, yy = GY + 110 + (1 - Math.min(1, kk)) * 700;
+          palito(g, xx, yy - 40);
+          const fiesta = i === 2 && t > M.sesenta - 0.1;
+          dibujaAbuelo(g, i, xx, yy, 0.5, { fiesta, risa: fiesta ? 0.6 : 0, k: fiesta ? "f" : "s" }, Math.sin(t * 1.4 + i) * 0.03);
+        }
+        // el calendario SÁBADO
+        const ks = eBack(prog(t, M.sabado - 0.2, M.sabado + 0.2));
+        if (ks > 0) recorte(g, "sab", 380, 360, 190, 180, (c) => { forma(c, "#fffdf6", (p) => p.roundRect(-150, -140, 300, 280, 16)); forma(c, "#c62b35", (p) => p.roundRect(-150, -140, 300, 80, 16)); c.font = "46px Lilita"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = PAPEL; c.fillText("SÁBADO", 0, -100); c.font = "120px Bagel"; c.fillStyle = INK; c.fillText("4", 0, 40); }, SH_X - 520, GY - 520, -0.06, ks * 0.8);
+        // la torta con «67»
+        const kc = eBack(prog(t, M.sesenta - 0.1, M.sesenta + 0.3));
+        if (kc > 0) recorte(g, "torta", 380, 380, 190, 300, (c) => {
+          forma(c, "#f6d6e4", (p) => p.roundRect(-140, -150, 280, 150, 20)); forma(c, "#e8577a", (p) => p.rect(-140, -110, 280, 24), 3);
+          for (const x of [-40, 40]) { forma(c, "#fff3d6", (p) => p.rect(x - 10, -230, 20, 80), 3); forma(c, "#ffb23f", (p) => p.ellipse(x, -246, 12, 20 + Math.sin(t * 20 + x) * 3, 0, 0, 7), 3); }
+          c.font = "64px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("67", 0, -50);
+        }, SH_X + 170, GY - 420, 0.04, kc * 0.85);
+      }
+      // la segunda noche: el armario cae, las cajas se abren, las joyas van a los tachos azules
+      function botin(g, t) {
+        if (t < M.vez - 0.3 || t > M.error + 0.1) return;
+        for (let i = 0; i < 2; i++) {
+          const x = BOV - 520 + i * 200;
+          recorte(g, "tacho" + i, 260, 400, 130, 360, (c) => { forma(c, "#2a72c8", (p) => { p.moveTo(-90, -300); p.lineTo(90, -300); p.lineTo(76, 0); p.lineTo(-76, 0); p.closePath(); }); forma(c, "#1f5aa0", (p) => p.roundRect(-104, -330, 208, 36, 10)); forma(c, "#2b2b30", (p) => p.arc(60, -10, 24, 0, 7)); }, x, BY + 10, 0, 0.9);
+        }
+        // joyas que vuelan de las cajas a los tachos
+        const a0 = M.abren2 + 0.2;
+        for (let i = 0; i < 26; i++) {
+          const a = a0 + i * 0.16, k = prog(t, a, a + 0.7); if (k <= 0 || k >= 1) continue;
+          const x0 = MURO + 230 + rnd(i) * 600, y0 = BY - 600 + rnd(i + 3) * 400, x1 = BOV - 520 + (i % 2) * 200, y1 = BY - 300;
+          const x = lerp(x0, x1, k), y = lerp(y0, y1, k) - Math.sin(k * Math.PI) * 260;
+          const col = ["#ffd23f", "#bfe8ff", "#e8577a", "#7be0a8"][i % 4];
+          recorte(g, "joya" + (i % 4), 100, 100, 50, 50, (c) => forma(c, col, (p) => { if (i % 4 === 0) p.rect(-34, -18, 68, 36); else { p.moveTo(0, -30); p.lineTo(28, 0); p.lineTo(0, 30); p.lineTo(-28, 0); p.closePath(); } }, 4), x, y, k * 6, 0.9);
+        }
+        // «73» y «£14 MILLONES»
+        const k73 = eBack(prog(t, M.setenta2 - 0.1, M.setenta2 + 0.3));
+        if (k73 > 0 && t < M.catorce - 0.1) recorte(g, "c73", 420, 260, 210, 130, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-180, -90, 360, 180, 20)); c.font = "110px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("73", 0, 8); }, BOV + 120, SOT_T + 170, 0.04, k73 * 0.9);
+        const k14 = eBack(prog(t, M.catorce - 0.15, M.catorce + 0.25));
+        if (k14 > 0) recorte(g, "c14", 680, 280, 340, 140, (c) => { forma(c, "#ffd23f", (p) => p.roundRect(-300, -100, 600, 200, 22)); c.font = "100px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = INK; c.fillText("£14 M", 0, 8); }, BOV - 40, SOT_T + 170, -0.03, k14 * 0.9);
+        // los tres con casco, contentos
+        for (let i = 1; i < 4; i++) { const xx = BOV - 760 + (i - 1) * 0 , yy = BY + 80; if (i !== 2) continue; palito(g, xx, yy - 40, 0, 300); dibujaAbuelo(g, i, xx, yy, 0.5, { risa: 1, k: "r" }, Math.sin(t * 2) * 0.04); }
+        // el diamante grande por el que entra la cámara
+        const kd = eBack(prog(t, M.oro - 0.1, M.oro + 0.25));
+        if (kd > 0) recorte(g, "diam", 200, 200, 100, 100, (c) => forma(c, "#bfe8ff", (p) => { p.moveTo(-60, -20); p.lineTo(-30, -50); p.lineTo(30, -50); p.lineTo(60, -20); p.lineTo(0, 60); p.closePath(); }), BOV - 140, BY - 40 + 0, 0, kd);
+      }
+
+      // ---------- la calle: el Mercedes, la cámara, la policía ----------
+      function mercedes(c) {
+        forma(c, "#f6f6f2", (p) => { p.moveTo(-250, 0); p.lineTo(-250, -80); p.quadraticCurveTo(-180, -110, -120, -110); p.lineTo(-70, -175); p.lineTo(90, -175); p.lineTo(160, -110); p.quadraticCurveTo(240, -105, 250, -70); p.lineTo(250, 0); p.closePath(); });
+        forma(c, "#9fc9e8", (p) => { p.moveTo(-60, -165); p.lineTo(0, -165); p.lineTo(0, -112); p.lineTo(-104, -112); p.closePath(); }, 4);
+        forma(c, "#9fc9e8", (p) => { p.moveTo(14, -165); p.lineTo(84, -165); p.lineTo(140, -112); p.lineTo(14, -112); p.closePath(); }, 4);
+        forma(c, "#ffe9a0", (p) => p.ellipse(236, -70, 14, 18, 0, 0, 7), 3);
+        for (const s of [-1, 1]) { forma(c, "#2b2b30", (p) => p.arc(s * 150, 0, 48, 0, 7)); forma(c, "#c3c9cf", (p) => p.arc(s * 150, 0, 20, 0, 7), 3); }
+      }
+      function calle(g, t) {
+        if (t < M.error - 0.2) return;
+        // farol, una joyería más
+        g.fillStyle = "#6a8aa8"; g.fillRect(CALLE - 900, GY - 600, 460, 600); g.lineWidth = 6; g.strokeStyle = INK; g.strokeRect(CALLE - 900, GY - 600, 460, 600);
+        g.fillStyle = "#ffd86b"; for (let q = 0; q < 3; q++) { g.fillRect(CALLE - 860 + q * 140, GY - 540, 100, 80); g.lineWidth = 4; g.strokeRect(CALLE - 860 + q * 140, GY - 540, 100, 80); }
+        g.font = "40px Rye"; g.fillStyle = "#ffd23f"; g.textAlign = "center"; g.fillText("LEATHER LANE", CALLE - 670, GY - 300);
+        // la cámara de seguridad en su poste
+        palito(g, CALLE + 40, GY - 720, 0, 720);
+        const gira = eIO(prog(t, M.camara - 0.2, M.camara + 0.3));
+        recorte(g, "cctv", 360, 240, 180, 120, (c) => {
+          forma(c, "#d8d6d0", (p) => p.roundRect(-120, -50, 220, 100, 16));
+          forma(c, "#2b2b30", (p) => p.arc(-120, 0, 38, 0, 7)); forma(c, "#5a6aa8", (p) => p.arc(-120, 0, 18, 0, 7), 3);
+          forma(c, (t > M.grabo - 0.2 && Math.floor(t * 3) % 2 === 0) ? "#ff3b3b" : "#7a2a2a", (p) => p.arc(60, -20, 12, 0, 7), 3);
+        }, CALLE + 40, GY - 740, -0.25 + gira * 0.5, 1);
+        if (t > M.grabo - 0.2 && t < M.policia2) { const kr = eBack(prog(t, M.grabo - 0.2, M.grabo + 0.1)); recorte(g, "rec", 260, 140, 130, 70, (c) => { forma(c, "#2b2b30", (p) => p.roundRect(-100, -45, 200, 90, 14)); c.fillStyle = "#ff3b3b"; c.beginPath(); c.arc(-52, 0, 18, 0, 7); c.fill(); c.font = "50px Lilita"; c.textAlign = "left"; c.textBaseline = "middle"; c.fillStyle = PAPEL; c.fillText("REC", -24, 4); }, CALLE + 250, GY - 860, 0, kr * 0.9); }
+        // el Mercedes da la vuelta (pasa de izquierda a derecha y frena bajo la cámara)
+        const andaM = eIO(prog(t, M.vuelta - 0.4, M.camara)), siguen = eIO(prog(t, M.siguio - 0.2, M.hablaban + 0.6));
+        const mx = CALLE - 900 + andaM * 800 + siguen * 500;
+        const bote = (andaM > 0 && andaM < 1) || (siguen > 0 && siguen < 1) ? Math.abs(Math.sin(t * 14)) * 6 : 0;
+        if (t < M.cayeron + 0.1) {
+          recorte(g, "merc", 560, 300, 280, 230, (c) => mercedes(c), mx, GY + 20 - bote, 0, 0.95);
+          // dos abuelos dentro
+          for (const [i, dx] of [[1, -30], [3, 50]]) { g.save(); g.beginPath(); g.rect(mx - 110, GY - 200, 240, 90); g.clip(); dibujaAbuelo(g, i, mx + dx, GY - 40 - bote, 0.24, { k: "auto" }); g.restore(); }
+        }
+        // el patrullero que los sigue
+        if (t > M.policia2 - 0.4) {
+          const kp = eIO(prog(t, M.policia2 - 0.4, M.siguio + 0.4));
+          const px = CALLE - 1300 + kp * 900 + siguen * 500;
+          recorte(g, "patrullaB", 560, 320, 280, 250, (c) => patrullero(c, Math.floor(t * 4) % 2), px, GY + 20 - bote, 0, 0.95);
+        }
+        // el micrófono escondido dentro del auto, con ondas
+        const kmic = eBack(prog(t, M.hablaban - 0.3, M.hablaban + 0.1));
+        if (kmic > 0 && t < M.cayeron + 0.1) {
+          recorte(g, "mic", 200, 300, 100, 200, (c) => { forma(c, "#2b2b30", (p) => p.roundRect(-30, -150, 60, 110, 30)); forma(c, "#6b6f75", (p) => p.rect(-8, -40, 16, 60), 3); }, mx + 10, GY - 260, 0, kmic * 0.8);
+          g.strokeStyle = "#ffd23f"; g.lineWidth = 7; for (let i = 0; i < 3; i++) { const r = 40 + ((t * 1.6 + i / 3) % 1) * 110; g.globalAlpha = 1 - ((t * 1.6 + i / 3) % 1); g.beginPath(); g.arc(mx + 10, GY - 350, r, -2.4, -0.7); g.stroke(); } g.globalAlpha = 1;
+        }
+        // cayeron todos: los cuatro detrás de una reja de papel
+        const kc = eBack(prog(t, M.cayeron - 0.2, M.cayeron + 0.2));
+        if (kc > 0) {
+          const bx = CALLE + 560;
+          for (let i = 0; i < 4; i++) { const xx = bx - 270 + i * 180, yy = GY + 110; palito(g, xx, yy - 40); dibujaAbuelo(g, i, xx, yy, 0.5, { triste: 1, k: "c" }, Math.sin(t * 1.2 + i) * 0.02); }
+          recorte(g, "reja", 900, 640, 450, 600, (c) => { c.lineWidth = 6; c.strokeStyle = INK; for (let i = 0; i < 9; i++) forma(c, "#6b6f75", (p) => p.rect(-400 + i * 100, -560, 22, 560), 4); forma(c, "#6b6f75", (p) => p.rect(-410, -580, 840, 30), 4); }, bx, GY + 40 - (1 - Math.min(1, kc)) * 1200, 0, 1);
+        }
+      }
+      // la foto real (la policía en la puerta del 88-90) se levanta del suelo
+      function fotoPolicia(g, t) {
+        const k = eBack(prog(t, M.policia2 - 0.1, M.policia2 + 0.35)); if (k <= 0 || t > M.cayeron - 0.2) return;
+        const W0 = 520, H0 = Math.round(W0 * (FOTO.height || 907) / (FOTO.width || 960));
+        levanta(g, Math.min(1.08, k), CALLE + 640, GY + 120, () => recorte(g, "foto", W0 + 120, H0 + 420, (W0 + 120) / 2, H0 + 330, (c) => {
+          forma(c, "#8a5a32", (p) => p.rect(-14, -40, 28, 300));
+          c.save(); c.translate(0, -40); c.rotate(-0.03);
+          forma(c, "#f6efe0", (p) => p.rect(-W0 / 2 - 22, -H0 - 96, W0 + 44, H0 + 96 + 10), 3);
+          c.drawImage(FOTO, -W0 / 2, -H0 - 74, W0, H0); c.lineWidth = 3; c.strokeStyle = INK; c.strokeRect(-W0 / 2, -H0 - 74, W0, H0);
+          c.font = "26px Lilita"; c.textAlign = "center"; c.fillStyle = "#6b5a52"; c.fillText("Foto: Andrew Davidson · Wikimedia Commons (2015)", 0, -26);
+          c.restore();
+        }, CALLE + 640, GY + 120, 0, 1));
+      }
+      // la mesa de la policía: solo un tercio del botín; las piedras grandes, nunca
+      function mesa(g, t) {
+        if (t < M.tercio - 0.6) return;
+        recorte(g, "mesa", 860, 420, 430, 200, (c) => { forma(c, "#8a5a32", (p) => p.rect(-380, -40, 760, 50)); for (const s of [-1, 1]) forma(c, "#7a4a2b", (p) => p.rect(s * 330 - 14, 10, 28, 180)); }, POLI + 60, GY + 60, 0, 1);
+        const sinTercio = eOut(prog(t, M.tercio - 0.1, M.tercio + 0.6));
+        for (let i = 0; i < 9; i++) {
+          const x = POLI - 260 + (i % 9) * 66, y = GY + 8;
+          const queda = i < 3; const a = queda ? 1 : 1 - sinTercio;
+          g.globalAlpha = Math.max(0.0, a);
+          recorte(g, "mj" + (i % 4), 100, 100, 50, 50, (c) => forma(c, ["#ffd23f", "#bfe8ff", "#e8577a", "#7be0a8"][i % 4], (p) => { if (i % 4 === 0) p.rect(-34, -18, 68, 36); else { p.moveTo(0, -30); p.lineTo(28, 0); p.lineTo(0, 30); p.lineTo(-28, 0); p.closePath(); } }, 4), x, y - 30, 0, 1);
+          g.globalAlpha = 1;
+          if (!queda && sinTercio > 0.3) { g.setLineDash([10, 8]); g.strokeStyle = "rgba(255,248,234,.8)"; g.lineWidth = 4; g.beginPath(); g.arc(x, y - 30, 30, 0, 7); g.stroke(); g.setLineDash([]); }
+        }
+        // el letrero «1/3»
+        const k3 = eBack(prog(t, M.tercio - 0.1, M.tercio + 0.25));
+        if (k3 > 0) recorte(g, "c13", 300, 240, 150, 120, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-110, -90, 220, 180, 20)); c.font = "100px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("1/3", 0, 8); }, POLI - 200, GY - 330, -0.06, k3 * 0.85);
+        // las piedras grandes: aparecen con «piedras» y se esfuman con «nunca»
+        const kp = eBack(prog(t, M.piedras - 0.1, M.piedras + 0.25)), se = eOut(prog(t, M.nunca, M.nunca + 0.8));
+        if (kp > 0) for (let i = 0; i < 3; i++) {
+          const x = POLI + 140 + i * 120, y = GY - 220 - (i % 2) * 70 - se * 80;
+          g.globalAlpha = 1 - se;
+          recorte(g, "pg" + i, 220, 220, 110, 110, (c) => forma(c, ["#bfe8ff", "#e8577a", "#7be0a8"][i], (p) => { p.moveTo(-70, -20); p.lineTo(-36, -60); p.lineTo(36, -60); p.lineTo(70, -20); p.lineTo(0, 70); p.closePath(); }), x, y, Math.sin(t * 2 + i) * 0.1, kp);
+          g.globalAlpha = 1;
+          if (se > 0.2) { g.setLineDash([12, 10]); g.strokeStyle = "rgba(255,248,234,.9)"; g.lineWidth = 5; g.beginPath(); g.moveTo(x - 70, y - 20); g.lineTo(x - 36, y - 60); g.lineTo(x + 36, y - 60); g.lineTo(x + 70, y - 20); g.lineTo(x, y + 70); g.closePath(); g.stroke(); g.setLineDash([]); }
+        }
+        // signos de pregunta
+        if (se > 0.3) { const kq = eBack(prog(t, M.nunca + 0.3, M.nunca + 0.7)); g.font = "120px Bagel"; g.textAlign = "center"; g.textBaseline = "middle"; for (let i = 0; i < 3; i++) { g.save(); g.translate(POLI + 140 + i * 120, GY - 220 - (i % 2) * 70 - 80); g.scale(kq, kq); g.lineWidth = 12; g.strokeStyle = INK; g.strokeText("?", 0, 0); g.fillStyle = "#ffd23f"; g.fillText("?", 0, 0); g.restore(); } }
+        // un policía sin nombre que mira la mesa
+        const kpo = eBack(prog(t, M.tercio - 0.4, M.tercio));
+        if (kpo > 0) { const x = POLI - 420, y = GY + 110 + (1 - Math.min(1, kpo)) * 700; palito(g, x, y - 40); recorte(g, "poli", 600, 900, 300, 820, (c) => { abuelo(c, { cara: "#f1c49b", pelo: "#3b2d1c", calvo: 0, lentes: 0, casco: 0, chaleco: 1, ropa: "#1f2440" }, { sorpresa: prog(t, M.nunca, M.nunca + 0.3), mira: 1 }); forma(c, "#1f2440", (p) => { p.moveTo(-96, -470); p.quadraticCurveTo(-90, -650, 0, -660); p.quadraticCurveTo(90, -650, 96, -470); p.closePath(); }); forma(c, "#e8c46a", (p) => p.arc(0, -560, 22, 0, 7), 3); }, x, y, Math.sin(t * 1.2) * 0.03, 0.55); }
+      }
+
+      // ---------- lo real que se levanta del suelo (los clips) ----------
+      function clipLevanta(g, t, frames, t0, dura, x, y, w, fuente) {
+        const k = eBack(prog(t, t0, t0 + 0.4)), baja = eOut(prog(t, t0 + dura, t0 + dura + 0.35));
+        if (k <= 0 || baja >= 1) return;
+        const im = frames[Math.min(frames.length - 1, Math.max(0, Math.floor((t - t0) * 30)))];
+        const h = Math.round(w * 9 / 16);
+        levanta(g, Math.min(1.08, k) * (1 - baja), x, y, () => recorte(g, "clip" + fuente.length, w + 120, h + 420, (w + 120) / 2, h + 330, (c) => {
+          forma(c, "#8a5a32", (p) => p.rect(-14, -40, 28, 300));
+          c.save(); c.translate(0, -40); c.rotate(0.02);
+          forma(c, "#f6efe0", (p) => p.rect(-w / 2 - 22, -h - 96, w + 44, h + 96 + 10), 3);
+          if (im && im.complete && im.naturalWidth) c.drawImage(im, -w / 2, -h - 74, w, h);
+          c.lineWidth = 3; c.strokeStyle = INK; c.strokeRect(-w / 2, -h - 74, w, h);
+          c.font = "26px Lilita"; c.textAlign = "center"; c.fillStyle = "#6b5a52"; c.fillText(fuente, 0, -26);
+          c.restore();
+        }, x, y, 0, 1));
+      }
+
+      // ---------- subtítulos: tres palabras, la que suena en amarillo ----------
+      const GRUPOS = [];
+      for (const l of T.lineas) { const ws = l.palabras; for (let i = 0; i < ws.length; i += 3) { const gr = ws.slice(i, i + 3); GRUPOS.push({ ws: gr, a: Math.max(0, gr[0].a), b: i + 3 < ws.length ? ws[i + 3].a : l.fin + 0.2 }); } }
+      function subs(g, t) {
+        if (!SUBS) return;
+        const gr = GRUPOS.find((x) => t >= x.a && t < x.b); if (!gr) return;
+        g.font = "84px Lilita"; g.textBaseline = "middle"; g.textAlign = "left"; g.lineJoin = "round";
+        const txt = gr.ws.map((w) => w.p.replace(/\.\.\.|…|:|\*/g, '').replace(/,$/, ''));
+        const an = txt.map((s) => g.measureText(s + " ").width); const total = an.reduce((a, b) => a + b, 0);
+        const fit = Math.min(1, 940 / total); let x = 540 - total / 2; const y = 1580;
+        const pop = eBack(prog(t, gr.a, gr.a + 0.16));
+        g.save(); g.translate(540, y); g.scale(fit * (0.86 + 0.14 * pop), fit * (0.86 + 0.14 * pop)); g.translate(-540, -y);
+        gr.ws.forEach((w, i) => { if (t >= w.a - 0.03) { const on = t >= w.a && t < w.f + 0.06; g.lineWidth = 16; g.strokeStyle = INK; g.strokeText(txt[i], x, y); g.fillStyle = on ? "#ffd23f" : PAPEL; g.fillText(txt[i], x, y); } x += an[i]; });
+        g.restore();
+      }
+
+      // ================= pintar un fotograma =================
+      function pintar(t) {
+        const g = document.getElementById("lienzo").getContext("2d");
+        g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 1080, 1920);
+        const cam = camara(t);
+        cielo(g, cam);
+        ciudadLejos(g, cam);
+        g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * cam.z, 960 - cam.y * cam.z);
+        tierra(g, t); edificio(g, t);
+        boveda(g, t); alarma(g, t); taladro(g, t); bomba(g, t); botin(g, t);
+        bajando(g, t); seVan(g, t); vereda(g, t); elJefe(g, t); sabado(g, t); policiaQueNoViene(g, t);
+        calle(g, t); fotoPolicia(g, t); mesa(g, t);
+        // lo real (clips de la policía y de las noticias)
+        clipLevanta(g, t, CL.pozo, M.cPozo, 2.8, SH_X + 420, 2240, 500, "Video: Policía Metropolitana de Londres");
+        clipLevanta(g, t, CL.hueco, M.cHueco, 2.8, MURO - 330, 2240, 500, "Video: Policía Metropolitana · Daily Mail");
+        clipLevanta(g, t, CL.banda, M.cBanda, 2.6, SH_X + 430, GY + 120, 500, "Video: cámara de la bóveda · 5 News (2015)");
+        clipLevanta(g, t, CL.cajas, M.cCajas, 2.8, BOV + 260, 2240, 500, "Video: Policía Metropolitana · 5 News (2015)");
+        g.setTransform(1, 0, 0, 1, 0, 0);
+        destello(g, t);
+        const v = g.createRadialGradient(540, 900, 520, 540, 960, 1250); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(20,10,30,.32)"); g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
+        subs(g, t);
+      }
+
+      // ================= reloj de Hyperframes =================
+      momentos(); armarCamara();
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true }); const rel = { t: 0 }; window.__ultimoT = 0;
+      tl.to(rel, { t: T.dura, duration: T.dura, ease: "none", onUpdate: () => { window.__ultimoT = rel.t; pintar(rel.t); } }, 0);
+      window.__timelines["main"] = tl; window.__hfTimelinesBuilding = true; window.pintar = pintar; window.M = M;
+      const cargar = (im) => new Promise((r) => (im.complete ? r() : ((im.onload = r), (im.onerror = r))));
+      Promise.all([FOTO, ...CL.pozo, ...CL.hueco, ...CL.banda, ...CL.cajas].map(cargar))
+        .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel"].map((f) => document.fonts.load(f))))
+        .then(() => { window.__listo = true; pintar(window.__ultimoT || 0); window.__hfTimelinesBuilding = false; window.dispatchEvent(new Event("hf-timelines-built")); });
+    </script>
+  </body>
+</html>

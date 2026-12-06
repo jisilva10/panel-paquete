@@ -1,0 +1,13 @@
+# 041. Los abuelos que vaciaron una bóveda · Hatton Garden, Londres, abril de 2015
+# Fuentes: 1) Sentencia del juez Christopher Kinch, «R v Collins and others», Woolwich Crown Court (09/03/2016, judiciary.uk)  2) Wikipedia, «Hatton Garden safe deposit burglary» (consultada 06/12/2026)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [tension]: Estos abuelos están bajando por el hueco de un ascensor... de noche, debajo del barrio de los joyeros de Londres.
+NARRADOR [confidencial]: El mayor tiene setenta y seis años. Abajo hay una bóveda... con casi mil cajas de seguridad.
+NARRADOR [tension]: Con un taladro gigante abren tres huecos en una pared de medio metro. Suena la alarma... y la policía no *viene*.
+NARRADOR [burla]: Pero adentro, los armarios están atornillados. Y la bomba para tumbarlos... se *rompe*.
+NARRADOR [resignado]: Se van con las manos vacías... y el jefe ya no vuelve.
+NARRADOR [asombro]: Los otros compran otra bomba y el sábado regresan... el día que uno cumple sesenta y siete.
+NARRADOR [asombro]: Esta vez sí. Abren setenta y tres cajas... casi *catorce millones* de libras en oro y joyas.
+NARRADOR [burla]: Su error... dar una vuelta antes en el Mercedes de uno. Una cámara lo grabó.
+NARRADOR [confidencial]: La policía los siguió, grabó lo que hablaban en sus autos... y cayeron todos.
+NARRADOR [cierre]: Pero solo apareció un tercio del botín. Las piedras más caras... nunca *aparecieron*.
