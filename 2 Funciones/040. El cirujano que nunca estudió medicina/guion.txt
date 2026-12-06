@@ -1,0 +1,15 @@
+# 040. El cirujano que nunca estudió medicina · Ferdinand Waldo Demara · Canadá y Corea, 1951 → Texas
+# Fuentes: 1) Time, «Medicine: All at Sea» (03/12/1951)  2) Wikipedia, «Ferdinand Waldo Demara» y «HMCS Cayuga» (consultadas 06/12/2026). Apoyo para la cárcel de Texas: Hays Free Press, «The last performance of the great impostor» (10/01/2018).
+# Time: Demara, 29 años, de Lawrence (Massachusetts), conoció al Dr. Joseph C. Cyr real, se ganó su confianza y «tomó prestado» su nombre y copias de sus títulos; entró a la Marina Real Canadiense como «Dr. Cyr»; la Marina publicitó sus operaciones de emergencia a surcoreanos heridos: sacó en 10 minutos una bala a un cuarto de pulgada (0,6 cm) del corazón; consejo de guerra, «baja con deshonra»; inmigración lo llevó a la frontera de EE. UU.
+# Wikipedia: médico del destructor HMCS Cayuga en la guerra de Corea; antes y después fue, con credenciales falsas, profesor, doctor en psicología aplicada, subdirector de cárcel… En la cárcel de Huntsville (Texas) lo descubrieron cuando un preso encontró un artículo de la revista LIFE de 1952 sobre él (Hays Free Press: un número viejo de LIFE con su foto).
+# Demara no habla en el video (no se le pone ninguna frase).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Tú no dejarías que este hombre te opere... nunca estudió *medicina*. Y operó en plena guerra.
+NARRADOR [confidencial]: Se llamaba Ferdinand Demara, y tenía un talento raro... ser otra persona. Ya había sido profesor y psicólogo, con nombres falsos.
+NARRADOR [tension]: Un día conoció a un médico de verdad, Joseph Cyr. Se ganó su confianza... y se quedó con copias de sus *títulos*.
+NARRADOR [asombro]: Con esos papeles, en mil novecientos cincuenta y uno, la Marina de Canadá lo hizo cirujano de un barco de guerra... rumbo a Corea.
+NARRADOR [tension]: Un día subieron soldados heridos al barco. Y el falso doctor agarró el *bisturí*.
+NARRADOR [asombro]: A uno le sacó una bala que estaba a menos de un centímetro del corazón... en diez *minutos*.
+NARRADOR [burla]: La Marina, orgullosa, contó sus operaciones en los diarios... y ese fue su error. Se descubrió todo.
+NARRADOR [resignado]: Lo echaron de la Marina con deshonra... y lo dejaron del otro lado de la frontera.
+NARRADOR [cierre]: Años después, trabajaba en una cárcel de Texas, con otro nombre... hasta que un preso abrió una revista vieja... y ahí estaba su *cara*.

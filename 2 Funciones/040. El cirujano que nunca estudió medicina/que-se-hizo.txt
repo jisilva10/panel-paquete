@@ -1,0 +1,90 @@
+QUÉ SE HIZO · 040. El cirujano que nunca estudió medicina
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 040
+Título: El cirujano que nunca estudió medicina
+Nombre en el panel: 040. El cirujano que nunca estudió medicina
+Creado: 2026-12-06 (tarea 1 de la PC, ~3:00, con adelanto; DIA 2026-12-08 VIDEO 1)
+Hora programada: 2026-12-08 15:41 (Ecuador · martes) · franja tarde (14-17), sugerida 15:30
+Duración (s): 59.3 (voz 58.1)
+Tipo: golpe/estafa
+Tema en una frase: Ferdinand Waldo Demara, un estadounidense que ya había vivido como profesor y psicólogo con nombres falsos, conoció al médico canadiense Joseph Cyr, se ganó su confianza y se quedó con copias de sus títulos; en 1951 la Marina de Canadá lo hizo cirujano del destructor HMCS Cayuga en la guerra de Corea, donde operó a soldados heridos y sacó en diez minutos una bala a menos de un centímetro del corazón; la Marina publicitó sus operaciones y así se descubrió el engaño: consejo de guerra, baja con deshonra y lo dejaron en la frontera con EE. UU.; años después trabajaba con otro nombre en la cárcel de Huntsville (Texas) y lo descubrió un preso con un número viejo de la revista LIFE con su foto.
+Por qué debería enganchar: el gancho le habla al que mira («Tú no dejarías que este hombre te opere») y en 2 s suelta lo imposible (nunca estudió medicina y operó en una guerra); cada línea sube la apuesta (títulos robados → barco de guerra → bala junto al corazón) y el final repite la ironía: la fama lo hundió dos veces.
+Fuentes: 1) Time, «Medicine: All at Sea» (03/12/1951)  2) Wikipedia, «Ferdinand Waldo Demara» y «HMCS Cayuga» (consultadas 06/12/2026) · apoyo para la cárcel de Texas: Hays Free Press, «The last performance of the great impostor» (10/01/2018).
+Datos con cuidado: «menos de un centímetro» = «a quarter of an inch» (Time). No se dice cuántas operaciones hizo ni que el herido sobrevivió (ninguna fuente leída lo da). No se usa la leyenda de que lo descubrió la madre del Dr. Cyr (no está en las fuentes leídas): se dice «la Marina contó sus operaciones en los diarios... y ese fue su error» (Time: la Marina publicitó sus operaciones). Tampoco se usa «aprendió de un libro en una noche» (Wikipedia lo marca sin cita). No se mencionan sus etapas de monje (nada religioso). A Demara no se le pone ninguna frase.
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú no dejarías que este hombre te opere... nunca estudió medicina. Y operó en plena guerra.»
+Tipo de gancho: dato imposible
+Estructura: gancho en el quirófano del barco: Demara de cirujano con mascarilla, el soldado en la camilla, el libro MEDICINA tachado en «medicina», sacudida en «guerra» (0-5.3 s) · la cámara entra por el negatoscopio a la calle: Demara de traje, el diario con su foto real de 1962 en «Demara», gira en «persona», pizarra 2+2=4 en «profesor» que se da vuelta y muestra un cerebro en «psicólogo» (5.3-13.6 s) · consultorio con el cartel DR. JOSEPH CYR: Cyr de bata y lentes, Demara llega con maletín, sonrisa en «confianza», dos diplomas vuelan de la pared al maletín en «títulos» (13.8-20 s) · la Marina (edificio con ancla): cartel CANADÁ 1951, Demara pasa a uniforme de oficial en «Marina» (20.2-25.6 s) · el destructor 218 en el mar, cartel COREA (25.6-28 s) · la pantalla del NOTICIERO sobre la cubierta con el clip real de heridos subidos al barco en camilla (28.1-30.8 s) · la cámara entra por un ojo de buey al quirófano: bisturí arriba en «bisturí» (30.8-33.1 s) · el negatoscopio se prende con el clip real de cirujanos mirando rayos X (33.2-35.9 s) · corazón de papel que late y la bala al lado en «corazón»; el reloj de pared da la vuelta en «minutos» y la bala vuela a la bandeja (35.8-37.7 s) · sale por el ojo de buey a la prensa: oficial de la Marina orgulloso, el diario «EL CIRUJANO HÉROE» con la foto real del Cayuga en «operaciones», sello FALSO en «error», Demara suda en «descubrió» (37.7-45.7 s) · la frontera CANADÁ | EE. UU.: el oficial señala, se le vuela la gorra en «deshonra», cruza y baja la barrera en «frontera» (45.9-49.8 s) · cárcel de TEXAS: Demara de guardia con placa y llaves, el preso detrás de los barrotes, la revista roja «REVISTA 1952» se abre en «revista» y la cámara se mete en la foto real de 1951 en «cara»; el preso con la boca abierta (50.1-59.3 s)
+Desarrollo (cómo se cuenta): cronológico (después del gancho)
+Giros (cuántos y cuáles): 2 — la bala a menos de un centímetro del corazón (le salió) · la propia Marina lo delata al presumirlo en los diarios
+Narrador en: tercera persona (solo el gancho le habla al «tú»)
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Años después, trabajaba en una cárcel de Texas, con otro nombre... hasta que un preso abrió una revista vieja... y ahí estaba su cara.»
+Palabras totales: 172
+Emociones usadas en la voz: misterio, confidencial, tension, asombro, tension, asombro, burla, resignado, cierre
+Ritmo de la voz: medio (base nueva del laboratorio desde el 06/12)
+Velocidad de la voz: 1.12 (PRUEBA)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de papel con cielo, nubes y lomas lejanas: el quirófano del barco (pared de metal verde agua con remaches, lámpara, reloj, ojo de buey, negatoscopio, camilla, bandeja) → calle con dos casitas → consultorio del Dr. Cyr → edificio de la Marina con ancla → muelle y mar con el destructor gris 218 → la prensa (imprenta) → la frontera con su barrera → la cárcel de Texas (muro de bloques y celda con barrotes).
+Lugares y cómo se entra a cada uno: el quirófano desde el segundo 0 → con «Se llamaba» la cámara se mete en el negatoscopio (destello de papel) y sale en la calle → paneos suaves a consultorio, Marina y barco → con «falso doctor» la cámara se mete por un ojo de buey del barco y aparece en el quirófano → con «La Marina, orgullosa» sale por el ojo de buey del quirófano a la prensa → paneos a la frontera y a la cárcel → al final se mete en la revista.
+Personajes dibujados (y a quién se parecen): Ferdinand Demara como en sus fotos: grandote, cara redonda y ancha, pelo oscuro peinado hacia atrás; en traje gris azulado con corbata roja, de cirujano (gorro, bata y mascarilla), de oficial de la Marina (gorra blanca, chaqueta azul con botones dorados, como en la foto de 1951) y de guardia (gris, gorra, placa y llaves). El Dr. Joseph Cyr (no hay foto: delgado, lentes, bata), un soldado herido sin nombre, dos oficiales de la Marina sin nombre, un preso sin nombre.
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · Demara en 1962 (Wikimedia Commons «Ferdinand Waldo Demara 1962.jpg», dominio público) impreso en un diario que se levanta en «Demara» (~6.5-15.8 s) · el HMCS Cayuga (Commons «HMCS Cayuga 80-G-642748.jpg», Marina de EE. UU., dominio público) en el diario «EL CIRUJANO HÉROE» desde «operaciones» (~39.9-45.8 s) · Demara de «Dr. Cyr» en una foto de la Marina de 1951 (Commons «Ferdinand Waldo Demara in 1951 Navy photo.jpg», dominio público) dentro de la revista de la cárcel (~55.3 s al final). Fuente chiquita abajo de cada una.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · film de la Marina de EE. UU. sobre el buque hospital USS Haven en Corea (Periscope Film en YouTube, a9ryKWdQc5U, 480p): segundo 145-149 (heridos subidos en camilla al barco) en la pantalla del NOTICIERO sobre la cubierta (28.1-30.8 s); segundo 310.3-313 (cirujanos mirando rayos X) en el negatoscopio del quirófano (33.2-35.9 s). Recortados para sacar el número de catálogo de abajo y las bandas negras. Fuente: «Video: Marina de EE. UU. (1951) · Periscope Film».
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...» ni «:» ni asteriscos.
+Música (cuál y a qué volumen): historia.mp3 (Pixabay) al 32 % con sidechain a la voz, fade de 2 s al final.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0 s), golpe-seco en «guerra», whoosh-cine en el salto del negatoscopio, papel-aletea en «Demara» (diario), whoosh-corto en «persona» (gira), pop en «profesor», papel-aletea en «títulos», cartón en «cincuenta», whoosh-cine en el salto por el ojo de buey, metal cuando la bala cae en la bandeja, whoosh-cine al salir a la prensa, golpe-seco en «error» (sello FALSO), whoosh-corto en «frontera», papel-aletea en «revista». Sin braam ni golpe al final.
+Audio original de los clips: el film de 1951 al 35 % bajo la voz (28.1-30.8 s y 33.2-35.9 s).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con respiración lenta; algo nuevo cada 2-3 s; tres entradas por objeto (negatoscopio, ojo de buey del barco, ojo de buey del quirófano) con 0,45 s de zoom acelerado y destello de papel; al final la cámara se mete en la revista (z 1.8).
+El primer segundo (qué se ve y qué se mueve): el quirófano ya andando: Demara con mascarilla y bisturí junto a la camilla, la cámara acercándose.
+Portada (escena y titular): el objeto clave: el corazón de papel con la bala al lado, el soldado y Demara con mascarilla (segundo 36.6, sin subtítulos, escena agrandada 1.18× desde abajo para que el corazón quede encima de las placas); placas «NUNCA ESTUDIÓ MEDICINA» (amarilla) y «¿Y LE SACÓ UNA BALA?» (tinta). portada_ms 36600.
+Texto de la publicación: «Nunca estudió medicina y operó en plena guerra. Lo delató su propia fama.» + Fuentes + #FerdinandDemara #impostor #historiareal #historia #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: velocidad, primera_palabra, clip_entra
+Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · ★ Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · ★ Cómo entra lo real: diario o pantalla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · ★ Velocidad de la voz: 1.12 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): de 004 (Lustig, 0.924, estafa que va ganando): un estafador de buen trato, contado en una calle continua que viaja de lugar en lugar, con un documento real que delata y cierre con dato que remata; de 009 (Midgley, 0.913) y 003: tercera persona, solo narrador, 2 giros (fijo), ritmo de 2-3 s, 4-5 reales, cámara que entra por objetos, letreros pocos (fijo), efectos normales (fijo), 50-60 s (fijo). Base nueva del laboratorio: ritmo «medio» y portada «objeto clave». Se evitó lo de 019, 024 y 017 (los peores): nada de lista larga ni de letreros en cada giro.
+Lo nuevo que se probó en este video:
+- primera_palabra · este/esta → tú · probado 1 vez (026, 0.37, con una historia de «explicar»); aquí con una estafa fuerte: «Tú no dejarías que este hombre te opere», para medir si hablarle al que mira en la primera palabra sube la retención de los 3 primeros segundos.
+- clip_entra · foto que se levanta → diario o pantalla · nunca probado con 48 h; las fotos van impresas en diarios de papel y la revista, y los clips en pantallas que tienen sentido en 1951 (el noticiero sobre la cubierta, el negatoscopio del quirófano). Además el diario y la revista son parte de la historia (lo delatan).
+- velocidad · 1.07 → 1.12 · probado 2 veces (0.34 con 1 video de 48 h); se mide otra vez con una historia fuerte y con pausas «medio», que compensan la velocidad. Se oyó entera por transcripción: no se comió ninguna palabra.
+Hipótesis (qué espero que pase): el «Tú» del gancho debería subir la retención de los primeros 3 s; lo real dentro de diarios y pantallas se integra mejor al mundo que la foto que se levanta; 1.12 con pausas medias debería sentirse ágil sin cansar.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 040. El cirujano que nunca estudió medicina · Ferdinand Waldo Demara · Canadá y Corea, 1951 → Texas
+# Fuentes: 1) Time, «Medicine: All at Sea» (03/12/1951)  2) Wikipedia, «Ferdinand Waldo Demara» y «HMCS Cayuga» (consultadas 06/12/2026). Apoyo para la cárcel de Texas: Hays Free Press, «The last performance of the great impostor» (10/01/2018).
+NARRADOR [misterio]: Tú no dejarías que este hombre te opere... nunca estudió *medicina*. Y operó en plena guerra.
+NARRADOR [confidencial]: Se llamaba Ferdinand Demara, y tenía un talento raro... ser otra persona. Ya había sido profesor y psicólogo, con nombres falsos.
+NARRADOR [tension]: Un día conoció a un médico de verdad, Joseph Cyr. Se ganó su confianza... y se quedó con copias de sus *títulos*.
+NARRADOR [asombro]: Con esos papeles, en mil novecientos cincuenta y uno, la Marina de Canadá lo hizo cirujano de un barco de guerra... rumbo a Corea.
+NARRADOR [tension]: Un día subieron soldados heridos al barco. Y el falso doctor agarró el *bisturí*.
+NARRADOR [asombro]: A uno le sacó una bala que estaba a menos de un centímetro del corazón... en diez *minutos*.
+NARRADOR [burla]: La Marina, orgullosa, contó sus operaciones en los diarios... y ese fue su error. Se descubrió todo.
+NARRADOR [resignado]: Lo echaron de la Marina con deshonra... y lo dejaron del otro lado de la frontera.
+NARRADOR [cierre]: Años después, trabajaba en una cárcel de Texas, con otro nombre... hasta que un preso abrió una revista vieja... y ahí estaba su *cara*.
+
+== CÓMO SE ARMÓ (y lo que falló) ==
+1. Día y número: laboratorio --dia auto --reservar tarea1 → DIA 2026-12-08 VIDEO 1 (corrida del 06/12 a las ~3:00, con adelanto). Hoy nadie había corrido el paso 1: ganadores.py, laboratorio --guardar, aprendizajes y estilo del 06/12 (quedan fijos 2 giros, letreros pocos, arranque en movimiento, efectos normales y 50-60 s), y hoy.md del 08/12 (#1 Demara, #2 Hatton Garden, #3 la guerra del balde).
+2. Fuentes: Wikipedia (Demara y HMCS Cayuga) y Time 1951 leídas por web-fetch; Smithsonian y Coffee or Die dieron 403. Hays Free Press solo por el resultado de búsqueda (apoyo de la revista LIFE).
+3. Voz: voces.py . qwen medio 1.12 → 58.1 s a la primera (172 palabras). Transcripción de control con faster_whisper small en CPU: todo dicho bien («Demara» sale «de Mara», «Cyr» sale «Sir»: así se pronuncia).
+4. Lo real: 3 fotos de Commons (licencias leídas: dominio público) y el film de la Marina de 1951 bajado con yt-dlp (sin runtime de JS: solo 480p, alcanza para pantallas chicas). El otro video mirado («RCN in the Korean War») traía subtítulos quemados: descartado.
+5. Película: plantilla nueva sobre la base (hombre() para Demara y los demás, diario() y pantalla() para lo real, tres saltos de cámara con destello). 4 renders (1 m 40 s cada uno): el 1.º tenía el mástil del barco con forma de cruz (se cambió por mástil con radar y banderín: nada religioso), 3 s vacíos en la prensa (se agregó el oficial orgulloso y el diario sube antes), la gorra que caía parecía un escudo, la revista se veía en espejo al abrirse, el cartel 1951 y el libro cortados por el borde; el 2.º: Demara y el preso cortados en la cárcel y la fuente de la revista encima de los subtítulos; el 3.º: la fuente de la foto de 1962 cortada por el borde del diario; el 4.º salió limpio.
+6. Controles: 5 hojas de fotogramas (uno por segundo) revisadas en cada render; revisar_celeste.py: 1779 cuadros, 0 vacíos; ffmpeg sin errores; 59.3 s; −14.4 LUFS.
+7. Portada: snapshot de hyperframes en 36.6 s con los subtítulos apagados en una copia de index.html, agrandada 1.18× desde abajo, portada.py.
