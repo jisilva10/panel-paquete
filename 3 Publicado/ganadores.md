@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-05 03:11
+# Ganadores · 2026-12-06 03:11
 
-24 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+27 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.915
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.924
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.9
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.913
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.783
+### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.807
 - Palancas:
   Modo: explorar · Pruebas: gancho, cierre, tono
   Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · ★ Tono: tierno
@@ -69,49 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 017. El hombre que fue presidente 45 minutos · puntaje 0.263
-- Palancas:
-  Modo: explorar · Pruebas: silencio, texto_pub, llamado
-  Historia: Tema: política · Época: siglo XX · Dónde pasó: latinoamérica · Tono: indignante
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · ★ Llamado al público: pide compartir
-  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · ★ Silencio antes del giro: sí (todo calla 0,5 s)
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
-  Publicación: Hora de subida: noche tarde (21-23)
-- Tipo: política
-- Tema en una frase: México, 19/02/1913 (Decena Trágica): el general Huerta traiciona y apresa a Madero con apoyo del embajador de EE. UU.; Madero renuncia y por ley asume el canciller Pedro Lascuráin, que en unos 45 minutos nombra a Huerta ministro de Gobernación y renuncia, así Huerta queda presidente «legal». Lascuráin pidió que respetaran la vida de Madero; Huerta lo prometió y tres días después (22/02) Madero y el vicepresidente Pino Suárez fueron asesinados afuera de la penitenciaría de Lecumberri. Lascuráin escribió en una carta «fui completamente engañado» y vivió hasta los 96 (murió en 1952).
-- Duración (s): 59.9
-- Primera palabra: Este
-- Tipo de gancho: dato imposible
-- Estructura: gancho en el Congreso con el reloj que corre 45 min y el sello «45 MIN» (0-4 s) · viaje a la calle de 1913, letrero «CIUDAD DE MÉXICO 1913», cañón y ¡BUM! (4-7 s) · visor de la cámara de cine con el clip real del cañón (7-9.7 s) · Palacio Nacional: Huerta traiciona (jaula sobre Madero), llega el embajador con la bandera de EE. UU. (8-14 s) · «Madero renuncia»: la hoja RENUNCIA vuela al Congreso (14-16 s) · Congreso: Lascuráin y su foto real, jura, el reloj empieza a correr, nombra a Huerta (hoja GOBERNACIÓN) (16-26 s) · «Y después...» SILENCIO 0,5 s · «renuncia» (27.5 s): la banda vuela de Lascuráin a Huerta (giro 1) · foto real de Huerta, «un golpe con todas las de la ley» (28-33.7 s) · la promesa: Huerta levanta la mano (33.8-39.5 s) · de noche, la penitenciaría: foto de Madero con cinta negra y el clip real en «EL DIARIO» (39.5-44.4 s, giro 2) · el despacho: Lascuráin viejo con la carta, «Fui completamente engañado» (44.5-49.8 s) · cierre de vuelta en el Congreso, el reloj vuelve a llegar a 45 (49.9-56 s) · llamado (56.3-58.9 s)
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): bucle al gancho
-- Frase de cierre (literal): «Fue presidente cuarenta y cinco minutos... y vivió hasta los noventa y seis explicándolos.»
-- Mundo (lugar de papel): una sola calle de papel de la Ciudad de México de 1913, con los dos volcanes nevados y una ciudad lejana en parallax, empedrado continuo: casas coloniales con cañón y cámara de cine en trípode → Palacio Nacional (tezontle rojo, bandera) → Congreso (columnas, frontón, «CONGRESO» en Rye y un gran reloj encima) → penitenciaría de Lecumberri de noche (muro de piedra, torre, farol, estrellas y luna) → despacho de Lascuráin (pared verde, libros, ventana, escritorio) → vuelta al Congreso.
-- Portada (escena y titular): el clímax (31.6 s): reloj en 45, sello «45 MIN», Huerta con la banda y su foto real, Lascuráin derrotado a la izquierda · «PRESIDENTE 45 MINUTOS» / «¿POR QUÉ RENUNCIÓ?» (afirmación + pregunta).
-
-### 019. La ola de melaza que arrasó Boston · puntaje 0.24
-- Palancas:
-  Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
-  Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: ★ Transición: hoja de papel que pasa · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
-  Publicación: Hora de subida: mediodía (11-13)
-- Tipo: historia absurda
-- Tema en una frase: El 15 de enero de 1919, en el North End de Boston, reventó un tanque de 15 m con 8,7 millones de litros de melaza; una ola de unos 8 m a 56 km/h se llevó casas, caballos y dobló el tren elevado; murieron 21 personas. La empresa (USIA) dijo que unos anarquistas pusieron una bomba; tras 3 años de audiencias el auditor Hugh Ogden la declaró responsable (1925): el tanque goteaba tanto que lo pintaron de marrón para esconderlo, nunca lo llenaron de agua para probarlo y la obra la dirigió el tesorero, sin experiencia en ingeniería. Pagó 628.000 dólares. Durante décadas, en los días de calor, el barrio olía a melaza.
-- Duración (s): 54.7
-- Primera palabra: Esta
-- Tipo de gancho: dato imposible
-- Estructura: gancho (0-3.7 s, flash-forward de la ola en la calle) · Boston 1919 y el tanque (3.9-12.3 s) · revienta y la ola (12.4-20.8 s) · 21 muertos (20.9-22.8 s) · VERSIÓN 1, la bomba (23.0-29.2 s) · el juicio de 3 años y la otra versión (29.3-32.7 s) · VERSIÓN 2: goteaba y lo pintaron (33.0-37.9 s) · nunca lo probaron, el tesorero (38.0-43.9 s) · el fallo, 628.000 dólares (44.1-47.6 s) · cierre, el olor (47.8-53.2 s) · final quieto hasta 54.7 s
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): dato que remata
-- Frase de cierre (literal): «Y durante décadas, en los días de calor... el barrio todavía olía a melaza.»
-- Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
-- Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
-
-### 024. La mujer que sobrevivió a tres barcos · puntaje 0.208
+### 024. La mujer que sobrevivió a tres barcos · puntaje 0.278
 - Palancas:
   Modo: explorar · Pruebas: ritmo, llamado, subtitulos
   Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso
@@ -132,25 +90,67 @@
 - Mundo (lugar de papel): un solo mar de papel de izquierda a derecha, con la costa verde de la pampa al fondo al principio: muelle del gancho → muelle de Argentina (cartel) → el Olympic → la foto del daño en su poste → el Titanic (de noche) → el iceberg → la foto de los botes → muelle de la enfermera y foto del Britannic → el Britannic que se hunde → el bote que la rescata.
 - Portada (escena y titular): el clímax (40,0 s): Violet enfermera en el bote, el Britannic inclinado y la hélice girando al lado; placas «SOBREVIVIÓ AL TITANIC» (amarilla) y «¿Y A SUS DOS GEMELOS?» (tinta). portada_ms 40000.
 
+### 017. El hombre que fue presidente 45 minutos · puntaje 0.275
+- Palancas:
+  Modo: explorar · Pruebas: silencio, texto_pub, llamado
+  Historia: Tema: política · Época: siglo XX · Dónde pasó: latinoamérica · Tono: indignante
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · ★ Llamado al público: pide compartir
+  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · ★ Silencio antes del giro: sí (todo calla 0,5 s)
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
+  Publicación: Hora de subida: noche tarde (21-23)
+- Tipo: política
+- Tema en una frase: México, 19/02/1913 (Decena Trágica): el general Huerta traiciona y apresa a Madero con apoyo del embajador de EE. UU.; Madero renuncia y por ley asume el canciller Pedro Lascuráin, que en unos 45 minutos nombra a Huerta ministro de Gobernación y renuncia, así Huerta queda presidente «legal». Lascuráin pidió que respetaran la vida de Madero; Huerta lo prometió y tres días después (22/02) Madero y el vicepresidente Pino Suárez fueron asesinados afuera de la penitenciaría de Lecumberri. Lascuráin escribió en una carta «fui completamente engañado» y vivió hasta los 96 (murió en 1952).
+- Duración (s): 59.9
+- Primera palabra: Este
+- Tipo de gancho: dato imposible
+- Estructura: gancho en el Congreso con el reloj que corre 45 min y el sello «45 MIN» (0-4 s) · viaje a la calle de 1913, letrero «CIUDAD DE MÉXICO 1913», cañón y ¡BUM! (4-7 s) · visor de la cámara de cine con el clip real del cañón (7-9.7 s) · Palacio Nacional: Huerta traiciona (jaula sobre Madero), llega el embajador con la bandera de EE. UU. (8-14 s) · «Madero renuncia»: la hoja RENUNCIA vuela al Congreso (14-16 s) · Congreso: Lascuráin y su foto real, jura, el reloj empieza a correr, nombra a Huerta (hoja GOBERNACIÓN) (16-26 s) · «Y después...» SILENCIO 0,5 s · «renuncia» (27.5 s): la banda vuela de Lascuráin a Huerta (giro 1) · foto real de Huerta, «un golpe con todas las de la ley» (28-33.7 s) · la promesa: Huerta levanta la mano (33.8-39.5 s) · de noche, la penitenciaría: foto de Madero con cinta negra y el clip real en «EL DIARIO» (39.5-44.4 s, giro 2) · el despacho: Lascuráin viejo con la carta, «Fui completamente engañado» (44.5-49.8 s) · cierre de vuelta en el Congreso, el reloj vuelve a llegar a 45 (49.9-56 s) · llamado (56.3-58.9 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: rapido
+- Cierre (estilo): bucle al gancho
+- Frase de cierre (literal): «Fue presidente cuarenta y cinco minutos... y vivió hasta los noventa y seis explicándolos.»
+- Mundo (lugar de papel): una sola calle de papel de la Ciudad de México de 1913, con los dos volcanes nevados y una ciudad lejana en parallax, empedrado continuo: casas coloniales con cañón y cámara de cine en trípode → Palacio Nacional (tezontle rojo, bandera) → Congreso (columnas, frontón, «CONGRESO» en Rye y un gran reloj encima) → penitenciaría de Lecumberri de noche (muro de piedra, torre, farol, estrellas y luna) → despacho de Lascuráin (pared verde, libros, ventana, escritorio) → vuelta al Congreso.
+- Portada (escena y titular): el clímax (31.6 s): reloj en 45, sello «45 MIN», Huerta con la banda y su foto real, Lascuráin derrotado a la izquierda · «PRESIDENTE 45 MINUTOS» / «¿POR QUÉ RENUNCIÓ?» (afirmación + pregunta).
+
+### 019. La ola de melaza que arrasó Boston · puntaje 0.251
+- Palancas:
+  Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
+  Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: ★ Transición: hoja de papel que pasa · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
+  Publicación: Hora de subida: mediodía (11-13)
+- Tipo: historia absurda
+- Tema en una frase: El 15 de enero de 1919, en el North End de Boston, reventó un tanque de 15 m con 8,7 millones de litros de melaza; una ola de unos 8 m a 56 km/h se llevó casas, caballos y dobló el tren elevado; murieron 21 personas. La empresa (USIA) dijo que unos anarquistas pusieron una bomba; tras 3 años de audiencias el auditor Hugh Ogden la declaró responsable (1925): el tanque goteaba tanto que lo pintaron de marrón para esconderlo, nunca lo llenaron de agua para probarlo y la obra la dirigió el tesorero, sin experiencia en ingeniería. Pagó 628.000 dólares. Durante décadas, en los días de calor, el barrio olía a melaza.
+- Duración (s): 54.7
+- Primera palabra: Esta
+- Tipo de gancho: dato imposible
+- Estructura: gancho (0-3.7 s, flash-forward de la ola en la calle) · Boston 1919 y el tanque (3.9-12.3 s) · revienta y la ola (12.4-20.8 s) · 21 muertos (20.9-22.8 s) · VERSIÓN 1, la bomba (23.0-29.2 s) · el juicio de 3 años y la otra versión (29.3-32.7 s) · VERSIÓN 2: goteaba y lo pintaron (33.0-37.9 s) · nunca lo probaron, el tesorero (38.0-43.9 s) · el fallo, 628.000 dólares (44.1-47.6 s) · cierre, el olor (47.8-53.2 s) · final quieto hasta 54.7 s
+- Narrador en: tercera persona
+- Ritmo de la voz: rapido
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Y durante décadas, en los días de calor... el barrio todavía olía a melaza.»
+- Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
+- Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
+
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 3 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.783) · peor «001. El robo que terminó en un supermercado» (0.438)
-- historia absurda: 2 piezas · mejor «010. El pollo que vivió sin cabeza» (0.502) · peor «019. La ola de melaza que arrasó Boston» (0.24)
-- persona increíble: 4 piezas · mejor «015. El espía que inventó 27 espías» (0.622) · peor «024. La mujer que sobrevivió a tres barcos» (0.208)
-- error de millones: 2 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.709) · peor «020. El dedo que costó millones» (0.562)
-- golpe/estafa: 3 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.915) · peor «022. El falsificador que pintó para salvarse» (0.55)
-- política: 3 piezas · mejor «008. El primer ministro que se fue a nadar» (0.618) · peor «017. El hombre que fue presidente 45 minutos» (0.263)
-- crimen: 2 piezas · mejor «018. Siete minutos para robar el Louvre» (0.605) · peor «007. El robo perfecto que arruinó un sándwich» (0.566)
-- inventos y ciencia: 2 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.9) · peor «016. La nave que salvaron con cinta» (0.337)
-- latinoamérica: 3 piezas · mejor «002. El presidente que enterró su pierna» (0.543) · peor «021. Los hipopótamos que dejó Escobar» (0.377)
+- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.807) · peor «026. El mundo que estuvo 12 años a la vista» (0.37)
+- historia absurda: 2 piezas · mejor «010. El pollo que vivió sin cabeza» (0.49) · peor «019. La ola de melaza que arrasó Boston» (0.251)
+- persona increíble: 4 piezas · mejor «015. El espía que inventó 27 espías» (0.632) · peor «024. La mujer que sobrevivió a tres barcos» (0.278)
+- error de millones: 2 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.709) · peor «020. El dedo que costó millones» (0.596)
+- golpe/estafa: 3 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.924) · peor «022. El falsificador que pintó para salvarse» (0.567)
+- política: 3 piezas · mejor «008. El primer ministro que se fue a nadar» (0.644) · peor «017. El hombre que fue presidente 45 minutos» (0.275)
+- crimen: 3 piezas · mejor «018. Siete minutos para robar el Louvre» (0.603) · peor «025. La entrevista que costó 6.300 millones» (0.344)
+- inventos y ciencia: 3 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.913) · peor «016. La nave que salvaron con cinta» (0.34)
+- latinoamérica: 3 piezas · mejor «002. El presidente que enterró su pierna» (0.569) · peor «021. Los hipopótamos que dejó Escobar» (0.4)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 032. El preso que se fue por la ducha
+- 031. Los diarios de Hitler que escribió un vendedor
+- 033. Los cinco misiles que no existían
 - 030. La nave que se perdió por una unidad
 - 028. El baile que no paró
 - 029. El presidente al que declararon loco
-- 026. El mundo que estuvo 12 años a la vista
-- 027. El médico que se tomó las bacterias
-- 025. La entrevista que costó 6.300 millones

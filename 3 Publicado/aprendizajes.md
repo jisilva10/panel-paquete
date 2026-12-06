@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-06 (día 13 · lo escribió la tarea 1, que hace el video 1 del 08/12)
+- 27 piezas con 48 h (sigue explorando). Arriba siguen 004 Lustig 0,92, 009 Midgley 0,91 y 003 hipopótama 0,81; abajo 024 Jessop 0,28, 017 Lascuráin 0,28 y 019 melaza 0,25. Entraron 025 (crimen, la entrevista de 6.300 millones, 0,34) y 026 (noticia, «12 años a la vista», 0,37): las dos abajo, y las dos eran historias de «explicar», sin un personaje que haga algo loco.
+- **Quedan fijas** (10+ videos en 3+ temas): 2 giros (0,58 contra 0,47 de 3 o más), letreros pocos (0,59 contra 0,46 de sello en cada giro), arranque «ya en movimiento» (0,56), efectos normales 7-14 (0,58 contra 0,47 de muchos) y duración 50-60 s. Menos es más: menos letreros, menos efectos, menos giros.
+- Siguen ganando golpe/estafa (0,77) y Europa (0,64). Lo que más falta en la semana es noticia/tendencia (1 en 7 días): el 08/12 lleva una.
+- Con 1-2 videos salen arriba: ritmo medio (0,60) y dramático (0,63) contra rápido (0,52); el laboratorio ya pasa la base a ritmo «medio». Portada «objeto clave» (0,62) también pasa a la base.
+- El 08/12 abre con una estafa europea (lo que gana) y prueba primera palabra «tú», voz a 1.12 y lo real dentro de un diario o pantalla.
+
 ## 2026-12-05 (día 12 · lo escribió la tarea 1, que hace el video 1 del 07/12)
 - 24 piezas con 48 h (sigue explorando). Arriba siguen 004 Lustig 0,92, 009 Midgley 0,90 y 003 hipopótama 0,78; abajo 019 melaza 0,24 y 024 Jessop 0,21 (persona increíble contada en lista de barcos, subtítulos en caja).
 - **Primera vez que un TEMA va ganando: golpe/estafa (0,75)**, con lugar Europa (0,62) todavía arriba. Inventos y ciencia (0,62) y error de millones (0,64) le siguen; historia absurda (0,37) y política (0,40) siguen abajo.
