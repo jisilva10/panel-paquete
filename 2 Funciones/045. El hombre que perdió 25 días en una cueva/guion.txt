@@ -1,0 +1,13 @@
+# 045. El hombre que perdió 25 días en una cueva · Michel Siffre, abismo de Scarasson (Alpes Marítimos, Francia), 1962
+# Fuentes: 1) Wikipedia, «Michel Siffre» (consultada 07/12/2026)  2) Cabinet Magazine, Joshua Foer, «Caveman: An Interview with Michel Siffre» (n.º 30, 2008)
+# Datos: entró el 16/07/1962, a 23 años, 130 m bajo tierra; bajo cero, 98 % de humedad; llamaba arriba al despertar, comer y dormir; el equipo no podía llamarlo; contar hasta 120 le llevaba 5 minutos (Cabinet: «cinco minutos reales como si fueran dos»); el 14/09 le avisaron y creía que era 20/08 (Cabinet). NASA pagó el análisis del experimento de 1962 (Cabinet). 1999-2000: dos meses en la cueva de Clamouse, ahí cumplió 61 (Cabinet; nació el 03/01/1939).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La cueva le robó veinticinco días a este hombre... y él ni se dio *cuenta*.
+NARRADOR [confidencial]: Mil novecientos sesenta y dos, Alpes de Francia. Michel Siffre, un geólogo de veintitrés años, baja a una cueva de hielo, ciento treinta metros bajo tierra.
+NARRADOR [misterio]: Sin reloj y sin luz del sol. Quiere ver cómo se las arregla el cuerpo solo.
+NARRADOR [tension]: Hace bajo cero. Cada vez que despierta, come o se duerme, llama arriba... y nadie le dice la hora.
+NARRADOR [burla]: Le piden contar hasta ciento veinte, un número por segundo. Él siente que tarda dos minutos... y tarda *cinco*.
+NARRADOR [asombro]: El catorce de septiembre, su equipo le avisa que ya puede salir. Y él está seguro de que es veinte de *agosto*.
+NARRADOR [asombro]: Sin querer, abrió una ciencia nueva: el reloj del cuerpo. Hasta la NASA pagó por estudiar sus datos.
+NARRADOR [cierre]: Treinta y siete años después, volvió a encerrarse en otra cueva... y ahí abajo se le pasó su propio *cumpleaños*.
+NARRADOR [burla]: Dale like si tú tampoco sabes qué día es hoy.

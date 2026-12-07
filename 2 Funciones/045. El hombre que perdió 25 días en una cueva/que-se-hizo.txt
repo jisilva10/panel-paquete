@@ -1,0 +1,92 @@
+QUÉ SE HIZO · 045. El hombre que perdió 25 días en una cueva
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 045
+Título: El hombre que perdió 25 días en una cueva
+Nombre en el panel: 045. El hombre que perdió 25 días en una cueva
+Creado: 2026-12-07 (tarea 3 de la PC, con adelanto)
+Hora programada: 2026-12-09 15:18 (Ecuador · miércoles)
+Duración (s): 56.5
+Tipo: inventos y ciencia
+Tema en una frase: En julio de 1962 el geólogo francés Michel Siffre, de 23 años, se metió dos meses en el abismo de Scarasson (Alpes Marítimos), a 130 m bajo tierra, sin reloj ni luz del sol, llamando a su equipo cada vez que despertaba, comía o se dormía; el 14 de septiembre le avisaron que ya podía salir y él estaba seguro de que era 20 de agosto: había perdido 25 días. Sin querer abrió la cronobiología humana (la NASA pagó el análisis) y en 1999-2000, ya con 60 años, volvió a encerrarse dos meses en la cueva de Clamouse y ahí cumplió 61.
+Por qué debería enganchar: el «¿en serio?» se entiende en un segundo (un hombre pierde casi un mes sin darse cuenta), cada lector se pregunta si le pasaría a él, y hay película real de 1962 (él al teléfono, la salida con las gafas).
+Fuentes: 1) Wikipedia, «Michel Siffre» (consultada 07/12/2026)  2) Cabinet Magazine, Joshua Foer, «Caveman: An Interview with Michel Siffre» (n.º 30, 2008). Apoyo: búsqueda web (IFLScience, Futura) para las fechas 16/07-14/09.
+Datos con cuidado: los «25 días» son la resta entre lo que creía (20/08, Cabinet) y el día que le avisaron (14/09); las fuentes dicen 62-63 días bajo tierra y el film de Bianchi dice que salió el 17/09: se dijo «el catorce de septiembre su equipo le avisa», que es lo que cuenta él. «Siente que tarda dos minutos... y tarda cinco» sale de su frase en Cabinet (cinco minutos reales vividos como dos). No se le pone ninguna frase en la boca. La foto de 2009 se rotula con su año (no es de 1999).
+
+== TEXTO ==
+Primera palabra: La (el/la + cosa: «La cueva»)
+Gancho (primera frase, literal): «La cueva le robó veinticinco días a este hombre... y él ni se dio cuenta.»
+Tipo de gancho: dato imposible
+Estructura: gancho con el calendario que pierde 25 hojas y el pozo que se las traga (0-3.8 s) · Alpes 1962 y Siffre (4.7-9.9) · la bajada: visor de la cámara de cine con el clip real y el pozo con el contador hasta −130 m (9.9-14.1) · sin reloj ni sol, la cueva de hielo (14.2-19) · bajo cero, el clip de él al teléfono por la ventana de la carpa, el cable sube al equipo que esconde el reloj (19.3-25.5) · el conteo: corte con los números subiendo por el cable, «dos minutos» en la nube, «5:00» arriba (25.7-33.2, giro 1) · 14 de septiembre arriba / 20 de agosto abajo (33.4-39.1, giro 2) · la boca del pozo se abre al clip de la salida (39.3-42.1) · el reloj del cuerpo y la NASA (42.1-45.9) · cierre: foto de 2009, la otra cueva, el pastel de 61 que se apaga (46.1-52.6) · llamado «dale like» con un corazón (52.9-55.1)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · contar hasta 120 le lleva cinco minutos y siente dos · creía que era 20 de agosto y era 14 de septiembre
+Narrador en: tercera persona (presente histórico para la cueva)
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Treinta y siete años después, volvió a encerrarse en otra cueva... y ahí abajo se le pasó su propio cumpleaños.» + llamado «Dale like si tú tampoco sabes qué día es hoy.»
+Palabras totales: 165
+Emociones usadas en la voz: asombro, confidencial, misterio, tension, burla, asombro, asombro, cierre, burla
+Ritmo de la voz: medio
+Velocidad de la voz: 1.07
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo corte de montaña: arriba los Alpes de papel (picos con nieve, sol, nubes) con la boca del pozo, la cámara de cine de 1962 y la mesa del equipo; abajo el pozo y una cueva de hielo azul (carámbanos, piso de hielo, carpa naranja, teléfono de campaña, el calendario de Siffre en la pared); el cable del teléfono une las dos; a la derecha, una cueva cálida (la de 1999) con un túnel desde la superficie.
+Lugares y cómo se entra a cada uno: el pozo y el calendario (ya en movimiento) → se abre a los Alpes con el letrero ALPES 1962 en «mil» (se hunde en «Michel») → Siffre → la cámara entra por el visor de la cámara de cine en «baja» (clip) → sale dentro del pozo bajando con él → la cueva en «sin reloj» → entra por la ventana de la carpa en «cada» (clip) → sube por el cable al equipo en «arriba» → toma en corte (equipo y cueva a la vez) en «piden» → baja a Siffre en «siente» → sube al cronómetro en «cinco» → calendario del equipo en «catorce» → baja al calendario de la cueva en «seguro» → sube por el pozo y la boca se abre en iris al clip de la salida → arriba con Siffre libre → a la derecha a la foto en «treinta» → entra por el túnel a la otra cueva en «encerrarse».
+Personajes dibujados (y a quién se parecen): Michel Siffre en 1962 (pelo oscuro, cara fina, barba de días, las gafas de esquí blancas en la frente como en la película, anorak gris; casco con lámpara para bajar; al salir, las gafas puestas y una manta, como en el clip); Siffre viejo como en la foto de 2009 (pelo blanco, gorro blanco de ala, camiseta blanca y correa negra); un hombre del equipo genérico (audífonos, chompa de rombos); un camarógrafo genérico con boina.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Michel Siffre en 2009, JYB Devot, Wikimedia Commons («Michel SiffreP1010680mod.jpg», CC BY-SA 4.0), se levanta del suelo en «treinta» (46.0 s), con «Foto: JYB Devot · Wikimedia Commons (2009)».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3 · (1) INA Actu en YouTube «Michel Siffre, pioneer of voluntary confinement» (0ad1IamtuIE), segundo 36.0-38.4: la bajada por la cuerda en el pozo, por el visor de la cámara de cine de papel (9.9-12.3 s); (2) el mismo, segundo 54.0-56.7: Siffre acostado con las gafas hablando por el micrófono del teléfono, por la ventana de la carpa (20.1-22.8 s); (3) «Hors du temps», la salida del gouffre de Scarasson filmada en 1962 por Gilbert Bianchi para Télé Monte Carlo (YouTube ld9Ws6vUyg8), segundo 295.6-298.4: lo sacan cargado con las gafas puestas, sonriendo, entre tres hombres; entra con un iris desde la boca del pozo (39.3-42.1 s). INA recortado al 4:3 del centro (sin el logo). Fuente chiquita bajo cada uno.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...» ni «:» ni «*».
+Música (cuál y a qué volumen): historia.mp3 al 32 % con sidechain a la voz.
+Efectos de sonido (cuántos y en qué palabras): 13 · papel-despliega al inicio, papel-aletea en las hojas del calendario (0.3 s), whoosh-corto en «mil», whoosh-cine al entrar a cada clip (3), papel-swish en «reloj» (lo tira), whoosh-grave en «arriba» (sube por el cable), golpe-seco en «cinco», subdrop en «agosto», whoosh-corto en «NASA», papel-despliega en «treinta» (foto), pop en «like».
+Audio original de los clips: al 35 % (INA trae la voz en francés del reportaje y ruido de cuerda; Bianchi, el ambiente de la salida).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): PRUEBA «siempre en movimiento»: la cámara nunca se queda quieta: en cada tramo empuja hacia adentro hasta un 7 %, tiene vaivén lateral (26 px) y vertical (18 px) y un giro leve (±0,8°); los cambios grandes van por el cable o el pozo (vertical) y se entra por objetos (visor, ventana de la carpa, boca del pozo, túnel). Un cambio cada 2-3 s.
+El primer segundo (qué se ve y qué se mueve): el calendario en su palito (20 de agosto) junto a la boca del pozo y Siffre silbando; las hojas empiezan a volar al pozo en el segundo 0.25 (una cada 0.12 s, 25 en total, hasta quedar en 14 de septiembre).
+Portada (escena y titular): el objeto clave: Siffre sonriendo y señalando su calendario «AGOSTO 20» con el círculo rojo en la cueva de hielo (38.95 s, snapshot sin subtítulos); placas «PERDIÓ 25 DÍAS BAJO TIERRA» (amarilla) y «¿Y NI SE DIO CUENTA?» (tinta). portada_ms 38950.
+Texto de la publicación: PRUEBA «frase del video»: primera línea = el gancho del video («La cueva le robó 25 días a este hombre... y él ni se dio cuenta», 63 caracteres, título de YouTube) + «Michel Siffre, 1962: dos meses sin reloj bajo los Alpes. Creía que era 20 de agosto.» + Fuentes + #MichelSiffre #cueva #ciencia #historiareal #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: llamado, camara, texto_pub
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: el/la + cosa · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · ★ Llamado al público: pide like
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · ★ Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 004 (Torre Eiffel, 1.º) el dato imposible que se entiende en un segundo, un giro por línea y el cierre con un dato que remata; de 009 (el inventor, 2.º) la persona real dibujada parecida + foto real y el tono entre chistoso y asombrado; de 013 (el país que no existió, 3.º) Europa y los objetos-documento como prueba (aquí los dos calendarios). De los peores (019, 028) se evitó el arranque lento y los letreros en cada giro.
+Lo nuevo que se probó en este video:
+- Llamado al público (llamado) · de «no» a «pide like» · «Dale like si tú tampoco sabes qué día es hoy», atado a la historia, con un corazón de papel que late; solo se había probado 1 vez (0.30).
+- Cámara (camara) · de «paneo suave» a «siempre en movimiento» · empuje, vaivén y giro constantes y viajes verticales por el cable y el pozo; probado 1 vez (0.64).
+- Texto de la publicación (texto_pub) · de «afirmación que intriga» a «frase del video» · la primera línea es el gancho literal; probado 2 veces (0.33): falta saber si fue la historia o el texto.
+Hipótesis (qué espero que pase): una historia de ciencia con un giro que cualquiera siente propio («¿y yo cuánto perdería?») retiene más allá de la mitad; la cámara siempre en movimiento debería subir la retención de los primeros 10 s; el «dale like» atado a la frase debería subir likes sin bajar la retención final (va después del cierre, 2 s).
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 045. El hombre que perdió 25 días en una cueva · Michel Siffre, abismo de Scarasson (Alpes Marítimos, Francia), 1962
+# Fuentes: 1) Wikipedia, «Michel Siffre» (consultada 07/12/2026)  2) Cabinet Magazine, Joshua Foer, «Caveman: An Interview with Michel Siffre» (n.º 30, 2008)
+# Datos: entró el 16/07/1962, a 23 años, 130 m bajo tierra; bajo cero, 98 % de humedad; llamaba arriba al despertar, comer y dormir; el equipo no podía llamarlo; contar hasta 120 le llevaba 5 minutos (Cabinet: «cinco minutos reales como si fueran dos»); el 14/09 le avisaron y creía que era 20/08 (Cabinet). NASA pagó el análisis del experimento de 1962 (Cabinet). 1999-2000: dos meses en la cueva de Clamouse, ahí cumplió 61 (Cabinet; nació el 03/01/1939).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La cueva le robó veinticinco días a este hombre... y él ni se dio *cuenta*.
+NARRADOR [confidencial]: Mil novecientos sesenta y dos, Alpes de Francia. Michel Siffre, un geólogo de veintitrés años, baja a una cueva de hielo, ciento treinta metros bajo tierra.
+NARRADOR [misterio]: Sin reloj y sin luz del sol. Quiere ver cómo se las arregla el cuerpo solo.
+NARRADOR [tension]: Hace bajo cero. Cada vez que despierta, come o se duerme, llama arriba... y nadie le dice la hora.
+NARRADOR [burla]: Le piden contar hasta ciento veinte, un número por segundo. Él siente que tarda dos minutos... y tarda *cinco*.
+NARRADOR [asombro]: El catorce de septiembre, su equipo le avisa que ya puede salir. Y él está seguro de que es veinte de *agosto*.
+NARRADOR [asombro]: Sin querer, abrió una ciencia nueva: el reloj del cuerpo. Hasta la NASA pagó por estudiar sus datos.
+NARRADOR [cierre]: Treinta y siete años después, volvió a encerrarse en otra cueva... y ahí abajo se le pasó su propio *cumpleaños*.
+NARRADOR [burla]: Dale like si tú tampoco sabes qué día es hoy.
+
+== CÓMO SE ARMÓ ==
+1. Día y número: laboratorio --dia auto --reservar tarea3 → DIA 2026-12-09 VIDEO 3. revisar.py con el python del venv: todo listo (con el python del sistema da FALTA y error de cp1252: hay que usar el del venv). npm run estado: Instagram, TikTok y YouTube conectados. La tarea programada coincide con tarea-programada.md. Tomó la #3 de hoy.md del 09/12 (Siffre, inventos y ciencia). ya_hecho.py "Michel Siffre" "Scarasson" "cueva" → solo coincidía «cueva» con 012 (Armstrong en la Cueva de los Tayos): otra historia, se siguió.
+2. Datos: Wikipedia y la entrevista de Cabinet leídas (subagente web); fechas cruzadas con una búsqueda.
+3. Material: yt-dlp de INA Actu (0ad1IamtuIE) y de «Hors du temps» de Gilbert Bianchi (ld9Ws6vUyg8); hojas de contacto para elegir; 3 trozos de 3.4 s a 30 fps (el primer intento de la salida cayó 8 s tarde en el helicóptero: se volvió a sacar desde 295.6 s). Foto de 2009 por la API de Commons.
+4. Voz: voces.py . qwen medio 1.07. Primera versión 61.3 s (se pasaba de 60): se sacó la línea «Creía que le faltaba un mes entero ahí abajo» → 55.3 s. Whisper (CPU; en la tarjeta falta cublas64_12.dll) oyó todo bien salvo «Sivre» y «Dalek» (se oye «dale like»). «Mil novecientos sesenta y dos, Alpes» quedó con las 6 palabras en 4.72 s y el primer grupo de subtítulos no salía: se repartieron a mano de 4.72 a 6.12 en tiempos-qwen.json. La emoción [admiracion] es de «militar viejo»: se cambió por [asombro].
+5. Película: plantilla nueva (corte de montaña vertical). Dos rondas de snapshots: brazos que salían de los pies (brazo() ahora parte del hombro), el contador −130 m quedaba detrás de la roca (se pinta después), la nube de «dos minutos» se escondía en el techo, el letrero ALPES tapaba al equipo y a la cámara de cine (se hunde en «Michel»), el calendario del equipo decía «AGOSTO 14» antes de tiempo (ahora sale solo en «catorce»), el de la cueva se adelantaba (sale en «seguro»), el dedo de «shh» parecía nariz (se quitó), una piedra flotando en la otra cueva (se quitó), la carpa tapaba el teléfono (más chica y a la izquierda), los billetes de la NASA no salían (faltaba M.pago).
+6. Render: hyperframes 0.8.33, 1 min 41 s, 33.5 MB. Revisión: 5 hojas de 12 fotogramas mirados todos, revisar_celeste 1696 cuadros, 0 vacíos; ffmpeg sin errores; 56.53 s; −14.4 LUFS.
+7. Portada: snapshot 38.95 s con «construir.py qwen sin-subs», portada.py con las dos placas.
