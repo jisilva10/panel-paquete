@@ -1,0 +1,15 @@
+# 043. La rinoceronte más votada · Cacareco y las elecciones del concejo de São Paulo, 4 de octubre de 1959
+# Fuentes: 1) Time, «Brazil: The Rhino Vote» (19/10/1959): rinoceronte hembra de 5 años del zoológico, 70 libras de verdura al día, 540 candidatos para 45 puestos, estudiantes que imprimieron 200.000 papeletas, la más votada (100.000), enojo por calles sin pavimentar, cloacas abiertas y precios; un votante: «Better to elect a rhino than an ass».
+#          2) Wikipedia «Cacareco» (nació en 1954 en el zoológico de Río, prestada a São Paulo para la inauguración de su zoológico en 1958; la propuso el periodista Itaboraí Martins; 100.000 votos; las autoridades no aceptaron su candidatura) y Wikipedia «Rhinoceros Party» (fundado en 1963 por Jacques Ferron en Canadá; «se decían descendientes espirituales de Cacareco»).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: La candidata más votada de São Paulo en mil novecientos cincuenta y nueve... ¿adivinas quién era?
+NARRADOR [asombro]: Una *rinoceronte*. Se llamaba Cacareco.
+NARRADOR [confidencial]: Había llegado prestada del zoológico de Río, para abrir el zoológico nuevo. Comía treinta kilos de verdura al día.
+NARRADOR [indignado]: Y la ciudad estaba harta. Calles de tierra, cloacas abiertas y los precios por las nubes.
+NARRADOR [burla]: Para el concejo había quinientos cuarenta candidatos... para cuarenta y cinco sillas.
+NARRADOR [confidencial]: Entonces un periodista propuso un nombre más. Y unos estudiantes imprimieron doscientas mil papeletas... con Cacareco.
+NARRADOR [tension]: El cuatro de octubre se contaron los votos.
+NARRADOR [asombro]: Cacareco sacó unos *cien mil*. Más que cualquier humano.
+NARRADOR [burla]: Un votante se lo explicó a la revista Time. Mejor elegir a un rinoceronte que a un *burro*.
+NARRADOR [resignado]: Las autoridades no aceptaron su candidatura, y la silla quedó para otro.
+NARRADOR [cierre]: Pero en Canadá, cuatro años después, nació un partido que se decía su heredero... el Partido *Rinoceronte*.

@@ -1,0 +1,92 @@
+QUÉ SE HIZO · 043. La rinoceronte más votada
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 043
+Título: La rinoceronte más votada
+Nombre en el panel: 043. La rinoceronte más votada
+Creado: 2026-12-07 (tarea 1 de la PC, 3:00, con adelanto: el laboratorio le dio DIA 2026-12-09 VIDEO 1)
+Hora programada: 2026-12-09 11:47, Ecuador · miércoles (franja mediodía 11-13, sugerida 12:00)
+Duración (s): 56.8
+Tipo: política (Brasil: también es latinoamérica, va como «región»)
+Tema en una frase: En las elecciones del concejo de São Paulo del 4 de octubre de 1959, con 540 candidatos para 45 puestos y una ciudad harta (calles de tierra, cloacas abiertas, precios), un periodista propuso como candidata a Cacareco, una rinoceronte de 5 años prestada por el zoológico de Río para abrir el de São Paulo; unos estudiantes imprimieron 200.000 papeletas y sacó unos 100.000 votos, más que cualquier humano. Un votante le dijo a Time «mejor elegir a un rinoceronte que a un burro». Las autoridades no aceptaron su candidatura. En 1963 nació en Canadá el Partido Rinoceronte, que se decía su heredero espiritual.
+Por qué debería enganchar: se entiende en un segundo (la candidata más votada era una rinoceronte), es chistosa, y la pregunta del gancho obliga a quedarse a ver la respuesta; política va floja (0,45) y se prueba con una historia fuerte.
+Fuentes: 1) Time, «Brazil: The Rhino Vote» (19/10/1959)  2) Wikipedia «Cacareco» y «Rhinoceros Party» (apoyo: Gazeta SP, que dio 403). Datos con cuidado: Time dice estudiantes, Wikipedia dice periodista (Itaboraí Martins): se dijeron los dos. Wikipedia dice que volvió a Río dos días antes de la elección y Time la pone en São Paulo: no se dijo dónde estaba. «Burro» traduce «ass» de Time.
+
+== TEXTO ==
+Primera palabra: La («La candidata…»: el/la + cosa, la base)
+Gancho (primera frase, literal): «La candidata más votada de São Paulo en mil novecientos cincuenta y nueve... ¿adivinas quién era?»
+Tipo de gancho: pregunta (PRUEBA)
+Estructura: gancho con el cartel «?» y papeletas que llueven (0-6.3 s) · revelación: el cartel se da vuelta y sube Cacareco con banda verde y amarilla (6.4-9 s) · la caja de Río y el zoológico, 30 KG de verdura (9.2-14.9 s) · la ciudad harta: vitrina con São Paulo real, pozos, cloaca, precios que suben a las nubes (15-19.8 s) · la Cámara: 540 cabezas y 45 sillas (19.9-24.3 s) · el periodista y la imprenta de los estudiantes, foto real de las papeletas (24.4-30.8 s) · el conteo: giro 1, la barra de Cacareco sube a 100.000 (30.9-37.4 s) · el votante y la balanza rinoceronte contra burro (37.5-43.5 s) · giro 2: sello NO y la silla para otro, Cacareco triste en la ventana (43.6-47.8 s) · cierre en Canadá: Ferron en un televisor, el rinoceronte de Radio-Canada, cartel RHINOCÉROS y Cacareco contenta (47.9-56.8 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · sacó 100.000 votos, más que cualquier humano · las autoridades no la aceptaron (y remata con el partido canadiense)
+Narrador en: tercera persona
+Personajes que hablan: solo narrador (la frase del votante la dice el narrador citando a Time)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Pero en Canadá, cuatro años después, nació un partido que se decía su heredero... el Partido Rinoceronte.»
+Palabras totales: ≈150
+Emociones usadas en la voz: misterio, asombro, confidencial, indignado, burla, tension, resignado, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.07
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola calle de papel de São Paulo (edificios de los 50 al fondo, vereda de tierra) que sigue hasta la nieve de Canadá (montañas, pinos, copos).
+Lugares y cómo se entra a cada uno: plaza (tarima con banderines verdes y amarillos, cartel) → la cámara entra por la rendija de la caja «RIO» (9.75 s) → zoológico (reja, cartel ZOOLÓGICO, árbol) → entra por la foto de «O JORNAL» que cae (14.9 s) → ciudad (tienda con vitrina, calle, cloaca) → entra por la puerta de la CÂMARA (20.3 s) → salón con la multitud y las sillas → pan a la redacción y la imprenta → entra por la ranura de la urna VOTO (30.9 s) → sala del conteo (pizarrón, votante, balanza, autoridad, silla) → sale por la ventana (48.2 s) → Canadá. Cada entrada: zoom hasta 5-6x al objeto y destello del color del objeto (0,35 s).
+Personajes dibujados (y a quién se parecen): Cacareco (rinoceronte negro de papel gris, dos cuernos, banda de candidata verde-amarilla con medalla «1»); vecinos, periodista (sombrero y bigote, sin nombre en el guion), 2 estudiantes, 2 contadores, el votante (sombrero de paja), la autoridad (canoso, bigote), «el otro» que se sienta; un burro de papel con corbata. Nadie real dibujado (Ferron sale en su clip real).
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · las papeletas de Cacareco de 1959 (Wikimedia Commons, dominio público, escaneo de Veja SP) que se levanta del suelo en «papeletas» (29 s), con «Foto: Wikimedia Commons · 1959».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3 · São Paulo años 50, tranvías (YouTube «Filmagens antigas e raras de São Paulo», seg. 160) en la vitrina de una tienda, 15.4-18 s · Jacques Ferron, fundador del Parti Rhinocéros, en Radio-Canada Archives 1973 (seg. 530) en un televisor en la nieve, 49.5-52.1 s · el rinoceronte de «Où va le rhinocéros», Radio-Canada 1965 (del documental «Érection Canada» de François Gourd, seg. 107) en el mismo televisor hasta el final. Con fuente chiquita.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, 3 palabras, y=1580; la palabra que suena con el color de SU personaje (PRUEBA): amarillo narrador, rosa #ff9ad0 Cacareco, verde #7be495 la gente (vecinos, estudiantes, votante), naranja #ff9a3d políticos y autoridades, celeste #6fc3ff Canadá. Sin «...», «:», «*», comas ni puntos.
+Música (cuál y a qué volumen): historia.mp3 al 32 % con compresor que se aparta de la voz.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-aletea (0 s), pop (rinoceronte), carton-pone (Cacareco), whoosh en cada entrada (5), pop (treinta), papel-swish (precios), carton-pone (quinientos), papel-aletea (doscientas), pop (cien), golpe-seco (el sello NO).
+Audio original de los clips: bajito (35 %): el de la vitrina de São Paulo y el de Ferron.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con respiración; cambio de encuadre cada 2-3 s; 5 entradas por objetos; sacudida corta con el sello.
+El primer segundo (qué se ve y qué se mueve): la plaza con el cartel «?» y papeletas que ya están cayendo; la cámara se acerca.
+Portada (escena y titular): PRUEBA «el gancho»: el cartel ya dado vuelta con la rinoceronte y Cacareco con su banda debajo (8.7 s, escena subida 330 px para que las placas queden bajo las caras); placas «LA MÁS VOTADA DE SÃO PAULO» (amarilla) y «¿UNA RINOCERONTE?» (tinta): afirmación + pregunta. portada_ms 8700.
+Texto de la publicación: cifra: «Una rinoceronte sacó 100.000 votos y le ganó a 540 candidatos en São Paulo» + «Pasó en 1959 y la idea fue de un periodista harto. ¿Y quién se quedó con la silla?» + fuentes + #Cacareco #SaoPaulo #Brasil #historiareal #enserio.
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: portada_escena, gancho, subtitulos
+Historia: Tema: política · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso
+Texto: ★ Tipo de gancho: pregunta · Primera palabra: el/la + cosa · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · ★ Subtítulos: color por personaje · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · ★ Escena de portada: el gancho · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 004 (Lustig) y 009 (Midgley): cronológico, solo narrador, cámara que entra por objetos, cierre «dato que remata», 4-5 reales mezclados, tono chistoso; base del laboratorio: 2 giros, letreros pocos, efectos normales, 50-60 s, ritmo medio 1.07.
+Lo nuevo que se probó en este video:
+- gancho · dato imposible → pregunta · probado solo 1 vez (0,82): «¿adivinas quién era?» obliga a quedarse por la respuesta.
+- subtitulos · Lilita 84 px abajo → color por personaje · probado 1 vez (030, 0,31, historia floja): se mide otra vez con una historia fuerte.
+- portada_escena · el objeto clave → el gancho · la portada muestra la pregunta ya respondida (la rinoceronte candidata).
+Hipótesis (qué espero que pase): la pregunta del gancho más una respuesta absurda en el segundo 7 retiene más que el dato imposible; política sube si la historia es chistosa y con personaje.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 043. La rinoceronte más votada · Cacareco y las elecciones del concejo de São Paulo, 4 de octubre de 1959
+# Fuentes: 1) Time, «Brazil: The Rhino Vote» (19/10/1959): rinoceronte hembra de 5 años del zoológico, 70 libras de verdura al día, 540 candidatos para 45 puestos, estudiantes que imprimieron 200.000 papeletas, la más votada (100.000), enojo por calles sin pavimentar, cloacas abiertas y precios; un votante: «Better to elect a rhino than an ass».
+#          2) Wikipedia «Cacareco» (nació en 1954 en el zoológico de Río, prestada a São Paulo para la inauguración de su zoológico en 1958; la propuso el periodista Itaboraí Martins; 100.000 votos; las autoridades no aceptaron su candidatura) y Wikipedia «Rhinoceros Party» (fundado en 1963 por Jacques Ferron en Canadá; «se decían descendientes espirituales de Cacareco»).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: La candidata más votada de São Paulo en mil novecientos cincuenta y nueve... ¿adivinas quién era?
+NARRADOR [asombro]: Una *rinoceronte*. Se llamaba Cacareco.
+NARRADOR [confidencial]: Había llegado prestada del zoológico de Río, para abrir el zoológico nuevo. Comía treinta kilos de verdura al día.
+NARRADOR [indignado]: Y la ciudad estaba harta. Calles de tierra, cloacas abiertas y los precios por las nubes.
+NARRADOR [burla]: Para el concejo había quinientos cuarenta candidatos... para cuarenta y cinco sillas.
+NARRADOR [confidencial]: Entonces un periodista propuso un nombre más. Y unos estudiantes imprimieron doscientas mil papeletas... con Cacareco.
+NARRADOR [tension]: El cuatro de octubre se contaron los votos.
+NARRADOR [asombro]: Cacareco sacó unos *cien mil*. Más que cualquier humano.
+NARRADOR [burla]: Un votante se lo explicó a la revista Time. Mejor elegir a un rinoceronte que a un *burro*.
+NARRADOR [resignado]: Las autoridades no aceptaron su candidatura, y la silla quedó para otro.
+NARRADOR [cierre]: Pero en Canadá, cuatro años después, nació un partido que se decía su heredero... el Partido *Rinoceronte*.
+
+== CÓMO SE ARMÓ ==
+1. Día y número: laboratorio --dia auto --reservar tarea1 → DIA 2026-12-09 VIDEO 1. Hoy (07/12) nadie había corrido el paso 1: ganadores.py, laboratorio --guardar, aprendizajes y estilo hechos aquí. hoy.md del 09/12: #1 Cacareco (política), #2 Knight Capital (error de millones), #3 Michel Siffre (inventos y ciencia); reservas Fordlândia y Charles Joughin.
+2. Material: Time y Wikipedia leídos con web-fetch (Gazeta SP dio 403). Foto de Commons; 3 clips de YouTube con yt-dlp (--js-runtimes node, --download-sections, lento: ~10 min). No hay filmación de Cacareco en YouTube (solo explicadores): por eso lo real es la ciudad, las papeletas y lo de Canadá. Se descartó una entrevista al periodista Itaborahy Martins porque está en un canal religioso.
+3. Voz: qwen medio 1.07 → 55,6 s de voz, 56,8 s con la cola (4 min con la tarjeta libre).
+4. Película: plantilla.html nueva (calle de papel continua, 7 lugares). Los fotogramas de los clips van como <img> en un div casi invisible de la página. Ojo: tiempos-qwen.json sale en cp1252: construir.py lo abre con encoding='cp1252'.
+5. Dos rondas de snapshots antes del render: se corrió la cámara del zoológico (el cuerno quedaba afuera), la cámara se queda en la vitrina hasta que termina el clip, se separó al periodista de su hoja, se subió la foto (el crédito quedaba bajo los subtítulos), se movieron votante, balanza y sello NO (tapaba la ventana) y se arregló Canadá (televisor más arriba, crédito arriba de la pantalla, cartel a la izquierda, el último cuadro del clip se queda).
+6. Render 1 (1 m 40 s): 5 hojas de fotogramas revisadas, 0 cuadros vacíos, archivo sano, 56,8 s, −14,4 LUFS.
