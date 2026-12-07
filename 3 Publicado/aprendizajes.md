@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-07 (día 14 · lo escribió la tarea 1, que hace el video 1 del 09/12)
+- 30 piezas con 48 h (llegó al umbral de 30; el laboratorio sigue en «explorar» hasta el 16/12). Arriba siguen 004 Lustig 0,93, 009 Midgley 0,92 y 013 Poyais 0,83; abajo 024 Jessop 0,30, 019 melaza 0,26 y el nuevo último, 028 baile de Estrasburgo 0,23 (música triste, gancho «en medio del lío»).
+- Entraron las del 04/12: 029 Bucaram 0,60 (latinoamérica/política, retención IG 40 %, buena), 030 Mars Climate Orbiter 0,31 (retención IG 72 % pero pocas vistas en IG/TikTok: se ve entero, pero no lo empujan; el «misterio que se revela al final» no engancha) y 027 Marshall 0,43.
+- YouTube se porta distinto: 028 y 030 sacaron 1.000+ en YouTube y menos de 300 en IG. Lo absurdo/ciencia sin personaje pícaro rinde en YouTube; IG premia al personaje que engaña o hace algo loco (004, 013, 029).
+- Golpe/estafa sigue ganando (0,79) y Europa (0,61). Con 1 video siguen arriba: gancho en pregunta (0,82), cifra gigante (0,83), lista de 3 (0,92), música suspenso (0,92).
+- El 09/12 abre con gancho en pregunta, subtítulos de color por personaje y portada con la escena del gancho (pruebas del laboratorio).
+
 ## 2026-12-06 (día 13 · lo escribió la tarea 1, que hace el video 1 del 08/12)
 - 27 piezas con 48 h (sigue explorando). Arriba siguen 004 Lustig 0,92, 009 Midgley 0,91 y 003 hipopótama 0,81; abajo 024 Jessop 0,28, 017 Lascuráin 0,28 y 019 melaza 0,25. Entraron 025 (crimen, la entrevista de 6.300 millones, 0,34) y 026 (noticia, «12 años a la vista», 0,37): las dos abajo, y las dos eran historias de «explicar», sin un personaje que haga algo loco.
 - **Quedan fijas** (10+ videos en 3+ temas): 2 giros (0,58 contra 0,47 de 3 o más), letreros pocos (0,59 contra 0,46 de sello en cada giro), arranque «ya en movimiento» (0,56), efectos normales 7-14 (0,58 contra 0,47 de muchos) y duración 50-60 s. Menos es más: menos letreros, menos efectos, menos giros.

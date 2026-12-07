@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-06 03:11
+# Ganadores · 2026-12-07 03:11
 
-27 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+30 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.924
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.932
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.913
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.922
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -46,30 +46,30 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 003. Un ventilador, un gorro y la hipopótama milagro · puntaje 0.807
+### 013. El país que nunca existió · puntaje 0.826
 - Palancas:
-  Modo: explorar · Pruebas: gancho, cierre, tono
-  Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · ★ Tono: tierno
-  Texto: ★ Tipo de gancho: pregunta · Primera palabra: pregunta · Cómo se desarrolla: final primero y vuelta atrás · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · ★ Frase final: frase del protagonista · Llamado al público: no
-  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: zooms y sacudidas · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: mañana (7-10)
-- Tipo: noticia/tendencia
-- Tema en una frase: Fiona, la hipopótama del zoológico de Cincinnati que nació seis semanas antes de tiempo en 2017 con 13 kilos (29 libras, el peso de nacimiento más bajo registrado en su especie) y se volvió la más famosa del mundo, murió el 19/11/2026 a los 9 años después de tragarse un gorro de lana: el 8/11 un visitante tiró su gorro al aire, un ventilador del techo lo atrapó y lo lanzó por una abertura sobre los vidrios, directo a su recinto. No se la podía operar por su tamaño; probaron de todo (una plataforma que vibra prestada por una granja de caballos, darle a oler café, su olor favorito). El zoológico dijo que fue un accidente.
-- Duración (s): 54.7
-- Primera palabra: Puede (¿Puede…?)
-- Tipo de gancho: pregunta
-- Estructura: gancho con la balanza imposible (0-3.9 s) · el zoológico de Cincinnati y «cómo llegó ese gorro», el gorro cruza volando (3.9-8.9 s) · nacimiento: báscula 13 KG, calendario 2017, nota «6 SEMANAS ANTES», foto real y RÉCORD (8.9-17.5 s) · visor con los clips reales: biberón y bostezo (17.8-21.9 s) · la fama: estante con libros, helado y cerveza, cartel «LA HIPOPÓTAMA MILAGRO» (21.9-26 s) · el giro: visitante, gorro al aire, ventilador, rendija, agua (26-34.2 s) · «Fiona se lo tragó», ¡GLUP! (34.2-35.5 s) · veterinaria: no se puede operar, plataforma que vibra de una granja de caballos, café (35.5-45.5 s) · de noche: once días después, murió, foto real con flores y placa, «fue un accidente» (45.7-51.9 s) · cierre: el director (51.9-53.3 s) · final quieto (hasta 54.7 s)
+  Modo: explorar · Pruebas: portada_escena, gancho, reales
+  Historia: Tema: golpe/estafa · Época: antes de 1900 · Dónde pasó: Europa · Tono: indignante
+  Texto: ★ Tipo de gancho: cifra gigante · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · ★ Fotos + clips reales: 0-1 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · ★ Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: mediodía (11-13)
+- Tipo: golpe/estafa
+- Tema en una frase: En 1822, en Londres, el escocés Gregor MacGregor (que había peleado en las guerras de independencia de Venezuela y Nueva Granada) se presentó como «Cazique» (príncipe) de Poyais, un país en la costa de Honduras. Publicó una guía (firmada por un tal capitán Strangeways) donde la capital, Saint Joseph, tenía bulevares anchos, mansiones, un teatro y una ópera; vendió tierras, un préstamo de 200.000 libras en bonos e imprimió billetes del «Banco de Poyais», que los colonos cambiaron por su plata de verdad. Unos 250 colonos zarparon en 1822-1823 (Honduras Packet y Kennersley Castle) y encontraron selva; más de la mitad murió. Lo intentó de nuevo en Francia, lo juzgaron por estafa en 1826 y salió absuelto (condenaron a un socio). En 1838 se fue a Venezuela, lo recibieron como héroe y al morir en Caracas (1845) lo enterraron con honores militares.
+- Duración (s): 54.3
+- Primera palabra: Este
+- Tipo de gancho: cifra gigante (PRUEBA)
+- Estructura: gancho en Londres: MacGregor (bicornio de plumas) da saltitos, le llueven monedas al saco «£»; en «doscientas» salta el cartel «£200.000»; en «país» sube la pizarra con el mapa y POYAIS punteado; en «existía» Poyais se hace puf y queda un «?» (0-4.6 s) · «Londres»: sube el cartel LONDRES 1822 (4.8-7.4 s) · «MacGregor»: se levanta del suelo el grabado real (7.8-12.3 s) · «peleado»: nube de recuerdo con la bandera de Venezuela y dos sables (9.4-12.1 s) · «príncipe»: le cae una corona con brillitos y la cámara se le mete a la cara (12.6-14 s; es la portada) · «país»: vuelve la pizarra, Poyais en la costa y en «Honduras» aparece el nombre (14.3-16.5 s) · «guía»: cae un libro morado «POYAIS», se abre y la cámara ENTRA por la página (16.8-17.6 s) · dentro del libro, la ciudad soñada en la costa de Honduras, cielo rosado con estrellitas, todo punteado: en «capital/calles» el bulevar con faroles; en «mansiones» una mansión rosada (y otra celeste); en «teatro» el teatro lila; en «ópera» la ópera con cúpula dorada (17.6-22.9 s) · sale por la página: Londres, en «tierras» y «bonos» se apilan escrituras verdes y bonos en la mesa (23-25 s) · «imprime»: la imprenta golpea y en «billetes» vuelan billetes de Poyais (25.2-27 s) · «doscientas cincuenta»: el muelle; MacGregor con su cofre y seis colonos (sin nombre) uno por uno (27.2-28.7 s) · «cambian»: monedas de los colonos al cofre, billetes al revés; MacGregor guiña (28.7-31.1 s) · «suben»: los colonos saltan al barco; en «barcos» MacGregor saluda y el barco zarpa (31.6-33.3 s) · «Llegan»: la cámara viaja por el mar con el barco hasta la costa; la ciudad soñada está ahí, como un fantasma; los colonos bajan a la playa (32.8-34 s) · giro 1: «no hay capital»: el bulevar y las mansiones se hacen puf; «ni teatro», «ni ópera»: se esfuman con nubecitas; «Solo selva»: brotan palmeras y hojas gigantes; los colonos con la boca abierta (34-38 s) · «Más de la mitad murió allí»: llueve, se oscurece, cuatro de los seis colonos se hunden despacio y quedan sus sombreros en la arena; los dos que quedan, tristes (38.2-40 s) · «¿Y MacGregor?»: un billete de Poyais llega con el viento por la arena y la cámara ENTRA por el billete (40.2-40.8 s) · «Francia»: París, cartel PARÍS 1826, MacGregor sonriente; en «intenta» les lanza bonos a tres franceses de sombrero de copa (40.8-43.4 s) · «juzgan»: camina al tribunal; el juez de toga y birrete levanta el martillo en «estafa» (43.6-45.4 s) · giro 2: «absuelto»: martillazo, sacudida y el sello verde ABSUELTO; MacGregor guiña (45.4-46.4 s) · «Venezuela»: viaje de lado a Caracas (casas blancas de teja, el Ávila), cartel CARACAS 1838, MacGregor ya canoso (46.4-48.1 s) · «recibieron como a un héroe»: gente con banderas tricolor, papelitos amarillo, azul y rojo, MacGregor saluda (48.2-50 s) · «murió»: atardece, MacGregor baja despacio; queda su bicornio sobre un cojín rojo (50.1-51.5 s) · «honores militares»: cuatro soldados de chacó azul suben y hacen el saludo (51.7-52.6 s) · cola sin voz: la cámara se aleja un poco (52.6-54.3 s).
 - Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): frase del protagonista
-- Frase de cierre (literal): «Luchó hasta que ya no pudo.» (la dice el director)
-- Mundo (lugar de papel): un solo zoológico de papel con lomas verdes y árboles, que se vuelve de noche al final: balanza en el pasto → arco de entrada «ZOOLÓGICO DE CINCINNATI» (Rye) → la cuna (panel verde claro con báscula, calendario y foto) → cámara de video del zoo en trípode → estante de la tienda → casa de los hipopótamos (techo verde, ventilador de techo, rendija sobre el vidrio, vidrio grande con agua y Fiona adentro, como en las fotos reales) → la veterinaria (panel con cruz roja) → de noche, el estanque con la foto de Fiona, flores y placa.
-- Portada (escena y titular): la casa de los hipopótamos en el segundo 30.9 sin subtítulos: el gorro atrapado en el ventilador, el visitante con la mano arriba y Fiona en el vidrio; placas «LA HIPOPÓTAMA MÁS FAMOSA» (amarilla) y «¿Y UN GORRO DE LANA?» (tinta).
+- Ritmo de la voz: rapido (base)
+- Cierre (estilo): dato que remata (base), con tono indignante
+- Frase de cierre (literal): «Se fue a vivir a Venezuela, lo recibieron como a un héroe... y cuando murió, lo enterraron con honores militares.»
+- Mundo (lugar de papel): uno solo y horizontal, de izquierda a derecha: Londres (casas de ladrillo, farol, adoquines, techos y chimeneas grises al fondo) → el muelle de tablas → el mar (olas) → la playa de la costa de Honduras con cerros verdes (donde vive la ciudad soñada y después la selva) → París (casas de mansarda y el tribunal de columnas) → Caracas (casas blancas de teja con el Ávila detrás). El cielo cambia con el lugar (gris de niebla en Londres, celeste en el mar, cálido en Caracas) y es rosado con estrellitas dentro de la guía (lo imaginado).
+- Portada (escena y titular): la cara del protagonista (PRUEBA; 12,9 s, sin subtítulos: index.html armado con «construir.py qwen sin-subs» y hyperframes snapshot): primer plano de MacGregor con la corona y su sonrisa de vendedor; placas «VENDIÓ UN PAÍS ENTERO» (amarilla) y «¿DÓNDE QUEDABA?» (tinta): afirmación + pregunta (base). portada_ms 12900.
 
 ## Los que menos (evitar)
 
-### 024. La mujer que sobrevivió a tres barcos · puntaje 0.278
+### 024. La mujer que sobrevivió a tres barcos · puntaje 0.3
 - Palancas:
   Modo: explorar · Pruebas: ritmo, llamado, subtitulos
   Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso
@@ -90,28 +90,7 @@
 - Mundo (lugar de papel): un solo mar de papel de izquierda a derecha, con la costa verde de la pampa al fondo al principio: muelle del gancho → muelle de Argentina (cartel) → el Olympic → la foto del daño en su poste → el Titanic (de noche) → el iceberg → la foto de los botes → muelle de la enfermera y foto del Britannic → el Britannic que se hunde → el bote que la rescata.
 - Portada (escena y titular): el clímax (40,0 s): Violet enfermera en el bote, el Britannic inclinado y la hélice girando al lado; placas «SOBREVIVIÓ AL TITANIC» (amarilla) y «¿Y A SUS DOS GEMELOS?» (tinta). portada_ms 40000.
 
-### 017. El hombre que fue presidente 45 minutos · puntaje 0.275
-- Palancas:
-  Modo: explorar · Pruebas: silencio, texto_pub, llamado
-  Historia: Tema: política · Época: siglo XX · Dónde pasó: latinoamérica · Tono: indignante
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: bucle al gancho · ★ Llamado al público: pide compartir
-  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · ★ Silencio antes del giro: sí (todo calla 0,5 s)
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
-  Publicación: Hora de subida: noche tarde (21-23)
-- Tipo: política
-- Tema en una frase: México, 19/02/1913 (Decena Trágica): el general Huerta traiciona y apresa a Madero con apoyo del embajador de EE. UU.; Madero renuncia y por ley asume el canciller Pedro Lascuráin, que en unos 45 minutos nombra a Huerta ministro de Gobernación y renuncia, así Huerta queda presidente «legal». Lascuráin pidió que respetaran la vida de Madero; Huerta lo prometió y tres días después (22/02) Madero y el vicepresidente Pino Suárez fueron asesinados afuera de la penitenciaría de Lecumberri. Lascuráin escribió en una carta «fui completamente engañado» y vivió hasta los 96 (murió en 1952).
-- Duración (s): 59.9
-- Primera palabra: Este
-- Tipo de gancho: dato imposible
-- Estructura: gancho en el Congreso con el reloj que corre 45 min y el sello «45 MIN» (0-4 s) · viaje a la calle de 1913, letrero «CIUDAD DE MÉXICO 1913», cañón y ¡BUM! (4-7 s) · visor de la cámara de cine con el clip real del cañón (7-9.7 s) · Palacio Nacional: Huerta traiciona (jaula sobre Madero), llega el embajador con la bandera de EE. UU. (8-14 s) · «Madero renuncia»: la hoja RENUNCIA vuela al Congreso (14-16 s) · Congreso: Lascuráin y su foto real, jura, el reloj empieza a correr, nombra a Huerta (hoja GOBERNACIÓN) (16-26 s) · «Y después...» SILENCIO 0,5 s · «renuncia» (27.5 s): la banda vuela de Lascuráin a Huerta (giro 1) · foto real de Huerta, «un golpe con todas las de la ley» (28-33.7 s) · la promesa: Huerta levanta la mano (33.8-39.5 s) · de noche, la penitenciaría: foto de Madero con cinta negra y el clip real en «EL DIARIO» (39.5-44.4 s, giro 2) · el despacho: Lascuráin viejo con la carta, «Fui completamente engañado» (44.5-49.8 s) · cierre de vuelta en el Congreso, el reloj vuelve a llegar a 45 (49.9-56 s) · llamado (56.3-58.9 s)
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): bucle al gancho
-- Frase de cierre (literal): «Fue presidente cuarenta y cinco minutos... y vivió hasta los noventa y seis explicándolos.»
-- Mundo (lugar de papel): una sola calle de papel de la Ciudad de México de 1913, con los dos volcanes nevados y una ciudad lejana en parallax, empedrado continuo: casas coloniales con cañón y cámara de cine en trípode → Palacio Nacional (tezontle rojo, bandera) → Congreso (columnas, frontón, «CONGRESO» en Rye y un gran reloj encima) → penitenciaría de Lecumberri de noche (muro de piedra, torre, farol, estrellas y luna) → despacho de Lascuráin (pared verde, libros, ventana, escritorio) → vuelta al Congreso.
-- Portada (escena y titular): el clímax (31.6 s): reloj en 45, sello «45 MIN», Huerta con la banda y su foto real, Lascuráin derrotado a la izquierda · «PRESIDENTE 45 MINUTOS» / «¿POR QUÉ RENUNCIÓ?» (afirmación + pregunta).
-
-### 019. La ola de melaza que arrasó Boston · puntaje 0.251
+### 019. La ola de melaza que arrasó Boston · puntaje 0.259
 - Palancas:
   Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
   Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -132,25 +111,46 @@
 - Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
 - Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
 
+### 028. El baile que no paró · puntaje 0.23
+- Palancas:
+  Modo: explorar · Pruebas: velocidad, gancho, musica
+  Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: suspenso
+  Texto: ★ Tipo de gancho: en medio del lío · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 2-3 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: triste · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.00 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: mediodía (11-13)
+- Tipo: historia absurda
+- Tema en una frase: Estrasburgo, julio de 1518: Frau Troffea baila sola en la calle días sin parar; se le suman decenas y hasta unos 400 (según algunas cuentas); las autoridades creen que hay que bailar para curarse y abren salones, arman un escenario y contratan músicos; según los cronistas algunos mueren de cansancio; después prohíben la música y sacan a los bailarines de la ciudad; el baile se apaga y la causa sigue sin resolverse (hongo en el centeno o estrés de una ciudad con hambre).
+- Duración (s): 58,8
+- Primera palabra: Esta
+- Tipo de gancho: en medio del lío
+- Estructura: gancho con la multitud ya bailando (0-4,5 s) · Julio 1518, Troffea empieza sola, foto de Estrasburgo (4,7-12,9) · días 1-2-3 (13-17) · decenas y hasta 400, grabado de Hondius (17,2-23) · autoridades, «¡MÁS BAILE!», escenario y músicos (23,2-33) · caen los primeros, mueren según cronistas (33-37,8) · cambian de idea, prohíben la música y los sacan por la muralla (37,9-43) · se apaga, causa desconocida: hongo (foto) o estrés y hambre (43-50) · cierre: 1518 · 2026 y los músicos otra vez (50,6-58,8)
+- Narrador en: tercera persona
+- Ritmo de la voz: rapido
+- Cierre (estilo): dato que remata (ironía seca)
+- Frase de cierre (literal): «Quinientos años después, sigue sin respuesta... y lo único seguro es que la ciudad les puso la música.»
+- Mundo (lugar de papel): una sola calle de Estrasburgo: casas de entramado en papel al fondo (parallax), adoquines, cielo gris azulado; todo en un solo mundo continuo con muralla y puerta al final
+- Portada (escena y titular): el clímax (32,6 s: autoridad y músicos con notas) · «NADIE PUDO PARAR» / «¿QUÉ LOS HIZO BAILAR?» (afirmación + pregunta, sin número)
+
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.807) · peor «026. El mundo que estuvo 12 años a la vista» (0.37)
-- historia absurda: 2 piezas · mejor «010. El pollo que vivió sin cabeza» (0.49) · peor «019. La ola de melaza que arrasó Boston» (0.251)
-- persona increíble: 4 piezas · mejor «015. El espía que inventó 27 espías» (0.632) · peor «024. La mujer que sobrevivió a tres barcos» (0.278)
-- error de millones: 2 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.709) · peor «020. El dedo que costó millones» (0.596)
-- golpe/estafa: 3 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.924) · peor «022. El falsificador que pintó para salvarse» (0.567)
-- política: 3 piezas · mejor «008. El primer ministro que se fue a nadar» (0.644) · peor «017. El hombre que fue presidente 45 minutos» (0.275)
-- crimen: 3 piezas · mejor «018. Siete minutos para robar el Louvre» (0.603) · peor «025. La entrevista que costó 6.300 millones» (0.344)
-- inventos y ciencia: 3 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.913) · peor «016. La nave que salvaron con cinta» (0.34)
-- latinoamérica: 3 piezas · mejor «002. El presidente que enterró su pierna» (0.569) · peor «021. Los hipopótamos que dejó Escobar» (0.4)
+- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.818) · peor «026. El mundo que estuvo 12 años a la vista» (0.417)
+- historia absurda: 3 piezas · mejor «010. El pollo que vivió sin cabeza» (0.522) · peor «028. El baile que no paró» (0.23)
+- persona increíble: 4 piezas · mejor «015. El espía que inventó 27 espías» (0.638) · peor «024. La mujer que sobrevivió a tres barcos» (0.3)
+- error de millones: 3 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.718) · peor «030. La nave que se perdió por una unidad» (0.308)
+- golpe/estafa: 3 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.932) · peor «022. El falsificador que pintó para salvarse» (0.6)
+- política: 4 piezas · mejor «008. El primer ministro que se fue a nadar» (0.664) · peor «017. El hombre que fue presidente 45 minutos» (0.307)
+- crimen: 3 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.619) · peor «025. La entrevista que costó 6.300 millones» (0.359)
+- inventos y ciencia: 3 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.922) · peor «016. La nave que salvaron con cinta» (0.35)
+- latinoamérica: 3 piezas · mejor «002. El presidente que enterró su pierna» (0.602) · peor «021. Los hipopótamos que dejó Escobar» (0.417)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 036. El partido que acabó en guerra
+- 035. El socio que vendió Apple por 800 dólares
+- 034. La lechuga que le ganó a una primera ministra
 - 032. El preso que se fue por la ducha
 - 031. Los diarios de Hitler que escribió un vendedor
 - 033. Los cinco misiles que no existían
-- 030. La nave que se perdió por una unidad
-- 028. El baile que no paró
-- 029. El presidente al que declararon loco
