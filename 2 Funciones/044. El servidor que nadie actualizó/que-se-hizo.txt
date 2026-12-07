@@ -1,0 +1,91 @@
+QUÉ SE HIZO · 044. El servidor que nadie actualizó
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 044
+Título: El servidor que nadie actualizó
+Nombre en el panel: 044. El servidor que nadie actualizó
+Creado: 2026-12-07 (tarea 2 de la PC, 4:15, con adelanto: es el video 2 del 09/12/2026)
+Hora programada: 2026-12-09 08:40 (Ecuador · miércoles) · franja mañana (7-10), sugerida 08:30
+Duración (s): 59.3 (voz 58.1 + cola)
+Tipo: error de millones
+Tema en una frase: El 01/08/2012 Knight Capital, la firma que más acciones movía en EE. UU. (17 % del volumen de la NYSE), estrenó un programa nuevo; un técnico lo copió en 7 de sus 8 servidores; en el octavo seguía un código viejo, «Power Peg», sin uso desde 2003; a las 9:30, al abrir la bolsa, ese código se despertó y compró y vendió sin parar (4 millones de operaciones en 154 acciones, 397 millones de títulos); para arreglarlo borraron el programa nuevo de los 7 servidores buenos y así los 8 se pusieron a hacer lo mismo; en 45 minutos perdieron más de 460 millones de dólares; al día siguiente la empresa valía un 75 % menos. Y lo peor: desde las 8:01, antes de abrir, el sistema había mandado 97 correos internos que decían «Power Peg disabled»; no eran alertas y nadie los revisaba.
+Por qué debería enganchar: la cifra imposible se entiende en un segundo (460 millones en 45 minutos), el «bueno... en siete» da risa, cada paso empeora (el arreglo lo vuelve peor) y el giro final (el error avisó 97 veces) cambia todo lo que se acaba de ver.
+Fuentes: 1) SEC, orden contra Knight Capital Americas LLC, Release 34-70694 (16/10/2013): servidores, Power Peg desde 2003, 8 servidores y 1 sin copiar, 4 millones de operaciones, quitaron el código de los 7 buenos, pérdida de más de 460 millones, 97 correos «Power Peg disabled» antes de las 9:30, que no eran alertas y en general no se revisaban, multa de 12 millones.  2) Wikipedia, «Knight Capital Group» (consultada 07/12/2026): el mayor operador de acciones de EE. UU. (17,3 % NYSE), 45 minutos, 75 % del valor perdido al día siguiente, rescate de 400 millones liderado por Jefferies, fusión con Getco (KCG) en 2013.
+Datos con cuidado: se dice 460 millones (la SEC y la entrada de Wikipedia; en otra parte Wikipedia dice 440 antes de impuestos). «Nadie les hizo caso» = la SEC: «no eran alertas y el personal en general no las revisaba». Ninguna persona real habla ni se dibuja: el técnico es un títere sin nombre. El CEO Thomas Joyce no aparece (no hay frase suya confirmada). Se dejó fuera el rescate por tiempo.
+
+== TEXTO ==
+Primera palabra: La («La empresa…» = el/la + cosa)
+Gancho (primera frase, literal): «La empresa que más acciones movía en Estados Unidos... perdió cuatrocientos sesenta millones de dólares en cuarenta y cinco minutos.»
+Tipo de gancho: dato imposible
+Estructura: gancho en la Bolsa de Nueva York, tablero COMPRA/VENDE que se vuelve «-$460.000.000» y cronómetro de 45 MIN (0-8.4) · Knight Capital: la cámara de TV, visor 1 con la web real de Knight (8.6-11.9) · la sala de 8 servidores con cara, el técnico copia el programa NUEVO y salen 7 palomitas (11.9-17.6) · «Bueno... en siete»: el 8 sin palomita y con «?», el técnico se va (17.9-21.5) · el 8 duerme: telarañas, Z z z, etiqueta 2003 (21.6-25.9) · calendario 1 AGOSTO 2012 y reloj que pasa a 9:30 (26.2-28.1) · visor 2: el piso real de la bolsa con el letrero de Knight (28.1-30.6) · el 8 se despierta con ojos rojos y escupe boletas, contador de operaciones hasta 4.000.000 (30.8-35.6) · visor 3: la sala real de Knight, Bloomberg (35.9-39.0) · las palomitas salen volando y los 8 se vuelven locos (39.0-41.8) · visor 4: la cotización real de Knight en 2,61 (42.3-45.3) · el edificio de Knight con flecha roja y «-75%» (45.4-46.9) · la cámara entra por la puerta: escritorio vacío con el monitor, aparece el correo «Power Peg disabled» (47.0-50.0) · el reloj vuelve a 8:01, 97 sobres salen de la pantalla y se amontonan (50.2-55.6) · la silla vacía: «Nadie les hizo caso» (55.7-59.3)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · (1) el arreglo lo empeora: borran el programa de los 7 buenos y se vuelven locos los 8 · (2) giro final: el error había avisado 97 veces antes de abrir
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): giro final
+Frase de cierre (literal): «Antes de abrir, el sistema mandó noventa y siete correos avisando del error... Nadie les hizo caso.»
+Palabras totales: 139
+Emociones usadas en la voz: asombro, misterio, confidencial, misterio, alarma, tension, burla, resignado, misterio, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): una calle de Nueva York que sigue dentro de la oficina de Knight (pared a rayas, piso de madera): la bolsa (x 480) · el edificio de Knight (1800) · adentro, la sala de servidores (3200) y el escritorio de los correos (4300).
+Lugares y cómo se entra a cada uno: de la bolsa se viaja de lado al edificio de Knight; de ahí se entra por el visor de la cámara de TV y del otro lado ya es la sala de servidores; los visores 2, 3 y 4 salen y entran a la sala; el visor 4 deja frente al edificio «al otro día»; la cámara entra por la puerta del edificio y aterriza en el escritorio.
+Personajes dibujados (y a quién se parecen): ninguna persona real. Un corredor de la bolsa sin nombre (traje azul, corbata roja, se agarra la cabeza con «perdió»), el técnico sin nombre (lentes, camisa celeste, carnet, disquete NUEVO), 8 servidores con cara (ojos que miran, el 8 viejo y polvoriento, dormido, despierto con ojos rojos; después los 8 enojados).
+Fotos reales (cuántas, de dónde, en qué segundo): 0 fotos.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4, todos por el visor de una cámara de TV de papel (marco con REC rojo y marcas de esquina, fuente chiquita abajo): 1) AP (YouTube pjixTeSPjGg, desde 41.0 s): web de Knight «690 listed securities», 9.2-11.9 · 2) AP (desde 3.2 s): piso de la NYSE con el letrero Knight, 28.1-30.6 · 3) Bloomberg (sV_Eh9khrJ8, desde 12.2 s): letrero de Knight y su sala de operaciones, 35.9-39.0 · 4) Bloomberg (desde 84 s): cotización KNIGHT CAPITAL GROUP 2.61 (recortada abajo a la izquierda para que se lea), 42.3-45.3.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), grupos de 3 palabras, la que suena en amarillo, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 al 32 %, se aparta de la voz (sidechain), sale en fade 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0) · golpe-seco («perdió») · whoosh-cine (visor 1) · carton-pone (técnico) · pop × 2 (palomitas 1 y 7) · whoosh-corto (visor 2) · subdrop («despierta») · papel-aletea («compra») · whoosh-corto (visor 3) · golpe-grave («vuelven») · whoosh-cine (visor 4) · carton-cae («menos») · papel-swish («noventa»).
+Audio original de los clips: los 4, al 35 %, con fade de 0.3/0.4 s.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con respiración; cada tramo se mueve en 1.1 s como mucho; la imagen cambia cada 2-3 s; sacudidas cuando el 8 se despierta y cuando se vuelven locos los 8.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la cámara avanza por la calle, el tablero de la bolsa corre COMPRA/VENDE, boletas vuelan por el cielo y el corredor sube.
+Portada (escena y titular): el objeto clave: el servidor 8 dormido con telarañas y Z z z junto al 6 y 7 con palomita (25.8 s, snapshot sin subtítulos); placas «OLVIDARON UN SERVIDOR» (amarilla) y «¿CUÁNTO LES COSTÓ?» (tinta). portada_ms 25800.
+Texto de la publicación: cifra: «460 millones de dólares perdidos en 45 minutos, por un servidor que nadie actualizó» (título de YouTube, 86 caracteres) + «Knight Capital, 2012: ocho servidores y uno olvidado. Lo que pasó a las 9:30 no tiene nombre.» + Fuentes + #KnightCapital #WallStreet #errordemillones #historiareal #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: clip_entra, velocidad, cierre
+Historia: Tema: error de millones · Época: 2000-2015 · Dónde pasó: EE. UU. · Tono: suspenso
+Texto: Tipo de gancho: dato imposible · Primera palabra: el/la + cosa · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · ★ Frase final: giro final · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · ★ Cómo entra lo real: visor de cámara · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · ★ Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una de cada grupo)
+Lo que se repitió de los ganadores (y de cuál): la forma de 004 (Torre Eiffel): dato imposible en la primera frase, cronológico, cada línea un paso que empeora, 2 giros, solo narrador, letreros pocos (tablero, cronómetro, calendario, contador, -75 %), 4-5 reales, efectos normales, 50-60 s. De 009: cifra/ironía de alguien que lo hace peor al querer arreglarlo.
+Lo nuevo que se probó en este video:
+- Cómo entra lo real (clip_entra) · de «mezcla» a «visor de cámara» · solo 1 vez probado: los 4 clips por el visor de una cámara de TV de papel con REC; ¿un mismo marco para todo lo real se entiende mejor y retiene más que mezclar formas?
+- Velocidad de la voz (velocidad) · de 1.07 a 1.00 · 2 veces probado y salió bajo (0.38): con ritmo medio y velocidad natural, ¿se entiende mejor una historia técnica (servidores, código)? Para caber en 60 s se recortaron 25 palabras.
+- Frase final (cierre) · de «dato que remata» a «giro final» · 1 vez probado (0.66): el cierre no remata, da vuelta la historia (el error avisó 97 veces antes de abrir).
+Hipótesis (qué espero que pase): el giro final da comentarios («¿y nadie leyó?») y compartidos; la voz a 1.00 puede bajar la retención de los primeros 3 s (el gancho dura 8.4 s). El tema «error de millones» va 0.55.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 044. El servidor que nadie actualizó
+# Fuentes: 1) SEC, orden contra Knight Capital Americas LLC, Release 34-70694 (16/10/2013)  2) Wikipedia, «Knight Capital Group» (consultada 07/12/2026)
+NARRADOR [asombro]: La empresa que más acciones movía en Estados Unidos... perdió *cuatrocientos sesenta millones* de dólares en cuarenta y cinco minutos.
+NARRADOR [misterio]: Dos mil doce. Knight Capital estrena un programa, y un técnico lo copia en sus ocho servidores.
+NARRADOR [confidencial]: Bueno... en siete. El octavo se le olvidó.
+NARRADOR [misterio]: Y en el octavo dormía un código viejo, apagado desde dos mil tres.
+NARRADOR [alarma]: Primero de agosto. A las nueve y media abre la bolsa... y el código viejo se *despierta*.
+NARRADOR [tension]: Compra y vende sin parar. *Cuatro millones* de operaciones.
+NARRADOR [burla]: Para arreglarlo, borran el programa nuevo de los siete buenos... y ahora se vuelven locos los *ocho*.
+NARRADOR [resignado]: Al otro día, la empresa valía un setenta y cinco por ciento menos.
+NARRADOR [misterio]: Y lo peor... es que el error avisó.
+NARRADOR [cierre]: Antes de abrir, el sistema mandó noventa y siete correos avisando del error... Nadie les hizo caso.
+
+== CÓMO SE ARMÓ ==
+1. Día y número: laboratorio --dia auto --reservar tarea2 → DIA 2026-12-09 VIDEO 2. revisar.py (con el python del venv) todo listo; npm run estado: Instagram, TikTok y YouTube conectados. Tomó la #2 de hoy.md del 09/12 (Knight Capital, error de millones). ya_hecho: Knight solo aparecía como candidata en notas de 031 y 043 (nunca se hizo).
+2. Datos: la orden de la SEC (PDF leído entero) y Wikipedia. Se cambió el título de hoy.md («Los 45 minutos que costaron 440 millones») por «El servidor que nadie actualizó» y la cifra a 460 (la de la SEC).
+3. Voz: voces.py . qwen medio 1.00. Primera versión 68.2 s (165 palabras): se recortó a 139 palabras → 58.4 s. Whisper oyó «enloquecen» como «en lo que es»: se cambió a «se vuelven locos» → 58.1 s, todo dicho bien («Knight» suena «Nait»). Los tiempos de palabras se alinearon con faster-whisper small + difflib (138 de 139; «Knight» interpolada).
+4. Material: yt-dlp de AP «Analyst: Traders Saw Knight Glitch in Seconds» y Bloomberg «Knight Capital CEO Joyce Fights to Save Firm»; 4 trozos de 3.4 s a 30 fps.
+5. Película: plantilla nueva (calle → bolsa → Knight → sala → escritorio), visor de cámara de TV para los 4 clips. Tres rondas de snapshots: boletas que tapaban el tablero (se subieron al cielo y se dejaron 5), cifra cortada (70 px), servidor 8 cortado (cámara 0.9-0.94), disquete sobre la cara del técnico, cámara de TV que tapaba el servidor 1 (sala corrida a 3200), flecha sobre el letrero de Knight, reloj de 8:01 tapado por el 97 y final cortado. Render: el visor 1 empezaba con la cara de una entrevistada de AP medio segundo: se cortó desde 41.0 s y se volvió a renderizar.
+6. Revisión: 5 hojas de 12 fotogramas, revisar_celeste 0 cuadros vacíos, ffmpeg sin errores, 59.33 s. Volumen medido −15.3 LUFS (el 043 dio −14.4; la mezcla sale a −14 con loudnorm).
+7. Programado: npm run programar --probar y después de verdad → miércoles 09/12, 08:40.

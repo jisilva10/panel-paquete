@@ -1,0 +1,13 @@
+# 044. El servidor que nadie actualizó
+# Fuentes: 1) SEC, orden contra Knight Capital Americas LLC, Release 34-70694 (16/10/2013)  2) Wikipedia, «Knight Capital Group» (consultada 07/12/2026)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La empresa que más acciones movía en Estados Unidos... perdió *cuatrocientos sesenta millones* de dólares en cuarenta y cinco minutos.
+NARRADOR [misterio]: Dos mil doce. Knight Capital estrena un programa, y un técnico lo copia en sus ocho servidores.
+NARRADOR [confidencial]: Bueno... en siete. El octavo se le olvidó.
+NARRADOR [misterio]: Y en el octavo dormía un código viejo, apagado desde dos mil tres.
+NARRADOR [alarma]: Primero de agosto. A las nueve y media abre la bolsa... y el código viejo se *despierta*.
+NARRADOR [tension]: Compra y vende sin parar. *Cuatro millones* de operaciones.
+NARRADOR [burla]: Para arreglarlo, borran el programa nuevo de los siete buenos... y ahora se vuelven locos los *ocho*.
+NARRADOR [resignado]: Al otro día, la empresa valía un setenta y cinco por ciento menos.
+NARRADOR [misterio]: Y lo peor... es que el error avisó.
+NARRADOR [cierre]: Antes de abrir, el sistema mandó noventa y siete correos avisando del error... Nadie les hizo caso.
