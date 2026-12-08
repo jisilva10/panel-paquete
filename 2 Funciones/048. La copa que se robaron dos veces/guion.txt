@@ -1,0 +1,9 @@
+# 048. La copa que se robaron dos veces · la Copa Jules Rimet · Londres (1966) → Río de Janeiro (1983)
+# Fuentes: 1) Wikipedia, «1966 theft of the Jules Rimet Trophy» y «1983 theft of the Jules Rimet Trophy» (robada el 20/03/1966 en el Central Hall de Westminster; el 27/03 la encontró el perro Pickles de David Corbett, envuelta en diario, en Beulah Hill; Brasil se la quedó para siempre al ganar su tercer Mundial en 1970; el 19/12/1983 la robaron de la sede de la CBF en Río y nunca apareció)  2) FIFA, «Pickles and the stolen World Cup» (20/03/2020): la cita de Corbett «People remember the dog; they don't remember me!»
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Mil novecientos sesenta y seis. En Londres se roban la *Copa del Mundo*... cuatro meses antes del Mundial.
+NARRADOR [confidencial]: Una semana después, un perro, Pickles, la encuentra envuelta en *diario*.
+NARRADOR [burla]: Brasil se la gana para siempre... y en mil novecientos ochenta y tres se la *roban* en Río.
+NARRADOR [solemne]: Esa vez no hubo perro. *Nunca* apareció.
+NARRADOR [cierre]: Y el dueño de Pickles dijo... la gente se acuerda del perro. De mí, no.
+NARRADOR [confidencial]: Síguenos.
