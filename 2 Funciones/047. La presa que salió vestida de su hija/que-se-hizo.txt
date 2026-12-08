@@ -1,0 +1,94 @@
+QUÉ SE HIZO · 047. La presa que salió vestida de su hija
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 047
+Título: La presa que salió vestida de su hija
+Nombre en el panel: 047. La presa que salió vestida de su hija
+Creado: 2026-12-08 (tarea 2 de la PC, 4:15, con adelanto: es el video 2 del 10/12/2026)
+Hora programada: 2026-12-10 21:38 (Ecuador · jueves)
+Duración (s): 59.7
+Tipo: noticia/tendencia
+Tema en una frase: El domingo 6 de diciembre de 2026, en la cárcel de Haren (Bruselas, la más grande de Bélgica, abierta en 2022 y muy automatizada), Jessica Lancini, 44 años, ex psiquiatra condenada en marzo a 30 años por matar a su exmarido, recibió la visita de su novio y sus dos hijas en una sala sin vigilancia; se cambió la ropa con su hija de 15 años y salió con los demás mientras la chica quedaba adentro en su lugar. Cuando notaron el cambio, la puerta ya estaba abierta. Era la segunda fuga de esa cárcel en un mes; los sindicatos dicen que faltan guardias. Hasta el martes 8 nadie la había encontrado; por fugarse le pueden sumar hasta 3 años.
+Por qué debería enganchar: es de esta semana y la comentan en todo el mundo (noticia/tendencia era el tema que más faltaba: 1 en 7 días); se entiende en un segundo (salió con la ropa de su hija); la cuenta regresiva 3-2-1 promete el «cómo» paso a paso.
+Fuentes: 1) Al Jazeera, «Murderer swaps places with daughter to escape Belgian prison» (07/12/2026; con AFP, AP y VTM)  2) CBS News, «Convicted murderer escapes prison by swapping clothes with her teen daughter in Belgium» (07/12/2026; con AP, AFP, Reuters, RTBF). Apoyo: IBTimes UK (08/12/2026), VRT NWS, RTBF, NBC News.
+Datos con cuidado: la hija de 15 años es menor de edad: no se la nombra y es una silueta de papel sin cara (lo mismo la hija menor). «Se parecen muchísimo» lo dijo la vocera de la administración penitenciaria (AFP); «la puerta ya estaba abierta», la misma vocera. «Faltan guardias»: los sindicatos (CSC, RTBF; CBS y Al Jazeera). No se dice cómo mató a su exmarido ni lo de su madre (solo una fuente). Lo que pasó con la chica difiere entre medios (Al Jazeera: detenida, ante un juez de menores; IBTimes: interrogada): el video solo dice que quedó adentro, en su lugar (lo dicen todos). El cierre está fechado («hasta el martes») porque el video sale el jueves y la pueden atrapar antes. «Hasta tres años más» por fuga: Al Jazeera e IBTimes. El día: Al Jazeera pone «sábado» en un pie de foto, pero su texto, CBS e IBTimes dicen domingo 6.
+
+== TEXTO ==
+Primera palabra: Treinta
+Gancho (primera frase, literal): «Treinta años de cárcel... y salió caminando, vestida con la ropa de su hija.»
+Tipo de gancho: dato imposible
+Estructura: gancho en la salida: el portón de la reja se abre, ella sale caminando con una capucha rosada, cuelga «30 AÑOS» y en «hija» la capucha brilla en amarillo (0-4.5 s) · la cámara viaja a Bruselas: Atomium de papel y cartel BRUSELAS 2026; ella (saco azul, melena rubia, lentes de sol en la cabeza) y su foto real se levanta en «Lancini»; mazo del juez en «condenada» (4.6-13.4 s) · la cárcel de Haren: cartel HAREN, clip real del muro (RTBF) en «Haren», clip real de la entrada de noche (NBC) en «Nueva», 4 cámaras de seguridad aparecen y giran en «cámaras», engranajes en «automático» (13.6-19.6 s) · la cámara entra por la puerta VISITAS en «Tres»: tarjeta 3, clip real del cartel «bezoekers / visiteurs» (VRT), llegan el novio y las dos hijas (siluetas sin cara), silla del guardia vacía con su gorra y una señal de prohibido en «guardias» (19.7-25.9 s) · tarjeta 2: sube un biombo, la capucha rosada y el saco azul vuelan por encima de uno a otro; en «parecen» la madre (ahora con capucha) y la hija (con el saco) quedan lado a lado (26.2-32.1 s) · tarjeta 1: la chica va hacia la puerta de la celda y desaparece adentro; la madre, el novio y la menor caminan a la derecha (32.3-38.2 s) · la salida: luz roja que parpadea en «notaron», clip real de la cárcel de noche (VRT), el portón abierto y vacío (38.5-42.3 s) · giro 2: otro preso salta y corre junto a la reja en «preso»; la caseta GUARDIA con un solo guardia y 3 sillas vacías en «faltan» (42.5-48.7 s) · cierre: cartel SE BUSCA (su dibujo, «BÉLGICA · EUROPA»), una lupa que busca y no encuentra; cuelga «30 AÑOS» y en «tres» se le pega un «+3» amarillo (48.9-55.8 s) · llamado: cartel @es_enserio.tv con botón SEGUIR (56.2-59.7 s)
+Desarrollo (cómo se cuenta): cuenta regresiva (PRUEBA): «Y así se fue. Tres... Dos... Uno...», cada número es un paso de la fuga (la visita, el cambio de ropa, la salida), con su tarjeta de papel colgando que cambia en cada número (la 1 en rojo).
+Giros (cuántos y cuáles): 2 · cuando notaron el cambio, la puerta ya estaba abierta · no era la primera fuga: el mes pasado se escapó otro preso de ahí mismo (y faltan guardias)
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Hasta el martes, nadie la encontraba. Y si la atrapan... por escaparse le pueden sumar tres años más.» + llamado «Síguenos para saber cómo termina.»
+Palabras totales: 155
+Emociones usadas en la voz: asombro, tension, confidencial, misterio, tension, misterio, asombro, indignado, cierre, confidencial
+Ritmo de la voz: medio
+Velocidad de la voz: 1.07 (Whisper entendió todo; «Haren» lo oye «Herron», «Lancini» como «Lanzini», «Bélgica» como «Bérgica» en un tramo)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de Bruselas de día, de izquierda a derecha: la ciudad (Atomium de papel, edificios lejanos lilas en parallax) → la cárcel de Haren (tres bloques de ladrillo con ventanas angostas, vereda gris, cámaras de seguridad) → la sala de visitas en corte (pared crema, ventana con rejas, puerta de celda gris, mesa, silla del guardia) → la reja alta de paneles grises con el portón y la luz de alarma → la caseta GUARDIA → el cartel SE BUSCA → el cartel @es_enserio.tv. Suelo de pasto, sin nada delante.
+Lugares y cómo se entra a cada uno: empieza en el portón de la salida (gancho, flash-forward) → viaja a Bruselas en «Bruselas» → viaja a Haren en «Haren» → se acerca a la puerta VISITAS en «así» y ENTRA por ella (zoom ×4,6) en «Tres» → adentro, se acerca en «parecen» → va a la celda en «Uno» → sigue a los que se van en «madre» → la salida en «notaron» → la reja en «fuga» → la caseta en «sindicatos» → SE BUSCA en «martes» → el cartel final en «Síguenos». Tramos de 1 s como máximo.
+Personajes dibujados (y a quién se parecen): Jessica Lancini, parecida a sus fotos de las noticias (melena rubia con flequillo de lado, ojos azules, lentes de sol en la cabeza, saco azul marino y camisa blanca); después del cambio, con la capucha rosada. La hija de 15 y la hija menor: siluetas de papel sin cara (cabeza lila oscura), solo se ve la ropa. El novio: genérico (pelo corto oscuro, barba corta, chaqueta marrón). Un guardia genérico (uniforme azul y gorra). Otro preso genérico (buzo gris).
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · selfie de Jessica Lancini tal como la mostró NBC News (YouTube y4CpvfE_iR0, segundo 12.5, recortada a ella sola: las caras borrosas de las hijas quedan afuera), se levanta en «Lancini» (~7.8-11.1 s), fuente «Foto: NBC News · redes».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4, todos en un marco de foto que se levanta del suelo · muro y bloques de Haren de día (RTBF, YouTube IK6yDX-Bxa8, s 87.0-90.5) en «Haren», 13.9-16.3 s · la entrada de la cárcel de noche (NBC News, y4CpvfE_iR0, s 34.0-37.5) en «Nueva», 16.4-19.7 s · el cartel luminoso «bezoekers / visiteurs» y la puerta de visitas (VRT NWS, fzY74txP-BI, s 19.3-22.8) en «visita», 21.2-24.6 s · la cárcel de noche con sus faroles (VRT NWS, fzY74txP-BI, s 15.85-18.85) en «notaron», 38.8-41.7 s. Recortados para sacar logos y titulares del canal.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...», «:» ni coma final.
+Música (cuál y a qué volumen): historia.mp3 (la de siempre) al 20 % (PRUEBA: baja), con sidechain a la voz, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega al inicio, whoosh-cine al viajar a Bruselas, papel-despliega en «Lancini» (foto), golpe-seco en «condenada» (mazo), whoosh-corto a Haren, pop en «cámaras», whoosh-cine al entrar por la puerta VISITAS, carton-cae en «Tres» (tarjeta), papel-swish en «cambian» (la ropa vuela), carton-cae en «Uno», metal en «abierta», whoosh-corto en «preso», papel-aletea en «martes» (cartel SE BUSCA), pop en «tres» (+3). Sin golpe de cine al final. −14,6 LUFS.
+Audio original de los clips: el sonido de cada clip (ambiente y voz del reportero en francés/neerlandés/inglés, por debajo) al 35 % (0,55 en la mezcla, fundidos de 0,3/0,4 s).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): la cámara viaja por la franja y entra por la puerta VISITAS (zoom fuerte y corte adentro); cambia cada 2-3 s; paneo suave con respiración; luz roja de alarma que parpadea.
+El primer segundo (qué se ve y qué se mueve): el portón de la reja abriéndose y ella ya caminando con la capucha rosada; el cartel «30 AÑOS» baja colgando en «Treinta».
+Portada (escena y titular): el objeto clave (29.45 s): la capucha rosada y el saco azul volando sobre el biombo, debajo de la tarjeta «2»; placas «SALIÓ CON LA ROPA DE SU HIJA» (amarilla) y «30 AÑOS» gigante (tinta, PORTADA_CIFRA=1). portada_ms 29450.
+Texto de la publicación: «30 años de condena... y salió de la cárcel con la ropa de su hija de 15» (es el título de YouTube) + «Bélgica, 6 de diciembre: se cambiaron la ropa en la visita y la puerta ya estaba abierta.» + «Fuentes: Al Jazeera (07/12/2026) · CBS News (07/12/2026)» + #fuga #Belgica #noticias #historiareal #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: musica_vol, portada_titular, desarrollo
+Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: Europa · Tono: suspenso
+Texto: Tipo de gancho: dato imposible · Primera palabra: año o número · ★ Cómo se desarrolla: cuenta regresiva · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · ★ Volumen de música: baja (≈20 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el objeto clave · ★ Titular de portada: cifra gigante · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): la base que gana: gancho «dato imposible» con un número de primera palabra (como 004, «En 1925…»), solo narrador en tercera persona, 2 giros, cierre que remata con un dato (004, 009), Europa (fija), 4-5 reales que se levantan del suelo, la cámara entra por un objeto (009: ventanas y el vidrio del surtidor), 14 efectos, 50-60 s, voz 1.07 ritmo medio (009), llamado «pide seguir». Del 013 (lugar inventado que parece real) nada; de los peores (019, 028) se evitó el arranque lento: aquí la acción empieza en el cuadro 1.
+Lo nuevo que se probó en este video:
+- desarrollo · cronológico → cuenta regresiva · probado 1 vez: «Tres... Dos... Uno...», cada número es un paso de la fuga, con tarjetas de papel que cuelgan y cambian (la 1 en rojo). La promesa de «cómo lo hizo» debería sostener el tramo del medio.
+- musica_vol · media (≈32 %) → baja (≈20 %) · probado 1 vez y sin datos a 48 h: la misma pista de siempre más baja, para que la voz y el audio real de los noticieros se oigan más.
+- portada_titular · dos afirmaciones → cifra gigante · probado 2 veces: «30 AÑOS» enorme en la placa negra y la frase arriba en la amarilla.
+Hipótesis (qué espero que pase): al ser noticia de esta semana, más alcance que la media (las noticias rinden 0.53); la cuenta regresiva sube la retención entre los segundos 20 y 38; la música baja no cambia mucho la retención; la cifra gigante en la portada atrae más clics en IG/YouTube. Riesgo: si la atrapan antes del jueves, el cierre suena viejo (por eso va fechado «hasta el martes»).
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 047. La presa que salió vestida de su hija · Jessica Lancini, cárcel de Haren (Bruselas, Bélgica), domingo 06/12/2026
+# Fuentes: 1) Al Jazeera, «Murderer swaps places with daughter to escape Belgian prison» (07/12/2026, con AFP, AP y VTM)  2) CBS News, «Convicted murderer escapes prison by swapping clothes with her teen daughter in Belgium» (07/12/2026, con AP, AFP, Reuters, RTBF). Apoyo: IBTimes UK (08/12/2026), VRT NWS, RTBF, NBC News.
+# A la hija (15 años, menor de edad) no se la nombra ni se la dibuja parecida: es una silueta de papel sin cara.
+# «Se parecen muchísimo» = lo dijo la vocera de las cárceles (AFP). «La puerta ya estaba abierta» = la misma vocera. «Faltan guardias» = los sindicatos (RTBF, CBS). Hasta tres años más por fuga: Al Jazeera e IBTimes.
+# Nadie dice frases inventadas: solo el narrador.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Treinta años de cárcel... y salió caminando, vestida con la ropa de su *hija*.
+NARRADOR [tension]: Bruselas, domingo seis de diciembre. Jessica Lancini, cuarenta y cuatro años, ex psiquiatra, condenada por matar a su exmarido.
+NARRADOR [confidencial]: Está en Haren, la cárcel más grande de Bélgica. Nueva, llena de cámaras, casi todo automático.
+NARRADOR [misterio]: Y así se fue. *Tres*... visita familiar. Llegan su novio y sus dos hijas, a una sala sin guardias.
+NARRADOR [tension]: *Dos*... la madre y la hija de quince años se cambian la ropa. Según la cárcel... se parecen muchísimo.
+NARRADOR [misterio]: *Uno*... la chica se queda adentro, en su lugar. Y la madre sale con los demás.
+NARRADOR [asombro]: Cuando notaron el cambio... la puerta ya estaba *abierta*.
+NARRADOR [indignado]: Y no era la primera fuga. El mes pasado se escapó otro preso de ahí mismo. Los sindicatos dicen que faltan guardias.
+NARRADOR [cierre]: Hasta el martes, nadie la encontraba. Y si la atrapan... por escaparse le pueden sumar *tres* años más.
+NARRADOR [confidencial]: Síguenos para saber cómo termina.
+
+== CÓMO SE ARMÓ ==
+1. Historia: tarea 2 de la PC (08/12, 4:15). laboratorio --dia auto --reservar tarea2 → DIA 2026-12-10 VIDEO 2; la #2 de hoy.md del 10/12. Se miró el 08/12 si ya la habían atrapado: no (CBS: paradero desconocido; IBTimes 08/12: en las listas de más buscados de Bélgica y Europa). ya_hecho.py: nada con Lancini/Haren (solo coincidencias sueltas con «fuga» y «Bélgica»).
+2. Lo real: yt-dlp de 3 noticieros (RTBF IK6yDX-Bxa8, VRT fzY74txP-BI, NBC y4CpvfE_iR0), hojas de contacto para elegir; los clips de VRT se recortaron dos veces porque el primer corte traía la banda morada del titular y el cambio de plano (el de la noche dura 3,0 s y el del cartel arranca en 19,3 s para no empezar con medio segundo del plano anterior).
+3. Voz: voces.py . qwen medio 1.07 → 58,5 s de voz, 59,7 s de video. Whisper (CPU: en GPU falta cublas64_12.dll) entendió todo.
+4. Película: plantilla.html nueva armada en material/ (cabeza del motor + escena.js + subtítulos + reloj); personas con la función gente() (melena, capucha, saco, silueta sin cara). construir.py: 14 efectos, música al 0.20, audio de los 4 clips.
+5. Render 1 (1 m 50 s): «30 AÑOS» del gancho cortado a la izquierda; la ropa que vuela tapada por la tarjeta 2; el otro preso escondido detrás de la caseta; el cartel final «30 AÑOS» cortado. Se movieron y se ajustó la cámara (Bruselas espera a que termine «hija»). Render 2: hojas limpias, revisar_celeste 0 vacíos, ffmpeg sin errores, 59,67 s, −14,6 LUFS.
+6. Portada: snapshot de hyperframes sin subtítulos (se comentó subs() en index.html y se volvió a correr construir.py); de 6 momentos, el 29,45 s tiene las dos prendas a la vista.

@@ -1,0 +1,16 @@
+# 047. La presa que salió vestida de su hija · Jessica Lancini, cárcel de Haren (Bruselas, Bélgica), domingo 06/12/2026
+# Fuentes: 1) Al Jazeera, «Murderer swaps places with daughter to escape Belgian prison» (07/12/2026, con AFP, AP y VTM)  2) CBS News, «Convicted murderer escapes prison by swapping clothes with her teen daughter in Belgium» (07/12/2026, con AP, AFP, Reuters, RTBF). Apoyo: IBTimes UK (08/12/2026), VRT NWS, RTBF, NBC News.
+# A la hija (15 años, menor de edad) no se la nombra ni se la dibuja parecida: es una silueta de papel sin cara.
+# «Se parecen muchísimo» = lo dijo la vocera de las cárceles (AFP). «La puerta ya estaba abierta» = la misma vocera. «Faltan guardias» = los sindicatos (RTBF, CBS). Hasta tres años más por fuga: Al Jazeera e IBTimes.
+# Nadie dice frases inventadas: solo el narrador.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Treinta años de cárcel... y salió caminando, vestida con la ropa de su *hija*.
+NARRADOR [tension]: Bruselas, domingo seis de diciembre. Jessica Lancini, cuarenta y cuatro años, ex psiquiatra, condenada por matar a su exmarido.
+NARRADOR [confidencial]: Está en Haren, la cárcel más grande de Bélgica. Nueva, llena de cámaras, casi todo automático.
+NARRADOR [misterio]: Y así se fue. *Tres*... visita familiar. Llegan su novio y sus dos hijas, a una sala sin guardias.
+NARRADOR [tension]: *Dos*... la madre y la hija de quince años se cambian la ropa. Según la cárcel... se parecen muchísimo.
+NARRADOR [misterio]: *Uno*... la chica se queda adentro, en su lugar. Y la madre sale con los demás.
+NARRADOR [asombro]: Cuando notaron el cambio... la puerta ya estaba *abierta*.
+NARRADOR [indignado]: Y no era la primera fuga. El mes pasado se escapó otro preso de ahí mismo. Los sindicatos dicen que faltan guardias.
+NARRADOR [cierre]: Hasta el martes, nadie la encontraba. Y si la atrapan... por escaparse le pueden sumar *tres* años más.
+NARRADOR [confidencial]: Síguenos para saber cómo termina.
