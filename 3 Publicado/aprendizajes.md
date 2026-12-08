@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-08 (día 15 · lo escribió la tarea 1, que hace el video 1 del 10/12)
+- 33 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,92, 004 Lustig 0,92 y 013 Poyais 0,81; abajo 030 Mars Climate 0,28, 019 melaza 0,27 y 028 baile 0,22.
+- Entraron las del 05/12 y bien: 033 misiles falsos 0,70 (mejor «persona increíble»), 031 diarios de Hitler 0,68 (estafa europea con humor, retención IG 45 %) y 032 preso por la ducha 0,67 (mejor crimen). Las tres tienen un personaje pícaro que engaña o se escapa: se confirma que eso es lo que empuja IG.
+- **Europa queda fija** (0,61 contra 0,49 de EE. UU. y Latinoamérica, 11 videos). Golpe/estafa sigue ganando (0,75).
+- Pasan a la base con 2 videos: «pide seguir» (0,66), primera palabra «año o número» (0,79), titular «dos afirmaciones» (0,80) y texto de la publicación «cifra» (0,60).
+- El 10/12 abre con persona pícara europea y prueba narrador en «tú», voz a 1.17 y cámara en parallax profundo.
+
 ## 2026-12-07 (día 14 · lo escribió la tarea 1, que hace el video 1 del 09/12)
 - 30 piezas con 48 h (llegó al umbral de 30; el laboratorio sigue en «explorar» hasta el 16/12). Arriba siguen 004 Lustig 0,93, 009 Midgley 0,92 y 013 Poyais 0,83; abajo 024 Jessop 0,30, 019 melaza 0,26 y el nuevo último, 028 baile de Estrasburgo 0,23 (música triste, gancho «en medio del lío»).
 - Entraron las del 04/12: 029 Bucaram 0,60 (latinoamérica/política, retención IG 40 %, buena), 030 Mars Climate Orbiter 0,31 (retención IG 72 % pero pocas vistas en IG/TikTok: se ve entero, pero no lo empujan; el «misterio que se revela al final» no engancha) y 027 Marshall 0,43.
