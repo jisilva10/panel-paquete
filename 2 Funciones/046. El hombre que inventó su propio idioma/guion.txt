@@ -1,0 +1,15 @@
+# 046. El hombre que inventó su propio idioma
+# Fuentes: 1) Wikipedia, «George Psalmanazar» (consultada 08/12/2026)  2) The Public Domain Review, «Made in Taiwan? How a Frenchman Fooled 18th-Century London» (18/04/2018). Apoyo: History Today, «George Psalmanaazaar: The Fake Formosan»; Museum of Hoaxes, «The Native of Formosa».
+# Narrador en segunda persona («tú» = el impostor). Sin religión: no se cuentan los sacrificios ni el bautizo.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: En mil setecientos tres, te inventas un idioma entero, con su alfabeto... y te proponen enseñarlo en *Oxford*.
+NARRADOR [confidencial]: Eres un joven francés, rubio, y nadie sabe tu nombre de verdad. Pero en Londres dices que vienes de Formosa, hoy Taiwán.
+NARRADOR [burla]: Casi ningún europeo la ha visto. Así que puedes decir *lo que quieras*.
+NARRADOR [asombro]: Comes carne cruda con especias. Duermes sentado en una silla. Y todo Londres quiere verte.
+NARRADOR [tension]: Al año siguiente publicas un libro: en tu isla viven bajo tierra, andan en *camellos* y escriben con tu alfabeto.
+NARRADOR [asombro]: Es un éxito: lo traducen al francés y al alemán.
+NARRADOR [tension]: Pero los que dudan te preguntan lo obvio. Si eres de Asia... ¿por qué eres tan *blanco*?
+NARRADOR [burla]: Y tú respondes que en Formosa, los ricos viven bajo tierra. Nunca les da el sol.
+NARRADOR [resignado]: Con los años llegan noticias de la isla de verdad... y no se parece en nada. Al final confiesas que todo era *mentira*.
+NARRADOR [cierre]: Pero tu alfabeto inventado siguió apareciendo en libros de idiomas en Alemania... *más de cien años* después.
+NARRADOR [confidencial]: Síguenos. Aquí todo lo que contamos pasó de verdad.

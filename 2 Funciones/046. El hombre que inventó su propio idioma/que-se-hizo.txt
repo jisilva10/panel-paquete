@@ -1,0 +1,93 @@
+QUÉ SE HIZO · 046. El hombre que inventó su propio idioma
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 046
+Título: El hombre que inventó su propio idioma
+Nombre en el panel: 046. El hombre que inventó su propio idioma
+Creado: 2026-12-08 (tarea 1, video 1 del 10/12, en cola con adelanto)
+Hora programada: 2026-12-10 19:10, Ecuador · jueves (franja noche 18-20; el laboratorio sugirió ~19:00)
+Duración (s): 60.6 (voz 59.4 + 1.2 de cola)
+Tipo: golpe/estafa
+Tema en una frase: Londres, 1703: un joven francés rubio, de nombre desconocido, dice ser de Formosa (Taiwán), que casi ningún europeo había visto; come carne cruda con especias y duerme sentado; en 1704 publica un libro entero inventado sobre «su» isla (viven bajo tierra en casas redondas, andan en camellos, escriben con un alfabeto que él inventó); se traduce al francés y al alemán y se propone que enseñe su idioma en Oxford; cuando le preguntan por qué es tan blanco, dice que los ricos de Formosa viven bajo tierra; al final confiesa, pero su alfabeto siguió en libros de idiomas de Alemania más de cien años. Se llamó George Psalmanazar.
+Por qué debería enganchar: estafa europea con personaje pícaro (lo que gana: 004, 013, 031); la respuesta «los ricos viven bajo tierra» es un giro chistoso; el cierre remata el título (el idioma inventado sobrevivió a la confesión).
+Fuentes: 1) Wikipedia, «George Psalmanazar» (consultada 08/12/2026)  2) The Public Domain Review, «Made in Taiwan? How a Frenchman Fooled 18th-Century London» (18/04/2018). Apoyo: History Today, Museum of Hoaxes.
+
+== TEXTO ==
+Primera palabra: En («En mil setecientos tres» = año o número)
+Gancho (primera frase, literal): «En mil setecientos tres, te inventas un idioma entero, con su alfabeto... y te proponen enseñarlo en Oxford.»
+Tipo de gancho: dato imposible
+Estructura: gancho en el puerto de Londres (0-6.9 s) · quién es: retrato, «¿???», Formosa con el mapa (7.2-14.8) · nadie la vio, puede decir lo que quiera (14.9-18.5) · carne cruda, silla, fila de gente (18.6-24.7) · el libro: la cámara entra por la página a la isla inventada (24.8-30.8) · éxito, Francia y Alemania (30.9-33.6) · GIRO 1: ¿por qué eres tan blanco? → los ricos viven bajo tierra, el suelo se abre (33.8-43.2) · noticias de la isla de verdad, confiesa (43.4-49.7) · GIRO 2 / cierre: su alfabeto siguió en libros de Alemania +100 años (49.9-56.0) · llamado (56.3-59.2) · final quieto (hasta 60.6)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · (1) la excusa de la piel blanca: los ricos viven bajo tierra; (2) confiesa, pero su alfabeto inventado siguió en libros de idiomas más de cien años
+Narrador en: segunda persona «tú» (PRUEBA): el narrador le habla al impostor («te inventas», «comes», «confiesas»)
+Personajes que hablan: solo narrador (la boca del títere se mueve con la voz solo en «Y tú respondes...»)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Pero tu alfabeto inventado siguió apareciendo en libros de idiomas en Alemania... más de cien años después.»
+Llamado: «Síguenos. Aquí todo lo que contamos pasó de verdad.» (pide seguir; contrasta con la mentira de la historia)
+Palabras totales: 180
+Emociones usadas en la voz: misterio, confidencial, burla, asombro, tension, asombro, tension, burla, resignado, cierre, confidencial
+Ritmo de la voz: medio
+Velocidad de la voz: 1.17 (PRUEBA; se escuchó transcrita con Whisper: no se come palabras)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola calle de papel de Londres de 1703 que sigue de izquierda a derecha hasta una biblioteca de Alemania; adoquines, casas de colores, chimeneas con humo; la isla inventada vive DENTRO del libro, dibujada como grabado sepia sobre papel viejo con líneas.
+Lugares y cómo se entra a cada uno: puerto (barco, cartel LONDRES 1703, letras que vuelan y se ordenan en un alfabeto; birrete y banderín OXFORD) → retrato real que se levanta y cartelito «¿???» sobre la cabeza → mapa real de su libro → tres londinenses con «?» y un globo con letras inventadas → TABERNA (mesa con carne cruda y especias, silla donde se duerme con «Z», fila de gente que sube) → atril con libro gigante rojo «FORMOSA» + la portada real de 1704: el libro se abre y la cámara ENTRA por la página derecha (zoom a 7,5) → isla sepia (sol de grabado, montañas, el suelo se corta y muestra casas redondas bajo tierra, figuras con sombrero en punta, dos camellos que cruzan, piedra donde aparecen las letras) → sale a una LIBRERÍA (pilas de libros: ¡ÉXITO!, bandera de Francia, bandera de Alemania) → SOCIEDAD DE SABIOS (tres sabios con peluca blanca y ceño, lupa sobre su cara, destello blanco en «blanco»; el suelo se abre hacia abajo: cuarto redondo con lámpara, dos ricos pálidos con corona y la lámina real «el rey» de su libro; arriba un sol tachado) → barco que llega con noticias y cartel «SU LIBRO / LA ISLA DE VERDAD» con X roja en «nada»; él triste y las hojas de su libro vuelan en «mentira» → estante «ALEMANIA», la lámina real con sus letras, placa amarilla «+100 AÑOS»; él saluda en «Síguenos».
+Personajes dibujados (y a quién se parecen): George Psalmanazar (pelo largo ondulado rubio, cara muy pálida, levita azul oscuro con botones dorados y corbatín blanco, como su grabado); gente de Londres con tricornio o cofia; sabios con peluca blanca; dos ricos con corona de papel; figuras de grabado en la isla. Sin religión (nada de sacrificios, bautizo ni curas).
+Fotos reales (cuántas, de dónde, en qué segundo): 5, todas «foto que se levanta» del suelo con su fuente chiquita: retrato grabado de Psalmanazar (Wikimedia Commons, 8.0 s) · mapa de su libro (BnF / Wikimedia, 13.0 s) · portada de «An Historical and Geographical Description of Formosa» 1704 (Wikimedia, 25.7 s) · lámina «Le Roy» de su libro (BnF / Wikimedia, 40.7 s, en el cuarto bajo tierra) · lámina de monedas con letras de su alfabeto (BnF / Wikimedia, 49.9 s). La lámina del alfabeto completo (Psalmanazar2.jpg) no se pudo bajar: Wikimedia devolvió 429 tres veces.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0 (1703: no hay video).
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, hasta 3 palabras, la que suena en amarillo, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 al 32 %, se aparta de la voz (sidechain).
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega 0 s · papel-swish «idioma» · whoosh-corto «Oxford» · carton-pone «francés» · papel-despliega «Formosa» · pop «quieras» · carton-pone «silla» · pop «todo» · whoosh-cine «libro» (entra a la página) · papel-swish «éxito» · golpe-seco «blanco» · whoosh-grave «ricos» (se abre el suelo) · papel-aletea «mentira» · carton-pone «cien». Sin braam.
+Audio original de los clips: no (no hay clip; la base pedía «bajito», no se pudo).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): cámara que entra por un objeto (el libro abierto, 26.4-27.2 s) y viaje continuo por la calle; PRUEBA parallax profundo: 4 capas (cielo y nubes ×0,06, tejados y chimeneas ×0,25, casas medianas ×0,55, calle ×1) que se mueven y escalan distinto; cortes cada 2-3 s.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la cámara viene desde el barco, el títere sube desde abajo, el cartel LONDRES 1703 se levanta.
+Portada (escena y titular): el objeto clave (25.9 s): el títere y el libro rojo «FORMOSA» sobre la calle de Londres; placas «INVENTÓ UN IDIOMA ENTERO» (amarilla) y «Y LONDRES SE LO CREYÓ» (tinta). portada_ms 25900.
+Texto de la publicación: «1703: un francés rubio inventó un idioma entero... y Londres se lo creyó» (título de YouTube, 75 caracteres) + «Dijo ser de Taiwán, escribió un libro de 1704 con su alfabeto y lo tradujeron a dos idiomas.» + Fuentes + #Psalmanazar #impostor #historiareal #Londres #enserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: velocidad, narrador, camara
+Historia: Tema: golpe/estafa · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: año o número · Cómo se desarrolla: cronológico · Giros: 2 · ★ Narrador: segunda persona «tú» · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · ★ Cámara: parallax profundo · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · ★ Velocidad de la voz: 1.17 · Escena de portada: el objeto clave · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): estafa europea con personaje pícaro y tono chistoso (004 Lustig, 013 Poyais, 031 Hitler); gancho «dato imposible» con el año primero (004); 2 giros, pocos letreros, efectos normales, 4-5 reales, cámara que entra por un objeto (fijos); cierre «dato que remata» (009, 004); portada «dos afirmaciones» (004).
+Lo nuevo que se probó en este video:
+- narrador · tercera persona → segunda persona «tú» · solo 1 video lo había probado (0,34, con una historia floja); aquí el espectador es el impostor, para ver si «te metes en sus zapatos» sube la retención.
+- velocidad · 1.07 → 1.17 · solo 2 videos con 48 h; con ritmo medio queda ágil sin comerse palabras.
+- camara · paneo suave → parallax profundo (4 capas a distinta velocidad y escala + deriva lenta) · solo 1 video; para ver si la profundidad hace el mundo más vivo.
+Hipótesis (qué espero que pase): el «tú» hace que el gancho pegue más (retención de los primeros 3 s arriba de la media) y la estafa europea saca al menos 0,6; si queda abajo, el «tú» no sirve para historias de una persona real.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 046. El hombre que inventó su propio idioma
+# Fuentes: 1) Wikipedia, «George Psalmanazar» (consultada 08/12/2026)  2) The Public Domain Review, «Made in Taiwan? How a Frenchman Fooled 18th-Century London» (18/04/2018). Apoyo: History Today, «George Psalmanaazaar: The Fake Formosan»; Museum of Hoaxes, «The Native of Formosa».
+# Narrador en segunda persona («tú» = el impostor). Sin religión: no se cuentan los sacrificios ni el bautizo.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: En mil setecientos tres, te inventas un idioma entero, con su alfabeto... y te proponen enseñarlo en *Oxford*.
+NARRADOR [confidencial]: Eres un joven francés, rubio, y nadie sabe tu nombre de verdad. Pero en Londres dices que vienes de Formosa, hoy Taiwán.
+NARRADOR [burla]: Casi ningún europeo la ha visto. Así que puedes decir *lo que quieras*.
+NARRADOR [asombro]: Comes carne cruda con especias. Duermes sentado en una silla. Y todo Londres quiere verte.
+NARRADOR [tension]: Al año siguiente publicas un libro: en tu isla viven bajo tierra, andan en *camellos* y escriben con tu alfabeto.
+NARRADOR [asombro]: Es un éxito: lo traducen al francés y al alemán.
+NARRADOR [tension]: Pero los que dudan te preguntan lo obvio. Si eres de Asia... ¿por qué eres tan *blanco*?
+NARRADOR [burla]: Y tú respondes que en Formosa, los ricos viven bajo tierra. Nunca les da el sol.
+NARRADOR [resignado]: Con los años llegan noticias de la isla de verdad... y no se parece en nada. Al final confiesas que todo era *mentira*.
+NARRADOR [cierre]: Pero tu alfabeto inventado siguió apareciendo en libros de idiomas en Alemania... *más de cien años* después.
+NARRADOR [confidencial]: Síguenos. Aquí todo lo que contamos pasó de verdad.
+
+== CÓMO SE ARMÓ ==
+1. Historia elegida entre 9 candidatas (hoy.md del 10/12); ya_hecho.py libre para Psalmanazar/Formosa. Sin religión: se dejaron fuera los sacrificios, el bautizo y el cura escocés.
+2. Voz Qwen medio 1.17: la primera salió de 62,4 s (más de 60): se acortaron 4 frases («hoy Taiwán», «todo Londres quiere verte», el libro en una frase, «Es un éxito: lo traducen...») → 59,4 s. Revisada con faster-whisper en CPU (en GPU falta cublas64_12.dll).
+3. Fotos de Wikimedia Commons por la API (portada 1704, láminas de la edición francesa en BnF, retrato). La lámina del alfabeto dio 429 (demasiadas peticiones): se usó la de las monedas con sus letras.
+4. plantilla.html nueva (Londres → libro → isla sepia → librería → sabios → bajo tierra → noticias → Alemania); construir.py con 14 efectos y sin clips de audio.
+5. Fotogramas revisados en 5 vueltas: (1) todo muy cerca y el títere cortado, la taberna tapaba a la gente, el sol tachado encima de un sabio, las casas bajo tierra tapadas por la banda de delante → encuadre más abierto (z ×1,05), lugares corridos, subsuelo dibujado después de la banda; (2) la cámara tenía una deriva que sumaba 4 px por segundo y corría todo a la derecha → quitada; (3) una vuelta salió igual porque no se rehizo index.html (hay que correr construir.py después de tocar la plantilla); (4) el títere tapaba el cartel comparativo y «+100 AÑOS» tapaba el letrero ALEMANIA → movidos. revisar_celeste: 1818 cuadros, 0 vacíos; ffmpeg sin errores; 60,6 s.
+6. Portada con hyperframes snapshot a 25,9 s y una bandera window.SIN_SUBS en index.html (después se rehízo index.html sin ella).
