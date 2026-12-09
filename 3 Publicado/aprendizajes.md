@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-09 (día 16 · lo escribió la tarea 1, que hace el video 1 del 11/12)
+- 36 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,93, 004 Lustig 0,92 y 013 Poyais 0,83. Entraron las del 06/12: 034 lechuga contra Liz Truss 0,49 (bien en IG, 1.489), 036 partido Honduras-El Salvador 0,38 y **035 Ronald Wayne/Apple 0,13, el nuevo último** (IG 223, retención 29 %).
+- 035 tenía música chistosa, titular nuevo y llamado: la historia es conocida y no hay nadie que engañe ni haga algo loco (un señor que vendió barato). Se confirma: sin personaje pícaro o acción loca, IG no lo empuja. «Error de millones» baja a 0,44.
+- Latinoamérica sigue floja (036, 0,38; tema 0,51): la guerra del fútbol es conocida; hacen falta historias latinas menos sabidas.
+- Base nueva del laboratorio: gancho y desarrollo «final primero» (0,56-0,59 con 2 videos), velocidad 1.12. El 11/12 abre probando 40-50 s, primera palabra «verbo» y música alta (45 %).
+
 ## 2026-12-08 (día 15 · lo escribió la tarea 1, que hace el video 1 del 10/12)
 - 33 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,92, 004 Lustig 0,92 y 013 Poyais 0,81; abajo 030 Mars Climate 0,28, 019 melaza 0,27 y 028 baile 0,22.
 - Entraron las del 05/12 y bien: 033 misiles falsos 0,70 (mejor «persona increíble»), 031 diarios de Hitler 0,68 (estafa europea con humor, retención IG 45 %) y 032 preso por la ducha 0,67 (mejor crimen). Las tres tienen un personaje pícaro que engaña o se escapa: se confirma que eso es lo que empuja IG.

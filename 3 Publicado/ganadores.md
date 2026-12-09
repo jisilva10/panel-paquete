@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-08 03:11
+# Ganadores · 2026-12-09 03:11
 
-33 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+36 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.92
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.928
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.916
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.923
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 013. El país que nunca existió · puntaje 0.809
+### 013. El país que nunca existió · puntaje 0.827
 - Palancas:
   Modo: explorar · Pruebas: portada_escena, gancho, reales
   Historia: Tema: golpe/estafa · Época: antes de 1900 · Dónde pasó: Europa · Tono: indignante
@@ -69,28 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 030. La nave que se perdió por una unidad · puntaje 0.282
-- Palancas:
-  Modo: explorar · Pruebas: desarrollo, subtitulos, portada_titular
-  Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · ★ Subtítulos: color por personaje · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · ★ Titular de portada: solo pregunta · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: tarde (14-17)
-- Tipo: error de millones
-- Tema en una frase: La sonda Mars Climate Orbiter de la NASA (lanzada el 11/12/1998, 669 millones de km de viaje) se pierde el 23/09/1999 al llegar a Marte: debía pasar a unos 226 km, un día antes los cálculos ya decían 110 (80 era el mínimo que aguantaba), dos navegantes avisaron y no los escucharon por no llenar bien el formulario; entró, se cortó la señal y se calculó después que pasó a 57 km. Causa raíz: un equipo (Lockheed Martin, Colorado) dio el empuje de los motores en libras-fuerza y el equipo de navegación (JPL, California) lo leyó como newtons (1 libra de fuerza = 4,45 newtons). Costo total: 327,6 millones de dólares.
-- Duración (s): 52.6
-- Primera palabra: Esta
-- Tipo de gancho: dato imposible
-- Estructura: gancho en el espacio: la nave (con carita) vuela hacia Marte, foto real del lanzamiento de 1998 que se levanta del suelo (0.8-1.7 s), contador de kilómetros que corre hasta «669.000.000 KM» y en «perdió» un «¿?» (0-6.8 s) · sello «23 · SEP · 1999» y la nave llega al aro verde «226 KM», con la foto real de Marte que se levanta (7-13.3 s) · aro naranja «110 KM» y aro rojo «MÍNIMO 80 KM»; la nave se asusta en «sobrevivía» (13.4-19.4 s) · viaja a la sala de NAVEGACIÓN: dos navegantes se asustan, sello «¡ALGO NO CUADRA!», el formulario se llena y le cae una cruz roja, entra un jefe con ceño, sello «¡NO!» y el formulario se arruga (19.5-25.7 s) · vuelve a Marte: la nave entra al aro de 57 km, sacudida, humo, sello «SIN SEÑAL» y sale rebotando fuera de cuadro (25.8-31.6 s) · aro rojo con «57 KM» (30-31.6 s) · viaja a COLORADO (cuarto naranja con la foto real de la nave en pruebas) y la persona manda una nota «LIBRAS» que vuela a CALIFORNIA (cuarto celeste), donde la nota cambia a «NEWTONS» con sello «¡OTRA UNIDAD!» (31.7-38.2 s) · un bloque naranja «1 LIBRA de fuerza» cae junto a cuatro cubitos azules «N» y medio, sello «CASI 4,5 VECES» y después «SIN CONVERTIR» (38.4-43.6 s) · viaja al dinero: foto real (arte NASA/JPL) de la nave, pila de monedas con sello «327 MILLONES DE DÓLARES» que se desploma en «perdida», calculadora con «× _» que se apaga en «hizo» y sello «NADIE LA HIZO» (43.7-52.6 s)
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): dato que remata
-- Frase de cierre (literal): «Una nave de trescientos veintisiete millones de dólares... perdida por una multiplicación que nadie hizo.»
-- Mundo (lugar de papel): un diorama continuo en el espacio: cielo azul noche con estrellas de papel que titilan, suelo de polvo morado (dos capas, la de adelante tapa los palitos) y la franja de izquierda a derecha: espacio abierto → Marte (disco rojo con cráteres y casquete) con aros de altura → sala NAVEGACIÓN (pared celeste, escritorio) → cuarto COLORADO (naranja) y cuarto CALIFORNIA (celeste) → fondo del dinero (monedas, calculadora).
-- Portada (escena y titular): el clímax (la nave asustada pegada a Marte justo al entrar, 26.95 s, snapshot sin subtítulos y antes del sello «SIN SEÑAL»); PRUEBA titular «solo pregunta» en dos placas: «¿UNA NAVE PERDIDA?» (amarilla) y «¿POR UNA SOLA UNIDAD?» (tinta). portada_ms 26950.
-
-### 019. La ola de melaza que arrasó Boston · puntaje 0.266
+### 019. La ola de melaza que arrasó Boston · puntaje 0.281
 - Palancas:
   Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
   Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -111,7 +90,7 @@
 - Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
 - Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
 
-### 028. El baile que no paró · puntaje 0.223
+### 028. El baile que no paró · puntaje 0.225
 - Palancas:
   Modo: explorar · Pruebas: velocidad, gancho, musica
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: suspenso
@@ -132,25 +111,46 @@
 - Mundo (lugar de papel): una sola calle de Estrasburgo: casas de entramado en papel al fondo (parallax), adoquines, cielo gris azulado; todo en un solo mundo continuo con muralla y puerta al final
 - Portada (escena y titular): el clímax (32,6 s: autoridad y músicos con notas) · «NADIE PUDO PARAR» / «¿QUÉ LOS HIZO BAILAR?» (afirmación + pregunta, sin número)
 
+### 035. El socio que vendió Apple por 800 dólares · puntaje 0.128
+- Palancas:
+  Modo: explorar · Pruebas: musica, portada_titular, llamado
+  Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · ★ Llamado al público: pregunta para comentar el video
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · ★ Música: sin música · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · ★ Titular de portada: cifra gigante · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: tarde (14-17)
+- Tipo: error de millones
+- Tema en una frase: El 1/4/1976 Ronald Wayne (41 años, compañero de Jobs en Atari) firma con Jobs y Wozniak la sociedad de Apple: escribe el contrato, dibuja el primer logo (Newton bajo el manzano) y se queda con el 10 %. Jobs pide 15.000 dólares prestados para venderle 50 computadoras a la Byte Shop, una tienda que pagaba tarde; Wayne era el único con bienes que los acreedores podían embargar. Doce días después vende su parte por 800 dólares y al año recibe 1.500 más por renunciar a todo. A comienzos de los 90 vende su copia del contrato por 500; en 2011 se subasta por 1,59 millones. En 2018 (cuando Apple llegó al billón) ese 10 % valía más de 95.000 millones. Dice que no se arrepiente; cuando lo visitó la BBC (2016) no tenía ningún producto de Apple.
+- Duración (s): 60.1 (voz 58.9)
+- Primera palabra: Este
+- Tipo de gancho: dato imposible
+- Estructura: gancho frente al garaje, cae la manzana y el cheque de $800 (0-4.8 s) · 1976 en Atari, Wayne y Jobs (4.9-10.8 s) · el garaje: la cámara entra por el portón; contrato (clip de las firmas), logo (foto), el pastel 45/45/10 (11.0-17.2 s) · la Byte Shop: préstamo de $15.000, cajas, el reloj que gira en «tarde» (17.3-22.4 s) · la casa de Wayne: cobradores, etiquetas rojas de embargo, Wayne suda (22.6-28.0 s) · vende: cheque $800, cheque $1.500, el 10 % se va volando (28.1-35.4 s) · giro 1: la copia del contrato se cambia por $500; viaje a la subasta, la cámara entra por el arco, martillazo y $1.600.000 (35.6-43.9 s) · giro 2: la torre, el clip del billón de Apple y «$95.000 MILLONES» (44.0-49.3 s) · cierre en el desierto de Pahrump: Wayne hoy, su foto, el clip de la BBC, la manzana tachada (49.4-55.6 s) · llamado: globo de comentario (55.8-58.8 s) · quieto hasta 60.1 s
+- Narrador en: tercera persona
+- Ritmo de la voz: rapido
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Él dice que no se arrepiente... y cuando la BBC lo visitó, no tenía ni un solo aparato de Apple.»
+- Mundo (lugar de papel): una sola calle de papel que va de California al desierto de Nevada, de izquierda a derecha: edificio de Atari (letrero ATARI en Rye, cartel CALIFORNIA 1976) → casa con garaje (portón que sube; dentro, paredes de madera, repisa y la mesa con la placa verde y la pantallita) → tienda BYTE SHOP (vitrina y reloj) → casa de Wayne con su auto amarillo → edificio SUBASTA con arco rojo → torre de vidrio → arena, cactus, montañas rojizas y la casita de Pahrump. Cerros verdes lejos (parallax 0,5) que se vuelven rojizos; cielo celeste que se vuelve atardecer en el desierto. Vereda gris y calle con líneas delante (tapa los palitos).
+- Portada (escena y titular): el clímax de la venta (segundo 33.2: Wayne frente a su casa con los cheques de $800 y $1.500 y el 10 % arriba; snapshot con window.SUBS = false); PRUEBA «cifra gigante»: placa amarilla «VENDIÓ SU PARTE DE APPLE POR» y debajo la cifra «$800» en placa tinta de 280 px (PORTADA_CIFRA=1 en portada.py). portada_ms 33200.
+
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.79) · peor «026. El mundo que estuvo 12 años a la vista» (0.409)
-- historia absurda: 3 piezas · mejor «010. El pollo que vivió sin cabeza» (0.51) · peor «028. El baile que no paró» (0.223)
-- persona increíble: 5 piezas · mejor «033. Los cinco misiles que no existían» (0.695) · peor «024. La mujer que sobrevivió a tres barcos» (0.318)
-- error de millones: 3 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.706) · peor «030. La nave que se perdió por una unidad» (0.282)
-- golpe/estafa: 4 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.916) · peor «022. El falsificador que pintó para salvarse» (0.589)
-- política: 4 piezas · mejor «008. El primer ministro que se fue a nadar» (0.651) · peor «017. El hombre que fue presidente 45 minutos» (0.303)
-- crimen: 4 piezas · mejor «032. El preso que se fue por la ducha» (0.672) · peor «025. La entrevista que costó 6.300 millones» (0.334)
-- inventos y ciencia: 3 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.92) · peor «016. La nave que salvaron con cinta» (0.351)
-- latinoamérica: 3 piezas · mejor «002. El presidente que enterró su pierna» (0.584) · peor «021. Los hipopótamos que dejó Escobar» (0.401)
+- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.81) · peor «026. El mundo que estuvo 12 años a la vista» (0.431)
+- historia absurda: 3 piezas · mejor «010. El pollo que vivió sin cabeza» (0.516) · peor «028. El baile que no paró» (0.225)
+- persona increíble: 5 piezas · mejor «033. Los cinco misiles que no existían» (0.711) · peor «024. La mujer que sobrevivió a tres barcos» (0.347)
+- error de millones: 4 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.714) · peor «035. El socio que vendió Apple por 800 dólares» (0.128)
+- golpe/estafa: 4 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.923) · peor «022. El falsificador que pintó para salvarse» (0.626)
+- política: 5 piezas · mejor «008. El primer ministro que se fue a nadar» (0.667) · peor «017. El hombre que fue presidente 45 minutos» (0.327)
+- crimen: 4 piezas · mejor «032. El preso que se fue por la ducha» (0.728) · peor «025. La entrevista que costó 6.300 millones» (0.349)
+- inventos y ciencia: 3 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.928) · peor «016. La nave que salvaron con cinta» (0.359)
+- latinoamérica: 4 piezas · mejor «002. El presidente que enterró su pierna» (0.611) · peor «036. El partido que acabó en guerra» (0.377)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 041. Los abuelos que vaciaron una bóveda
+- 042. La guerra que se ganó un balde
+- 040. El cirujano que nunca estudió medicina
 - 037. El zapatero que se hizo capitán
 - 039. El hombre que se nombró emperador
 - 038. El físico que metió la cabeza en un acelerador
-- 036. El partido que acabó en guerra
-- 035. El socio que vendió Apple por 800 dólares
-- 034. La lechuga que le ganó a una primera ministra
