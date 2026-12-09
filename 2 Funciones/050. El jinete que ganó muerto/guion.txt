@@ -1,0 +1,15 @@
+# 050. El jinete que ganó muerto · Belmont Park, Nueva York, 4 de junio de 1923
+# Fuentes: 1) Wikipedia, «Frank Hayes (jockey)» (consultada 09/12/2026; cita al New York Times y al Auburn Citizen del 05/06/1923)  2) Guinness World Records, Sanj Atwal, «Frank Hayes: the jockey who won a race despite dying midway» (19/01/2024).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# La yegua (YEGUA) es un animal: sus frases son inventadas (permitido). Frank Hayes no dice nada.
+NARRADOR [asombro]: Mil novecientos veintitrés. Un jinete gana su primera carrera... y cruza la meta *muerto*.
+NARRADOR [misterio]: Nueva York, el hipódromo de Belmont. Frank Hayes, un irlandés, no era jinete. Cuidaba los caballos... y soñaba con *correr*.
+NARRADOR [confidencial]: Para dar el peso, en pocos días bajó más de *cuatro kilos*.
+NARRADOR [tension]: Su yegua, Sweet Kiss, pagaba veinte a uno. Casi nadie apostaba por ellos.
+NARRADOR [tension]: Carrera de obstáculos. Saltan... saltan... y en plena carrera, a Frank le falla el *corazón*.
+NARRADOR [asombro]: Pero el cuerpo se queda en la silla... y Sweet Kiss llega *primera*.
+YEGUA [burla]: ¡Yo solo seguí saltando! Nadie me avisó nada.
+NARRADOR [confidencial]: Pasa la meta, sigue unos metros... y Frank se cae. Cuando fueron a felicitarlo, ya estaba muerto.
+NARRADOR [tension]: ¿Y la carrera? Se la dieron por *ganada*... sin siquiera pesarlo.
+NARRADOR [cierre]: Lo enterraron con su ropa de jinete. Y Sweet Kiss no volvió a correr nunca... dicen que la llamaban el beso de la *muerte*.
+NARRADOR [cierre]: Síguenos, que hay más historias como esta.

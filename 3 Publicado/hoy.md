@@ -9,7 +9,7 @@ Candidatas miradas: el robo de la Mona Lisa (Vincenzo Peruggia, 1911), la guerra
 - Por qué: personaje pícaro en Europa (lo que gana), giro fuerte (el robo la hizo famosa), fotos reales del hueco, de Peruggia y de los diarios.
 - Fuentes: 1) Wikipedia «Mona Lisa» (sección robo) / «Vincenzo Peruggia»  2) Smithsonian Magazine, «The Theft That Made the Mona Lisa a Masterpiece» (apoyo: NPR, 2011).
 
-## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · El panadero que no se congeló
+## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · ~~El panadero que no se congeló~~ → HECHO: 050. El jinete que ganó muerto (historia absurda; Joughin chocó con ya_hecho por «Titanic», ya salió en 024)
 - Tema: persona increíble. Charles Joughin, jefe de panaderos del Titanic (1912): tiró sillas al agua para que flotaran, tomó whisky, fue de los últimos en salir del barco (dijo que bajó «como en un ascensor» sin mojarse la cabeza) y aguantó unas dos horas en el agua helada hasta un bote volcado. Vivió hasta 1956.
 - Por qué: persona con algo loco que hace (y lo que dijo de verdad), barco y agua dan un mundo de papel claro.
 - Fuentes: 1) Wikipedia «Charles Joughin»  2) Encyclopedia Titanica (apoyo: su declaración en la investigación británica, 1912). Tachar en banco.md al elegirla.

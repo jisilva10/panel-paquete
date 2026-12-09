@@ -1,0 +1,96 @@
+QUÉ SE HIZO · 050. El jinete que ganó muerto
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 050
+Título: El jinete que ganó muerto
+Nombre en el panel: 050. El jinete que ganó muerto
+Creado: 2026-12-09
+Hora programada: 2026-12-11 15:22, Ecuador · viernes (franja tarde 14-17; sugerida 15:30) · en la cola de IG, TikTok y YouTube
+Duración (s): 60.6 (voz 60,57 s; la base pedía 50-60: quedó 0,6 s arriba por la cola de «Síguenos»)
+Tipo: historia absurda
+Tema en una frase: Belmont Park (Nueva York), 4/6/1923: Frank Hayes, irlandés que trabajaba cuidando y entrenando caballos y nunca había ganado una carrera, monta en una carrera de obstáculos a la yegua Sweet Kiss (20 a 1) tras bajar más de 4,5 kg en pocos días; en plena carrera muere de un ataque al corazón, su cuerpo se queda en la silla y la yegua gana; cae pasada la meta y nadie lo nota hasta que van a felicitarlo; el Jockey Club da el resultado por bueno sin pesarlo; lo entierran con su ropa de jinete y la yegua no vuelve a correr (se dice que la llamaron «Sweet Kiss of Death»).
+Por qué debería enganchar: imposible en una frase (ganó muerto), se entiende en el primer segundo, giro doble (nadie se dio cuenta / le dieron la carrera), y la yegua que habla le pone humor sin burlarse de él.
+Fuentes: 1) Wikipedia, «Frank Hayes (jockey)» (consultada 09/12/2026)  2) Guinness World Records, Sanj Atwal, «Frank Hayes: the jockey who won a race despite dying midway» (19/01/2024). Apoyo: The New York Times, 05/06/1923, portada («Jockey Dies as He Wins His First Race»), leído en Internet Archive.
+Datos con cuidado: la EDAD no se dijo: Wikipedia y Guinness dicen 22 años y el New York Times de 1923 dice 35. «La dueña» se cambió por «fueron a felicitarlo» (Wikipedia: Miss A. M. Frayling; Guinness: James K. Frayling). El apodo «beso de la muerte» va con «dicen» (las dos fuentes lo dan como «se dice»). Los 4 kilos: Wikipedia 142→130 lb (5,4 kg, con «citation needed»), Guinness «más de 10 lb» (4,5 kg) → «más de cuatro kilos».
+
+== TEXTO ==
+Primera palabra: Mil (año o número, base)
+Gancho (primera frase, literal): «Mil novecientos veintitrés. Un jinete gana su primera carrera... y cruza la meta muerto.»
+Tipo de gancho: final primero (base)
+Estructura: la cámara cae del cielo a la meta (0-1 s) · gancho en la meta: cartel NUEVA YORK 1923, Sweet Kiss cruza con Frank caído sobre el cuello (0-5,8 s) · viaje de lado a Belmont: foto real de la tribuna de 1905 en «hipódromo» (6-8,7 s) · establo BELMONT: Frank con gorra plana cepillando un caballo gris, su foto real de 1923 al lado; nube de sueño con él de jinete en «soñaba» (8,7-16,4 s) · balanza: Frank con la ropa amarilla de jinete; la aguja baja de 64 a 59 kg y él adelgaza en «kilos» (16,4-19,8 s) · pizarra de apuestas: la yegua sube en «yegua», pizarra SWEET KISS 20 a 1 / GIMME favorito en «veinte», 3 apostadores sin nombre se van al favorito en «nadie» (19,8-25 s) · pista: clip real de una llegada (Pathé 1920) se levanta en «Carrera»; sube un espectador con prismáticos en «obstáculos»; la cámara ENTRA al lente → clip real de saltos visto por los prismáticos (26,3-28,7 s) · carrera: la yegua salta la valla con Frank; corazón de papel que late sobre él; en «corazón» se parte en dos y se pone gris, sacudida, Frank cae sobre el cuello (28,7-31,3 s) · la cámara sigue a la yegua a la meta: cruza en «primera» (31,3-35,3 s) · la yegua habla en la meta (35,4-38,4 s) · pasa la meta, sigue unos metros, Frank resbala y queda tendido; llegan la dueña (flores) y un juez de bombín sonriendo; foto real de la portada del New York Times del 5/6/1923 en «felicitarlo»; en «muerto» se asustan y caen las flores (38,7-44,6 s) · tablero GANADOR 1 SWEET KISS y sello rojo OFICIAL en «ganada» (44,6-48,2 s) · la cámara ENTRA por la herradura del poste → el establo al atardecer: la ropa amarilla de jinete colgada en «ropa»; la yegua sale a su puerta con el letrero SWEET KISS en «Sweet», baja la cabeza y cierra los ojos en «nunca» (48,2-56,3 s) · placa SÍGUENOS (57,3-60,6 s)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (el gancho cuenta el final y se vuelve a quién era Frank)
+Giros (cuántos y cuáles): 2 · ganó con el cuerpo en la silla y nadie se dio cuenta hasta felicitarlo · le dieron la carrera por buena sin pesarlo
+Narrador en: tercera persona
+Personajes que hablan: narrador + la yegua Sweet Kiss (PRUEBA: frase inventada, es un animal; Frank no dice nada)
+Cierre (estilo): dato que remata + llamado «pide seguir»
+Frase de cierre (literal): «Lo enterraron con su ropa de jinete. Y Sweet Kiss no volvió a correr nunca... dicen que la llamaban el beso de la muerte.» + «Síguenos, que hay más historias como esta.»
+Palabras totales: 151
+Emociones usadas en la voz: asombro, misterio, confidencial, tension, tension, asombro, burla (yegua), confidencial, tension, cierre, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.12 (se entiende bien; «Sweet Kiss» sale pronunciado en español, se entiende)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola tira del hipódromo de Belmont con la tribuna larga de papel al fondo (en parallax, con público de puntitos y banderas): establo rojo BELMONT → balanza → pizarra de apuestas → pista de tierra con baranda blanca y una valla de seto → casilla JUECES y poste de la meta con su herradura → donde cae Frank. Al final, el mismo establo con cielo de atardecer.
+Lugares y cómo se entra a cada uno: caída del cielo a la meta (0-1 s, con rebote) · meta → establo en viaje de lado · establo → balanza → pizarra → pista en paneos suaves · pista → carrera ENTRANDO por los prismáticos del espectador (destello) · carrera → meta siguiendo a la yegua · meta → establo ENTRANDO por la herradura del poste (destello).
+Personajes dibujados (y a quién se parecen): Frank Hayes parecido a su foto de 1923 (cara ancha y lisa, sonrisa grande, gorra plana con banda oscura, traje oscuro y corbata; de jinete: chaqueta oscura con franja amarilla y gorra amarilla) · Sweet Kiss, yegua castaña con mancha blanca, crin oscura, boca que se abre con su voz · sin nombre: caballo gris del establo, 3 apostadores, espectador con prismáticos, la dueña (sombrero morado y flores), un juez de bombín.
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · tribuna de Belmont Park, 1905 (Wikimedia Commons, dominio público) en «hipódromo» (7-8,4 s) · Frank Hayes (New York Daily News, 7/6/1923, Wikimedia Commons, PD-1923) en «Frank» (8,8-16,2 s) · portada del New York Times del 5/6/1923 con el titular «Jockey Dies as He Wins His First Race» (Internet Archive, sim_new-york-times_1923-06-05) en «felicitarlo» (42,6-44,7 s). Todas se levantan del suelo con palito y la fuente chiquita abajo.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · «Kinlark Wins V.A.T.C. Steeplechase (1920)», British Pathé (YouTube qkD-igF-Qdc, s 22-25,6: caballos galopando hacia la meta), se levanta en un marco de foto en «Carrera» (25-26,3 s) · «Steeplechase At Sandown Park (1910-1920)», British Pathé (YouTube dksXHdF0NZk, s 4-7,6: caballos saltando el seto), visto por los dos círculos de los prismáticos (26,6-28,7 s).
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y 1580), 3 palabras, la que suena en amarillo, sin «...», «:», «¡!» ni «*».
+Música (cuál y a qué volumen): historia.mp3 desde el segundo 12, media 0,32, con sidechain que la aparta de la voz; fundido al final.
+Efectos de sonido (cuántos y en qué palabras): 14 · whoosh-grave (0, la caída) · carton-cae (0,9, aterriza) · pop («Mil», cartel) · whoosh-corto («Nueva», viaje) · papel-despliega («hipódromo», foto) · carton-pone («Para», balanza) · pop («kilos») · whoosh-cine (entrada a los prismáticos) · golpe-seco («corazón») · carton-cae («cae») · papel-aletea («felicitarlo», diario) · golpe-seco («ganada», sello) · whoosh-cine (entrada por la herradura) · pop («Síguenos»). Sin braam.
+Audio original de los clips: el de los dos clips de Pathé al 35 % mientras se ven.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave (tramos ≤1,1 s) cada 2-3 s; la cámara sigue a la yegua en la carrera; 2 entradas por un objeto con destello (prismáticos, herradura); sacudida en «corazón».
+El primer segundo (qué se ve y qué se mueve): PRUEBA «cámara que cae al lugar»: arranca entre nubes, muy arriba, y cae en 0,95 s hasta la meta (rebote al llegar); la yegua ya viene corriendo con Frank caído y el cartel 1923 se levanta.
+Portada (escena y titular): el objeto clave (34,3 s): Sweet Kiss cruzando junto al poste de la meta con Frank caído sobre el cuello, la casilla JUECES detrás; placas «GANÓ SU PRIMERA CARRERA» (amarilla) y «Y LLEGÓ MUERTO» (tinta). portada_ms 34300.
+Texto de la publicación: frase del video (PRUEBA) · «Un jinete gana su primera carrera y cruza la meta muerto / Belmont Park, Nueva York, 1923. Su yegua pagaba 20 a 1.» + Fuentes + #caballos #hipodromo #historiasreales #historiaabsurda #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: arranque, texto_pub, voces
+Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 2 · Narrador: tercera persona · ★ Quién habla: narrador + objeto o animal que habla · Frase final: dato que remata · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · ★ El primer segundo: cámara que cae al lugar · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.12 · Escena de portada: el objeto clave · Titular de portada: dos afirmaciones · ★ Texto de la publicación: frase del video
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): gancho y desarrollo «final primero» (base del laboratorio, como 049), primera palabra un año (004 «En 1925»), 2 giros, solo un hecho imposible en el gancho (009, 004), cámara que entra por un objeto (009, 004), pocos letreros, 4-5 reales en mezcla, efectos normales, cierre con dato que remata (004), pide seguir.
+Lo nuevo que se probó en este video:
+- arranque · de «ya en movimiento» a «cámara que cae al lugar» (cae del cielo entre nubes a la meta en 0,95 s) · tenía 1 video (0,72): ver si un arranque con caída frena el dedo en el primer segundo.
+- texto_pub · de «cifra» a «frase del video» (la primera frase del gancho como título) · tenía 3 videos (0,34): ver si con un gancho fuerte la frase literal funciona mejor que una cifra.
+- voces · de «solo narrador» a «narrador + objeto o animal que habla» (la yegua dice «¡Yo solo seguí saltando! Nadie me avisó nada.») · tenía 1 video (0,61): humor en el momento más duro sin burlarse de la persona real.
+Hipótesis (qué espero que pase): historia de un hecho imposible con gancho «final primero» debería quedar arriba de 0,6; si la retención IG pasa del 45 %, la caída del primer segundo se queda como opción fuerte.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 050. El jinete que ganó muerto · Belmont Park, Nueva York, 4 de junio de 1923
+# Fuentes: 1) Wikipedia, «Frank Hayes (jockey)» (consultada 09/12/2026; cita al New York Times y al Auburn Citizen del 05/06/1923)  2) Guinness World Records, Sanj Atwal, «Frank Hayes: the jockey who won a race despite dying midway» (19/01/2024).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# La yegua (YEGUA) es un animal: sus frases son inventadas (permitido). Frank Hayes no dice nada.
+NARRADOR [asombro]: Mil novecientos veintitrés. Un jinete gana su primera carrera... y cruza la meta *muerto*.
+NARRADOR [misterio]: Nueva York, el hipódromo de Belmont. Frank Hayes, un irlandés, no era jinete. Cuidaba los caballos... y soñaba con *correr*.
+NARRADOR [confidencial]: Para dar el peso, en pocos días bajó más de *cuatro kilos*.
+NARRADOR [tension]: Su yegua, Sweet Kiss, pagaba veinte a uno. Casi nadie apostaba por ellos.
+NARRADOR [tension]: Carrera de obstáculos. Saltan... saltan... y en plena carrera, a Frank le falla el *corazón*.
+NARRADOR [asombro]: Pero el cuerpo se queda en la silla... y Sweet Kiss llega *primera*.
+YEGUA [burla]: ¡Yo solo seguí saltando! Nadie me avisó nada.
+NARRADOR [confidencial]: Pasa la meta, sigue unos metros... y Frank se cae. Cuando fueron a felicitarlo, ya estaba muerto.
+NARRADOR [tension]: ¿Y la carrera? Se la dieron por *ganada*... sin siquiera pesarlo.
+NARRADOR [cierre]: Lo enterraron con su ropa de jinete. Y Sweet Kiss no volvió a correr nunca... dicen que la llamaban el beso de la *muerte*.
+NARRADOR [cierre]: Síguenos, que hay más historias como esta.
+
+== CÓMO SE ARMÓ ==
+1. Laboratorio --dia auto --reservar tarea2 → DIA 2026-12-11 VIDEO 2; laboratorio --video 2: base (final primero, año, 1.12, medio, pide seguir) y pruebas arranque, texto_pub, voces. Abiertos 009, 004, 013 (ganan) y 028, 035 (pierden).
+2. Historia: hoy.md proponía el #2 Charles Joughin (panadero del Titanic), pero ya_hecho dijo YA SE HIZO por «Titanic» (024, Violet Jessop, con el hundimiento y su clip): se cambió por Frank Hayes (ya_hecho: nuevo), historia absurda (no repite tema con 049 crimen ni con el #3 de hoy.md, Fordlândia, error de millones). Joughin queda en el banco con nota.
+3. Datos: agente web con Wikipedia + Guinness (NYT bloqueado); la portada del New York Times del 5/6/1923 se leyó en Internet Archive (dominio público): ahí dice 35 años → se sacó la edad del guion. La primera voz se paró y se rehízo con esos cambios.
+4. Voz: voces.py . qwen medio 1.12 → 60,6 s. Se agregó la voz YEGUA a VOZ_QWEN en .motor/voces.py.
+5. Lo real: 2 fotos de Wikimedia (Hayes, Belmont 1905), el titular recortado de la portada del NYT (page/n0 de Internet Archive), 2 clips de Pathé con yt-dlp (a fotogramas a 30 fps en clips/salto y clips/meta).
+6. plantilla.html nueva entera (hipódromo continuo, caballo() con patas que galopan, mandíbula con la voz y jinete que se cae; persona() con gorra plana, gorra de jinete, sombrero de dama, bombín; corazón de papel; prismáticos en pantalla) y construir.py con 14 efectos, audio de los 2 clips al 35 % y «sinsubs» para la portada.
+7. Snapshots y arreglos: el cartel 1923 tapado por la yegua (la yegua empieza más a la derecha y la cámara más a la izquierda); el clip de la llegada y el espectador encimados con la yegua (la yegua se va antes); el corazón no salía (prog con los extremos al revés); la nota del NYT encima de la yegua y cortada (la yegua sigue de largo, nota más chica); el tablero encima de la valla (pasó a la derecha del poste y Frank y la gente se van antes); SÍGUENOS encima del letrero (más arriba); en el primer render, los apostadores cortados por el borde y tapados por la cola de la yegua (cámara y yegua corridas). Segundo render bien.
+8. Revisado: 6 hojas de fotogramas (1 por segundo) sin fallas, revisar_celeste 0 vacíos de 1818, ffmpeg sin errores, 60,6 s, −14,7 LUFS.
+9. Portada con portada.py (escena del index sin subtítulos a los 34,3 s).
