@@ -1,23 +1,24 @@
-# Hoy · 10/12/2026
+# Hoy · 11/12/2026
 
-Las 3 historias del día, de 3 temas distintos (golpe/estafa · noticia/tendencia · latinoamérica). Tres lugares distintos (Londres 1703, Bruselas 2026, Río de Janeiro 1983).
-La armó la tarea 1 el 08/12 (video 1 del 10/12, en cola con adelanto). Franjas del laboratorio: video 1 noche (~19:00), video 2 noche tarde (~21:45), video 3 mañana (~08:30).
-Candidatas miradas: George Psalmanazar (el falso hombre de Formosa), la presa belga que salió con la ropa de su hija (06/12/2026), la Copa Jules Rimet (robada en Londres en 1966 y hallada por un perro; robada otra vez en Río en 1983 y nunca vista), el arma-lápiz de San Bernardo (corta), el kayak de hongos (floja), el juguete perdido del aeropuerto de Dakota del Norte (tierna pero corta), la palabra del año «slopaganda» (no da historia), Charles Joughin y Fordlândia (reservas de días anteriores). Noticia/tendencia es lo que más falta (1 en 7 días).
+Las 3 historias del día, de 3 temas distintos (crimen · persona increíble · error de millones). Tres lugares distintos (París/Florencia 1911-1913, el Atlántico 1912, la Amazonía de Brasil 1928).
+La armó la tarea 1 el 09/12 (video 1 del 11/12, en cola con adelanto). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 tarde (~15:30), video 3 noche tarde (~21:45).
+Candidatas miradas: el robo de la Mona Lisa (Vincenzo Peruggia, 1911), la guerra anglo-zanzibariana de 38 minutos (1896), la batalla de Karánsebes (1788, fuentes flojas), Charles Joughin (el panadero del Titanic), Fordlândia, el boleto de lotería de Ohio por error (corta), el «chupacabra» de San Diego (no es nada), la astronauta del maratón en el espacio (no ha pasado), la muñeca «poseída» de Bolivia (no: religioso/paranormal), la estatua de Cristiano en China (floja). Noticias de esta semana flojas para historia: no hay noticia/tendencia este día.
 
-## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El hombre que inventó un país entero... de sí mismo
-- Tema: golpe/estafa. Londres, 1703: un francés rubio sin nombre conocido aparece diciendo que es de Formosa (Taiwán), un lugar que casi ningún europeo había visto. Se hace llamar George Psalmanazar, come carne cruda con especias, duerme sentado y en 1704 publica un libro entero sobre «su» isla: alfabeto inventado, idioma, ropa, reyes y sacrificios. Se vende tanto que se traduce y lo invitan a Oxford. Después de años, confiesa que todo era mentira; termina como escritor respetado y amigo de Samuel Johnson.
-- Por qué: estafa europea con personaje pícaro (lo que gana en IG); el alfabeto falso y las láminas del libro son reales; da para narrar en «tú» (la prueba de hoy).
-- Fuentes: 1) Wikipedia «George Psalmanazar»  2) The Public Domain Review, «George Psalmanazar: the fake Formosan» (apoyo: Britannica).
+## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · El robo que hizo famosa a la Mona Lisa
+- Tema: crimen. París, lunes 21/08/1911: Vincenzo Peruggia, un vidriero italiano que había trabajado en el Louvre, pasa la noche escondido en un armario, sale con la bata blanca de los empleados, descuelga la Mona Lisa y se va con ella bajo la bata. El museo tarda más de un día en notar que falta. Interrogan a Picasso y encierran al poeta Apollinaire. Peruggia la tiene dos años en su pieza de París; en 1913 la lleva a Florencia para venderla al director de la galería Uffizi, que llama a la policía. Antes del robo casi nadie fuera del mundo del arte hablaba de ella; después, millones hicieron fila para ver el hueco en la pared.
+- Por qué: personaje pícaro en Europa (lo que gana), giro fuerte (el robo la hizo famosa), fotos reales del hueco, de Peruggia y de los diarios.
+- Fuentes: 1) Wikipedia «Mona Lisa» (sección robo) / «Vincenzo Peruggia»  2) Smithsonian Magazine, «The Theft That Made the Mona Lisa a Masterpiece» (apoyo: NPR, 2011).
 
-## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · La presa que salió vestida de su hija
-- Tema: noticia/tendencia. Bruselas, domingo 06/12/2026, 13:30: Jessica Lancini, condenada a 30 años por matar a su exmarido, recibe la visita de su hija de 15 años en la cárcel de Haren; en una sala privada se cambian la ropa y la madre sale por la puerta como si fuera la hija. La chica queda en su lugar. Es la segunda fuga en un mes de esa cárcel, por falta de guardias; la policía la puso en la lista de más buscados.
-- Por qué: es de esta semana y la gente la comenta; se entiende en un segundo. OJO: no nombrar ni dibujar parecida a la hija (menor de edad); solo lo que dicen las noticias. **El mismo día, antes de escribir, mirar si ya la atraparon** (si la atraparon, ese es el cierre).
-- Fuentes: 1) Euronews, 08/12/2026  2) NBC News / ABC News (apoyo: SBS, De Standaard).
+## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · El panadero que no se congeló
+- Tema: persona increíble. Charles Joughin, jefe de panaderos del Titanic (1912): tiró sillas al agua para que flotaran, tomó whisky, fue de los últimos en salir del barco (dijo que bajó «como en un ascensor» sin mojarse la cabeza) y aguantó unas dos horas en el agua helada hasta un bote volcado. Vivió hasta 1956.
+- Por qué: persona con algo loco que hace (y lo que dijo de verdad), barco y agua dan un mundo de papel claro.
+- Fuentes: 1) Wikipedia «Charles Joughin»  2) Encyclopedia Titanica (apoyo: su declaración en la investigación británica, 1912). Tachar en banco.md al elegirla.
 
-## #3 · VIDEO 3 · franja mañana (7-10, cerca de las 08:30) · La copa que se robaron dos veces
-- Tema: latinoamérica. La Copa Jules Rimet, trofeo del Mundial: en 1966 la roban en Londres antes del Mundial y la encuentra un perro, Pickles, envuelta en diario bajo un arbusto. Brasil se la queda para siempre en 1970 al ganar su tercer Mundial... y en 1983 la roban de la sede de la Confederación Brasileña en Río, en una vitrina a prueba de balas con el marco de madera. Nunca apareció: se cree que la fundieron.
-- Por qué: dos robos, un perro héroe y un final sin trofeo; Latinoamérica con giro fuerte (lo que pedía aprendizajes).
-- Fuentes: 1) Wikipedia «FIFA World Cup Trophy» / «Copa Jules Rimet»  2) BBC, «Pickles the dog» (apoyo: FIFA.com).
+## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · La ciudad de Ford en la selva
+- Tema: error de millones. Brasil, 1928: Henry Ford compra un pedazo de Amazonía del tamaño de un país chico para sacar caucho para sus llantas; arma un pueblo de Estados Unidos en la selva (casas, golf, comida gringa, ley seca) y los trabajadores se rebelan; las plantas se enferman; en 1945 la vende por una fracción. Nunca dio caucho útil.
+- Por qué: error de millones con giro, Latinoamérica sin repetir lugar, fotos reales del pueblo.
+- Fuentes: 1) Wikipedia «Fordlândia»  2) Smithsonian Magazine / NPR sobre Fordlândia. Tachar en banco.md al elegirla.
 
-## Reserva 1 · Charles Joughin, el panadero del Titanic (persona increíble) — sobrevivió más de 2 horas en el agua helada; dijo que había tomado whisky. Fuentes: Wikipedia «Charles Joughin», Encyclopedia Titanica. (Ojo: el Titanic ya salió en 024; contar solo al panadero.)
-## Reserva 2 · Fordlândia (error de millones) — 1928: Henry Ford construye una ciudad de EE. UU. en la Amazonía para hacer caucho; los árboles se enferman, los obreros se rebelan y en 1945 la vende por una fracción. Fuentes: The Henry Ford (museo), NPR 2009, Wikipedia. (Ojo: no el mismo día que la copa de Río: las dos son de Brasil.)
+## Reservas
+- historia absurda · La guerra que duró 38 minutos (Zanzíbar, 27/08/1896) · Wikipedia «Guerra anglo-zanzibariana» + Guinness World Records / BBC. (Ojo: si sale el #2 Joughin, también británico: no la misma fecha.)
+- noticia/tendencia · buscar el mismo día algo de esta semana con dos medios.
