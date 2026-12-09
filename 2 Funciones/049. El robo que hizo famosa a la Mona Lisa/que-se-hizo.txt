@@ -1,0 +1,91 @@
+QUÉ SE HIZO · 049. El robo que hizo famosa a la Mona Lisa
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 049
+Título: El robo que hizo famosa a la Mona Lisa
+Nombre en el panel: 049. El robo que hizo famosa a la Mona Lisa
+Creado: 2026-12-09
+Hora programada: 2026-12-11 11:48, Ecuador · viernes (franja mediodía 11-13; sugerida 12:00)
+Duración (s): 43.1
+Tipo: crimen
+Tema en una frase: París, 21/08/1911: Vincenzo Peruggia, vidriero italiano que había trabajado en el Louvre (puso los vidrios de las vitrinas), pasa la noche escondido en un armario, en la mañana se pone la bata blanca de los empleados, descuelga la Mona Lisa y sale con ella debajo; el museo tarda más de un día en notarlo; la policía interroga a Picasso (y encierra al poeta Apollinaire), interroga también a Peruggia y le cree; miles hacen fila para ver el hueco en la pared (entre ellos Kafka); en 1913 Peruggia la lleva a Florencia para venderla y el anticuario Alfredo Geri (con el director de los Uffizi, Giovanni Poggi) llama a la policía; al volver al Louvre (enero de 1914), más de 100.000 personas fueron a verla en dos días. Antes del robo casi nadie fuera del mundo del arte la conocía.
+Por qué debería enganchar: el cuadro más famoso del mundo es famoso POR un ladrón (giro imposible en el gancho); personaje pícaro que sale caminando con la Mona Lisa bajo la bata (lo que empuja IG: 004, 031, 032, 033); Europa (fijo) y crimen (0,57); fotos reales muy buenas (su ficha policial, la pared vacía, el diario Excelsior, Florencia 1913).
+Fuentes: 1) Smithsonian Magazine, «The Theft That Made the Mona Lisa a Masterpiece» (y NPR, 30/07/2011, misma entrevista con Noah Charney/Dorothy Hoobler)  2) History.com, Evan Andrews, «The Heist That Made the Mona Lisa Famous» (apoyo: Wikipedia «Vincenzo Peruggia»). La cifra de 100.000 en dos días es la de Smithsonian (History.com dice 120.000); «tardó más de un día» = lo notó el martes el pintor Louis Béroud. Condena (1 año y 15 días, cumplió 7 meses) no se dijo: las fuentes no coinciden.
+
+== TEXTO ==
+Primera palabra: Robaron (verbo, PRUEBA)
+Gancho (primera frase, literal): «Robaron la Mona Lisa... y por eso hoy es el cuadro más famoso del mundo.»
+Tipo de gancho: final primero (base del laboratorio)
+Estructura: gancho en el Louvre: la Mona Lisa en la pared con su fuente, en «Lisa» sale volando y queda el hueco con los 4 ganchos; en «hoy» se levanta el clip real de AP con la multitud frente al cuadro (0-4.6 s) · «París 1911»: el cuadro otra vez en la pared; en «Peruggia» sube su títere y su ficha policial real (4.6-10 s) · camina al armario de SERVICIO, la puerta se abre y se cierra en «escondido»; el museo se pone de noche, luna en la claraboya, «z» (10-12.2 s) · «mañana»: vuelve la luz, sale del armario; en «bata» se pone la bata blanca; va al cuadro y lo descuelga; en «sale» camina a la puerta con el cuadro escondido bajo la bata (bulto rectangular); se levanta el diario Excelsior real con la reconstrucción (12.2-17.6 s) · «El museo»: un guardia de kepi frente al hueco, el calendario LUNES 21 pasa a MARTES 22 en «día», «?» amarillo en «notarlo» (17.6-20.2 s) · la cámara ENTRA por el hueco del cuadro (destello) → comisaría POLICÍA · PARÍS: comisario canoso; en «Picasso» sube Picasso a la silla; en «ladrón» Picasso se va y sube Peruggia; en «creyeron» cae el sello verde LIBRE y los dos sonríen (20.2-24.8 s) · viaje de vuelta al Louvre: 14 personas de papel hacen fila tras una cuerda roja frente al hueco y se levanta la foto real de la pared vacía de 1911 (24.8-28.3 s) · la cámara ENTRA por la puerta en arco del museo → FLORENCIA 1913: foto real de Florencia (Poggi con el cuadro) en «Dos años»; Peruggia con un baúl que se abre en «venderla» y saca el cuadro; sube el comprador (sombrero, sin cara conocida); en «llamó» entran dos policías y Peruggia se asusta (28.3-34.5 s) · la cámara ENTRA por el cuadro del baúl → el Louvre: el cuadro vuelve a la pared en «volvió» y sube una multitud en dos olas; placa amarilla «100.000 EN DOS DÍAS» en «cien» (34.5-39.2 s) · la placa se cambia por el botón SÍGUENOS (39.2-43.1 s)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (el gancho dice el final —es famosa por el robo— y se vuelve a 1911; el cierre lo confirma con la cifra)
+Giros (cuántos y cuáles): 2 · interrogaron al ladrón y le creyeron (mientras sospechaban de Picasso) · el comprador de Florencia llamó a la policía
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador (nadie real dice nada inventado)
+Cierre (estilo): dato que remata (que además confirma el gancho) + llamado «pide seguir»
+Frase de cierre (literal): «Cuando volvió al Louvre, en dos días fueron a verla más de cien mil personas.» + «Síguenos para más historias así.»
+Palabras totales: 116
+Emociones usadas en la voz: asombro, misterio, confidencial, burla, tension, asombro, confidencial, cierre, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.12 (se oyó bien, sin comerse palabras; «Louvre» y «Peruggia» salieron claros)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola tira: el Salón Carré del Louvre (pared granate, techo de papel crema con vigas, cuadros sin nombre en marcos dorados, la Mona Lisa real en su marco, armario de SERVICIO, puerta en arco, piso de tablas) → la comisaría (pared azul gris, letrero Rye POLICÍA · PARÍS, lámpara verde, escritorio) → el cuarto de Florencia (pared ocre, ventana con la cúpula, letrero FLORENCIA 1913, baúl).
+Lugares y cómo se entra a cada uno: Louvre → comisaría entrando por el hueco del cuadro (zoom 3.8 + destello) · comisaría → Louvre en viaje de lado · Louvre → Florencia entrando por la puerta en arco · Florencia → Louvre entrando por el cuadro del baúl.
+Personajes dibujados (y a quién se parecen): Vincenzo Peruggia parecido a su ficha policial de 1909 (pelo negro con raya, bigote poblado, traje oscuro, camisa y corbata; después con bata blanca) · Pablo Picasso parecido a como era en 1911 (pelo negro con flequillo, ojos grandes y oscuros, afeitado) · sin nombre: el guardia de kepi, el comisario canoso, el comprador de sombrero, dos policías y la gente de la fila.
+Fotos reales (cuántas, de dónde, en qué segundo): 4 + el cuadro · la Mona Lisa (Wikimedia «Mona Lisa.jpg», colgada en la pared con «Leonardo da Vinci · Wikimedia Commons») · ficha policial de Peruggia 1909 («Vincenzo peruggia.jpg») en «Peruggia» (7.2-10 s) · portada del diario Excelsior con la reconstrucción del robo (dic. 1913) en «sale» (15.7-17.8 s) · la pared vacía del Louvre en 1911 («Mona Lisa stolen-1911.jpg») en «fila» (25.2-28.7 s) · Florencia 1913, el cuadro recuperado («Mona Lisa is recovered.jpg») en «Dos años» (28.9-32.6 s). Todas se levantan del suelo con palito y la fuente chiquita abajo.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · AP Archive «Mona Lisa on show again as Louvre reopens» (YouTube ZyspjD8TTD8, segundo 131.5-134.8: la multitud frente a la Mona Lisa en 2020), en «hoy» (1.8-4.4 s), se levanta del suelo en un marco de papel; fuente «Video: AP Archive (2020)».
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y 1580), 3 palabras, la que suena en amarillo, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 desde el segundo 12, ALTA 0,45 (PRUEBA, antes 0,32), con sidechain que la aparta de la voz; fundido al final.
+Efectos de sonido (cuántos y en qué palabras): 13 · papel-despliega (0) · whoosh-corto («Robaron», el cuadro vuela) · papel-despliega («hoy», el clip) · carton-pone («Peruggia», «escondido») · papel-swish («descuelga») · whoosh-cine («policía», «años», «cuando»: las tres entradas) · golpe-seco («creyeron», sello) · whoosh-grave («miles») · carton-cae (policías de Florencia) · pop («cien»). Sin braam.
+Audio original de los clips: el de AP (murmullo de la sala) al 35 %, 1.8-4.6 s.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave (tramos de 1,1 s) cada 2-3 s, 3 entradas por un objeto con destello, una pequeña sacudida en «policía» (2).
+El primer segundo (qué se ve y qué se mueve): la Mona Lisa en la pared, la cámara ya se mueve; en 0,8 s el cuadro sale volando y queda el hueco.
+Portada (escena y titular): el objeto clave (14,9 s): Peruggia con bata sosteniendo la Mona Lisa junto al hueco; escena subida 300 px; placas «SE LLEVÓ LA MONA LISA» (amarilla) y «Y ASÍ LA HIZO FAMOSA» (tinta). portada_ms 14900.
+Texto de la publicación: cifra · «100.000 personas en 2 días: el robo que hizo famosa a la Mona Lisa / Antes de 1911 casi nadie hacía fila para verla.» + Fuentes + #monalisa #louvre #historiasreales #crimen #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: duracion, primera_palabra, musica_vol
+Historia: Tema: crimen · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso
+Texto: Tipo de gancho: final primero · ★ Primera palabra: verbo · Cómo se desarrolla: final primero y vuelta atrás · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · ★ Volumen de música: alta (≈45 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 40-50 s · Pausas de la voz: medio · Velocidad de la voz: 1.12 · Escena de portada: el objeto clave · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): personaje pícaro europeo que engaña a todos (004 Lustig, 013 Poyais), cámara que entra por un objeto (009, 004), pocos letreros, 4-5 reales en mezcla, efectos normales, solo narrador, cierre con dato que remata (004: el acta), 2 giros.
+Lo nuevo que se probó en este video:
+- duracion · de 50-60 s a 40-50 s (43,1 s, 116 palabras) · 40-50 tenía un solo video con 48 h (0,62): ver si más corto retiene mejor sin perder historia.
+- primera_palabra · de «año o número» a verbo («Robaron») · verbo tenía 1 video (0,52): un verbo de acción mete al espectador en el hecho desde la primera sílaba.
+- musica_vol · de media (≈32 %) a alta (≈45 %) · alta tenía 1 video (0,62): más energía con la voz a 1.12.
+Hipótesis (qué espero que pase): el gancho del final primero (famosa por un robo) + un ladrón pícaro debería quedar arriba en IG (≥0,6); si la retención IG pasa del 45 %, 40-50 s le gana a 50-60.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 049. El robo que hizo famosa a la Mona Lisa · París, 1911 - Florencia, 1913
+# Fuentes: 1) Smithsonian Magazine, «The Theft That Made the Mona Lisa a Masterpiece» (NPR, 30/07/2011, y Smithsonian)  2) History.com, Evan Andrews, «The Heist That Made the Mona Lisa Famous» (apoyo: Wikipedia «Vincenzo Peruggia»).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Robaron la Mona Lisa... y por eso hoy es el cuadro más *famoso* del mundo.
+NARRADOR [misterio]: París, mil novecientos once. Vincenzo Peruggia, un vidriero italiano, pasa la noche escondido en el Louvre.
+NARRADOR [confidencial]: En la mañana se pone una bata de empleado, descuelga el cuadro... y sale con él *debajo*.
+NARRADOR [burla]: El museo tardó más de un día en notarlo.
+NARRADOR [tension]: La policía interrogó a Picasso. Al ladrón también lo interrogaron... y le *creyeron*.
+NARRADOR [asombro]: Miles hacían fila para mirar... el *hueco* en la pared.
+NARRADOR [confidencial]: Dos años después, Peruggia la llevó a Florencia para venderla. El comprador llamó a la *policía*.
+NARRADOR [cierre]: Cuando volvió al Louvre, en dos días fueron a verla más de *cien mil* personas.
+NARRADOR [cierre]: Síguenos para más historias así.
+
+== CÓMO SE ARMÓ ==
+1. Laboratorio --dia 2026-12-11 --video 1: base con gancho y desarrollo «final primero», velocidad 1.12, pide seguir; pruebas duracion, primera_palabra, musica_vol. Abiertos 009, 004, 013 (ganan) y 028, 035 (pierden).
+2. Fuentes: Smithsonian/NPR + History.com; se dejó fuera la condena (cifras distintas) y la frase de Kafka.
+3. Voz: voces.py . qwen medio 1.12 → 43,0 s (tiempos-qwen.json en cp1252: construir.py lo lee con respaldo).
+4. Lo real: 5 imágenes de Wikimedia (una a una con pausa de 4 s) y el clip de AP con yt-dlp --js-runtimes node (720p).
+5. plantilla.html nueva entera (Louvre → comisaría → Florencia → Louvre), con persona() de papel (pelo de Peruggia y de Picasso, kepi, bata, bulto del cuadro), fotoLevanta/clipLevanta, destello y window SUBS (__SUBS__ lo pone construir.py; «python construir.py qwen sinsubs» deja el index sin subtítulos para la portada).
+6. Primer render: el cuadro ya no estaba en el cuadro 0 (volaba en «Robaron» = 0,0 s → ahora en «Lisa»); techo vacío arriba (se agregó techo crema y piso más largo); foto de Peruggia, calendario y letrero de Florencia cortados por el borde; el sello LIBRE no se veía (la cámara se iba antes: ahora se queda hasta «miles»); los policías de Florencia entraban tarde (ahora en «llamó»); la cifra y SÍGUENOS se pisaban. Segundo render: el cuadro le tapaba la cara a Peruggia al descolgarlo; tercero, bien.
+7. Revisado: 4 hojas de fotogramas (1 por segundo) sin fallas, revisar_celeste 0 vacíos de 1292, ffmpeg sin errores, 43,07 s, −14,5 LUFS.
+8. Portada con portada.py (escena del render sin subtítulos, subida 300 px). Programado con --probar y después de verdad: viernes 11/12 11:48.

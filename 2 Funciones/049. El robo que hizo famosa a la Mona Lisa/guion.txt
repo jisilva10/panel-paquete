@@ -1,0 +1,12 @@
+# 049. El robo que hizo famosa a la Mona Lisa · París, 1911 - Florencia, 1913
+# Fuentes: 1) Smithsonian Magazine, «The Theft That Made the Mona Lisa a Masterpiece» (NPR, 30/07/2011, y Smithsonian)  2) History.com, Evan Andrews, «The Heist That Made the Mona Lisa Famous» (apoyo: Wikipedia «Vincenzo Peruggia»).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Robaron la Mona Lisa... y por eso hoy es el cuadro más *famoso* del mundo.
+NARRADOR [misterio]: París, mil novecientos once. Vincenzo Peruggia, un vidriero italiano, pasa la noche escondido en el Louvre.
+NARRADOR [confidencial]: En la mañana se pone una bata de empleado, descuelga el cuadro... y sale con él *debajo*.
+NARRADOR [burla]: El museo tardó más de un día en notarlo.
+NARRADOR [tension]: La policía interrogó a Picasso. Al ladrón también lo interrogaron... y le *creyeron*.
+NARRADOR [asombro]: Miles hacían fila para mirar... el *hueco* en la pared.
+NARRADOR [confidencial]: Dos años después, Peruggia la llevó a Florencia para venderla. El comprador llamó a la *policía*.
+NARRADOR [cierre]: Cuando volvió al Louvre, en dos días fueron a verla más de *cien mil* personas.
+NARRADOR [cierre]: Síguenos para más historias así.
