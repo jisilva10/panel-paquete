@@ -1,0 +1,15 @@
+# 051. La ciudad de Ford en la selva · Fordlândia, Pará (Brasil), 1928-1945
+# Fuentes: 1) Wikipedia, «Fordlândia» (consultada 09/12/2026; cita a Greg Grandin y a NPR)  2) American Heritage, Mark Callaghan, «Henry Ford's Bungle in the Jungle» (invierno 2022). Apoyo: Revista Pesquisa FAPESP («A pastoral American scene»), The Henry Ford («Ford Rubber Plantations in Brazil»).
+# La frase de Ford es real (American Heritage y Pesquisa FAPESP): «We are not going to South America to make money, but to help develop that wonderful and fertile land.»
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: Mil novecientos veintiocho. Henry Ford lo dijo clarito... no vamos a Sudamérica a ganar *dinero*.
+NARRADOR [asombro]: Y cumplió. Perdió más de veinte millones de *dólares*.
+NARRADOR [misterio]: Ford quería su propio caucho, para las llantas de sus autos. Y el caucho crece en la *Amazonía*.
+NARRADOR [confidencial]: Así que Brasil le dio un pedazo de selva del tamaño de *Puerto Rico*.
+NARRADOR [burla]: Y ahí levantó un pueblo gringo... casas de madera, golf, piscina, cine. Lo llamó *Fordlandia*.
+NARRADOR [confidencial]: Prohibido el alcohol, prohibido fumar... y en el comedor, avena y duraznos en lata.
+NARRADOR [tension]: En mil novecientos treinta, los obreros se hartaron. Rompieron los relojes de marcar... y persiguieron a los jefes por la selva, hasta que llegó el *ejército*.
+NARRADOR [tension]: ¿Y el caucho? Plantaron los árboles pegaditos... y una plaga les secó las *hojas*.
+NARRADOR [asombro]: Ford nunca pisó su pueblo. En mil novecientos cuarenta y cinco, su nieto se lo vendió a Brasil.
+NARRADOR [cierre]: Y ni una sola gota de ese caucho... llegó a un auto *Ford*.
+NARRADOR [cierre]: Síguenos... la próxima tampoco te la vas a creer.

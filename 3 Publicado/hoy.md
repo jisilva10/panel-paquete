@@ -14,7 +14,7 @@ Candidatas miradas: el robo de la Mona Lisa (Vincenzo Peruggia, 1911), la guerra
 - Por qué: persona con algo loco que hace (y lo que dijo de verdad), barco y agua dan un mundo de papel claro.
 - Fuentes: 1) Wikipedia «Charles Joughin»  2) Encyclopedia Titanica (apoyo: su declaración en la investigación británica, 1912). Tachar en banco.md al elegirla.
 
-## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · La ciudad de Ford en la selva
+## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · La ciudad de Ford en la selva → HECHO: 051 (21:52)
 - Tema: error de millones. Brasil, 1928: Henry Ford compra un pedazo de Amazonía del tamaño de un país chico para sacar caucho para sus llantas; arma un pueblo de Estados Unidos en la selva (casas, golf, comida gringa, ley seca) y los trabajadores se rebelan; las plantas se enferman; en 1945 la vende por una fracción. Nunca dio caucho útil.
 - Por qué: error de millones con giro, Latinoamérica sin repetir lugar, fotos reales del pueblo.
 - Fuentes: 1) Wikipedia «Fordlândia»  2) Smithsonian Magazine / NPR sobre Fordlândia. Tachar en banco.md al elegirla.
