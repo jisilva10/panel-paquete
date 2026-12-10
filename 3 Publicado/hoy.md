@@ -1,24 +1,24 @@
-# Hoy · 11/12/2026
+# Hoy · 12/12/2026
 
-Las 3 historias del día, de 3 temas distintos (crimen · persona increíble · error de millones). Tres lugares distintos (París/Florencia 1911-1913, el Atlántico 1912, la Amazonía de Brasil 1928).
-La armó la tarea 1 el 09/12 (video 1 del 11/12, en cola con adelanto). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 tarde (~15:30), video 3 noche tarde (~21:45).
-Candidatas miradas: el robo de la Mona Lisa (Vincenzo Peruggia, 1911), la guerra anglo-zanzibariana de 38 minutos (1896), la batalla de Karánsebes (1788, fuentes flojas), Charles Joughin (el panadero del Titanic), Fordlândia, el boleto de lotería de Ohio por error (corta), el «chupacabra» de San Diego (no es nada), la astronauta del maratón en el espacio (no ha pasado), la muñeca «poseída» de Bolivia (no: religioso/paranormal), la estatua de Cristiano en China (floja). Noticias de esta semana flojas para historia: no hay noticia/tendencia este día.
+Las 3 historias del día, de 3 temas distintos (golpe/estafa · persona increíble · inventos y ciencia). Tres lugares distintos (París 1879-1902, la selva de Perú 1971, Estados Unidos en la II Guerra 1940-1944).
+La armó la tarea 1 el 10/12 (video 1 del 12/12, en cola con adelanto). Franjas del laboratorio: video 1 noche (~19:00), video 2 mañana (~08:30), video 3 mediodía (~12:00).
+Candidatas miradas: Thérèse Humbert y la caja fuerte vacía, Juliane Koepcke (cayó de un avión en la Amazonía peruana), el proyecto Paloma de B. F. Skinner (palomas que guiaban bombas), Tiririca (el payaso más votado de Brasil, 2010), Bosco (el perro alcalde de Sunol, 1981), el cañón «Cristiano» que Paraguay reclama a Brasil (no: hecho con campanas de iglesias, roza lo religioso), la estatua de Cristiano Ronaldo en China (floja), el «chupacabra» de San Diego (era un mapache con sarna), los gorilas que hacen escalera (corta), el pez de 130 años de Montana (corta). Noticias de esta semana flojas para historia: no hay noticia/tendencia este día.
 
-## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · El robo que hizo famosa a la Mona Lisa
-- Tema: crimen. París, lunes 21/08/1911: Vincenzo Peruggia, un vidriero italiano que había trabajado en el Louvre, pasa la noche escondido en un armario, sale con la bata blanca de los empleados, descuelga la Mona Lisa y se va con ella bajo la bata. El museo tarda más de un día en notar que falta. Interrogan a Picasso y encierran al poeta Apollinaire. Peruggia la tiene dos años en su pieza de París; en 1913 la lleva a Florencia para venderla al director de la galería Uffizi, que llama a la policía. Antes del robo casi nadie fuera del mundo del arte hablaba de ella; después, millones hicieron fila para ver el hueco en la pared.
-- Por qué: personaje pícaro en Europa (lo que gana), giro fuerte (el robo la hizo famosa), fotos reales del hueco, de Peruggia y de los diarios.
-- Fuentes: 1) Wikipedia «Mona Lisa» (sección robo) / «Vincenzo Peruggia»  2) Smithsonian Magazine, «The Theft That Made the Mona Lisa a Masterpiece» (apoyo: NPR, 2011).
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · La caja fuerte que nadie abrió
+- Tema: golpe/estafa. París, 1879-1902: Thérèse Humbert, hija de campesinos, dice que salvó en un tren a un millonario estadounidense, Robert Crawford, y que este le dejó una herencia enorme, guardada en una caja fuerte que no se puede abrir hasta que se resuelva un pleito con los «sobrinos» (sus propios hermanos disfrazados). Con la caja de garantía pide prestado durante unos 20 años y vive como reina en la avenida de la Grande-Armée. En mayo de 1902 un tribunal manda abrir la caja frente a una multitud: adentro, un ladrillo y una moneda de medio penique. Crawford nunca existió. La atraparon en Madrid en diciembre de 1902: cinco años de trabajos forzados.
+- Por qué: estafa europea con personaje pícaro (lo que gana), giro enorme y visual (la caja abierta), fotos y grabados reales de 1902.
+- Fuentes: 1) Wikipedia «Thérèse Humbert»  2) Atlas Obscura, «The Parisian Fraudster With Complicated Tales of Imaginary Millionaires» (apoyo: diarios de 1902 en Papers Past).
 
-## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · ~~El panadero que no se congeló~~ → HECHO: 050. El jinete que ganó muerto (historia absurda; Joughin chocó con ya_hecho por «Titanic», ya salió en 024)
-- Tema: persona increíble. Charles Joughin, jefe de panaderos del Titanic (1912): tiró sillas al agua para que flotaran, tomó whisky, fue de los últimos en salir del barco (dijo que bajó «como en un ascensor» sin mojarse la cabeza) y aguantó unas dos horas en el agua helada hasta un bote volcado. Vivió hasta 1956.
-- Por qué: persona con algo loco que hace (y lo que dijo de verdad), barco y agua dan un mundo de papel claro.
-- Fuentes: 1) Wikipedia «Charles Joughin»  2) Encyclopedia Titanica (apoyo: su declaración en la investigación británica, 1912). Tachar en banco.md al elegirla.
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 08:30) · La chica que cayó del cielo a la selva
+- Tema: persona increíble. Perú, 24/12/1971: el vuelo 508 de LANSA se parte por un rayo sobre la Amazonía. Juliane Koepcke, 17 años, cae unos 3 km amarrada a su asiento y sobrevive con una clavícula rota. Camina 11 días sola por la selva siguiendo un arroyo (como le había enseñado su papá) hasta que unos madereros la encuentran. Fue la única sobreviviente de 92. Hoy es bióloga.
+- Por qué: persona increíble con lo que dijo de verdad (entrevistas y su libro), Latinoamérica menos sabida, fotos reales y el documental de Herzog.
+- Fuentes: 1) Wikipedia «LANSA Flight 508» / «Juliane Koepcke»  2) BBC (entrevista 2012, «How I fell 2 miles from a plane and survived»). No decir nada de la madre que ella no haya contado.
 
-## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · La ciudad de Ford en la selva → HECHO: 051 (21:52)
-- Tema: error de millones. Brasil, 1928: Henry Ford compra un pedazo de Amazonía del tamaño de un país chico para sacar caucho para sus llantas; arma un pueblo de Estados Unidos en la selva (casas, golf, comida gringa, ley seca) y los trabajadores se rebelan; las plantas se enferman; en 1945 la vende por una fracción. Nunca dio caucho útil.
-- Por qué: error de millones con giro, Latinoamérica sin repetir lugar, fotos reales del pueblo.
-- Fuentes: 1) Wikipedia «Fordlândia»  2) Smithsonian Magazine / NPR sobre Fordlândia. Tachar en banco.md al elegirla.
+## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · Las palomas que iban a guiar bombas
+- Tema: inventos y ciencia. Estados Unidos, 1940-1944: el psicólogo B. F. Skinner entrena palomas para picotear la imagen del blanco dentro de la punta de una bomba y así guiarla (proyecto Pigeon / Orcon). Funcionaba en las pruebas; el ejército lo canceló en 1944. Se revivió en 1948 y se canceló otra vez en 1953. Skinner dijo después que el problema fue que nadie los tomaba en serio.
+- Por qué: invento absurdo que funcionaba, tono chistoso, fotos y clips reales del aparato (Smithsonian, archivo).
+- Fuentes: 1) Wikipedia «Project Pigeon»  2) Smithsonian (National Museum of American History, el cono de la bomba). Solo frases reales de Skinner (su artículo «Pigeons in a Pelican», 1960).
 
 ## Reservas
-- historia absurda · La guerra que duró 38 minutos (Zanzíbar, 27/08/1896) · Wikipedia «Guerra anglo-zanzibariana» + Guinness World Records / BBC. (Ojo: si sale el #2 Joughin, también británico: no la misma fecha.)
-- noticia/tendencia · buscar el mismo día algo de esta semana con dos medios.
+- política · El payaso más votado de Brasil (Tiririca, 2010: «¿qué hace un diputado? No sé, vota por mí y te cuento») · Wikipedia «Tiririca» + BBC Brasil. Ojo: parecido a 043 (protesta en Brasil): contarlo distinto.
+- historia absurda · El perro que fue alcalde (Bosco, Sunol, California, 1981-1994) · Wikipedia «Bosco (dog)» + Los Angeles Times.
