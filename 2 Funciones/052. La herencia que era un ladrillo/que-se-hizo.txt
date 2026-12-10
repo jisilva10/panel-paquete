@@ -1,0 +1,90 @@
+QUÉ SE HIZO · 052. La herencia que era un ladrillo
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 052
+Título: La herencia que era un ladrillo
+Nombre en el panel: 052. La herencia que era un ladrillo
+Creado: 2026-12-10
+Hora programada: 2026-12-12 19:12 (Ecuador · sábado) · franja noche (18-20), sugerida 19:00
+Duración (s): 37.6
+Tipo: golpe/estafa
+Tema en una frase: Thérèse Humbert (Teresa), hija de campesinos franceses, contó en 1879 que en un tren le salvó la vida a un millonario estadounidense, Robert Crawford, que le dejó su herencia guardada en una caja fuerte hasta que se terminara un juicio con sus «sobrinos»; con la caja de garantía le prestaron en París unos 50 millones de francos durante unos 20 años; en 1902 un juez mandó abrirla y adentro había un ladrillo y una moneda inglesa; Crawford nunca existió y los «sobrinos» eran sus propios hermanos (los atraparon en Madrid en diciembre de 1902: cinco años de trabajos forzados; eso no entró al guion).
+Por qué debería enganchar: estafa europea con personaje pícaro (golpe/estafa y Europa van ganando) y un giro visual enorme: la caja abierta con un ladrillo. El gancho en «tú» pone al público en el lugar del que prestó la plata.
+Fuentes: 1) Wikipedia «Thérèse Humbert» (en/fr; la fr dice «une brique et une pièce d'un penny»)  2) Edwardian Promenade, «L'Affaire Humbert» (50 millones de francos; «a brick and an English halfpenny») · apoyo: Atlas Obscura y diarios de 1902 (Papers Past). Ojo: la Wikipedia en inglés hoy dice otra cosa del contenido (diarios viejos, un botón y una moneda italiana, sin cita); se usó lo que coincide en dos fuentes.
+
+== TEXTO ==
+Primera palabra: Mil (año: «Mil novecientos dos»)
+Gancho (primera frase, literal): «Mil novecientos dos. Le prestaste tu fortuna a esta mujer... y hoy, por fin, abren su caja fuerte.»
+Tipo de gancho: tú (segunda persona) (PRUEBA)
+Estructura: gancho en 1902 en el salón: la caja encadenada, Teresa y dos acreedores enojados, uno levanta su pagaré en «prestaste» (0-6.7 s) · hoja → 1879, el vagón de tren: Teresa le da sales al millonario que se desmaya (se pone verde), aparece un billete de dólar en «millonario» (7-12.3 s) · hoja → la caja abierta, el testamento vuela adentro, se cierra y se encadena en «encerrada» (12.4-15.8 s) · hoja → el banco: bolsas de francos que se apilan y el sello «50 MILLONES» en «cincuenta» (16-20.7 s) · hoja → vuelve 1902: el juez señala, caen las cadenas en «abrirla», se abre la puerta y la cámara se mete en la caja: un ladrillo (crece en «ladrillo») y una moneda que gira (20.9-26.3 s, GIRO) · se aleja: el millonario aparece sobre la caja y se rompe en dos en «existió»; los «sobrinos» con bigotes postizos que se caen en «hermanos», al lado la portada de Le Petit Journal (26.4-32.3 s) · llamado: plano abierto, Teresa guiña (32.5-37.6 s)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (empieza el día que abren la caja, vuelve 20 años, regresa a la caja)
+Giros (cuántos y cuáles): 1 (la caja tenía un ladrillo) + remate (el millonario no existía y los sobrinos eran sus hermanos)
+Narrador en: tercera persona (solo el gancho en «tú»)
+Personajes que hablan: solo narrador. La base pedía «narrador + frase real», pero de Thérèse Humbert no hay ninguna frase literal confiable en las fuentes: se dejó solo narrador para no inventarle nada.
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «El millonario nunca existió... y los sobrinos que le peleaban la herencia eran sus propios hermanos.» + llamado «Síguenos. Aquí todas las historias son reales.»
+Palabras totales: 82
+Emociones usadas en la voz: misterio, confidencial, asombro, burla, tension, cierre, confidencial
+Ritmo de la voz: medio
+Velocidad de la voz: 1.12
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de interiores de papel, de izquierda a derecha: el VAGÓN de tren de 1879 (madera, ventana grande con el campo y postes que corren, maleta arriba, letrero 1879 en el vidrio) · el SALÓN de París (papel tapiz rojo con rombos dorados, zócalo de madera, ventana con cortinas, lámpara de araña, la caja fuerte verde «CRAWFORD» al centro, letrero PARÍS 1902 que baja del techo) · el BANCO (columnas de mármol, letrero «BANQUE» en Rye, mostrador).
+Lugares y cómo se entra a cada uno: los cambios de lugar van escondidos detrás de una HOJA DE PAPEL de cuaderno (rayada, margen rojo, borde rasgado) que cruza la pantalla de derecha a izquierda en 0,8 s; a los 0,4 s tapa todo y ahí cambia la cámara. 4 hojas (≈6.6, 12.1, 15.6 y 20.5 s). Dentro de cada lugar, paneo suave; en el giro la cámara se mete en la caja (zoom ×2,5).
+Personajes dibujados (y a quién se parecen): Teresa (pelo castaño oscuro recogido, sombrero negro grande con flor rosa y pluma blanca, vestido azul oscuro con cuello de encaje: como en su retrato de La Vie illustrée), el millonario inventado (barba blanca, sombrero de copa), dos acreedores de sombrero de copa y bigote, el juez (toga negra, babero blanco, gorro con franja dorada), el banquero, los dos «sobrinos» (iguales a Teresa, con bigotes postizos negros).
+Fotos reales (cuántas, de dónde, en qué segundo): 4, todas de Wikimedia Commons, se levantan del suelo en un palito con cinta y fuente chiquita: retrato de La Vie illustrée c. 1902 («mujer», 3.2-7.4 s) · dibujo de Paul Renouard 1903 («Teresa», 8.4-13 s) · caricatura de Albert Guillaume 1902 «Le concours Lépine» (16-18.2 s) · portada de Le Petit Journal del 11/01/1903 (la familia Humbert detenida llega a París; 29-33 s). Mezcla: foto que se levanta + el diario.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): ninguno (1902: no hay película de la caja).
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...» ni «:».
+Música (cuál y a qué volumen): historia.mp3 al 32 % con sidechain a la voz, sale en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0 s), carton-pone (letrero, 0.35 s), papel-swish en cada una de las 4 hojas, papel-aletea (testamento), metal (cadenas en «encerrada»), pop (bolsas en «prestaron»), golpe-seco (sello en «cincuenta»), metal (caen las cadenas en «abrirla»), subdrop («ladrillo»), pop («moneda»), papel-aletea (el millonario se rompe en «existió»).
+Audio original de los clips: no (no hay clips).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): hoja de papel que pasa (PRUEBA) cada 4-5 s (cortes tranquilos); paneo suave con respiración; el tren se mece; zoom dentro de la caja en «Adentro».
+El primer segundo (qué se ve y qué se mueve): el salón con la caja encadenada, Teresa sonriendo y dos acreedores que gritan y saltan; el letrero «PARÍS 1902» baja del techo y la cámara ya se mueve.
+Portada (escena y titular): el clímax (22.5 s): la caja abierta con el ladrillo y la moneda, el juez enojado a la derecha y el sombrero de Teresa a la izquierda; placas «LE PRESTARON 50 MILLONES» (amarilla) y «POR UNA CAJA CON UN LADRILLO» (tinta). portada_ms 22500.
+Texto de la publicación: cifra · «50 millones de francos prestados por una caja fuerte que guardaba un ladrillo» / «París, 1902: Crawford nunca existió.» + fuentes + #estafa #paris #historiasreales #ladrillo #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: duracion, gancho, transicion
+Historia: Tema: golpe/estafa · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
+Texto: ★ Tipo de gancho: tú (segunda persona) · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: pide seguir
+Edición y sonido: ★ Transición: hoja de papel que pasa · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 30-40 s · Pausas de la voz: medio · Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): el personaje pícaro europeo que engaña a gente rica (004 Lustig, 013 Poyais), cierre «dato que remata», primera palabra año (base), portada del clímax con dos afirmaciones, 4 reales.
+Lo nuevo que se probó en este video:
+- duracion · 50-60 s → 30-40 s (37,6 s, 82 palabras) · 30-40 tiene 0,67 con solo 2 videos: ver si el corto se ve entero y se repite.
+- gancho · final primero → tú (segunda persona) («Le prestaste tu fortuna a esta mujer») · solo 1 video lo probó: poner al público como el que prestó la plata.
+- transicion · cámara entra por un objeto → hoja de papel que pasa (4 hojas de cuaderno que cruzan la pantalla) · solo 1 video (0,29): probarlo bien hecho, con cortes tranquilos.
+Cambios de la base (no son pruebas): voces «narrador + frase real» → solo narrador (no hay frase real de ella) y audio real «no» (no hay clips de 1902).
+Hipótesis (qué espero que pase): más retención que los de 55-60 s (se ve entero y se repite); la caja con el ladrillo es tan visual que los compartidos suben; la hoja que pasa puede sentirse más lenta que entrar por un objeto.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 052. La herencia que era un ladrillo
+# Fuentes: 1) Wikipedia «Thérèse Humbert» (es/fr/en: la herencia Crawford de 1879, unos 20 años de préstamos, la caja abierta por orden del juez en 1902 con un ladrillo y una moneda de un penique, los hermanos como «sobrinos», Madrid diciembre 1902, cinco años)  2) Edwardian Promenade, «L'Affaire Humbert» (50 millones de francos prestados; «a brick and an English halfpenny») · apoyo: Atlas Obscura y diarios de 1902 (Papers Past)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+NARRADOR [misterio]: Mil novecientos dos. Le prestaste tu fortuna a esta mujer... y hoy, por fin, abren su caja fuerte.
+NARRADOR [confidencial]: Veinte años antes, Teresa contó que en un tren le salvó la vida a un millonario americano.
+NARRADOR [asombro]: Y que él le dejó su herencia... encerrada en esa caja.
+NARRADOR [burla]: Con la caja de garantía, en París le prestaron unos *cincuenta* millones de francos.
+NARRADOR [tension]: Hasta que un juez mandó abrirla. Adentro había... un *ladrillo*. Y una moneda inglesa.
+NARRADOR [cierre]: El millonario nunca existió... y los sobrinos que le peleaban la herencia eran sus propios hermanos.
+NARRADOR [confidencial]: Síguenos. Aquí todas las historias son reales.
+
+== CÓMO SE ARMÓ ==
+1. ya_hecho: Humbert, Koepcke, Skinner, Tiririca, «caja fuerte», palomas: nuevos. Fuentes leídas (Wikipedia en/fr + Edwardian Promenade; Atlas Obscura dio 403).
+2. Voz qwen medio 1.12: la primera versión duró 42,4 s; se quitó «hija de campesinos franceses» y «hasta que terminara un juicio» → 37,6 s. Revisada con faster_whisper (cpu): se entiende todo.
+3. 6 imágenes de Commons (bajadas de a una con pausa); se usaron 4.
+4. plantilla.html nueva entera (tren · salón · banco), con persona() ampliada (pelo, sombrero de dama/copa/juez, barba, vestido, encaje, guiño, frasco, papel), cajaFuerte() con puerta que gira, cadenas y candado, y hojas() para la transición. construir.py: 14 efectos, sin clips.
+5. Primer vistazo (snapshot): zoom demasiado cerca (Teresa y letreros cortados), el testamento entraba con la puerta cerrada, el brazo del juez y el sombrero estorbaban dentro de la caja, el banco se asomaba detrás del salón. Arreglos: zoom ×1,2 con el piso siempre justo encima de los subtítulos, la puerta se cierra después del testamento, Teresa más a la izquierda, el juez baja el brazo, fondos sin solaparse.
+6. 2 renders; el segundo solo para abrir la cámara del final (el segundo «sobrino» quedaba cortado). Hojas de fotogramas revisadas todas, revisar_celeste: 0 vacíos, ffmpeg sin errores, 37,6 s, −14,2 LUFS.
+7. Portada: index.html con subs() comentado + hyperframes snapshot en 22.5 s; portada.py sin limpio.png.

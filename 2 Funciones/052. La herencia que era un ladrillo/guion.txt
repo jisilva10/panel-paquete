@@ -1,0 +1,11 @@
+# 052. La herencia que era un ladrillo
+# Fuentes: 1) Wikipedia «Thérèse Humbert» (es/fr/en: la herencia Crawford de 1879, unos 20 años de préstamos, la caja abierta por orden del juez en 1902 con un ladrillo y una moneda de un penique, los hermanos como «sobrinos», Madrid diciembre 1902, cinco años)  2) Edwardian Promenade, «L'Affaire Humbert» (50 millones de francos prestados; «a brick and an English halfpenny») · apoyo: Atlas Obscura y diarios de 1902 (Papers Past)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+NARRADOR [misterio]: Mil novecientos dos. Le prestaste tu fortuna a esta mujer... y hoy, por fin, abren su caja fuerte.
+NARRADOR [confidencial]: Veinte años antes, Teresa contó que en un tren le salvó la vida a un millonario americano.
+NARRADOR [asombro]: Y que él le dejó su herencia... encerrada en esa caja.
+NARRADOR [burla]: Con la caja de garantía, en París le prestaron unos *cincuenta* millones de francos.
+NARRADOR [tension]: Hasta que un juez mandó abrirla. Adentro había... un *ladrillo*. Y una moneda inglesa.
+NARRADOR [cierre]: El millonario nunca existió... y los sobrinos que le peleaban la herencia eran sus propios hermanos.
+NARRADOR [confidencial]: Síguenos. Aquí todas las historias son reales.
