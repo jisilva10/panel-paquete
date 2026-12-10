@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-09 03:11
+# Ganadores · 2026-12-10 03:11
 
-36 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+39 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.928
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.934
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.923
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.929
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 013. El país que nunca existió · puntaje 0.827
+### 013. El país que nunca existió · puntaje 0.832
 - Palancas:
   Modo: explorar · Pruebas: portada_escena, gancho, reales
   Historia: Tema: golpe/estafa · Época: antes de 1900 · Dónde pasó: Europa · Tono: indignante
@@ -69,28 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 019. La ola de melaza que arrasó Boston · puntaje 0.281
-- Palancas:
-  Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
-  Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: ★ Transición: hoja de papel que pasa · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
-  Publicación: Hora de subida: mediodía (11-13)
-- Tipo: historia absurda
-- Tema en una frase: El 15 de enero de 1919, en el North End de Boston, reventó un tanque de 15 m con 8,7 millones de litros de melaza; una ola de unos 8 m a 56 km/h se llevó casas, caballos y dobló el tren elevado; murieron 21 personas. La empresa (USIA) dijo que unos anarquistas pusieron una bomba; tras 3 años de audiencias el auditor Hugh Ogden la declaró responsable (1925): el tanque goteaba tanto que lo pintaron de marrón para esconderlo, nunca lo llenaron de agua para probarlo y la obra la dirigió el tesorero, sin experiencia en ingeniería. Pagó 628.000 dólares. Durante décadas, en los días de calor, el barrio olía a melaza.
-- Duración (s): 54.7
-- Primera palabra: Esta
-- Tipo de gancho: dato imposible
-- Estructura: gancho (0-3.7 s, flash-forward de la ola en la calle) · Boston 1919 y el tanque (3.9-12.3 s) · revienta y la ola (12.4-20.8 s) · 21 muertos (20.9-22.8 s) · VERSIÓN 1, la bomba (23.0-29.2 s) · el juicio de 3 años y la otra versión (29.3-32.7 s) · VERSIÓN 2: goteaba y lo pintaron (33.0-37.9 s) · nunca lo probaron, el tesorero (38.0-43.9 s) · el fallo, 628.000 dólares (44.1-47.6 s) · cierre, el olor (47.8-53.2 s) · final quieto hasta 54.7 s
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): dato que remata
-- Frase de cierre (literal): «Y durante décadas, en los días de calor... el barrio todavía olía a melaza.»
-- Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
-- Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
-
-### 028. El baile que no paró · puntaje 0.225
+### 028. El baile que no paró · puntaje 0.245
 - Palancas:
   Modo: explorar · Pruebas: velocidad, gancho, musica
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: suspenso
@@ -111,7 +90,7 @@
 - Mundo (lugar de papel): una sola calle de Estrasburgo: casas de entramado en papel al fondo (parallax), adoquines, cielo gris azulado; todo en un solo mundo continuo con muralla y puerta al final
 - Portada (escena y titular): el clímax (32,6 s: autoridad y músicos con notas) · «NADIE PUDO PARAR» / «¿QUÉ LOS HIZO BAILAR?» (afirmación + pregunta, sin número)
 
-### 035. El socio que vendió Apple por 800 dólares · puntaje 0.128
+### 035. El socio que vendió Apple por 800 dólares · puntaje 0.136
 - Palancas:
   Modo: explorar · Pruebas: musica, portada_titular, llamado
   Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
@@ -132,25 +111,46 @@
 - Mundo (lugar de papel): una sola calle de papel que va de California al desierto de Nevada, de izquierda a derecha: edificio de Atari (letrero ATARI en Rye, cartel CALIFORNIA 1976) → casa con garaje (portón que sube; dentro, paredes de madera, repisa y la mesa con la placa verde y la pantallita) → tienda BYTE SHOP (vitrina y reloj) → casa de Wayne con su auto amarillo → edificio SUBASTA con arco rojo → torre de vidrio → arena, cactus, montañas rojizas y la casita de Pahrump. Cerros verdes lejos (parallax 0,5) que se vuelven rojizos; cielo celeste que se vuelve atardecer en el desierto. Vereda gris y calle con líneas delante (tapa los palitos).
 - Portada (escena y titular): el clímax de la venta (segundo 33.2: Wayne frente a su casa con los cheques de $800 y $1.500 y el 10 % arriba; snapshot con window.SUBS = false); PRUEBA «cifra gigante»: placa amarilla «VENDIÓ SU PARTE DE APPLE POR» y debajo la cifra «$800» en placa tinta de 280 px (PORTADA_CIFRA=1 en portada.py). portada_ms 33200.
 
+### 039. El hombre que se nombró emperador · puntaje 0.116
+- Palancas:
+  Modo: explorar · Pruebas: gancho, musica, ritmo
+  Historia: Tema: persona increíble · Época: antes de 1900 · Dónde pasó: EE. UU. · Tono: chistoso
+  Texto: ★ Tipo de gancho: cifra gigante · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: triste · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: dramatico · Velocidad de la voz: 1.07 · Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: mediodía (11-13)
+- Tipo: persona increíble
+- Tema en una frase: Joshua Norton, comerciante rico de San Francisco, lo perdió todo al tratar de acaparar el arroz (1852-1856); en 1859 llevó una carta al Daily Evening Bulletin y se proclamó emperador de Estados Unidos; el diario la publicó como chiste, él ordenó disolver el Congreso (nadie obedeció), la ciudad le siguió el juego (restaurantes que aceptaban sus billetes), un guardia lo arrestó por loco en 1867 y el jefe de policía lo soltó y le pidió disculpas; desde entonces los policías lo saludaban. Murió pobre en 1880 y unas 10.000 personas fueron a despedirlo. Pidió un puente a Oakland: existe desde 1936.
+- Duración (s): 59.9
+- Primera palabra: Este
+- Tipo de gancho: cifra gigante (PRUEBA)
+- Estructura: gancho con el billete real y la etiqueta HOY VALE +$10.000, Norton sube con «emperador» (0-5.6 s) · la cámara entra por el retrato del billete al puerto de 1852: Norton rico con chistera, bolsas de plata, sacos de ARROZ (5.6-13.2 s) · juicio (mazo ¡TOC!), EMBARGADO, QUIEBRA, Norton sin sombrero (13.2-17.6 s) · el Daily Evening Bulletin de 1859: Norton de uniforme con la carta, la fachada se levanta, la foto real se levanta en «emperador» (17.6-23.8 s) · los editores se ríen, el decreto vuela al Capitolio (23.8-29.2 s) · el decreto se cae, el guardia del Capitolio bosteza; vecinos que hacen reverencia y el restaurante donde el mozo acepta su billete (29.2-35.3 s) · la calle: el guardia lo esposa, vecinos enojados, el jefe lo suelta y se inclina (35.3-42.4 s) · dos policías lo saludan (42.4-45.5 s) · atardecer: la tapa real de The Wasp, sombrero y 5 monedas, LO DESPIDEN 10.000 y la multitud en las lomas (45.5-51.1 s) · la bahía: el puente de papel se arma hasta Oakland, Norton saluda, el noticiero de 1936 se levanta (51.1-59.9 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: dramatico (PRUEBA)
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Pero una de sus órdenes sí se cumplió... el puente hasta Oakland. Existe desde mil novecientos treinta y seis.»
+- Mundo (lugar de papel): un solo San Francisco de papel con colinas de casitas al fondo, calle de tierra y vereda de madera delante (lisa, nada que estorbe), que termina en la bahía: subastas (BILL) → puerto con agua y barco → casa de Norton → Daily Evening Bulletin → el Capitolio en su loma → restaurante → Palace Hotel y saloon → el banco del funeral → la bahía con el puente y Oakland enfrente.
+- Portada (escena y titular): la cara de Norton delante del RESTAURANTE con el mozo (segundo 33.9, sin subtítulos, escena subida 220 px para que las placas queden debajo de las caras); placas «SE NOMBRÓ EMPERADOR» (amarilla) y «¿Y LE HICIERON CASO?» (tinta). portada_ms 33900.
+
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.81) · peor «026. El mundo que estuvo 12 años a la vista» (0.431)
-- historia absurda: 3 piezas · mejor «010. El pollo que vivió sin cabeza» (0.516) · peor «028. El baile que no paró» (0.225)
-- persona increíble: 5 piezas · mejor «033. Los cinco misiles que no existían» (0.711) · peor «024. La mujer que sobrevivió a tres barcos» (0.347)
-- error de millones: 4 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.714) · peor «035. El socio que vendió Apple por 800 dólares» (0.128)
-- golpe/estafa: 4 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.923) · peor «022. El falsificador que pintó para salvarse» (0.626)
-- política: 5 piezas · mejor «008. El primer ministro que se fue a nadar» (0.667) · peor «017. El hombre que fue presidente 45 minutos» (0.327)
-- crimen: 4 piezas · mejor «032. El preso que se fue por la ducha» (0.728) · peor «025. La entrevista que costó 6.300 millones» (0.349)
-- inventos y ciencia: 3 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.928) · peor «016. La nave que salvaron con cinta» (0.359)
-- latinoamérica: 4 piezas · mejor «002. El presidente que enterró su pierna» (0.611) · peor «036. El partido que acabó en guerra» (0.377)
+- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.817) · peor «014. El jefe que volvió en 11 días» (0.451)
+- historia absurda: 3 piezas · mejor «010. El pollo que vivió sin cabeza» (0.539) · peor «028. El baile que no paró» (0.245)
+- persona increíble: 6 piezas · mejor «033. Los cinco misiles que no existían» (0.734) · peor «039. El hombre que se nombró emperador» (0.116)
+- error de millones: 4 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.721) · peor «035. El socio que vendió Apple por 800 dólares» (0.136)
+- golpe/estafa: 5 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.929) · peor «037. El zapatero que se hizo capitán» (0.395)
+- política: 5 piezas · mejor «008. El primer ministro que se fue a nadar» (0.694) · peor «017. El hombre que fue presidente 45 minutos» (0.356)
+- crimen: 4 piezas · mejor «032. El preso que se fue por la ducha» (0.749) · peor «025. La entrevista que costó 6.300 millones» (0.36)
+- inventos y ciencia: 4 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.934) · peor «016. La nave que salvaron con cinta» (0.375)
+- latinoamérica: 4 piezas · mejor «002. El presidente que enterró su pierna» (0.632) · peor «036. El partido que acabó en guerra» (0.401)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 045. El hombre que perdió 25 días en una cueva
+- 043. La rinoceronte más votada
+- 044. El servidor que nadie actualizó
 - 041. Los abuelos que vaciaron una bóveda
 - 042. La guerra que se ganó un balde
 - 040. El cirujano que nunca estudió medicina
-- 037. El zapatero que se hizo capitán
-- 039. El hombre que se nombró emperador
-- 038. El físico que metió la cabeza en un acelerador

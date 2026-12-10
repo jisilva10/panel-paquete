@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-10 (día 17 · lo escribió la tarea 1, que hace el video 1 del 12/12)
+- 39 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,93, 004 Lustig 0,93 y 013 Poyais 0,83. Entraron las del 07/12: 038 Bugorski 0,47 (TikTok 598, lo mejor fue TikTok), 037 Voigt/Köpenick 0,40 (IG 1.239 y YT 1.100, pero TikTok 175) y **039 Norton 0,12, el nuevo último** (IG 201, retención 30 %).
+- 039 juntó gancho «cifra gigante» (un billete) + música triste + ritmo dramático: las tres pruebas bajaron. Música triste ya va 0,18 con 2 videos y ritmo dramático 0,38 con 3: se descartan para la base. Un gancho que empieza por un objeto (billete) y no por lo que hizo la persona no engancha.
+- 037 (estafa europea con personaje pícaro) rindió bien en IG y YT pero no en TikTok: los subtítulos palabra por palabra (0,42 con 2) no ayudan. 038 con nombre propio de primera palabra quedó en el medio (0,42).
+- Base de hoy: primera palabra «año o número» (0,84), desarrollo «final primero», 1 giro, «narrador + frase real», «pide seguir», cortes tranquilos. El 12/12 abre probando 30-40 s (0,67 con 2), gancho en «tú» y transición «hoja que pasa».
+
 ## 2026-12-09 (día 16 · lo escribió la tarea 1, que hace el video 1 del 11/12)
 - 36 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,93, 004 Lustig 0,92 y 013 Poyais 0,83. Entraron las del 06/12: 034 lechuga contra Liz Truss 0,49 (bien en IG, 1.489), 036 partido Honduras-El Salvador 0,38 y **035 Ronald Wayne/Apple 0,13, el nuevo último** (IG 223, retención 29 %).
 - 035 tenía música chistosa, titular nuevo y llamado: la historia es conocida y no hay nadie que engañe ni haga algo loco (un señor que vendió barato). Se confirma: sin personaje pícaro o acción loca, IG no lo empuja. «Error de millones» baja a 0,44.
