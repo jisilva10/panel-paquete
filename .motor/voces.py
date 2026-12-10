@@ -50,7 +50,8 @@ VOZ_QWEN = {
   'SWIGERT': 'Astronauta estadounidense de treinta y ocho años hablando español con leve acento, voz firme y tranquila por la radio, como un piloto que avisa una emergencia sin perder la calma',
   'LADRON': 'Hombre joven francés de unos treinta y cinco años hablando español, voz baja y apagada, de alguien que confiesa algo ante un juez',
   'LASCURAIN': 'Abogado mexicano de cincuenta y seis años, de 1913, voz grave, educada y formal, dolido y amargo, como quien escribe una carta confesando que lo traicionaron',
-  'YEGUA': 'Voz caricaturesca de una yegua de carreras que habla: joven, aguda y con energía, un poco relinchada, inocente y orgullosa',
+  'JULIANE': 'Chica de diecisiete años, peruana de padres alemanes, hablando español latinoamericano, voz joven y suave, aturdida y en voz baja, como quien recién despierta y no puede creer que está viva',
+  'YEGUA':'Voz caricaturesca de una yegua de carreras que habla: joven, aguda y con energía, un poco relinchada, inocente y orgullosa',
 }
 PAUSA = {'...': R['silencio'], ',': 0.10, '.': 0.24, ':': 0.24, '?': 0.24, '!': 0.22}
 

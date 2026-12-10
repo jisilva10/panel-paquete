@@ -1,0 +1,93 @@
+QUÉ SE HIZO · 053. La chica que cayó del cielo
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 053
+Título: La chica que cayó del cielo
+Nombre en el panel: 053. La chica que cayó del cielo
+Creado: 2026-12-10
+Hora programada: 2026-12-12 08:42 (Ecuador · sábado) · franja mañana (7-10), sugerida 08:30
+Duración (s): 51.8
+Tipo: persona increíble
+Tema en una frase: Perú, Nochebuena de 1971: un rayo parte el Lockheed Electra de LANSA (Lima-Pucallpa); Juliane Koepcke, 17 años, cae unos 3 km amarrada a su fila de asientos, despierta al otro día con la clavícula rota, camina sin lentes y con un solo zapato por un arroyo hasta un río y una choza, y al día 11 la encuentran unos madereros que creen que es una diosa del agua; de 92 personas, fue la única que sobrevivió. Hoy es bióloga y dirige la reserva Panguana en esa selva.
+Por qué debería enganchar: «cayó 3 km de un avión y salió caminando» se entiende en el primer segundo; persona increíble latinoamericana; frase real de ella; fotos y clips reales de ella joven y hoy.
+Fuentes: 1) Wikipedia «Juliane Koepcke» y «LANSA Flight 508»  2) BBC News Magazine, «Juliane Koepcke: How I survived a plane crash» (24/03/2012, en sus palabras) · apoyo: Wings of Hope (Werner Herzog, 1998) y El Comercio (video desde Panguana). Ojo: la BBC dice que la gasolina se la echó ella; Wikipedia, que los madereros: no entró al guion.
+
+== TEXTO ==
+Primera palabra: Once (número: «Once días»)
+Gancho (primera frase, literal): «Once días sola en la selva... y esta chica de diecisiete años había caído de un avión.»
+Tipo de gancho: final primero (empieza con ella saliendo de la selva el día 11)
+Estructura: gancho en el río junto a la choza: Juliane camina por el agua, letrero «SELVA DEL PERÚ · DÍA 11»; en «chica» se levanta su foto real a los 17 (0-5.7 s) · la cámara entra por la foto → cielo con tormenta, el Electra de LANSA, letrero «PERÚ · NOCHEBUENA 1971»; en «rayo» el rayo y el destello, en «parte» fuego y grieta en el ala (5.7-10.7 s) · entra por la ventanilla → cabina: Juliane (con lentes) y su mamá de la mano, regalos y tortas que vuelan, luz roja en «final» (10.7-14.5 s) · sale por la ventanilla: la banca de tres asientos cae dando vueltas, «3 KM» en «tres», se abre un hueco en las nubes con la selva real (clip de Herzog) (14.5-18.3 s) · entra por el hueco → suelo de la selva: tirada junto a la banca, abre los ojos en «Despierta», se toca el hombro en «rota», se levanta en «piensa» y dice su frase en primer plano (18.3-24.9 s, GIRO: está viva) · camina por el arroyo, primer plano del pie con su única sandalia en «zapato», en «arroyo» se levanta el mapa real del monumento (25-29.9 s) · entra por el mapa → la choza: llega la canoa con 3 madereros en «madereros», se asustan con las manos arriba en «diosa» y ella saluda (29.9-34.7 s) · la cámara sube al cielo de la tarde: 92 estrellas que se prenden en «noventa y dos», se apagan en «Solo» y queda una que brilla en «sobrevivió» (34.7-39 s) · entra por la estrella → Panguana: su foto de 2019 en «Hoy», la ventana se abre con el clip real de ella hoy en «reserva», primer plano en «¿Tú habrías vuelto?» (39.6-46.1 s) · llamado: plano abierto, ella saluda (46.4-51.8 s)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (empieza el día 11 en el río, vuelve a la Nochebuena y regresa a la choza)
+Giros (cuántos y cuáles): 1 (sobrevivió a la caída) + remate (92 a bordo, solo ella)
+Narrador en: tercera persona
+Personajes que hablan: narrador + frase real de Juliane («Sobreviví a un accidente de avión», su primer pensamiento al despertar según la BBC). Las palabras de la mamá («este es el final») las dice el narrador, citando lo que contó Juliane.
+Cierre (estilo): pregunta (PRUEBA)
+Frase de cierre (literal): «Hoy es bióloga, y cuida una reserva en esa misma selva. ¿Tú habrías vuelto?» + llamado «Síguenos, cada día hay una historia real.»
+Palabras totales: 116
+Emociones usadas en la voz: misterio, tension, triste, tension, asombro, asombro (JULIANE), confidencial, tension, conmovido, cierre, confidencial
+Ritmo de la voz: medio
+Velocidad de la voz: 1.00 (PRUEBA; se oyó bien, Whisper entendió todo; «Juliane» sale a la española)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una selva continua del Perú: el río ancho con la choza de palma en palos (motor fuera de borda y bidón), el cielo de tormenta encima con nubes de papel y la copa de la selva como brócoli abajo, el suelo de la selva con troncos, lianas, hojas grandes y rayos de luz, el arroyo bajito, y la estación de Panguana (casa de madera en palos con letrero PANGUANA). La cabina del Electra es el único interior.
+Lugares y cómo se entra a cada uno: 6 entradas por un objeto (destello de papel al cruzar): la foto de Juliane (4.7 s) · la ventanilla del avión (10.1 s) · la ventanilla de la cabina hacia afuera (14.1 s) · el hueco en las nubes (17.7 s) · el mapa del monumento (29.5 s) · la estrella que queda (39 s). Del río al cielo de la tarde, paneo hacia arriba.
+Personajes dibujados (y a quién se parecen): Juliane a los 17 (rubia con flequillo y peinado alto de 1971, vestido corto claro con flores, una sandalia blanca, lentes en el avión y sin lentes después, como en su foto de graduación), su mamá Maria (pelo castaño recogido en moño, blusa verde), tres madereros sin nombre (sombreros de paja), Juliane hoy (pelo corto rubio canoso, lentes finos, chaqueta azul oscuro y collar de perlas verdes, como en la foto de la Cancillería de 2019).
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · Juliane a los 17, foto de su graduación (fotograma de Wings of Hope, Herzog 1998), se levanta en «chica» (2.5-5.7 s) · mapa del monumento a las víctimas del vuelo 508 (fotograma de Wings of Hope) en «arroyo» (29-30 s) · Juliane en 2019 (Wikimedia, Cancillería del Perú, CC BY-SA 2.0) en «Hoy» (39.6-42.3 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · la selva desde el aire (Wings of Hope, 13:24, 4.2 s) por un hueco redondo en las nubes mientras ella cae (15.6-18.3 s) · Juliane hoy hablando en Panguana (El Comercio, YouTube r6Bv96tQZS4, desde 0:18, 4.5 s) por la ventana de la estación que se abre (42.3-46.7 s, después queda quieto el último cuadro). Mezcla: foto que se levanta + ventana + hueco.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...» ni «:».
+Música (cuál y a qué volumen): NINGUNA (PRUEBA «sin música»): solo voz, efectos y el audio real.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0) · carton-pone («chica», foto) · whoosh-cine (entra por la foto) · golpe-grave + subdrop («rayo») · whoosh-grave (sale por la ventanilla, cae) · pop («tres», 3 KM) · whoosh-cine (hueco en las nubes) · pop («zapato») · carton-pone («arroyo», mapa) · papel-swish (llega la canoa) · golpe-seco («diosa», el susto) · whoosh-cine (estrella) · carton-pone («Hoy», foto 2019).
+Audio original de los clips: bajito (35 %): Juliane hablando en Panguana (El Comercio) bajo «reserva en esa misma selva... ¿Tú habrías vuelto?». El clip de Herzog va sin audio.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): cámara que entra por un objeto cada 4-5 s (cortes tranquilos); paneo suave con respiración; en el cielo sigue al avión y se sacude con el rayo; en la caída cae con la banca; primeros planos en la frase de Juliane, en el zapato y en «¿Tú habrías vuelto?».
+El primer segundo (qué se ve y qué se mueve): Juliane caminando por el agua del río, el agua corre, el letrero «DÍA 11» sube del suelo y la cámara ya se mueve.
+Portada (escena y titular): el clímax (16.9 s): Juliane cayendo amarrada a la banca, el «3 KM» y la selva real por el hueco en las nubes; placas «CAYÓ 3 KM DE UN AVIÓN» (amarilla) y «Y SALIÓ VIVA DE LA SELVA» (tinta). portada_ms 16900.
+Texto de la publicación: cifra · «Cayó 3 km de un avión a los 17 años y caminó 11 días sola por la selva del Perú» / «Nochebuena de 1971: de 92 personas, solo ella sobrevivió.» + fuentes + #peru #amazonia #historiasreales #sobreviviente #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: musica, velocidad, cierre
+Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso
+Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · ★ Frase final: pregunta · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: sin música · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · ★ Velocidad de la voz: 1.00 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): gancho final primero y primera palabra número (base), cierre corto y cifra en el texto (004 y 009: dato imposible fácil de entender), portada del clímax con dos afirmaciones, 5 reales mezclados, cámara que entra por objetos, 50-60 s. Para no repetir la forma de 052 (el de hoy): esta vez ritmo serio y de suspenso, y frase real de la protagonista.
+Lo nuevo que se probó en este video:
+- musica · historia (la de siempre) → sin música · solo 1 video la probó (0,14, con otras pruebas a la vez): ver si sin música, con voz más clara y efectos, la historia seria aguanta.
+- velocidad · 1.12 → 1.00 · el 1.00 tiene 0,42 con 2 videos: probarlo en una historia que pide calma y respeto.
+- cierre · dato que remata → pregunta («¿Tú habrías vuelto?») · solo 1 video: ver si una pregunta al público sube comentarios.
+Hipótesis (qué espero que pase): la historia es tan fuerte que la retención se mantiene aunque no haya música; la pregunta final debería traer comentarios («yo no volvería ni loco»); el riesgo es que sin música y a 1.00 se sienta más lento y bajen las vistas completas.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 053. La chica que cayó del cielo
+# Fuentes: 1) Wikipedia «Juliane Koepcke» y «LANSA Flight 508» (24/12/1971, Lockheed Electra de LANSA Lima-Pucallpa, rayo en la tormenta, 92 a bordo y una sola sobreviviente, caída de unos 3.000 m amarrada a su asiento, 17 años, clavícula rota, 11 días sola, siguió un arroyo hasta un río, la encontraron madereros; hoy bióloga y directora de Panguana)  2) BBC News Magazine, «Juliane Koepcke: How I survived a plane crash» (24/03/2012, en sus palabras: la mamá «That is the end, it's all over», «I survived an air crash», un solo zapato y sin lentes, caminó por el arroyo, los hombres creyeron que era una diosa del agua) · apoyo: El Comercio (video desde Panguana) y noticiero peruano de la época.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion, triste, conmovido
+NARRADOR [misterio]: Once días sola en la selva... y esta chica de diecisiete años había caído de un avión.
+NARRADOR [tension]: Nochebuena de mil novecientos setenta y uno. Un rayo parte su avión.
+NARRADOR [triste]: Su mamá le dice, muy tranquila... este es el final.
+NARRADOR [tension]: Y Juliane cae *tres* kilómetros, amarrada a su asiento.
+NARRADOR [asombro]: Despierta al otro día con la clavícula rota, y piensa...
+JULIANE [asombro]: Sobreviví a un accidente de avión.
+NARRADOR [confidencial]: Sin lentes y con un solo zapato, camina por un arroyo.
+NARRADOR [tension]: Hasta que unos madereros la encuentran... y creen que es una diosa del agua.
+NARRADOR [conmovido]: Iban noventa y dos personas. Solo ella sobrevivió.
+NARRADOR [cierre]: Hoy es bióloga, y cuida una reserva en esa misma selva. ¿Tú habrías vuelto?
+NARRADOR [confidencial]: Síguenos, cada día hay una historia real.
+
+== CÓMO SE ARMÓ ==
+1. ya_hecho: Koepcke/LANSA/avión: solo coincidencias falsas («Peruggia», Fordlandia). Era la #2 de hoy.md del 12/12. Fuentes: Wikipedia en (Koepcke y LANSA 508); la BBC 2012 leída con curl (WebFetch bloqueado en bbc.com y theguardian.com).
+2. Voz qwen medio 1.00: 50,6 s a la primera (116 palabras). Se agregó la voz JULIANE a .motor/voces.py. Revisada con faster_whisper small (cpu): se entiende.
+3. Material: yt-dlp de Wings of Hope (primeros 15 min), del noticiero «Perú TV Blanco y Negro» (era un doc de Discovery, no se usó) y de El Comercio; foto 2019 de Wikimedia. Recortes para sacar letreros y logos del clip de El Comercio.
+4. plantilla.html nueva entera (río · cielo · cabina · selva · Panguana) con gente() (pelo rubio 1971, moño, corto, lentes, piernas con una sandalia), avion() que se parte en dos, banca(), portales genéricos (el lugar que viene se ve dentro del objeto y se abre a toda la pantalla). construir.py sin música.
+5. Primer vistazo (snapshots): cielo vacío en el gancho, letrero 1971 cortado, banca que cae tapada y chica, Juliane cortada al despertar, subtítulos encima de Juliane en los primeros planos, canoa bajo el agua, foto y letrero de Panguana fuera de cuadro, rayas por dentro de nubes y copas. Todo arreglado (cámara más baja y con zoom, el piso siempre justo encima de los subtítulos).
+6. 2 renders; el segundo por el letrero «DÍA 11» que se cortaba por la derecha. Hojas de fotogramas revisadas todas, revisar_celeste: 0 vacíos, ffmpeg sin errores, 51,8 s, −14,9 LUFS.
+7. Portada: index.html con SIN_SUBS + hyperframes snapshot en 16.9 s; portada.py sin limpio.png.

@@ -1,0 +1,15 @@
+# 053. La chica que cayó del cielo
+# Fuentes: 1) Wikipedia «Juliane Koepcke» y «LANSA Flight 508» (24/12/1971, Lockheed Electra de LANSA Lima-Pucallpa, rayo en la tormenta, 92 a bordo y una sola sobreviviente, caída de unos 3.000 m amarrada a su asiento, 17 años, clavícula rota, 11 días sola, siguió un arroyo hasta un río, la encontraron madereros; hoy bióloga y directora de Panguana)  2) BBC News Magazine, «Juliane Koepcke: How I survived a plane crash» (24/03/2012, en sus palabras: la mamá «That is the end, it's all over», «I survived an air crash», un solo zapato y sin lentes, caminó por el arroyo, los hombres creyeron que era una diosa del agua) · apoyo: El Comercio (video desde Panguana) y noticiero peruano de la época.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion, triste, conmovido
+NARRADOR [misterio]: Once días sola en la selva... y esta chica de diecisiete años había caído de un avión.
+NARRADOR [tension]: Nochebuena de mil novecientos setenta y uno. Un rayo parte su avión.
+NARRADOR [triste]: Su mamá le dice, muy tranquila... este es el final.
+NARRADOR [tension]: Y Juliane cae *tres* kilómetros, amarrada a su asiento.
+NARRADOR [asombro]: Despierta al otro día con la clavícula rota, y piensa...
+JULIANE [asombro]: Sobreviví a un accidente de avión.
+NARRADOR [confidencial]: Sin lentes y con un solo zapato, camina por un arroyo.
+NARRADOR [tension]: Hasta que unos madereros la encuentran... y creen que es una diosa del agua.
+NARRADOR [conmovido]: Iban noventa y dos personas. Solo ella sobrevivió.
+NARRADOR [cierre]: Hoy es bióloga, y cuida una reserva en esa misma selva. ¿Tú habrías vuelto?
+NARRADOR [confidencial]: Síguenos, cada día hay una historia real.
