@@ -41,3 +41,7 @@ __pycache__/
 2 Funciones/**/*.mp3
 2 Funciones/**/*.webm
 2 Funciones/**/*.mkv
+# Grabaciones y mezclas de audio sueltas (podcast, etc.): nunca a GitHub
+AUDIOS/
+*.m4a
+*.opus
