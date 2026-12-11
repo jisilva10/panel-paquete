@@ -1,0 +1,16 @@
+# 056. La elección con más votos que votantes · Liberia, 3 de mayo de 1927
+# Fuentes: 1) Wikipedia «1927 Liberian general election» (y «Charles D. B. King», «Thomas J. R. Faulkner»)  2) Liberia Past and Present, «The 1927 Presidential Elections» y «The 1930 Forced Labour Scandal» (archivo web). Apoyo: Guinness Book of Records (la elección más fraudulenta de la historia, citado por Wikipedia), Guannu, «A Short History of the First Liberian Republic» (1985, p. 45: 229.527 votos contra 8.992, 19.000 inscritos).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# INFORME = el informe Christy de la Sociedad de Naciones (1930). Su frase es real, traducida: «Persons holding official positions have illegally misused their office in recruiting with the aid of the Liberian Frontier Force.»
+NARRADOR [asombro]: ¿Más votos que votantes? Este presidente ganó así... y tres años después tuvo que *renunciar*.
+NARRADOR [misterio]: Liberia, mil novecientos veintisiete. Charles King va por su tercer mandato.
+NARRADOR [confidencial]: En todo el país había unos diecinueve mil votantes inscritos.
+NARRADOR [burla]: Se cuentan los votos... y King saca *doscientos treinta mil*.
+NARRADOR [asombro]: Su rival, Thomas Faulkner, el que llevó la luz y el teléfono a Liberia... nueve mil.
+NARRADOR [burla]: El libro Guinness la anotó como la elección más fraudulenta de la historia.
+NARRADOR [tension]: Pero Faulkner no se quedó callado. Acusó al gobierno de mandar trabajadores a la fuerza a la isla de Fernando Poo.
+NARRADOR [solemne]: La Sociedad de Naciones investigó. Y en mil novecientos treinta, su informe dijo esto.
+INFORME [oficial]: Funcionarios del gobierno usaron su cargo para reclutar a la fuerza... con ayuda del ejército.
+NARRADOR [tension]: La Cámara empezó a destituirlo... y King renunció antes.
+NARRADOR [cierre]: Al año siguiente, Faulkner volvió a presentarse... y otra vez lo declararon *perdedor*.
+NARRADOR [cierre]: Síguenos, que mañana hay otra historia de no creer.

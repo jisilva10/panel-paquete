@@ -38,6 +38,7 @@ EMO = {
   'tierno':       ('-2%',  '+2Hz', '+0%',  'con ternura y cariño, como contando algo lindo, sin perder el ritmo'),
   'triste':       ('-6%',  '-6Hz', '-4%',  'triste y serio, con respeto, sin exagerar ni dramatizar'),
   'conmovido':    ('-8%',  '-8Hz', '-2%',  'conmovido, con la voz un poco quebrada pero firme, despacio'),
+  'oficial':      ('-4%',  '-6Hz', '+2%',  'leyendo en voz alta un documento oficial, seco, formal y frío, sin emoción, muy claro'),
 }
 VOZ_EDGE = {'NARRADOR': ('es-EC-LuisNeural', '+4%', '-4Hz'), 'MAYOR': ('es-AR-TomasNeural', '+0%', '-14Hz'), 'EMU': ('es-MX-DaliaNeural', '+8%', '+22Hz')}
 VOZ_QWEN = {
@@ -54,6 +55,7 @@ VOZ_QWEN = {
   'YEGUA':'Voz caricaturesca de una yegua de carreras que habla: joven, aguda y con energía, un poco relinchada, inocente y orgullosa',
   'PALOMA':'Una paloma de ciudad que cuenta su propia historia: voz de mujer joven latinoamericana, clara y un poco aguda, pícara, simpática y con chispa, como una buena contadora de anécdotas',
   'MARISA':'Mujer argentina de unos cuarenta y cinco años, voz cálida, serena y un poco emocionada, hablando de su propio origen con orgullo y nostalgia',
+  'INFORME':'Funcionario británico de unos sesenta años, de 1930, que lee en voz alta un informe oficial en español con leve acento inglés, voz grave, seca y formal',
   'SKINNER':'Psicólogo estadounidense de unos cuarenta años, de 1943, hablando español con leve acento, voz seca, seria y precisa de científico',
 }
 PAUSA = {'...': R['silencio'], ',': 0.10, '.': 0.24, ':': 0.24, '?': 0.24, '!': 0.22}

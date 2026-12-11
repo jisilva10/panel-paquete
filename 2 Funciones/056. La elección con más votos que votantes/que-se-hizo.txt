@@ -1,0 +1,95 @@
+QUÉ SE HIZO · 056. La elección con más votos que votantes
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 056
+Título: La elección con más votos que votantes
+Nombre en el panel: 056. La elección con más votos que votantes
+Creado: 2026-12-11 (tarea 3 de la PC, 5:30, con adelanto: el laboratorio le dio DIA 2026-12-13 VIDEO 2; es la #2 de hoy.md)
+Hora programada: 2026-12-13 21:38 (Ecuador · domingo) · franja noche tarde (21-23)
+Duración (s): 57.5
+Tipo: política
+Tema en una frase: En la elección de Liberia del 3 de mayo de 1927, el presidente Charles D. B. King (True Whig Party) buscó su tercer mandato; con unos 19.000 votantes inscritos, los resultados oficiales le dieron unos 230.000 votos (229.527 según Guannu) contra 8.992 de Thomas J. R. Faulkner (People's Party, el que llevó la luz eléctrica y el teléfono a Liberia). El Guinness la anotó como la elección más fraudulenta de la historia. Faulkner acusó al gobierno de mandar trabajadores a la fuerza a la isla española de Fernando Poo; la Sociedad de Naciones mandó la comisión Christy, cuyo informe de 1930 dijo que funcionarios usaron su cargo para reclutar a la fuerza con ayuda de la Frontier Force; la Cámara empezó el juicio político y King renunció (diciembre de 1930). En 1931 Faulkner se volvió a presentar... y otra vez lo declararon perdedor.
+Por qué debería enganchar: cifra imposible que se entiende en un segundo (más votos que votantes), política de otra época en África (la región menos usada), y un remate irónico: el que destapó todo volvió a perder.
+Fuentes: 1) Wikipedia «1927 Liberian general election» (y «Charles D. B. King», «Thomas J. R. Faulkner»)  2) Liberia Past and Present, «The 1927 Presidential Elections» y «The 1930 Forced Labour Scandal» (archivo web, con la cita del informe Christy). Apoyo: Guinness Book of Records (citado por Wikipedia), Guannu 1985 p. 45.
+Datos con cuidado: las cifras cambian según la fuente (229.527 / 234.000 / 243.000 votos; 15.000-19.000 inscritos): se dijo «unos diecinueve mil» y «doscientos treinta mil» (Guannu) y la pizarra muestra 230.000 y 9.000. El informe Christy NO confirmó «esclavitud» en sentido estricto: se dijo «trabajadores a la fuerza» y la frase leída es la conclusión real («Persons holding official positions have illegally misused their office in recruiting with the aid of the Liberian Frontier Force»), traducida. A Faulkner no se le pone ninguna frase. No hay foto libre de Faulkner: títere genérico (pelo gris, bigote blanco, traje claro, sombrero de paja).
+
+== TEXTO ==
+Primera palabra: Más («¿Más votos...?», pregunta: PRUEBA)
+Gancho (primera frase, literal): «¿Más votos que votantes? Este presidente ganó así... y tres años después tuvo que renunciar.»
+Tipo de gancho: final primero (la renuncia, que es el final, va en el gancho; después se vuelve a 1927)
+Estructura: gancho en la urna que desborda (0-5.3 s) · destello → Monrovia, la mansión, la bandera y King con su foto (5.4-9.9) · destello → la casa con el clip por la ventana y la fila de votantes (10.1-13.8) · destello → la pizarra: el contador de King sube a 230.000 (13.9-18) · paneo a Faulkner con el foco y el teléfono, su contador a 9.000 (18-23) · destello → el libro de récords y el sello LA MÁS FRAUDULENTA (23.1-27.3) · destello → el puerto: Faulkner acusa, foto de canoas, el clip por el ojo de buey del barco, el barco sale a Fernando Poo (27.4-33.9) · destello → Ginebra: banderas, la lupa y el informe se levanta (34-39) · el informe habla con su boca (39.1-44.2) · destello → la Cámara: el mazo, la banda sale volando, King baja (44.3-48) · destello → la urna en 1931: Faulkner y el sello PERDEDOR (48.2-53) · la cámara se aleja con «Síguenos» (53.3-57.5)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (base)
+Giros (cuántos y cuáles): 1 · el perdedor (Faulkner) es el que tumba al ganador: su denuncia lleva al informe y a la renuncia.
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR + INFORME (la conclusión real del informe Christy de la Sociedad de Naciones, 1930, traducida; voz nueva INFORME en voces.py: funcionario británico de 1930, seco y formal; emoción nueva «oficial»)
+Cierre (estilo): dato que remata (con ironía)
+Frase de cierre (literal): «Al año siguiente, Faulkner volvió a presentarse... y otra vez lo declararon perdedor.» + llamado «Síguenos, que mañana hay otra historia de no creer.»
+Palabras totales: 157
+Emociones usadas en la voz: asombro, misterio, confidencial, burla, asombro, burla, tension, solemne, oficial (INFORME), tension, cierre, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.12
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola calle de tierra roja de Monrovia con lomas verdes y palmas detrás, que sigue hasta un muelle y el mar (con la isla de Fernando Poo en el horizonte) y del otro lado del mar Ginebra (calle de piedra gris, Alpes de papel detrás): la urna (x 600) → la mansión presidencial (1900) → la casa con ventana y la fila de votantes (3200) → la pizarra del conteo (5000) → el libro de récords (6400) → la Cámara (7700) → el puerto y el barco (9000) → Ginebra (11300).
+Lugares y cómo se entra a cada uno: la urna al empezar → destello a la mansión en «Liberia» (la bandera se levanta) → destello a la casa en «En todo» (la cámara ya está en la ventana con el clip; en «diecinueve» se abre a la fila) → destello a la pizarra en «Se cuentan» → paneo a Faulkner en «rival», alejarse en «nueve» → destello al libro en «El libro» (la tapa gira; acercarse al sello en «fraudulenta») → destello al puerto en «Pero» (acercarse al ojo de buey en «trabajadores», abrirse en «isla») → destello a Ginebra en «La Sociedad» (al informe en «informe», primer plano cuando habla) → destello a la Cámara en «La Cámara» → destello a la urna de 1931 en «Al año» (acercarse en «perdedor», alejarse en «Síguenos»).
+Personajes dibujados (y a quién se parecen): Charles D. B. King (parecido a su retrato de 1927: gafas redondas, bigote fino, pelo negro peinado, traje oscuro con corbata azul, banda presidencial roja y blanca con la estrella de Liberia); Thomas Faulkner (sin foto libre: pelo gris a los lados, bigote blanco, traje claro, sombrero de paja); 12 votantes de papel; 5 trabajadores en la cubierta; el informe (un papel con cara y boca).
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · retrato de Charles D. B. King, autocromo de Auguste Léon, 1927 (Wikimedia Commons, dominio público) se levanta en «King» (~8.2 s) · «Canoes at Monrovia», foto de Herbert Halloway, 1922 (Commons, dominio público) en «Acusó» (~29.4 s). Las dos con la fuente chiquita abajo.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · película de Paul Julien, Monrovia 1932 (YouTube 7oSEOAD33l4, «The Krus of Monrovia in 1932», canal Sylomun Weah): A = la calle con gente (116-119.5 s del original, 3,5 s) por la VENTANA de la casa (10.4-13.9 s); B = hombres que entran al mar (54-57.2 s, 3,2 s) por el OJO DE BUEY del barco (30.7-33.9 s). Fuente chiquita: «Video: Paul Julien · Monrovia, 1932» / «· Liberia, 1932».
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...», «:», «*» ni coma o punto final.
+Música (cuál y a qué volumen): historia.mp3 (la de siempre) desde el segundo 12, al 32 % con sidechain a la voz, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega al inicio · whoosh-corto suave (42 %) en cada uno de los 8 destellos · golpe-seco cuando el contador llega a 230.000 · pop en «luz» (se prende el foco) · golpe-seco en «fraudulenta» (sello) · golpe-grave en «destituirlo» (mazo) · golpe-seco en «perdedor» (sello). −14,5 LUFS.
+Audio original de los clips: NO (obligado: la película de 1932 es muda; la base decía bajito).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): DESTELLO (PRUEBA): en cada cambio de lugar (8 veces) la pantalla se llena de luz blanca cálida con rayos amarillos que giran (sube en 0,12 s, baja en 0,45 s) y por debajo la cámara salta al lugar nuevo. Dentro de cada lugar, paneo suave (≤50 px de deriva + respiración) y acercamientos de 1,1 s atados a palabras. Un lugar cada 4-6 s (tranquilo).
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: llueven papeletas con una X roja sobre la urna, la montaña de votos crece y King sonríe con su banda; el cartel LIBERIA 1927 se levanta.
+Portada (escena y titular): el gancho (PRUEBA; 3,9 s): la urna desbordada de papeletas, el cartel LIBERIA 1927 y King sonriendo con la banda. Placas «SACÓ 230.000 VOTOS» (amarilla) y «Y SOLO HABÍA 19.000 VOTANTES» (tinta). portada_ms 3900. (Escena sacada con snapshot y SIN_SUBS = true en index.html.)
+Texto de la publicación: «En 1927 un presidente ganó con doce veces más votos que votantes. Lo que vino después fue peor.» (título de YouTube) + «Fuentes: Wikipedia «1927 Liberian general election» · Liberia Past and Present» + #Liberia #elecciones #historia #historiasreales #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: transicion, portada_escena, primera_palabra
+Historia: Tema: política · Época: siglo XX · Dónde pasó: África/Oceanía · Tono: indignante
+Texto: Tipo de gancho: final primero · ★ Primera palabra: pregunta · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: dato que remata · Llamado al público: pide seguir
+Edición y sonido: ★ Transición: destello · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.12 · ★ Escena de portada: el gancho · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): de 004 y 009 (los mejores): dato imposible que se entiende en el primer segundo, tercera persona, remate con un dato irónico (004: el acta «aprendiz de vendedor»; aquí: el que destapó el fraude vuelve a perder), mundo continuo, 4 reales con la fuente chiquita. De la base del laboratorio: gancho final primero, 1 giro, narrador + frase real, pide seguir, rápido a 1.12, cortes tranquilos, portada con dos afirmaciones, texto que intriga. Se evitó lo de 039 y 042 (los peores): nada de giros amontonados ni subtítulos en caja.
+Lo nuevo que se probó en este video:
+- Transición (transicion): cámara entra por un objeto → destello. Solo 1 video lo usó (0.43); aquí se usa en TODOS los cambios de lugar (8) con rayos amarillos, para que la prueba se note. (Los clips igual entran por objetos: ventana y ojo de buey, pero el cambio de lugar es siempre el destello.)
+- Escena de portada (portada_escena): el clímax → el gancho (la urna que desborda + King sonriendo). Probado 3 veces (0.47); la cifra imposible de la portada coincide con el primer segundo del video.
+- Primera palabra (primera_palabra): año o número → pregunta («¿Más votos que votantes?»). Solo 1 video la usó (0.81): ¿la pregunta en la primera palabra frena el deslizar?
+- (Además, obligado: audio real «bajito» → «no», porque la película de 1932 es muda.)
+Hipótesis (qué espero que pase): «más votos que votantes» es un «¿en serio?» inmediato; la pregunta de entrada y la portada con la misma cifra deberían subir la retención del segundo 1-3. Los destellos pueden sentirse rápidos y llamativos (bueno) o cansar (8 en 57 s): si la retención cae en la mitad, culpar al destello.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 056. La elección con más votos que votantes · Liberia, 3 de mayo de 1927
+# Fuentes: 1) Wikipedia «1927 Liberian general election» (y «Charles D. B. King», «Thomas J. R. Faulkner»)  2) Liberia Past and Present, «The 1927 Presidential Elections» y «The 1930 Forced Labour Scandal» (archivo web). Apoyo: Guinness Book of Records (la elección más fraudulenta de la historia, citado por Wikipedia), Guannu, «A Short History of the First Liberian Republic» (1985, p. 45: 229.527 votos contra 8.992, 19.000 inscritos).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# INFORME = el informe Christy de la Sociedad de Naciones (1930). Su frase es real, traducida: «Persons holding official positions have illegally misused their office in recruiting with the aid of the Liberian Frontier Force.»
+NARRADOR [asombro]: ¿Más votos que votantes? Este presidente ganó así... y tres años después tuvo que *renunciar*.
+NARRADOR [misterio]: Liberia, mil novecientos veintisiete. Charles King va por su tercer mandato.
+NARRADOR [confidencial]: En todo el país había unos diecinueve mil votantes inscritos.
+NARRADOR [burla]: Se cuentan los votos... y King saca *doscientos treinta mil*.
+NARRADOR [asombro]: Su rival, Thomas Faulkner, el que llevó la luz y el teléfono a Liberia... nueve mil.
+NARRADOR [burla]: El libro Guinness la anotó como la elección más fraudulenta de la historia.
+NARRADOR [tension]: Pero Faulkner no se quedó callado. Acusó al gobierno de mandar trabajadores a la fuerza a la isla de Fernando Poo.
+NARRADOR [solemne]: La Sociedad de Naciones investigó. Y en mil novecientos treinta, su informe dijo esto.
+INFORME [oficial]: Funcionarios del gobierno usaron su cargo para reclutar a la fuerza... con ayuda del ejército.
+NARRADOR [tension]: La Cámara empezó a destituirlo... y King renunció antes.
+NARRADOR [cierre]: Al año siguiente, Faulkner volvió a presentarse... y otra vez lo declararon *perdedor*.
+NARRADOR [cierre]: Síguenos, que mañana hay otra historia de no creer.
+
+== CÓMO SE ARMÓ ==
+- Historia: la #2 de hoy.md del 13/12 (Liberia 1927). ya_hecho: «elección» marcó 043 (Cacareco, otra historia), Liberia y Faulkner, nuevos.
+- Fuentes: Guinness da la página vacía (JS) y el archivo web dio 429 una vez: se usó la copia de Liberia Past and Present del 31/12/2017 (informe Christy).
+- Voz: primera pasada 60,2 s; se quitaron «en barco», «española», «mandó a» y «a presidente» → 57,5 s. Se agregó a voces.py la voz INFORME y la emoción «oficial».
+- Clips: la película de Paul Julien (1932) es muda (−91 dB): sin audio real. Huntley Film Archives (Monrovia 1949) tenía marca de agua y código de tiempo: descartado.
+- Plantilla nueva entera: piezas gente() (King y Faulkner), banderaLib(), urna con lluvia y montaña de papeletas, mansión, casa con ventana-clip, pizarra con contadores, libro con tapa que gira, Cámara con mazo, barco con ojo de buey, isla, palacio de Ginebra con banderitas, informe con boca, destello().
+- Fallas arregladas con snapshots antes del render: cartel 1927 cortado (cámara a 0,9), votantes que asomaban detrás de la pizarra (lugares más separados), teléfono cortado, la tapa abierta tapaba la página izquierda, Ginebra pegada al puerto, la isla tapada por el barco y su cartel cortado, la palma tapaba el sello PERDEDOR, la fuente del clip encima del balcón. 1 render final: 0 cuadros vacíos, archivo sano, 57,5 s, −14,5 LUFS.
