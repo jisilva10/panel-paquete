@@ -52,6 +52,8 @@ VOZ_QWEN = {
   'LASCURAIN': 'Abogado mexicano de cincuenta y seis años, de 1913, voz grave, educada y formal, dolido y amargo, como quien escribe una carta confesando que lo traicionaron',
   'JULIANE': 'Chica de diecisiete años, peruana de padres alemanes, hablando español latinoamericano, voz joven y suave, aturdida y en voz baja, como quien recién despierta y no puede creer que está viva',
   'YEGUA':'Voz caricaturesca de una yegua de carreras que habla: joven, aguda y con energía, un poco relinchada, inocente y orgullosa',
+  'PALOMA':'Una paloma de ciudad que cuenta su propia historia: voz de mujer joven latinoamericana, clara y un poco aguda, pícara, simpática y con chispa, como una buena contadora de anécdotas',
+  'SKINNER':'Psicólogo estadounidense de unos cuarenta años, de 1943, hablando español con leve acento, voz seca, seria y precisa de científico',
 }
 PAUSA = {'...': R['silencio'], ',': 0.10, '.': 0.24, ':': 0.24, '?': 0.24, '!': 0.22}
 

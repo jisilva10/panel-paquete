@@ -1,0 +1,97 @@
+QUÉ SE HIZO · 054. Las palomas que iban a guiar bombas
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 054
+Título: Las palomas que iban a guiar bombas
+Nombre en el panel: 054. Las palomas que iban a guiar bombas
+Creado: 2026-12-11 (tarea 1 de la PC, 3:00, con adelanto: el laboratorio le dio DIA 2026-12-12 VIDEO 3)
+Hora programada: 2026-12-12 12:14 (Ecuador · sábado) · franja mediodía (11-13), sugerida 12:00
+Duración (s): 54.0
+Tipo: inventos y ciencia
+Tema en una frase: Estados Unidos, 1943-1953: el sicólogo B. F. Skinner ve una bandada volar en formación y piensa que las palomas pueden guiar misiles; con 25.000 dólares del NDRC entrena palomas a picotear la imagen del blanco en una pantalla (una picoteó más de 10.000 veces en 45 minutos); en la punta de la bomba van tres y «votan» (la que se equivoca queda en minoría); la bomba no tenía salida; en la demostración funcionó, pero los jefes no lo tomaron en serio y lo cancelaron en octubre de 1944; la Marina lo revivió en 1948 (Proyecto Orcon) y lo canceló en 1953. En 2024 le dieron a Skinner (póstumo) el Ig Nobel de la Paz por eso.
+Por qué debería enganchar: «el arma secreta era una paloma» se entiende en el primer segundo; invento absurdo que funcionaba (como 009, el mejor de inventos); remate irónico con el premio «de la Paz»; video real de las palomas picoteando y de la ceremonia.
+Fuentes: 1) Wikipedia «Project Pigeon»  2) Smithsonian Magazine, «B.F. Skinner's Pigeon-Guided Rocket» (Joseph Stromberg, 18/08/2011) · apoyo: Improbable Research (ganadores Ig Nobel 2024: Paz, B. F. Skinner; recibió su hija Julie Vargas). La frase «Our problem was no one would take us seriously» es de Skinner (TIME, 1971, citada en Wikipedia); «Suddenly I saw them as 'devices' with excellent vision…» es suya según el Smithsonian.
+
+== TEXTO ==
+Primera palabra: Mil (año: «Mil novecientos cuarenta y cuatro»)
+Gancho (primera frase, literal): «Mil novecientos cuarenta y cuatro. Estados Unidos cancela su arma secreta... y el arma secreta era yo.»
+Tipo de gancho: final primero (empieza con la cancelación de 1944 y vuelve atrás)
+Estructura: gancho en el hangar: letrero «ESTADOS UNIDOS 1944» baja del techo, la paloma parada sobre la bomba, el sello CANCELADO cae sobre el papel ARMA SECRETA en «cancela» y la cámara va a la paloma en «yo» (0-6.4 s) · «Una paloma»: la cámara se mete por la ventana del hangar (7.6 s) → cielo y parque de ciudad: Skinner sube en «Skinner» y su foto real se levanta al lado; en «bandada» cruza una bandada en V; Skinner dice su frase y en «aparatos» a las palomas les salen miras amarillas y hélices (7.6-15.3 s) · la cámara se mete por sus lentes → laboratorio: cae la bolsa «$25.000» en «veinticinco», tres granitos en «granos» (la paloma frunce el ceño), picotea la pantallita en «Picoteaba» y la cámara entra por la pantallita: clip real de Orcon (paloma picoteando) (15.3-22.7 s) · la compañera picotea como loca, el contador corre hasta 10.000 en «diez mil» y el reloj «45 MIN» (22.3-25.9 s) · la cámara se mete por el plano azul de la pared → la punta de la bomba por dentro, en corte: tres palomas aparecen en «tres», la foto real de la Pelican se levanta en «bomba», la pantallita de la tercera se pone roja en «equivocaba» y las otras dos levantan el ala en «votación»; en «salida» una X roja tapa la puerta SALIDA y se asustan (26-33.7 s) · la cámara entra por el lente de la punta: clip real de Orcon (la silueta de la paloma con el barco en la pantalla) y un ✓ verde en «funcionamos» (34-37.3 s) · la oficina: dos jefes militares sin nombre se ríen en «creyeron»; primer plano de Skinner triste diciendo su frase (36.8-41.2 s) · «1948 LA MARINA» baja, el teléfono suena, la paloma salta al escritorio feliz en «llamar» y en «despedir» el sello CANCELADO cae sobre «PROYECTO ORCON» (41.4-45 s) · la cámara se mete por el papel → escenario de los Ig Nobel 2024 (telones azules, letrero): en la pantalla del escenario el clip real de AP de la ceremonia; en «Paz» sube la paloma con rama de olivo y medalla; en «meternos» cae una bombita a su lado y la paloma frunce el ceño (45.5-51.2 s) · llamado: la paloma saluda con el ala (51.4-54 s)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (la cancelación de 1944 → 1943 → la prueba → 1948-1953 → 2024)
+Giros (cuántos y cuáles): 1 (funcionaba, y aun así lo cancelaron) + remate (el Ig Nobel de la Paz)
+Narrador en: primera persona (PRUEBA): cuenta una paloma sin nombre que fue parte del proyecto (un animal: puede hablar; no es nadie real)
+Personajes que hablan: PALOMA (narradora) + dos frases reales de Skinner («De repente las vi como aparatos, con una vista excelente» —Smithsonian— y «Nuestro problema es que nadie nos tomaba en serio» —TIME 1971—). Los jefes no dicen nada.
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Y en dos mil veinticuatro, a Skinner le dieron el Ig Nobel de la Paz... por meternos dentro de una bomba.» + llamado «Síguenos para la de mañana.»
+Palabras totales: 151
+Emociones usadas en la voz: misterio, confidencial, asombro (SKINNER), burla, tension, asombro, confidencial, alarma, admiracion, resignado (SKINNER), burla, cierre, confidencial
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.12 (52,8 s de voz; voces nuevas PALOMA —mujer joven, pícara— y SKINNER en .motor/voces.py)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de Estados Unidos de 1943 a 2024, de izquierda a derecha: el HANGAR gris de tablas (ventana, letrero colgado, escritorio con el papel ARMA SECRETA, la bomba Pelican de papel en su carrito) → el PARQUE con la ciudad de los 40 detrás (árbol, banco, cielo con nubes) → el LABORATORIO crema (estantes con frascos, mesa larga, dos cajas de madera con pantallita, el plano azul en la pared) → la sala de PLANOS azul cuadriculada con la punta de la bomba en corte (tres compartimentos, pantallitas, lente, puerta SALIDA) → la OFICINA verde (bandera, escritorio, teléfono negro) → el ESCENARIO bordó con telones azules y la pantalla grande.
+Lugares y cómo se entra a cada uno: 5 entradas por un objeto (con destello de papel): la ventana del hangar (7.6 s) · los lentes de Skinner (15.3 s) · el plano de la pared (26 s) · el lente de la punta de la bomba (34 s, clip) · el papel CANCELADO (45.5 s). Además dos portales de lo real: la pantallita del laboratorio (20.1 s) y el lente de la bomba (34 s). Del lente sale directo a la oficina.
+Personajes dibujados (y a quién se parecen): la paloma narradora (gris, cuello verde y morado, ojo naranja, patas rojas; el pico se abre con la voz), la compañera y otras dos palomas en la bomba, la bandada en silueta; B. F. Skinner (pelo oscuro ondulado peinado hacia atrás con entradas, lentes de marco claro, saco gris y corbata, como en su foto de c. 1950); dos jefes militares sin nombre (gorra, medallas, uno con bigote).
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · Skinner c. 1950 (Wikimedia Commons, «B.F. Skinner at Harvard circa 1950») se levanta en «Skinner» (8.7-10 s) · la bomba Pelican SWOD Mark 7 (Marina de EE. UU., Wikimedia Commons) se levanta en «bomba» (28-30.4 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3 · paloma picoteando la pantalla (película «Project Orcon», B. F. Skinner Foundation, YouTube qP1hJLepOhw desde 0:40.5, 2.6 s) por la pantallita del laboratorio (20.1-22.7 s) · la silueta de la paloma con el barco en la pantalla (mismo film desde 2:20.5, 2.8 s) por el lente de la punta, con ✓ (34-36.8 s) · la ceremonia del Ig Nobel 2024 (AP Archive, YouTube bhBTc0gToFM desde 0:06, recortado arriba para sacar el rótulo, 4 s) en la pantalla del escenario (45.9-49.9 s). Mezcla: foto que se levanta + pantallita + lente + pantalla de escenario.
+Subtítulos (estilo, tamaño, posición): PRUEBA «más grandes al centro»: Lilita One 118 px (antes 84) con borde tinta de 22 px, en y=1250 (antes 1580), hasta 3 palabras, la que suena en amarillo #ffd23f, sin «...», «:» ni punto o coma final. La cámara se bajó (y≈1100 en el parque) para que las caras queden encima.
+Música (cuál y a qué volumen): historia.mp3 al 32 %, se aparta de la voz (sidechain), sale en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0) · golpe-seco («cancela») · whoosh-cine (ventana, antes de «guerra») · papel-aletea («bandada») · carton-pone («Skinner», foto) · pop («veinticinco») · whoosh-cine (pantallita) · whoosh-cine (plano, antes de «Íbamos») · carton-pone («bomba», foto) · golpe-grave («salida») · whoosh-cine (lente) · golpe-seco («despedir») · whoosh-grave (papel → 2024) · pop («Paz»).
+Audio original de los clips: bajito (35 %): la ceremonia del Ig Nobel (AP) bajo «a Skinner le dieron el Ig Nobel de la Paz». Los clips de Orcon van sin audio.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): cámara que entra por un objeto cada 4-5 s (cortes tranquilos), paneo suave con respiración, sacudida con los dos sellos; primeros planos en «yo», en Skinner y en su frase triste.
+El primer segundo (qué se ve y qué se mueve): el hangar; el letrero «1944» baja del techo, la paloma sube sobre la bomba y el sello baja desde arriba; la cámara ya se acerca.
+Portada (escena y titular): el clímax (32.7 s, sin subtítulos): la punta de la bomba en corte con las tres palomas en sus compartimentos, la tercera triste y su pantallita roja, la puerta SALIDA; placas «¿UNA BOMBA MANEJADA» (amarilla) y «POR PALOMAS?» (tinta): PRUEBA «solo pregunta». portada_ms 32700.
+Texto de la publicación: afirmación que intriga · «En plena guerra, Estados Unidos entrenó palomas para manejar bombas. Y funcionaba.» / «Skinner: «nadie nos tomaba en serio».» + Fuentes + #historia #palomas #segundaguerra #historiasreales #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: narrador, subtitulos, portada_titular
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · ★ Narrador: primera persona · Quién habla: narrador + frase real · Frase final: dato que remata · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · ★ Subtítulos: más grandes al centro · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.12 · Escena de portada: el clímax · ★ Titular de portada: solo pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 009 (Midgley, 0,93: inventor estadounidense cuyo invento sale mal, con humor): un invento absurdo de EE. UU. contado con ironía y un remate que da vuelta todo; de la base: primera palabra año, final primero, 1 giro, narrador + frase real, cierre «dato que remata», pide seguir, cortes tranquilos, 4-5 reales mezclados, música historia al 32 %, 50-60 s, voz rápida a 1.12, portada del clímax.
+Lo nuevo que se probó en este video:
+- narrador · tercera persona → primera persona · solo 1 video (011, el disco duro, 0,72): ahora lo cuenta una paloma con voz propia (PALOMA, no la del narrador), para ver si un animal que cuenta su historia sube la retención y los comentarios.
+- subtitulos · Lilita 84 px abajo → más grandes al centro (118 px en y=1250) · solo 1 video (026, 0,48): ver si se leen mejor en el teléfono y retienen más.
+- portada_titular · dos afirmaciones → solo pregunta («¿UNA BOMBA MANEJADA / POR PALOMAS?») · 3 videos (0,51): ver si con una historia absurda la pregunta da más toques.
+Hipótesis (qué espero que pase): la paloma que habla hace el video más simpático y compartible (gana en TikTok, donde el humor rinde); los subtítulos grandes ayudan a que se entienda sin sonido; el riesgo es que la voz de paloma canse a los 50 s o que los subtítulos al centro tapen la escena.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 054. Las palomas que iban a guiar bombas
+# Fuentes: 1) Wikipedia «Project Pigeon» (OSRD/NDRC, junio de 1943, 25.000 dólares; pantallas con la imagen del blanco que las palomas picotean; de una a tres palomas y «votan»: la que no coincide queda en minoría (Skinner 1960, «Pigeons in a Pelican»); una picoteó más de 10.000 veces en 45 minutos; cancelado en octubre de 1944; la Marina lo revive en 1948 como Orcon y lo cancela en 1953; frase de Skinner «Our problem was no one would take us seriously» (TIME, 1971); Ig Nobel de la Paz 2024)  2) Smithsonian Magazine, «B.F. Skinner's Pigeon-Guided Rocket» (Joseph Stromberg, 18/08/2011: 1943, 25.000 dólares, vio una bandada volar en formación: «Suddenly I saw them as 'devices' with excellent vision and extraordinary maneuverability», tres pantallas y tres cabinas, sin salida, la demostración salió bien pero los jefes siguieron escépticos; el cono está en el National Museum of American History) · apoyo: Improbable Research, ganadores del Ig Nobel 2024 (Paz: B. F. Skinner, recibió su hija Julie Vargas).
+# Narra una paloma sin nombre en primera persona (animal: puede hablar). Skinner solo dice sus dos frases reales.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+PALOMA [misterio]: Mil novecientos cuarenta y cuatro. Estados Unidos cancela su arma secreta... y el arma secreta era yo.
+PALOMA [confidencial]: Una paloma. En plena guerra, el sicólogo Skinner ve una bandada volar y piensa...
+SKINNER [asombro]: De repente las vi como aparatos, con una vista excelente.
+PALOMA [burla]: Le dieron veinticinco mil dólares. A mí me pagaban en granos.
+PALOMA [tension]: Picoteaba el blanco en una pantallita... y me caía un grano.
+PALOMA [asombro]: Una compañera picoteó *diez mil* veces en cuarenta y cinco minutos.
+PALOMA [confidencial]: Íbamos tres palomas en la punta de la bomba. Si una se equivocaba, las otras dos le ganaban la votación.
+PALOMA [alarma]: Ah, y la bomba no tenía salida.
+PALOMA [admiracion]: En la prueba... *funcionamos*. Pero los jefes no se la creyeron.
+SKINNER [resignado]: Nuestro problema es que nadie nos tomaba en serio.
+PALOMA [burla]: En el cuarenta y ocho la Marina nos volvió a llamar... y nos volvió a despedir.
+PALOMA [cierre]: Y en dos mil veinticuatro, a Skinner le dieron el Ig Nobel de la *Paz*... por meternos dentro de una bomba.
+PALOMA [confidencial]: Síguenos para la de mañana.
+
+== CÓMO SE ARMÓ ==
+1. ya_hecho: Skinner, paloma, Pigeon: solo aparecían en las notas de 052 (como candidata). Era la #3 de hoy.md del 12/12. Wikipedia «Project Pigeon» leída; el Smithsonian (smithsonianmag.com) y la lista del Ig Nobel (improbable.com) se leyeron con curl (WebFetch da 403 en el Smithsonian; americanhistory.si.edu da 403 también con curl).
+2. Voz qwen rapido 1.12: la primera vuelta Whisper oyó «Sigholgo» y «íbamos trece»: se escribió «sicólogo» y «Íbamos tres palomas». Segunda vuelta: 52,8 s, se entiende todo. Voces nuevas PALOMA y SKINNER en .motor/voces.py.
+3. Material: yt-dlp (--js-runtimes node, 720p) de «Project Orcon» (B. F. Skinner Foundation), de AP Archive (Ig Nobel 2024) y de un montaje de Bill Ferster (no se usó). Fotos de Commons (Special:FilePath con width=1200).
+4. plantilla.html nueva entera (hangar · parque · laboratorio · cono · oficina · escenario) con paloma() (pico que se abre con la voz, ala para votar/saludar, rama de olivo y medalla), siluetaPaloma() para la bandada (con miras y hélices en «aparatos»), persona() con pelo de Skinner, lentes, corbata, gorra militar y risa; portal() genérico para los clips (iris que sale del objeto). Cada lugar se pinta solo si la cámara está cerca.
+5. Primer vistazo (snapshots): letrero 1944 tapado por el sello y cortado, cara de Skinner detrás de los subtítulos, cono cortado a la izquierda y metido en el laboratorio, Skinner cortado en la oficina, el telón del escenario visible en la oficina, el zoom al papel empezaba antes del sello de «despedir», el atril tapaba la pantalla, el clip del Ig Nobel duraba 1,3 s, pie de foto que se salía. Todo arreglado (lugares más separados, cámara más baja, el clip entra en «veinticuatro»). Un arreglo rompió el principio (una variable usada antes de declararla: hangar y parque vacíos); se vio en el segundo vistazo y se corrigió.
+6. 1 render: hojas de fotogramas revisadas todas (solo cosas que entran o salen de cuadro un instante), revisar_celeste: 0 vacíos de 1621, ffmpeg sin errores, 54,0 s, −14,2 LUFS.
+7. Portada: index.html con SIN_SUBS = true + hyperframes snapshot en 32.7 s (en 33.5 ya estaba entrando al lente); portada.py sin limpio.png. Después construir.py rehízo el index con subtítulos.
+8. Programado con npm run programar (primero --probar): sábado 12/12 12:14, IG + TikTok + YouTube.

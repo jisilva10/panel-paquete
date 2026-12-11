@@ -1,0 +1,18 @@
+# 054. Las palomas que iban a guiar bombas
+# Fuentes: 1) Wikipedia «Project Pigeon» (OSRD/NDRC, junio de 1943, 25.000 dólares; pantallas con la imagen del blanco que las palomas picotean; de una a tres palomas y «votan»: la que no coincide queda en minoría (Skinner 1960, «Pigeons in a Pelican»); una picoteó más de 10.000 veces en 45 minutos; cancelado en octubre de 1944; la Marina lo revive en 1948 como Orcon y lo cancela en 1953; frase de Skinner «Our problem was no one would take us seriously» (TIME, 1971); Ig Nobel de la Paz 2024)  2) Smithsonian Magazine, «B.F. Skinner's Pigeon-Guided Rocket» (Joseph Stromberg, 18/08/2011: 1943, 25.000 dólares, vio una bandada volar en formación: «Suddenly I saw them as 'devices' with excellent vision and extraordinary maneuverability», tres pantallas y tres cabinas, sin salida, la demostración salió bien pero los jefes siguieron escépticos; el cono está en el National Museum of American History) · apoyo: Improbable Research, ganadores del Ig Nobel 2024 (Paz: B. F. Skinner, recibió su hija Julie Vargas).
+# Narra una paloma sin nombre en primera persona (animal: puede hablar). Skinner solo dice sus dos frases reales.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
+PALOMA [misterio]: Mil novecientos cuarenta y cuatro. Estados Unidos cancela su arma secreta... y el arma secreta era yo.
+PALOMA [confidencial]: Una paloma. En plena guerra, el sicólogo Skinner ve una bandada volar y piensa...
+SKINNER [asombro]: De repente las vi como aparatos, con una vista excelente.
+PALOMA [burla]: Le dieron veinticinco mil dólares. A mí me pagaban en granos.
+PALOMA [tension]: Picoteaba el blanco en una pantallita... y me caía un grano.
+PALOMA [asombro]: Una compañera picoteó *diez mil* veces en cuarenta y cinco minutos.
+PALOMA [confidencial]: Íbamos tres palomas en la punta de la bomba. Si una se equivocaba, las otras dos le ganaban la votación.
+PALOMA [alarma]: Ah, y la bomba no tenía salida.
+PALOMA [admiracion]: En la prueba... *funcionamos*. Pero los jefes no se la creyeron.
+SKINNER [resignado]: Nuestro problema es que nadie nos tomaba en serio.
+PALOMA [burla]: En el cuarenta y ocho la Marina nos volvió a llamar... y nos volvió a despedir.
+PALOMA [cierre]: Y en dos mil veinticuatro, a Skinner le dieron el Ig Nobel de la *Paz*... por meternos dentro de una bomba.
+PALOMA [confidencial]: Síguenos para la de mañana.
