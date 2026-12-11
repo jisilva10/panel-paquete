@@ -53,6 +53,7 @@ VOZ_QWEN = {
   'JULIANE': 'Chica de diecisiete años, peruana de padres alemanes, hablando español latinoamericano, voz joven y suave, aturdida y en voz baja, como quien recién despierta y no puede creer que está viva',
   'YEGUA':'Voz caricaturesca de una yegua de carreras que habla: joven, aguda y con energía, un poco relinchada, inocente y orgullosa',
   'PALOMA':'Una paloma de ciudad que cuenta su propia historia: voz de mujer joven latinoamericana, clara y un poco aguda, pícara, simpática y con chispa, como una buena contadora de anécdotas',
+  'MARISA':'Mujer argentina de unos cuarenta y cinco años, voz cálida, serena y un poco emocionada, hablando de su propio origen con orgullo y nostalgia',
   'SKINNER':'Psicólogo estadounidense de unos cuarenta años, de 1943, hablando español con leve acento, voz seca, seria y precisa de científico',
 }
 PAUSA = {'...': R['silencio'], ',': 0.10, '.': 0.24, ':': 0.24, '?': 0.24, '!': 0.22}

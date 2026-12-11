@@ -1,0 +1,15 @@
+# 055. El bebé que nació para reclamar la Antártida
+# Fuentes: 1) Wikipedia «Emilio Palma» y «List of people born at Esperanza Base»  2) La Voz / Télam, «Nació en la Antártida y volvió por primera vez a sus 43 años» (Rubén De Carli). Apoyo: ExplorersWeb (Ash Routen, 01/10/2025: la frase de Marisa Delgado y la ciudadanía británica de Palma), Infobae vía La Patilla (09/12/2021), Tratado Antártico (1959, artículo IV).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# MARISA = Marisa de las Nieves Delgado (nacida en Base Esperanza el 27/05/1978). Su frase es real (a The Press, citada por ExplorersWeb), traducida.
+NARRADOR [asombro]: Mil novecientos setenta y ocho. Nace el primer bebé de la Antártida... y lo *mandaron* a nacer ahí.
+NARRADOR [misterio]: Argentina reclamaba ese pedazo de hielo. Pero Chile y el Reino Unido... también.
+NARRADOR [confidencial]: Así que mandaron en avión a Silvia, embarazada de *siete meses*, a la base de su esposo, el capitán.
+NARRADOR [tension]: El siete de enero nace Emilio Marcos Palma. Tres kilos cuatrocientos... de soberanía.
+NARRADOR [solemne]: Lo que creían... si un argentino nace en la Antártida, la Antártida es argentina.
+NARRADOR [burla]: Chile pensó lo mismo. Un bebé, otro, otro más... hasta once.
+NARRADOR [asombro]: Lo que pasó... un tratado ya decía que nada de eso sirve para reclamarla.
+NARRADOR [tierno]: Marisa, la segunda bebé, lo dice así.
+MARISA [conmovido]: Mis recuerdos no son de jugar en la nieve... pero es mi historia.
+NARRADOR [cierre]: Y como esa tierra también la reclamaba el Reino Unido... Emilio nació con derecho a ser *británico*.
+NARRADOR [cierre]: Síguenos, que mañana hay otra historia real.

@@ -1,0 +1,92 @@
+QUÉ SE HIZO · 055. El bebé que nació para reclamar la Antártida
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 055
+Título: El bebé que nació para reclamar la Antártida
+Nombre en el panel: 055. El bebé que nació para reclamar la Antártida
+Creado: 2026-12-11 (tarea 2 de la PC, 4:15, con adelanto: el laboratorio le dio DIA 2026-12-13 VIDEO 1)
+Hora programada: 2026-12-13 15:44 (Ecuador · domingo)
+Duración (s): 60.8 (voz 59,6 s + cola; 0,8 s sobre 50-60)
+Tipo: latinoamérica
+Tema en una frase: En 1977 Argentina llevó en avión a la Base Esperanza a Silvia Morella de Palma, embarazada de siete meses, esposa del capitán jefe de la base; el 7 de enero de 1978 nació Emilio Marcos Palma (3,4 kg), el primer ser humano nacido en el continente antártico, como gesto de soberanía. Chile respondió con sus propios nacimientos (11 bebés en total: 8 argentinos y 3 chilenos), pero el Tratado Antártico (1959, art. IV) ya decía que nada de eso servía para reclamar. Y como esa tierra también la reclama el Reino Unido, Emilio nació con derecho a la ciudadanía británica.
+Por qué debería enganchar: giro imposible que se entiende en un segundo (un bebé usado como bandera), Latinoamérica, ironía final (el bebé argentino podía ser británico: roza las Malvinas sin nombrarlas).
+Fuentes: 1) Wikipedia «Emilio Palma» y «List of people born at Esperanza Base»  2) La Voz / Télam, «Nació en la Antártida y volvió por primera vez a sus 43 años» (Rubén De Carli). Apoyo: ExplorersWeb (Ash Routen, 01/10/2025: frase de Marisa Delgado y ciudadanía británica), Infobae vía La Patilla (09/12/2021), Tratado Antártico (art. IV).
+Datos con cuidado: «lo mandaron a nacer ahí» = la madre fue trasladada en avión al final del embarazo como parte de una iniciativa argentina de soberanía (Wikipedia, ExplorersWeb, La Voz: «la dictadura promovió que algunas parejas tuviesen hijos allí»). «Siete meses»: Wikipedia e Infobae (una fuente dice seis). «Derecho a ser británico»: Wikipedia («had British citizenship at birth») y ExplorersWeb («entitled to British overseas citizenship»). Nada de la capilla ni del bautismo (religioso).
+
+== TEXTO ==
+Primera palabra: Mil (año: «Mil novecientos setenta y ocho»)
+Gancho (primera frase, literal): «Mil novecientos setenta y ocho. Nace el primer bebé de la Antártida... y lo mandaron a nacer ahí.»
+Tipo de gancho: final primero (el nacimiento, que es el resultado del plan, va primero; después se cuenta el plan)
+Estructura: gancho, cuna en paracaídas sobre la base (0-7.5 s) · el reclamo de 3 países, banderas en el cerro (7.6-12.7) · el avión con Silvia y la ventanilla al clip de la base (13.1-19.8) · el parto, balanza 3,4 kg y bandera (20-26.8) · «Lo que creían» + foto 1968 (27-32.1) · Chile y las 11 cunas (32.3-38) · «Lo que pasó» + tratado + bloque de hielo (38.2-43.1) · Marisa con el clip B en la ventana y su frase (43.3-50.9) · cierre en la casa: bandera británica y bombín (51.1-55.8) · «Síguenos» y la cámara se aleja (56.2-60.8)
+Desarrollo (cómo se cuenta): dos versiones (PRUEBA): «Lo que creían...» (un argentino nacido allí = la Antártida es argentina) contra «Lo que pasó...» (un tratado ya decía que nada de eso sirve), cada una con su letrero.
+Giros (cuántos y cuáles): 1 · el remate británico (la misma tierra la reclama el Reino Unido: el bebé de la soberanía argentina nació con derecho a ser británico). La carrera con Chile y el tratado son el desarrollo de las dos versiones.
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR + MARISA (frase real de Marisa de las Nieves Delgado, la segunda bebé de la base, a The Press, citada por ExplorersWeb, traducida: «Mis recuerdos no son de jugar en la nieve... pero es mi historia.») Voz nueva MARISA en voces.py.
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Y como esa tierra también la reclamaba el Reino Unido... Emilio nació con derecho a ser británico.» + llamado «Síguenos, que mañana hay otra historia real.»
+Palabras totales: 131
+Emociones usadas en la voz: asombro, misterio, confidencial, tension, solemne, burla, asombro, tierno, conmovido (Marisa), cierre, cierre
+Ritmo de la voz: dramatico (PRUEBA)
+Velocidad de la voz: 1.12 (base, va ganando)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de Antártida de papel, de día, nieve y cordillera celeste detrás, copos chiquitos cayendo: la base (casas rojas, mástil, cartel 1978) → el cerro de hielo → el cielo con el avión → la casa del parto en corte → «Lo que creían» → Villa Las Estrellas → «Lo que pasó» → la casa de Marisa → vuelta a la casa del parto y la cámara se aleja.
+Lugares y cómo se entra a cada uno: base al empezar → viaja al cerro en «Argentina» → sube al cielo en «Así» → entra por la VENTANILLA del avión (iris) al clip A en «base» → sale a la casa en «enero» → viaja a «Lo que creían» → a Chile en «Chile» → a «Lo que pasó» → a Marisa en «Marisa» → vuelve a la casa en «Reino» → se aleja en «Síguenos».
+Personajes dibujados (y a quién se parecen): Emilio bebé (envuelto en manta celeste, ojos cerrados); Silvia Morella de Palma (sin foto pública libre: pelo oscuro en moño, parka verde; embarazada antes de «nace», con el bebé en brazos después); el capitán Jorge Emilio Palma (uniforme verde del Ejército, quepí, bigote; sin foto libre); Marisa Delgado (parecida a su foto de la entrevista: pelo oscuro largo, piel morena; parka roja y gorro blanco de lana). Bebés de las 11 cunas (mantas celestes = Argentina, rosadas = Chile, con su banderita).
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · Base Esperanza en 1968 con pingüinos (Archivo General de la Nación, dominio público, Commons «Base Esperanza en 1968.jpg») se levanta en «Lo que creían» (~28 s) · Villa Las Estrellas en invierno (Chikomario, dominio público) en «Chile» (~32 s) · tapa del Tratado Antártico (Mbreen, CC BY-SA 3.0, «1959 Antarctic Treaty.jpg», recortada a la tapa) en «tratado» (~40 s). Las tres con la fuente chiquita abajo.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · Mundo Pueblo (YouTube HLZ-3aw7Nqw, «Así es la vida en Base Esperanza»), recortados para sacar sus subtítulos y su logo: A = las casas rojas con el cartel BASE ESPERANZA (35.7-38.7 s del original, 3,0 s) por la ventanilla del avión (17.5-20.6 s del video); B = gente de naranja saludando a la bandera (163.0-165.45 s, 2,45 s) en la ventana de la casa de Marisa (43.2-45.7 s). Fuente chiquita: «Video: Mundo Pueblo (YouTube) · Base Esperanza».
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...», «:», «*» ni coma o punto final.
+Música (cuál y a qué volumen): historia.mp3 (la de siempre) desde el segundo 12 del archivo, al 32 % con sidechain a la voz, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 6 (PRUEBA pocos) · papel-despliega al inicio · whoosh-cine al entrar por la ventanilla · pop en «nace» · carton-pone en «creían» · golpe-grave en «nada» (el hielo encierra las banderas) · pop en «británico» (el bombín).
+Audio original de los clips: NO (la base dice bajito): los dos clips de Mundo Pueblo traen la voz de su narrador encima; meterla al 35 % se habría peleado con nuestra voz.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave con respiración; un lugar por línea (cada 4-6 s, «tranquilo»); la cámara entra por la ventanilla del avión (iris) y sale a la casa; al final se aleja a plano general (zoom 0.42).
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la cuna con el bebé baja colgada de un paracaídas sobre la base, el cartel ANTÁRTIDA 1978 se levanta, nieva.
+Portada (escena y titular): el clímax (56,2 s): Silvia con Emilio en brazos, el bebé con bombín entre la bandera argentina y la británica, el capitán con la boca abierta; escena subida 480 px para que las placas no tapen al bebé. Placas «LO HICIERON NACER EN LA ANTÁRTIDA» (amarilla) y «Y TAMBIÉN PODÍA SER BRITÁNICO» (tinta). portada_ms 56200.
+Texto de la publicación: «En 1978 mandaron a una embarazada a la Antártida para que su bebé reclamara el hielo.» (86 caracteres; título de YouTube) + «Y el plan tenía una falla.» + «Fuentes: Wikipedia «Emilio Palma» · La Voz / Télam» + #Antartida #Argentina #historia #historiasreales #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: ritmo, desarrollo, efectos
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso
+Texto: Tipo de gancho: final primero · Primera palabra: año o número · ★ Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: dato que remata · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · ★ Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: dramatico · Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): de 009 y 004 (los mejores): gancho con dato imposible en la primera línea, tercera persona, remate con un dato (004: el acta de defunción; aquí, la ciudadanía británica), mundo continuo con la cámara que entra por un objeto (009: el vidrio del surtidor; aquí, la ventanilla del avión), 4-5 reales. De la base del laboratorio: gancho «final primero», primera palabra año, 1 giro, narrador + frase real, pide seguir, velocidad 1.12, cortes tranquilos, portada clímax con dos afirmaciones. Se evitó lo de 039 y 042 (los peores): nada de 3+ giros amontonados.
+Lo nuevo que se probó en este video:
+- Pausas de la voz (ritmo): rapido → dramatico. Solo 3 videos lo usaron y salió bajo (0.40); a velocidad 1.12 (no 1.00/1.07) puede que las pausas largas no se sientan lentas. Costó 6,9 s: se recortó el guion de 66,5 s a 59,6 s.
+- Cómo se desarrolla (desarrollo): final primero → dos versiones («Lo que creían» vs «Lo que pasó»), con un letrero cada una. Solo 1 video lo había usado (0.31): se prueba con letreros visibles para que la estructura se note.
+- Efectos de sonido: normales (7-14) → pocos (6). El único video con pocos dio 0.76: ¿menos ruido deja más limpia la voz?
+- (Además, obligado: audio real «bajito» → «no», porque los clips traen otra voz encima.)
+Hipótesis (qué espero que pase): el «¿en serio?» de un bebé mandado a nacer como bandera debería retener el primer segundo; las dos versiones con letrero dan una mitad clara y el remate británico invita a compartir (Argentina/Reino Unido). Si la retención cae en el medio, culpar al ritmo dramático.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 055. El bebé que nació para reclamar la Antártida
+# Fuentes: 1) Wikipedia «Emilio Palma» y «List of people born at Esperanza Base»  2) La Voz / Télam, «Nació en la Antártida y volvió por primera vez a sus 43 años» (Rubén De Carli). Apoyo: ExplorersWeb (Ash Routen, 01/10/2025: la frase de Marisa Delgado y la ciudadanía británica de Palma), Infobae vía La Patilla (09/12/2021), Tratado Antártico (1959, artículo IV).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# MARISA = Marisa de las Nieves Delgado (nacida en Base Esperanza el 27/05/1978). Su frase es real (a The Press, citada por ExplorersWeb), traducida.
+NARRADOR [asombro]: Mil novecientos setenta y ocho. Nace el primer bebé de la Antártida... y lo *mandaron* a nacer ahí.
+NARRADOR [misterio]: Argentina reclamaba ese pedazo de hielo. Pero Chile y el Reino Unido... también.
+NARRADOR [confidencial]: Así que mandaron en avión a Silvia, embarazada de *siete meses*, a la base de su esposo, el capitán.
+NARRADOR [tension]: El siete de enero nace Emilio Marcos Palma. Tres kilos cuatrocientos... de soberanía.
+NARRADOR [solemne]: Lo que creían... si un argentino nace en la Antártida, la Antártida es argentina.
+NARRADOR [burla]: Chile pensó lo mismo. Un bebé, otro, otro más... hasta once.
+NARRADOR [asombro]: Lo que pasó... un tratado ya decía que nada de eso sirve para reclamarla.
+NARRADOR [tierno]: Marisa, la segunda bebé, lo dice así.
+MARISA [conmovido]: Mis recuerdos no son de jugar en la nieve... pero es mi historia.
+NARRADOR [cierre]: Y como esa tierra también la reclamaba el Reino Unido... Emilio nació con derecho a ser *británico*.
+NARRADOR [cierre]: Síguenos, que mañana hay otra historia real.
+
+== CÓMO SE ARMÓ ==
+- Historia elegida por la tarea 2 (video 1 del 13/12): se descartó Dávila/Codelco (Chile 1994) porque la versión del «error de tecla» fue una excusa falsa y «davilar» no se pudo confirmar. hoy.md del 13/12: #2 Liberia 1927, #3 Fortaleza 2005.
+- Voz: primera pasada 66,5 s (dramatico 1.12); se acortaron 5 líneas y quedó en 59,6 s. Whisper entendió todas las palabras.
+- Plantilla nueva entera (mundo de hielo): piezas bandera(AR/CL/UK con ondas), bebe (con bombín), cuna, casaRoja, avion (Silvia en la ventanilla), persona con pelo/moño/quepí/gorro de lana. Momentos atados a palabras (W): «Antártida» (cuna se posa), «mandaron» (banderita), «Argentina/Chile/Reino» (banderas en el cerro), «base» (ventanilla), «nace» (bebé), «tres» (balanza), «soberanía» (bandera), «creían», «bebé/otro/otro/once» (cunas), «tratado», «nada» (hielo), «Marisa», «Reino» (bandera UK), «británico» (bombín).
+- Fallas: (1) fotoSube usaba t sin recibirlo: el error cortaba el cuadro antes de copos, avión y subtítulos (se veía bien el fondo, sin subs); arreglado pasando t. (2) El avión pasaba delante de las banderas, la casa asomaba en el cielo, letreros y fotos cortados por el borde, bebé tapando la cara de Silvia, bloque de hielo muy opaco: se movieron lugares (X_CASA 3950…), zoom 0.8-0.88 en las escenas de letrero, texto de letreros y fuentes que se ajusta al ancho. 1 render final: 0 cuadros vacíos, archivo sano, −14,7 LUFS.
