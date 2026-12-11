@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-10 03:11
+# Ganadores · 2026-12-11 03:12
 
-39 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+42 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.934
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.932
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.929
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.926
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 013. El país que nunca existió · puntaje 0.832
+### 013. El país que nunca existió · puntaje 0.837
 - Palancas:
   Modo: explorar · Pruebas: portada_escena, gancho, reales
   Historia: Tema: golpe/estafa · Época: antes de 1900 · Dónde pasó: Europa · Tono: indignante
@@ -69,28 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 028. El baile que no paró · puntaje 0.245
-- Palancas:
-  Modo: explorar · Pruebas: velocidad, gancho, musica
-  Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: suspenso
-  Texto: ★ Tipo de gancho: en medio del lío · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 2-3 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: triste · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.00 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: mediodía (11-13)
-- Tipo: historia absurda
-- Tema en una frase: Estrasburgo, julio de 1518: Frau Troffea baila sola en la calle días sin parar; se le suman decenas y hasta unos 400 (según algunas cuentas); las autoridades creen que hay que bailar para curarse y abren salones, arman un escenario y contratan músicos; según los cronistas algunos mueren de cansancio; después prohíben la música y sacan a los bailarines de la ciudad; el baile se apaga y la causa sigue sin resolverse (hongo en el centeno o estrés de una ciudad con hambre).
-- Duración (s): 58,8
-- Primera palabra: Esta
-- Tipo de gancho: en medio del lío
-- Estructura: gancho con la multitud ya bailando (0-4,5 s) · Julio 1518, Troffea empieza sola, foto de Estrasburgo (4,7-12,9) · días 1-2-3 (13-17) · decenas y hasta 400, grabado de Hondius (17,2-23) · autoridades, «¡MÁS BAILE!», escenario y músicos (23,2-33) · caen los primeros, mueren según cronistas (33-37,8) · cambian de idea, prohíben la música y los sacan por la muralla (37,9-43) · se apaga, causa desconocida: hongo (foto) o estrés y hambre (43-50) · cierre: 1518 · 2026 y los músicos otra vez (50,6-58,8)
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): dato que remata (ironía seca)
-- Frase de cierre (literal): «Quinientos años después, sigue sin respuesta... y lo único seguro es que la ciudad les puso la música.»
-- Mundo (lugar de papel): una sola calle de Estrasburgo: casas de entramado en papel al fondo (parallax), adoquines, cielo gris azulado; todo en un solo mundo continuo con muralla y puerta al final
-- Portada (escena y titular): el clímax (32,6 s: autoridad y músicos con notas) · «NADIE PUDO PARAR» / «¿QUÉ LOS HIZO BAILAR?» (afirmación + pregunta, sin número)
-
-### 035. El socio que vendió Apple por 800 dólares · puntaje 0.136
+### 035. El socio que vendió Apple por 800 dólares · puntaje 0.152
 - Palancas:
   Modo: explorar · Pruebas: musica, portada_titular, llamado
   Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
@@ -111,7 +90,7 @@
 - Mundo (lugar de papel): una sola calle de papel que va de California al desierto de Nevada, de izquierda a derecha: edificio de Atari (letrero ATARI en Rye, cartel CALIFORNIA 1976) → casa con garaje (portón que sube; dentro, paredes de madera, repisa y la mesa con la placa verde y la pantallita) → tienda BYTE SHOP (vitrina y reloj) → casa de Wayne con su auto amarillo → edificio SUBASTA con arco rojo → torre de vidrio → arena, cactus, montañas rojizas y la casita de Pahrump. Cerros verdes lejos (parallax 0,5) que se vuelven rojizos; cielo celeste que se vuelve atardecer en el desierto. Vereda gris y calle con líneas delante (tapa los palitos).
 - Portada (escena y titular): el clímax de la venta (segundo 33.2: Wayne frente a su casa con los cheques de $800 y $1.500 y el 10 % arriba; snapshot con window.SUBS = false); PRUEBA «cifra gigante»: placa amarilla «VENDIÓ SU PARTE DE APPLE POR» y debajo la cifra «$800» en placa tinta de 280 px (PORTADA_CIFRA=1 en portada.py). portada_ms 33200.
 
-### 039. El hombre que se nombró emperador · puntaje 0.116
+### 039. El hombre que se nombró emperador · puntaje 0.134
 - Palancas:
   Modo: explorar · Pruebas: gancho, musica, ritmo
   Historia: Tema: persona increíble · Época: antes de 1900 · Dónde pasó: EE. UU. · Tono: chistoso
@@ -131,26 +110,48 @@
 - Frase de cierre (literal): «Pero una de sus órdenes sí se cumplió... el puente hasta Oakland. Existe desde mil novecientos treinta y seis.»
 - Mundo (lugar de papel): un solo San Francisco de papel con colinas de casitas al fondo, calle de tierra y vereda de madera delante (lisa, nada que estorbe), que termina en la bahía: subastas (BILL) → puerto con agua y barco → casa de Norton → Daily Evening Bulletin → el Capitolio en su loma → restaurante → Palace Hotel y saloon → el banco del funeral → la bahía con el puente y Oakland enfrente.
 - Portada (escena y titular): la cara de Norton delante del RESTAURANTE con el mozo (segundo 33.9, sin subtítulos, escena subida 220 px para que las placas queden debajo de las caras); placas «SE NOMBRÓ EMPERADOR» (amarilla) y «¿Y LE HICIERON CASO?» (tinta). portada_ms 33900.
+- Lectura: perdió (0,12, último). Tres pruebas juntas hacia abajo: gancho que arranca con un objeto (billete), música triste y ritmo dramático. Historia simpática pero contada lenta y triste.
+
+### 042. La guerra que se ganó un balde · puntaje 0.115
+- Palancas:
+  Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
+  Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: lista de 3 · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · ★ Subtítulos: en caja de papel · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
+  Publicación: Hora de subida: noche (18-20)
+- Tipo: historia absurda
+- Tema en una frase: El 15 de noviembre de 1325, en Zappolino, Módena (unos 7.000 hombres) le ganó en una sola tarde a Bolonia (unos 32.000); los de Módena persiguieron a los de Bolonia hasta sus murallas, hicieron allí una carrera de caballos para burlarse (el palio «para vergüenza eterna de Bolonia») y se llevaron de un pozo un balde de madera como trofeo. Siempre se contó que la guerra empezó por el balde, pero no: peleaban por castillos (Monteveglio). Un poeta, Alessandro Tassoni, le escribió un poema entero («La secchia rapita», 1622) y desde entonces la llaman la guerra del balde. Bolonia recuperó sus castillos en la paz; el balde sigue en Módena (el original en el Palazzo Comunale, una copia en la torre Ghirlandina).
+- Duración (s): 60.2
+- Primera palabra: Este
+- Tipo de gancho: dato imposible
+- Estructura: gancho en Módena: el balde de papel se balancea en el arco de la torre, la foto real del balde se levanta en «trofeo», sello 2.000 MUERTOS en «dos mil» (0-4.6 s) · la cámara se aleja: cartel ITALIA 1325 y el clip real de la torre hoy en una foto que se levanta; un modenés (amarillo y azul) en «Módena»; plano general en «Bolonia» con un boloñés (rojo y blanco) delante de su muralla; se ponen rojos en «soportaban» (4.7-11.8 s) · «tres cosas»: bajan colgadas tres tarjetas de papel con 1, 2 y 3 (11.9-15.1 s) · UNO: la tarjeta 1 viene al centro y la cámara entra por su ventana al campo de Zappolino: 27 boloñeses con «32.000», 4 modeneses con «7.000», en «ganó» los de Módena cargan y los de Bolonia huyen; en «una sola tarde» el cielo se pone naranja y se levanta la ilustración real de la batalla (15.2-22.9 s) · DOS: baja la tarjeta 2 y la cámara entra a Bolonia: los boloñeses corren a la puerta y la cierran en «murallas», suben enojados a la muralla; dos jinetes de Módena corren delante en «carrera de caballos», los de abajo se ríen y sacan la lengua en «burlarse» y los de arriba se ponen rojos; la cámara va al pozo: un modenés gira la soga y en «balde» lo levanta con chispas (23.0-36.6 s) · TRES: tarjeta 3 → un heraldo de Módena con el pergamino «LA GUERRA FUE POR [balde]»; en «no» una X roja; en «castillo» sube el castillo de Monteveglio en la loma con bandera de Módena; en «recuerdo» un balde chico con moño (36.7-44.3 s) · la cámara entra por la boca de un balde gigante y sale en Módena: Tassoni dibujado escribe con pluma, su retrato real se levanta en «poeta», el libro LA SECCHIA RAPITA en «poema», pancarta LA GUERRA DEL BALDE en «llaman» (44.4-50.9 s) · cierre: viaje al castillo, la bandera gira a la de Bolonia en «recuperó» y un boloñés salta feliz; viaje a la torre: el balde vuelve a colgar del arco en «balde», vitrina y cojín rojo en «guardado», la foto real del balde se levanta otra vez y brillos en «tesoro» (51.0-60.2 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: medio
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Bolonia recuperó sus castillos. Pero el balde sigue en Módena, setecientos años después... guardado como un tesoro.»
+- Mundo (lugar de papel): una sola llanura verde de papel (Emilia) con un camino de tierra: de izquierda a derecha, el poeta en Módena (x 0) → la torre Ghirlandina con casitas (600) → la loma con el castillo de Monteveglio (1450) → el campo de Zappolino (1900) → el pozo (2050) → la muralla de Bolonia con su puerta y las dos torres (2900). Colinas lejanas con parallax, nubes y sol de papel.
+- Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.817) · peor «014. El jefe que volvió en 11 días» (0.451)
-- historia absurda: 3 piezas · mejor «010. El pollo que vivió sin cabeza» (0.539) · peor «028. El baile que no paró» (0.245)
-- persona increíble: 6 piezas · mejor «033. Los cinco misiles que no existían» (0.734) · peor «039. El hombre que se nombró emperador» (0.116)
-- error de millones: 4 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.721) · peor «035. El socio que vendió Apple por 800 dólares» (0.136)
-- golpe/estafa: 5 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.929) · peor «037. El zapatero que se hizo capitán» (0.395)
-- política: 5 piezas · mejor «008. El primer ministro que se fue a nadar» (0.694) · peor «017. El hombre que fue presidente 45 minutos» (0.356)
-- crimen: 4 piezas · mejor «032. El preso que se fue por la ducha» (0.749) · peor «025. La entrevista que costó 6.300 millones» (0.36)
-- inventos y ciencia: 4 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.934) · peor «016. La nave que salvaron con cinta» (0.375)
-- latinoamérica: 4 piezas · mejor «002. El presidente que enterró su pierna» (0.632) · peor «036. El partido que acabó en guerra» (0.401)
+- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.812) · peor «014. El jefe que volvió en 11 días» (0.454)
+- historia absurda: 4 piezas · mejor «010. El pollo que vivió sin cabeza» (0.553) · peor «042. La guerra que se ganó un balde» (0.115)
+- persona increíble: 6 piezas · mejor «033. Los cinco misiles que no existían» (0.745) · peor «039. El hombre que se nombró emperador» (0.134)
+- error de millones: 4 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.721) · peor «035. El socio que vendió Apple por 800 dólares» (0.152)
+- golpe/estafa: 6 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.926) · peor «037. El zapatero que se hizo capitán» (0.412)
+- política: 5 piezas · mejor «008. El primer ministro que se fue a nadar» (0.705) · peor «017. El hombre que fue presidente 45 minutos» (0.373)
+- crimen: 5 piezas · mejor «032. El preso que se fue por la ducha» (0.755) · peor «041. Los abuelos que vaciaron una bóveda» (0.155)
+- inventos y ciencia: 4 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.932) · peor «016. La nave que salvaron con cinta» (0.399)
+- latinoamérica: 4 piezas · mejor «002. El presidente que enterró su pierna» (0.641) · peor «036. El partido que acabó en guerra» (0.417)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 047. La presa que salió vestida de su hija
+- 046. El hombre que inventó su propio idioma
+- 048. La copa que se robaron dos veces
 - 045. El hombre que perdió 25 días en una cueva
 - 043. La rinoceronte más votada
 - 044. El servidor que nadie actualizó
-- 041. Los abuelos que vaciaron una bóveda
-- 042. La guerra que se ganó un balde
-- 040. El cirujano que nunca estudió medicina

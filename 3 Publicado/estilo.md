@@ -14,7 +14,7 @@ Estados: **explorando** (sin datos) · **va ganando** (gana con 3+ videos) · **
 5. Fase explorar (hasta el 16/12/2026 o 30 videos con 48 h): **3 pruebas por video**. Después, de cada 10: **7** «ganador» (la fórmula + 1 prueba), **2** «rival» (la segunda opción de 2 palancas) y **1** «nuevo» (3 pruebas + una idea nunca hecha). Lo reparte `laboratorio.py` solo.
 6. Lo que JIS dice al ver un video **pesa como dato**: se anota aquí con fecha y se aplica de inmediato.
 
-## La fórmula hoy (10/12/2026 · día 17 · 39 videos con 48 h: Europa fija; golpe/estafa sigue arriba (0,70); 039 Norton quedó último, 0,12, con música triste + ritmo dramático + gancho de objeto: música triste y ritmo dramático quedan descartados; base con primera palabra «año o número», 1 giro, narrador + frase real, pide seguir y cortes tranquilos)
+## La fórmula hoy (11/12/2026 · día 18 · 42 videos con 48 h: golpe/estafa sigue arriba (0,72); velocidad 1.12 va ganando (0,65); 042 balde quedó último, 0,12: subtítulos en caja de papel (0,26) y texto en pregunta (0,36) quedan descartados; gancho «en medio del lío» (0,21) también. Base: primera palabra «año o número», final primero, 1 giro, narrador + frase real, pide seguir, cortes tranquilos)
 
 Es la BASE que usa el laboratorio (`3 Publicado/laboratorio.md` tiene el detalle de cada palanca y se rehace cada día). Cuando una palanca pasa a «va ganando», se cambia aquí también.
 

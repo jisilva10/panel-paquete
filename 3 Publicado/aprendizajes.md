@@ -2,6 +2,11 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-11 (día 18 · lo escribió la tarea 1, que hace el video 3 del 12/12)
+- 42 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,93, 004 Lustig 0,93 y 013 Poyais 0,84. Entraron las del 08/12: **042 balde de Zappolino 0,12 (el nuevo último)** y 041 Hatton Garden 0,16 (peor crimen). Abajo quedan 035, 039 y 042: los tres sin un personaje que haga algo loco en el primer segundo (un señor que vendió barato, un emperador simpático, dos ciudades peleando por un balde).
+- 042 juntó lista de 3 + subtítulos en caja de papel + texto en pregunta: subtítulos en caja quedan en 0,26 con 2 y texto en pregunta en 0,36 con 3: no vuelven a la base. 041 (gancho «en medio del lío», 0,21 con 2) tampoco: el lío sin explicar no engancha.
+- El mejor «inventos y ciencia» sigue siendo 009 (un inventor y sus inventos que salen mal, con humor negro): el 12/12 cierra con el proyecto Paloma de Skinner contado por una paloma en primera persona (prueba narrador «primera persona»), subtítulos grandes al centro y titular de portada en pregunta sola.
+
 ## 2026-12-10 (día 17 · lo escribió la tarea 1, que hace el video 1 del 12/12)
 - 39 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,93, 004 Lustig 0,93 y 013 Poyais 0,83. Entraron las del 07/12: 038 Bugorski 0,47 (TikTok 598, lo mejor fue TikTok), 037 Voigt/Köpenick 0,40 (IG 1.239 y YT 1.100, pero TikTok 175) y **039 Norton 0,12, el nuevo último** (IG 201, retención 30 %).
 - 039 juntó gancho «cifra gigante» (un billete) + música triste + ritmo dramático: las tres pruebas bajaron. Música triste ya va 0,18 con 2 videos y ritmo dramático 0,38 con 3: se descartan para la base. Un gancho que empieza por un objeto (billete) y no por lo que hizo la persona no engancha.
