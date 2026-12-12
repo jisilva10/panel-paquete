@@ -56,7 +56,10 @@ VOZ_QWEN = {
   'PALOMA':'Una paloma de ciudad que cuenta su propia historia: voz de mujer joven latinoamericana, clara y un poco aguda, pícara, simpática y con chispa, como una buena contadora de anécdotas',
   'MARISA':'Mujer argentina de unos cuarenta y cinco años, voz cálida, serena y un poco emocionada, hablando de su propio origen con orgullo y nostalgia',
   'INFORME':'Funcionario británico de unos sesenta años, de 1930, que lee en voz alta un informe oficial en español con leve acento inglés, voz grave, seca y formal',
+  'JUEZ':'Juez neoyorquino de unos sesenta años, de 1869, hablando español, voz grave, ronca y autoritaria, seco y con sorna, como quien dicta sentencia sin reírse',
+  'KROCZAK':'Veterano polaco de unos setenta años hablando español con leve acento, voz grave, cálida y nostálgica, sonriendo al recordar a un viejo amigo',
   'SKINNER':'Psicólogo estadounidense de unos cuarenta años, de 1943, hablando español con leve acento, voz seca, seria y precisa de científico',
+  'INVESTIGADOR':'Investigador de policía brasileño de unos cuarenta y cinco años hablando español con leve acento brasileño, voz grave y firme, todavía impresionado por lo que acaba de ver',
 }
 PAUSA = {'...': R['silencio'], ',': 0.10, '.': 0.24, ':': 0.24, '?': 0.24, '!': 0.22}
 

@@ -1,0 +1,88 @@
+QUÉ SE HIZO · 057. El gigante falso que tuvo copia pirata
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 057
+Título: El gigante falso que tuvo copia pirata
+Nombre en el panel: 057. El gigante falso que tuvo copia pirata
+Creado: 2026-12-12
+Hora programada: 2026-12-14 12:07 (Ecuador · lunes)
+Duración (s): 30.1
+Tipo: golpe/estafa
+Tema en una frase: En 1868 George Hull mandó tallar un gigante de yeso de 3 metros y lo enterró en la granja de su primo en Cardiff, Nueva York; en octubre de 1869 lo «descubrieron», cobraron 50 centavos por verlo, Barnum ofreció 50.000 dólares, le dijeron que no, se hizo una copia y dijo que la suya era la verdadera; los dueños lo demandaron y el juez contestó que, si el gigante juraba que era auténtico, les daba la razón.
+Por qué debería enganchar: la contradicción se entiende en una frase (demandan por copiar algo falso), hay dos pícaros (Hull y Barnum) y el remate es una frase real del juez.
+Fuentes: 1) Wikipedia, «Cardiff Giant» (consultada 12/12/2026)  2) Smithsonian Magazine, «The Cardiff Giant Was Just a Big Hoax» (16/10/2017). Apoyo: Library of Congress, blog de la biblioteca legal (25/08/2011).
+Datos con cuidado: la frase del juez es traducción corta de «Bring your giant here, and if he swears to his own genuineness as a bona fide petrification, you shall have the injunction you ask for» (Smithsonian, que cita a Mark Rose, Archaeology). La Library of Congress avisa que el caso no quedó en los registros impresos: la cita viene de la prensa y los libros. No se cuenta la pelea religiosa de Hull. El cartel del museo dice que Barnum ofreció 150.000; Wikipedia dice 50.000: se usó 50.000 y el clip se recortó para que no se lea el cartel.
+
+== TEXTO ==
+Primera palabra: Mil (año: «Mil ochocientos sesenta y nueve»)
+Gancho (primera frase, literal): «Mil ochocientos sesenta y nueve. Este gigante es falso... y demandan al que lo copió.»
+Tipo de gancho: contradicción (PRUEBA)
+Estructura: gancho en el juzgado: martillazo, el gigante, su foto real, sello FALSO, el dueño señala a Barnum y su copia (0-5.2 s) · taller: Hull y el bloque del que sale el gigante (5.3-7.9 s) · granja de noche: lo bajan con cuerdas y lo tapan (8.3-10.1 s) · de día dos hombres lo desentierran y sube la foto real (10.2-11.8 s) · carpa de 50 ¢ y clip real por la abertura (11.9-14.0 s) · circo: Barnum, su foto real, la bolsa de dólares, el dueño dice que no (14.1-18.6 s) · silencio total con la cara de Barnum (18.6-19.1 s) · giro: se abre el telón, la copia con el letrero EL VERDADERO (19.1-23.1 s) · cierre: el juez contesta, el gigante abre un ojo (23.5-28.5 s) · «Síguenos» (28.7-30.1 s)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (empieza en el juicio y vuelve a él)
+Giros (cuántos y cuáles): 1 · Barnum se hace su propio gigante y dice que el falso es el otro
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR y JUEZ (frase real)
+Cierre (estilo): frase del protagonista (el juez) + llamado «Síguenos»
+Frase de cierre (literal): «Traigan a su gigante. Si él jura que es auténtico... les doy la razón.»
+Palabras totales: 79
+Emociones usadas en la voz: asombro, confidencial, burla, tension, burla, solemne (juez), confidencial
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.12
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja: juzgado de Nueva York (madera, dos ventanas, estrado con balanza) → taller de tablas con lámpara → granja con granero rojo, colinas y el hueco en corte → carpa de rayas rojas → circo de Barnum (fondo morado, marquesina con focos, telón rojo).
+Lugares y cómo se entra a cada uno: del juzgado al taller por el ojo del gigante (zoom ×7 y destello de papel) · taller a granja y granja a carpa, viaje de lado · la cámara entra por la abertura de la carpa al clip · el clip baja y aparece el circo · por el ojo de la copia se sale por el ojo del original, en el juzgado.
+Personajes dibujados (y a quién se parecen): P. T. Barnum como en la foto de Brady (rulos a los lados, frente ancha, sin barba, nariz grande, moño negro, chaleco vino); George Hull (bigotón oscuro, sombrero hongo, puro); el dueño del gigante (chistera, patillas rojizas, genérico); el juez (peluca blanca, toga, mazo, genérico); el primo y los dos que cavan; dos visitantes; el gigante gris con una mano en la panza y la copia blanca con yeso chorreando.
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · el gigante, de C. O. Gott, 1869 (Biblioteca del Congreso, LCCN2014693762) 2.1-3.8 s · el gigante izado ante la gente, 1869 (Wikimedia Commons «Cardiff giant exhumed 1869») 11.0-12.0 s · Barnum, de Mathew Brady, c. 1860 (Commons) 14.2-17.4 s. Se levantan del suelo con palito y fuente chiquita.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · el gigante hoy en The Farmers' Museum, con un barbijo puesto (YouTube Jr7J1dcKVPc, Narniaknut, s 23,8-25,8), 12.3-14.3 s, por la abertura de la carpa.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo, y=1580, sin «...» ni «:».
+Música (cuál y a qué volumen): suspenso.mp3 al 32 % con sidechain a la voz, fundido de 1,6 s al final; se calla en 18.6-19.3 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · golpe-seco (mazo) al inicio y antes del juez, papel-despliega en «Este» y «desentierran», golpe-seco en «falso», carton-pone en «copió» y «dice», whoosh-cine en los dos saltos y al entrar al clip, carton-cae en «enterró», metal en «ofrece», papel-aletea en «suyo», pop en «jura».
+Audio original de los clips: el del video del museo, bajito (0,45 en la mezcla).
+Silencios: sí (PRUEBA): 0,54 s sin voz, música ni efectos entre «Le dicen que no» y «Se hace el suyo».
+Transiciones y cámara (cómo cambia y cada cuánto): cambia cada ~4 s; la cámara nunca para: empuje lento, vaivén y giro chiquito en todos los planos.
+El primer segundo (qué se ve y qué se mueve): el juzgado ya en movimiento: el juez da un martillazo mientras la cámara se acerca.
+Portada (escena y titular): el clímax (21.7 s): Barnum señala al otro y su copia blanca bajo la marquesina BARNUM; placas «EL GIGANTE ERA FALSO» y «Y LO COPIARON».
+Texto de la publicación: afirmación que intriga: «Demandaron a Barnum por copiar un gigante que también era falso» + «La respuesta del juez es real.» + fuentes + 5 hashtags.
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: silencio, duracion, gancho
+Historia: Tema: golpe/estafa · Época: antes de 1900 · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: ★ Tipo de gancho: contradicción · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: frase del protagonista · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · ★ Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: ★ Duración: 20-30 s · Pausas de la voz: rapido · Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 004 y 013: estafa con pícaro, contada con humor y con el «¿en serio?» en la primera frase; de 009: la cámara entra por objetos. Toda la base del laboratorio.
+Lo nuevo que se probó en este video: 
+- silencio · no → todo calla 0,5 s antes del giro · solo se probó 1 vez
+- duracion · 30-40 s → 20-30 s (30,1 s) · 3 veces probado; se corrige el largo para que se repita en bucle
+- gancho · final primero → contradicción · solo se probó 1 vez (0,66)
+Hipótesis (qué espero que pase): la contradicción corta engancha como el «dato imposible», el silencio sube la atención justo en la mitad y los 30 s dan retención alta; la frase del juez se comparte.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 057. El gigante falso que tuvo copia pirata · el gigante de Cardiff · Cardiff, Nueva York (1868-1869)
+# Fuentes: 1) Wikipedia, «Cardiff Giant» (George Hull, vendedor de tabaco; tallado en yeso en 1868, enterrado en la granja de su primo William Newell, «descubierto» el 16/10/1869 por dos hombres que cavaban un pozo; 50 centavos por verlo; Barnum ofreció 50.000 dólares, le dijeron que no, se hizo una copia de yeso y dijo que la suya era la verdadera; los dueños lo demandaron; Hull confesó el 10/12/1869)  2) Smithsonian Magazine, «The Cardiff Giant Was Just a Big Hoax» (16/10/2017): la frase del juez, «Bring your giant here, and if he swears to his own genuineness as a bona fide petrification, you shall have the injunction you ask for». Apoyo: Library of Congress, blog de la biblioteca legal (25/08/2011)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Mil ochocientos sesenta y nueve. Este gigante es *falso*... y demandan al que lo copió.
+NARRADOR [confidencial]: Un año antes, George Hull lo mandó tallar... y lo *enterró* en la granja de su primo.
+NARRADOR [burla]: Dos hombres lo desentierran. Verlo cuesta 50 centavos.
+NARRADOR [tension]: Barnum, el rey del circo, ofrece 50.000 dólares. Le dicen que *no*.
+NARRADOR [burla]: Se hace el suyo... y dice que el falso es el *otro*.
+JUEZ [solemne]: Traigan a su gigante. Si él *jura* que es auténtico... les doy la razón.
+NARRADOR [confidencial]: Síguenos.
+
+
+== CÓMO SE ARMÓ ==
+1. Historia: elegida por la tarea 3, que armó hoy.md del 14/12. ya_hecho.py: «Cardiff» solo salía por la ciudad galesa (011); Barnum no aparecía.
+2. Voz: la tarjeta estaba ocupada por un juego, así que se hizo en el procesador (QWEN_DISPOSITIVO=cpu, 5 hilos, ~5 min). La primera salió de 34,4 s: se recortó el guion (fuera «vendedor de tabaco», «en yeso», «cavan un pozo») y quedó en 30,1; después se cortó del audio «¿Y qué dijo el juez?» y lo reemplaza el martillazo.
+3. Silencios: script que mete huecos en la voz y corre los tiempos; la música se apaga con volume=0 en ese tramo.
+4. plantilla.html nueva entera. Arreglos en las pruebas: mazo del juez tapado por la copia (brazo en alto), bolsa de dinero cortada por el lienzo del títere (lienzo más ancho), letrero cortado en los planos cerrados (se quita en la segunda visita), títeres subidos para que el subtítulo no los pise.
+5. Final: 1 render, 902 cuadros, 0 vacíos, −14,4 LUFS, sin errores de ffmpeg.

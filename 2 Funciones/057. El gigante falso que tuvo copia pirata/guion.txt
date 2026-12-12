@@ -1,0 +1,10 @@
+# 057. El gigante falso que tuvo copia pirata · el gigante de Cardiff · Cardiff, Nueva York (1868-1869)
+# Fuentes: 1) Wikipedia, «Cardiff Giant» (George Hull, vendedor de tabaco; tallado en yeso en 1868, enterrado en la granja de su primo William Newell, «descubierto» el 16/10/1869 por dos hombres que cavaban un pozo; 50 centavos por verlo; Barnum ofreció 50.000 dólares, le dijeron que no, se hizo una copia de yeso y dijo que la suya era la verdadera; los dueños lo demandaron; Hull confesó el 10/12/1869)  2) Smithsonian Magazine, «The Cardiff Giant Was Just a Big Hoax» (16/10/2017): la frase del juez, «Bring your giant here, and if he swears to his own genuineness as a bona fide petrification, you shall have the injunction you ask for». Apoyo: Library of Congress, blog de la biblioteca legal (25/08/2011)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Mil ochocientos sesenta y nueve. Este gigante es *falso*... y demandan al que lo copió.
+NARRADOR [confidencial]: Un año antes, George Hull lo mandó tallar... y lo *enterró* en la granja de su primo.
+NARRADOR [burla]: Dos hombres lo desentierran. Verlo cuesta 50 centavos.
+NARRADOR [tension]: Barnum, el rey del circo, ofrece 50.000 dólares. Le dicen que *no*.
+NARRADOR [burla]: Se hace el suyo... y dice que el falso es el *otro*.
+JUEZ [solemne]: Traigan a su gigante. Si él *jura* que es auténtico... les doy la razón.
+NARRADOR [confidencial]: Síguenos.
