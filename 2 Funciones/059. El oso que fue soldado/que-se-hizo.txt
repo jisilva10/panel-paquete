@@ -6,59 +6,86 @@ Número: 059
 Título: El oso que fue soldado
 Nombre en el panel: 059. El oso que fue soldado
 Creado: 2026-12-12
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: 2026-12-14 08:21 (Ecuador · lunes) · franja mañana (7-10), sugerida 08:30
+Duración (s): 37.7
+Tipo: persona increíble
+Tema en una frase: Wojtek, un oso que soldados polacos adoptaron de cachorro en Irán en 1942 y criaron con leche en una botella de vodka; para poder llevarlo en barco de Egipto a Italia en 1944 lo anotaron como soldado, con número y rango; la leyenda dice que cargó munición en Montecassino y la compañía lo puso en su escudo, pero Stanislaw Kroczak, jefe de pelotón de su compañía, escribió en sus memorias que eso fue una broma de los soldados a un periodista.
+Por qué debería enganchar: se entiende en un segundo (soldado con número y rango... y es un oso), es tierno (el tono menos usado) y el giro desmiente la parte más famosa, que casi todos los videos dan por cierta.
+Fuentes: 1) Wikipedia «Wojtek» (consultada 12/12/2026)  2) HistoryNet / World War II Magazine, Karen Jensen, «Private Wojtek, Reporting for Duty» (2012; cita las memorias de Kroczak) · apoyo: TIME (08/04/2017), Snopes (02/06/2023)
+Datos con cuidado: lo de la munición va con «Dicen que» (las fuentes no coinciden: hay un soldado británico que contó haberlo visto; Kroczak lo niega; otro compañero dijo que eran cajas vacías). Frase real completa de Kroczak: «In spite of everything, he was only a bear and not an animal with a near-human intellect»; se usó solo el principio, sin cambiarle el sentido. No se contó la cerveza ni los cigarrillos, ni su muerte en el zoológico de Edimburgo (1963).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Mil (año: «Mil novecientos cuarenta y cuatro»)
+Gancho (primera frase, literal): «Mil novecientos cuarenta y cuatro. Eres soldado del ejército polaco, con número y rango... y eres un oso.»
+Tipo de gancho: final primero (y en «tú»)
+Estructura: gancho en el puerto de Egipto: Wojtek con gorra junto a un soldado, saluda y sube su libreta militar en «número»; zoom con sacudida en «oso» (0-6.8 s) · entra por la foto de la libreta → Irán 1942: el cachorro triste, la foto real en «criaron», la botella de vodka con leche en «leche» (6.9-11.9 s) · entra por la puerta de la carpa → película real de Wojtek jugando con los soldados (12.0-13.9 s) → la carpa de noche, duerme entre dos soldados; abre los ojos en «crees» (13.9-16.5 s) · entra por el farol → el puerto otra vez: el marinero con el cartel ANIMALES tachado; el oficial escribe WOJTEK en la lista y cae el sello SOLDADO (16.6-21.5 s) · entra por la puerta del barco → Montecassino bombardeado visto por binoculares (21.6-23.4 s) → el oso carga la caja MUNICIÓN bajo las explosiones (23.4-24.8 s) → se levanta el escudo real en «Hasta» (24.9-26.6 s) · GIRO, entra por el escudo → el viejo Kroczak escribe (26.6-29.5 s) → barrido al campamento: dos soldados se mueren de risa, el periodista apunta con los ojos enormes y el oso come una naranja (29.5-30.9 s) · Kroczak mira el cuadro, que cobra vida con la película real, y dice su frase (31.0-33.6 s) · llamado: el oso sale detrás del escritorio y saluda (33.8-37.7 s)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (empieza en 1944, vuelve a 1942 y sigue)
+Giros (cuántos y cuáles): 1 · lo de la munición fue una broma de los soldados a un periodista
+Narrador en: segunda persona «tú»: tú eres el oso (PRUEBA)
+Personajes que hablan: NARRADOR y KROCZAK (frase real de sus memorias, traducida)
+Cierre (estilo): frase del protagonista
+Frase de cierre (literal): «A pesar de todo... era solo un oso.» + llamado «Síguenos, que aquí todo es real.»
+Palabras totales: 103
+Emociones usadas en la voz: misterio, tierno, confidencial, tension, asombro, burla, tierno (Kroczak), confidencial
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.17 (PRUEBA; Whisper entendió todas las palabras)
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): cinco lugares de papel: el PUERTO de Egipto (muelle, mar con olas que se mueven, ciudad de arena, barco gris A ITALIA con chimeneas rojas) · IRÁN (montañas ocres en dos capas, sol, carpa) · la CARPA de noche (lonas moradas, farol amarillo) · MONTECASSINO (el monasterio roto en la cima, explosiones de papel) · el CAMPAMENTO de la broma y, pegado a su derecha, el CUARTO de Kroczak (papel tapiz ladrillo, escritorio, cuadro).
+Lugares y cómo se entra a cada uno: la cámara se mete en un objeto y un círculo de su color tapa el salto (0,2 s se cierra y 0,3 s se abre): foto de la libreta (crema) → Irán · puerta de la carpa → película → carpa de noche (azul noche) · farol (amarillo) → puerto · puerta del barco (negro) → binoculares → batalla · blanco del escudo → cuarto de Kroczak. Entre el cuarto y el campamento, barrido de lado.
+Personajes dibujados (y a quién se parecen): Wojtek (oso pardo claro de frente, panza y hocico crema, gorra de cuartel caqui con rombo, correa al cuello; de cachorro, al 66 % y sin gorra), soldados polacos (uniforme caqui; boina negra con bigote, pelirrojo, gorra de cuartel), el oficial de lentes, el marinero, el periodista de sombrero con PRENSA, Stanislaw Kroczak viejo (no hay foto suya confirmada: anciano genérico de pelo y bigote blancos, lentes, saco verde).
+Fotos reales (cuántas, de dónde, en qué segundo): 2, de Imperial War Museums en Wikimedia Commons (dominio público) · soldado con Wojtek joven («Polish Soldier in Iran wojtek.jpeg», MH 1246), en palito, 9.4-11.4 s · el escudo de la 22.ª Compañía, oso con proyectil y 3522 (HU 16547), en palito, 24.9-26.6 s
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3, película de época sacada del documental de BBC Scotland «Wojtek: The Bear That Went to War» (YouTube A5dvWMVvCw8) · el oso jugando con un soldado (39:49.4), 1,9 s, por la puerta de la carpa · bombardeo de Montecassino (24:49), 1,8 s, por los binoculares · el oso sentado mirando a los soldados (40:09.3), en el cuadro del cuarto desde 26.7 s (cobra vida en 30.6 s)
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...», «:» ni coma o punto final.
+Música (cuál y a qué volumen): suspenso.mp3 al 32 % con sidechain a la voz, desde el segundo 0, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0 s), papel-swish («número», la libreta), subdrop («oso»), whoosh-corto («Dos»), papel-despliega («leche»), whoosh-cine («Juegas»), whoosh-corto («Pero»), carton-pone («barco», el cartel), golpe-seco («soldado», el sello), whoosh-grave («Dicen»), golpe-grave («cajas», explosión), papel-despliega («Hasta», el escudo), papel-swish («Años»), whoosh-corto («broma»).
+Audio original de los clips: bajito, solo el del oso jugando (12.1-13.9 s). El del bombardeo traía a alguien hablando encima y no se usó.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): ZOOMS Y SACUDIDAS (PRUEBA): golpe de zoom (×1,1 a ×1,5 en 0,3 s) con sacudida de 0,45 s en «oso», «vodka», «animales», «soldado», «cajas», «munición», «escudo», «broma» y la última «oso»; entre golpe y golpe la cámara nunca para. Un lugar nuevo cada 4-5 s.
+El primer segundo (qué se ve y qué se mueve): el oso con gorra de soldado marcando el paso junto a un soldado de boina, el letrero EGIPTO 1944 baja del techo, las olas se mueven y la cámara ya viaja.
+Portada (escena y titular): el clímax (24.45 s): el oso con la caja MUNICIÓN, la explosión y el monasterio detrás, un soldado con los ojos enormes; placas «SOLDADO DEL EJÉRCITO POLACO» (amarilla) y «Y ERA UN OSO» (tinta). portada_ms 24450.
+Texto de la publicación: afirmación que intriga · «El ejército polaco anotó a un oso como soldado para poder subirlo a un barco.» + «Fuentes: Wikipedia «Wojtek» · HistoryNet (World War II Magazine)» + #Wojtek #historia #osos #historiasreales #esenserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: camara, velocidad, narrador
+Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Europa · Tono: tierno
+Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · ★ Narrador: segunda persona «tú» · Quién habla: narrador + frase real · Frase final: frase del protagonista · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · ★ Cámara: zooms y sacudidas · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 30-40 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.17 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mañana (7-10)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): base del laboratorio: primera palabra año, final primero, 1 giro, narrador + frase real, cierre con la frase del protagonista, pide seguir, música de suspenso (009), la cámara que entra por un objeto (009 y 004), 30-40 s, portada del clímax con dos afirmaciones.
+Lo nuevo que se probó en este video:
+- camara · siempre en movimiento → zooms y sacudidas · solo 1 video la probó y sacó 0,81: 9 golpes de zoom atados a palabras.
+- velocidad · 1.12 → 1.17 · solo 2 videos con 48 h (0,55): con 30-40 s puede hacer que se vea entero.
+- narrador · tercera persona → segunda persona «tú» · solo 1 video con 48 h (0,41): aquí tú eres el oso, no un testigo.
+Hipótesis (qué espero que pase): ser el oso da ternura y risa desde el gancho y sube los compartidos; los golpes de zoom sostienen la mitad del video. Riesgo: YouTube a veces frena la II Guerra (005 y 006), y el «tú» puede confundir a quien entra tarde.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 059. El oso que fue soldado · Wojtek, el oso de la 22.ª Compañía de Abastecimiento de Artillería polaca, 1942-1963
+# Fuentes: 1) Wikipedia «Wojtek» (cachorro comprado en Irán en abril de 1942, leche condensada en una botella de vodka, anotado como soldado con número y rango para poder subir al barco a Italia, escudo de la compañía)  2) HistoryNet / World War II Magazine, Karen Jensen, «Private Wojtek, Reporting for Duty» (2012: las memorias de Stanislaw Kroczak, jefe de pelotón de la compañía: lo de las municiones fue una broma de los soldados a un periodista; «In spite of everything, he was only a bear»). Apoyo: TIME 2017, Snopes 2023.
+# Kroczak es real y solo dice lo que escribió en sus memorias. Lo de la munición va con «dicen».
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Mil novecientos cuarenta y cuatro. Eres soldado del ejército polaco, con número y rango... y eres un *oso*.
+NARRADOR [tierno]: Dos años antes te encontraron huérfano en Irán, y te criaron con leche en una botella de vodka.
+NARRADOR [confidencial]: Juegas a pelear con los soldados, duermes en su carpa... y te crees uno más.
+NARRADOR [tension]: Pero el barco a Italia no deja subir animales. ¿La solución? Anotarte como *soldado*.
+NARRADOR [asombro]: Dicen que en plena batalla cargaste cajas de munición. ¡Hasta te pusieron en su escudo!
+NARRADOR [burla]: Años después, un jefe de tu compañía lo contó... era una *broma* a un periodista.
+KROCZAK [tierno]: A pesar de todo... era solo un *oso*.
+NARRADOR [confidencial]: Síguenos, que aquí todo es real.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #2 de hoy.md del 14/12. ya_hecho.py "Wojtek" "Monte Cassino" "oso soldado" → nuevo. El primer plan del laboratorio (20-30 s, contradicción, silencio) lo tomó a la vez la 057, porque las tres tareas arrancaron juntas a las 10:17: al escribir etiquetas.json salió este otro plan y se reescribió el guion. La franja también cambió sola (noche → mañana).
+2. Material: 5 fotos de Commons (se usaron 2) y el documental de la BBC en 480p: hojas de fotogramas cada 12 s y después cada 0,5 s para elegir. Clips a fotogramas (fps=30), recortados a 4:3.
+3. Voz: la tarjeta estaba ocupada por un juego → QWEN_DISPOSITIVO=cpu con 7 hilos y prioridad baja, esperando a que hubiera más de 13,5 GB de memoria libre (la 057 hacía su voz en el procesador). 8 líneas en unos 11 min. Voz nueva KROCZAK en voces.py. El tiempo de «Mil novecientos cuarenta y cuatro» salió apretado (Whisper escribió «1944») y se repartió a mano (0-1,9 s), igual que la línea 6.
+4. Película: funciones nuevas (oso() con saludo, caja, triste, feliz y dormido; soldado() con gorros, risa, lentes y traje; clipPantalla() con marco de carpa o binoculares; velos() para los saltos). La cámara se escribe como [segundo, lugar, x, zoom, sube] y el piso siempre queda justo encima de los subtítulos. Se armó y se corrigió con tiempos inventados mientras la voz esperaba.
+5. Arreglado en los vistazos: el saludo no llegaba a la frente; la libreta tapaba el brazo; la foto se cortaba en el zoom de «vodka» (ahora baja antes); el marinero y el cartel tapaban la puerta del barco (ahora se van); MUNICIÓN quedaba debajo de las patas; la lista le tapaba la cara al oficial; el clip de los binoculares duraba 1 s (ahora 1,8).
+6. Render: hyperframes 0.8.33, 1 render, 2 min 12 s, 26 MB. revisar_celeste: 1131 cuadros, 0 vacíos. ffmpeg sin errores, 37,7 s, −15,0 LUFS. Se miró la hoja entera (dos fotogramas por segundo).
+7. Portada: snapshot en 24.45 s sin subtítulos; portada.py sin limpio.png.

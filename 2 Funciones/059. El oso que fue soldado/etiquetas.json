@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "persona increíble",
+ "epoca": "siglo XX",
+ "region": "Europa",
+ "tono": "tierno",
  "gancho": "final primero",
  "primera_palabra": "año o número",
  "desarrollo": "final primero y vuelta atrás",
@@ -38,8 +38,9 @@
   "velocidad",
   "narrador"
  ],
- "novedad": "",
- "edicion": "",
+ "novedad": "«Tú» eres el oso; el giro desmiente la parte más famosa de la leyenda con lo que escribió un jefe de su compañía.",
+ "edicion": "Cinco lugares de papel (puerto de Egipto 1944, Irán 1942, carpa de noche, Montecassino, cuarto del jefe y campamento de la broma); se entra por la libreta militar, la puerta de la carpa, el farol, la puerta del barco con binoculares y el escudo; golpes de zoom y sacudida en las palabras fuertes.",
  "dia": "2026-12-14",
- "hora_sugerida": "08:30"
+ "hora_sugerida": "08:30",
+ "portada_ms": 24450
 }
