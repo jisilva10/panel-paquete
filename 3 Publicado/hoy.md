@@ -1,24 +1,33 @@
-# Hoy · 13/12/2026
+# Hoy · 14/12/2026
 
-Las 3 historias del día, de 3 temas distintos (latinoamérica · política · crimen). Tres lugares distintos (la Antártida argentina 1978, Liberia 1927, Fortaleza en Brasil 2005).
-La armó la tarea 2 el 11/12 a las 4:25 (le tocó el video 1 del 13/12, en cola con adelanto). Franjas del laboratorio: video 1 tarde (~15:30), video 2 noche tarde (~21:45), video 3 noche (~19:00).
-Candidatas miradas: Juan Pablo Dávila y Codelco (Chile 1994: no, la versión del «error de tecla» fue una excusa falsa, las cifras y fechas no cuadran entre fuentes y «davilar» no aparece en ningún diccionario), Emilio Palma (el primer bebé nacido en la Antártida, por orden de soberanía), la elección de Liberia de 1927 (más votos que votantes, Guinness), el robo del Banco Central de Fortaleza (túnel desde una falsa empresa de pasto sintético), Bosco el perro alcalde de Sunol, la armada de Bolivia sin mar, Tiririca. Noticias de la semana (3News/UPI: el búho que ataca cabezas en Massachusetts, el sable de Napoleón a subasta, el Destructor Estelar de Lego): flojas para historia, no hay noticia/tendencia este día.
+Las 3 historias del día, de 3 temas distintos (golpe/estafa · persona increíble · error de millones). Tres lugares distintos (EE. UU. 1869, Polonia/Italia 1942-1963, Suecia 1628).
+La armó la tarea 3 el 12/12 a las 10:40 (le tocó el video 1 del 14/12, en cola con adelanto). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 noche (~19:00), video 3 mañana (~8:30).
+Candidatas miradas: el gigante de Cardiff (un fraude al que le copiaron el fraude), Wojtek (el oso soldado), el Vasa (el buque que se hundió en su estreno), el lago Peigneur (una perforación que vació un lago), Emmanuel Nwude (vendió un aeropuerto que no existía), la niña que pasó al lado de un puma pensando en Pokémon (UPI 09/12), el búho de Brookline, 1.597 pepinillos en Filadelfia. Google Trends de hoy: casi todo fútbol; la explosión en la fábrica de Serbia es una tragedia muy fresca, no.
 
-## #1 · VIDEO 1 · franja tarde (14-17, cerca de las 15:30) · El bebé que nació para reclamar la Antártida
-- Tema: latinoamérica. Argentina, 1977-1978: el gobierno lleva en avión a la Base Esperanza a Silvia Morella de Palma, embarazada de siete meses, esposa del capitán jefe de la base. El 7 de enero de 1978 nace Emilio Marcos Palma: el primer ser humano nacido en el continente antártico (Guinness). Entre 1978 y 1983 nacieron ocho argentinos allí, como «gesto de soberanía». Chile respondió con tres nacimientos en Villa Las Estrellas (el primero, Juan Pablo Camacho, 1984). El remate: esa tierra también la reclamaba el Reino Unido, y por haber nacido allí antes de 1983, Emilio nació con ciudadanía británica.
-- Por qué: giro imposible («un bebé como bandera»), Latinoamérica, fotos de la base y del archivo.
-- Fuentes: 1) Wikipedia «Emilio Palma» (y «List of people born at Esperanza Base»)  2) La Voz / Télam, «Nació en la Antártida y volvió por primera vez a sus 43 años» (Rubén De Carli). Apoyo: Atlas Obscura «How a Baby Staked Argentina's Claim on Antarctica», ExplorersWeb 2025. Nada de la capilla (religioso).
+## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · El gigante falso que tuvo copia pirata
+- Tema: golpe/estafa. Cardiff, Nueva York, 1869: George Hull, vendedor de tabaco, manda tallar un gigante de yeso de 3 metros, lo entierra en la granja de su primo y un año después «lo descubren». 50 centavos por verlo. P. T. Barnum ofrece 50.000 dólares; le dicen que no, se hace una copia y dice que el suyo es el de verdad. Los dueños lo demandan y el juez les contesta que traigan al gigante a jurar.
+- Por qué: pícaro + estafa (lo que gana), contradicción de una frase, frase real del juez, fotos de 1869 y el gigante todavía existe.
+- Fuentes: 1) Wikipedia «Cardiff Giant»  2) Smithsonian Magazine 2017. Apoyo: Library of Congress (blog de la biblioteca legal, 2011). Nada de la pelea religiosa.
 
-## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · La elección con más votos que votantes
-- Tema: política. Liberia, 3 de mayo de 1927: Charles D. B. King gana su tercer mandato con 234.000 votos (según la fuente, 229.527 o 243.000)… y había menos de 15.000-19.000 votantes inscritos. Guinness la anotó como la elección más fraudulenta de la historia. El rival, Thomas Faulkner, denunció después que el gobierno vendía trabajadores forzados a la isla de Fernando Poo; la Sociedad de Naciones investigó y en 1930 King tuvo que renunciar.
-- Por qué: cifra imposible que se entiende en un segundo, política de otra época y otro continente (África: la menos usada), giro con caída.
-- Fuentes: 1) Wikipedia «1927 Liberian general election»  2) Guinness World Records («most fraudulent election»). Apoyo: Wikipedia «Charles D. B. King», informe Christy de la Sociedad de Naciones (1930). Usar las cifras con «según» si no cuadran.
+## #2 · VIDEO 2 · franja noche (18-20, cerca de las 19:00) · El oso que fue soldado
+- Tema: persona increíble (el protagonista es un oso; tono tierno, el menos usado y con 0,81). Wojtek: soldados polacos adoptan un osezno en Irán en 1942; para poder embarcarlo a Italia lo anotan como soldado, con número y rango; en Monte Cassino (1944) carga cajas de munición; su unidad pone al oso en el escudo. Terminó en el zoológico de Edimburgo hasta 1963.
+- Por qué: se entiende en un segundo, muchas fotos y clips de época, ternura.
+- Fuentes: 1) Wikipedia «Wojtek (bear)»  2) buscar una segunda (BBC, Imperial War Museums o National WWII Museum). Verificar lo de Monte Cassino y lo del número antes de escribir.
+
+## #3 · VIDEO 3 · franja mañana (7-10, cerca de las 8:30) · El buque que se hundió en su estreno
+- Tema: error de millones. Estocolmo, 10 de agosto de 1628: el Vasa, el barco de guerra más caro y adornado de Suecia, navega unos 1.300 metros en su primer viaje, le da una ráfaga de viento y se hunde delante de todo el mundo. Antes habían hecho una prueba de estabilidad que pararon porque se volcaba. Lo sacaron en 1961 casi entero.
+- Por qué: error gigante, muy visual, Europa, el barco se puede ver hoy (clips del rescate de 1961).
+- Fuentes: 1) Wikipedia «Vasa (ship)»  2) Museo Vasa (vasamuseet.se). Verificar la prueba de los marineros corriendo.
+
+## Reservas
+- noticia/tendencia · La niña que no vio al puma (Calabasas, California, diciembre 2026: pasó al lado de un puma, quedó en cámara, y dijo que iba pensando en cartas de Pokémon) · UPI 09/12/2026 + buscar segunda. No el 14/12 (ya hay EE. UU.): buena para el 15/12 o después. No nombrar ni dibujar la cara de la niña.
+- error de millones · El lago que se fue por un hueco (lago Peigneur, Luisiana, 1980) · Wikipedia + buscar segunda. No el mismo día que otra de EE. UU.
+
+---
+# Pendiente del 13/12/2026 (lo hace la tarea 1 el 12/12)
 
 ## #3 · VIDEO 3 · franja noche (18-20, cerca de las 19:00) · El túnel del pasto sintético
 - Tema: crimen. Fortaleza, Brasil, agosto de 2005: una banda alquila una casa a una cuadra del Banco Central, pone un letrero de empresa de pasto sintético (para explicar la tierra que sacaban) y cava un túnel de unos 78 metros, con luz y aire acondicionado, hasta debajo de la bóveda. Un fin de semana se llevan unos 164 millones de reales en billetes de 50 (unas 3,5 toneladas). Después: secuestros entre ellos, el supuesto cerebro asesinado tras pagar rescate, y solo una parte del dinero apareció.
 - Por qué: golpe perfecto y visual (el túnel, las toneladas de billetes), crimen latinoamericano de este siglo, fotos reales del túnel.
 - Fuentes: 1) Wikipedia «Banco Central burglary at Fortaleza»  2) BBC News 2005 («Brazil bank theft» / news.bbc.co.uk/2/hi/americas/4133388.stm). Apoyo: NYT 22/10/2005, Folha. Ojo: distinto de 041 (Hatton Garden) y del Chapo: contar el disfraz de la empresa. No nombrar a nadie no condenado.
-
-## Reservas
-- historia absurda · El perro que fue alcalde (Bosco, Sunol, California, 1981-1994) · Wikipedia «Bosco (dog)» + Los Angeles Times.
-- latinoamérica / historia absurda · La armada de un país sin mar (Bolivia: marina en el lago Titicaca desde que perdió la costa en 1879-1884, Día del Mar cada 23 de marzo) · Wikipedia «Bolivian Navy» + BBC Mundo. No el mismo día que el #1 (ya hay latinoamérica).
+- Reservas del 13/12: Bosco, el perro alcalde (Sunol, California; Wikipedia + Los Angeles Times) · la armada de Bolivia sin mar (Wikipedia + BBC Mundo; no con otra de latinoamérica).
