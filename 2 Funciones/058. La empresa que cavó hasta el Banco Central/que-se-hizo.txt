@@ -5,60 +5,86 @@ QUÉ SE HIZO · 058. La empresa que cavó hasta el Banco Central
 Número: 058
 Título: La empresa que cavó hasta el Banco Central
 Nombre en el panel: 058. La empresa que cavó hasta el Banco Central
-Creado: 2026-12-12
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-12 (tarea 1 de la PC, con adelanto: es el video 3 del 13/12/2026)
+Hora programada: 2026-12-13 18:52 (Ecuador · domingo)
+Duración (s): 47.3
+Tipo: crimen
+Tema en una frase: En agosto de 2005, en Fortaleza (Brasil), una banda que había alquilado una casa a una cuadra del Banco Central, con fachada de empresa de pasto sintético, cavó durante tres meses un túnel de unos 80 metros por debajo de una avenida, rompió el piso de la bóveda un fin de semana y se llevó unos R$ 164 millones (3,5 toneladas de billetes de 50). Se descubrió el lunes 8.
+Por qué debería enganchar: la primera imagen es la cara del empleado que abre la bóveda vacía; el «¿en serio?» es que el túnel salía de un negocio falso al que nadie le vio un cliente, y el remate es que, según el falso dueño, la policía estuvo en la casa y no sospechó. Golpe con disfraz (lo que mejor rinde: alguien que engaña) y latinoamericano.
+Fuentes: 1) BBC News, «'Record' bank robbery in Brazil» (08/08/2005)  2) Diário do Nordeste, «Furto ao Banco Central em Fortaleza: o crime que entrou para a história completa 20 anos» (2025) y «Maior furto a banco no Brasil há 15 anos entrava para a história» (2020). Apoyo: MercoPress (09/08/2005), Wikipedia en portugués.
+Datos con cuidado: la cifra es la de la Policía Federal (~R$ 164 millones; en 2005 se decía 150). El largo: 80 m (Diário do Nordeste, Wikipedia); la BBC decía 200 m el primer día. «Nunca ven un cliente» = MercoPress («no customers ever came to call»). Que la policía estuvo en la casa lo dijo el falso dueño al ser detenido: por eso el guion dice «según el falso dueño». La frase del investigador es de Francisco Queiroga a Reuters (BBC): «It's something you see in the movies», traducida. No se nombra a ningún acusado ni se muestra su cara; el investigador no se nombra y su títere es genérico (no se encontró foto). El alquiler fue en abril o mayo según la fuente: solo se dice «tres meses antes».
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Dos (año: «Dos mil cinco»)
+Gancho (primera frase, literal): «Dos mil cinco. Un lunes, el Banco Central en Fortaleza, Brasil, abre su bóveda... y le faltan ciento sesenta y cuatro millones de reales.»
+Tipo de gancho: final primero
+Estructura: gancho: primer plano de la cara del empleado (0-2.1 s) → la cámara se aleja y muestra el banco entero, con la foto real (2.2-5) → entra a la bóveda vacía, cartel –164 MILLONES DE REALES en «ciento» (5.2-8.9) · entra por el almanaque → «3 MESES ANTES», la casa verde, los dos hombres con uniforme, cae el letrero GRAMA SINTÉTICA en «letrero», clip real de la fachada (9.0-15.4) · los vecinos, la camioneta llena de sacos y su foto real (15.5-20.6) · la cámara baja: se abre el pozo, cavan, plano de los 80 METROS del negocio al banco con la avenida encima (20.8-24.9) · entra por la boca del túnel: clip real (25-27) · la bóveda de noche, sábado 6: salta el concreto en «rompen», sale el del casco en «piso», los fajos vuelan al hueco en «sacan», foto real del piso con billetes (27-33.2) · entra por el hueco → el investigador y la claqueta (33.3-37.2) · la policía conversa con el falso dueño y debajo, quietos, los tres del túnel; «TODO OK» en «sospechó» (37.3-43.2) · los vecinos con binoculares y SÍGUENOS (43.3-47.3)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (base)
+Giros (cuántos y cuáles): 1 · debajo de la casa de pasto sintético están cavando un túnel hasta el banco
+Narrador en: tercera persona
+Personajes que hablan: NARRADOR e INVESTIGADOR (una frase real, voz nueva en voces.py)
+Cierre (estilo): ironía (PRUEBA)
+Frase de cierre (literal): «¿Y la policía? Según el falso dueño, ya había estado en esa casa antes del robo... y no sospechó nada.» + llamado «Síguenos... y fíjate bien en tus vecinos.»
+Palabras totales: 143
+Emociones usadas en la voz: asombro, confidencial, burla, tensión, misterio, confidencial, asombro, burla, confidencial
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.12 (Whisper entiende todo)
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola cuadra de Fortaleza cortada por la mitad: arriba la calle (casa salmón de los vecinos → casa verde de la empresa → avenida con carros → Banco Central de dos torres oscuras, con la bóveda en corte en la planta baja) y abajo la tierra con el pozo, la escalera, las vigas, los focos, el tubo del aire y el túnel. Edificios lejanos en parallax; de noche todo azul con luna y ventanas prendidas.
+Lugares y cómo se entra a cada uno: bóveda (primer plano) → banco entero → bóveda → ENTRA por el almanaque → la casa (sale del letrero 3 MESES ANTES) → vecinos (viaje) → baja a la tierra → plano ancho del túnel → ENTRA por la boca del túnel → bóveda de noche → ENTRA por el hueco → bóveda de día con el investigador → ENTRA por el hueco → la casa con la policía → ENTRA a la casa de al lado → los vecinos. En cada entrada, un velo de papel de 0,2 s.
+Personajes dibujados (y a quién se parecen): todos sin nombre y genéricos: empleado del banco (traje y corbata roja), dos hombres con uniforme verde GRAMA, vecina de moño y vecino de bigote blanco, tres con casco y lámpara, dos policías, un investigador con gorra POLÍCIA FEDERAL.
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · el edificio del Banco Central (Wikimedia Commons, Joelkaula, CC BY-SA, 2025) 2.6-5.3 s · la camioneta llena de sacos (Divulgação / G1) 18.8-20.9 · la bóveda después del robo, con billetes en el piso (Divulgação / G1) 31.3-33.1. Se levantan del suelo en marco de papel con palito.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · la fachada «Grama Sintética» (Domingo Espetacular, Record, YouTube 5vtzUxCHgeo, desde 87,4 s) 13.4-15.6 s en un marco con palito · el túnel por dentro (mismo video, desde 101,5 s) 25-27 s, por la boca del túnel: un agujero de papel en la tierra.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo, y=1580.
+Música (cuál y a qué volumen): suspenso.mp3 al 32 % con sidechain; se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · whoosh-corto «Banco», papel-despliega (foto), golpe-seco «ciento», whoosh-cine al almanaque, carton-pone «letrero», papel-despliega (clip), whoosh-corto «camionetas», papel-despliega «cargadas», golpe-grave «túnel», whoosh-cine a la boca del túnel, golpe-seco «rompen», papel-aletea «sacan», carton-cae en la claqueta («películas»), pop en «Síguenos».
+Audio original de los clips: bajito (≈35 %), los dos clips.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): la cámara entra por un objeto y nunca se queda quieta (deriva y acercamiento lento en cada plano); cambia de lugar cada 4-6 s.
+El primer segundo (qué se ve y qué se mueve): PRUEBA: primer plano de la cara del empleado, ojos enormes y boca abierta; tiembla y la cámara se acerca.
+Portada (escena y titular): el clímax (31,2 s, snapshot sin subtítulos): el del casco sale por el piso de la bóveda y los fajos vuelan hacia el hueco; placas «ALQUILARON UNA CASA» (amarilla) y «¡Y SALIERON EN EL BANCO!» (tinta). portada_ms 31200.
+Texto de la publicación: «Vendían pasto sintético, pero nadie vio un cliente: el negocio estaba debajo de la casa.» + Fuentes + #Fortaleza #Brasil #BancoCentral #historiasreales #esenserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: arranque, duracion, cierre
+Historia: Tema: crimen · Época: 2000-2015 · Dónde pasó: latinoamérica · Tono: suspenso
+Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · ★ Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · ★ El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: noche (18-20)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: explorar (3 pruebas)
+Lo que se repitió de los ganadores (y de cuál): el personaje que engaña con un disfraz (004 Torre Eiffel, 013 Poyais), la cámara que entra por objetos y los 4-5 reales en mezcla (009), y la base del laboratorio: año como primera palabra, final primero, 1 giro, narrador + frase real, «pide seguir», velocidad 1.12, dos afirmaciones en la portada.
+Lo nuevo que se probó en este video:
+- El primer segundo: ya en movimiento → primer plano de la cara. Por qué: un solo video lo probó (0,72); una cara asustada frena el dedo.
+- Duración: 30-40 s → 40-50 s (47,3 s). Por qué: solo 2 videos con 48 h; falta saber si el punto bueno está entre los cortos y los de 50-60 s.
+- Frase final: frase del protagonista → ironía (la policía estuvo en la casa y no sospechó). Por qué: 1 solo video con ironía (0,53).
+Hipótesis (qué espero que pase): la cara sube la retención de los primeros 3 s; la ironía de la policía sube comentarios y compartidos, sobre todo en Latinoamérica.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 058. La empresa que cavó hasta el Banco Central · el robo del Banco Central · Fortaleza, Brasil (2005)
+# Fuentes: 1) BBC News, «'Record' bank robbery in Brazil» (08/08/2005): casa a nombre de una empresa de pasto artificial, tres meses cavando, camionetas cargadas cada día, se descubre el lunes; y la frase del investigador Francisco Queiroga a Reuters («It's something you see in the movies»)  2) Diário do Nordeste, «Furto ao Banco Central em Fortaleza… completa 20 anos» (2025) y «Maior furto a banco no Brasil há 15 anos» (2020): R$ 164 millones, 80 metros, 3,5 toneladas en billetes de 50; el falso dueño dijo a la Policía Federal que la Policía Militar estuvo en la casa y no sospechó  · apoyo: MercoPress 09/08/2005 («no customers ever came to call»), Wikipedia pt (avenida Dom Manuel, luz y aire acondicionado, a una cuadra)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Dos mil cinco. Un lunes, el Banco Central en Fortaleza, Brasil, abre su bóveda... y le faltan ciento sesenta y cuatro *millones* de reales.
+NARRADOR [confidencial]: Tres meses antes, a una cuadra de ahí, unos hombres alquilan una casa. Ponen un letrero... y dicen que venden *pasto sintético*.
+NARRADOR [burla]: Los vecinos nunca ven un cliente. Solo ven camionetas que salen cargadas... todos los días.
+NARRADOR [tension]: Porque debajo de la casa están cavando un *túnel*. Ochenta metros, por debajo de una avenida... con luz y hasta aire acondicionado.
+NARRADOR [misterio]: Un fin de semana, con el banco cerrado, rompen el piso de la bóveda... y sacan tres toneladas y media de *billetes*.
+NARRADOR [confidencial]: Un investigador dijo...
+INVESTIGADOR [asombro]: Es algo que se ve en las películas.
+NARRADOR [burla]: ¿Y la policía? Según el falso dueño, ya había estado en esa casa antes del robo... y no sospechó *nada*.
+NARRADOR [confidencial]: Síguenos... y fíjate bien en tus vecinos.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #3 de hoy.md del 13/12 (crimen, franja noche). ya_hecho.py marcó solo «túnel» de otros videos (032 el Chapo), no esta historia. El laboratorio cambió las pruebas entre la primera consulta y la carpeta (otra sesión había tomado silencio, duración y gancho para el 14/12): se siguió el etiquetas.json final.
+2. Voz: la tarjeta estaba ocupada por un juego (Rainbow Six) y voces.py esperó unos 30 min sin avanzar; se hizo en el procesador (QWEN_DISPOSITIVO=cpu, 7 hilos, prioridad baja), ~17 min, una toma. Correr construir.py con PYTHONUTF8=1 si la voz se hizo con PYTHONUTF8=1 (tiempos-qwen.json sale en UTF-8).
+3. Mientras la voz esperaba, la película se probó con tiempos inventados por letras (index.html de prueba + hyperframes snapshot): casi todos los arreglos de encuadre se hicieron antes de tener la voz.
+4. plantilla.html nueva: contorno() dibuja pozo + túnel + salida como un solo polígono que crece (pozo, largo, sube) y la tierra se recorta con «evenodd»; tunel(), banco() con jaulas que se vacían, bocaTunel(), papelazo().
+5. Render: 2. En el 1.º el clip de la fachada empezaba con cuadros de otra toma, el cartel 80 METROS salía cortado al mover la cámara, el que cava se veía a medias en el pozo y TODO OK casi no se veía. Todo corregido en el 2.º.
+6. Final: 47,3 s, −14,4 LUFS, 1419 cuadros revisados (0 vacíos), ffmpeg sin errores.

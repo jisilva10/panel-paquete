@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "crimen",
+ "epoca": "2000-2015",
+ "region": "latinoamérica",
+ "tono": "suspenso",
  "gancho": "final primero",
  "primera_palabra": "año o número",
  "desarrollo": "final primero y vuelta atrás",
@@ -39,7 +39,10 @@
   "cierre"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "una cuadra de Fortaleza cortada por la mitad (calle arriba, tierra y túnel abajo); la cámara entra por el almanaque, la boca del túnel y el hueco de la bóveda",
  "dia": "2026-12-13",
- "hora_sugerida": "19:00"
+ "hora_sugerida": "19:00",
+ "portada_ms": 31200,
+ "hora": "2026-12-13 18:52",
+ "duracion_s": 47.3
 }
