@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-12 (día 19 · lo escribió la tarea 1, que hace el video 3 del 13/12)
+- 46 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,94, 004 Lustig 0,93 y 013 Poyais 0,84. Último, 042 balde 0,13. Entraron **048 Copa Jules Rimet 0,53**, 044 Knight Capital 0,42 (YouTube solo 38 vistas), 045 la cueva de Siffre 0,39 y 043 la rinoceronte Cacareco 0,31 (la peor de política).
+- **048 (27,7 s) tiene 50 % de retención en IG, muy por encima de las otras de estos días (24-44 %)**: lo corto se ve más entero. 30-40 s va 0,70 con 2 y 20-30 s 0,53 con 3: el 13/12 se vuelve a medir 20-30 s, ahora con un golpe latino.
+- Las que no tienen a alguien engañando siguen flojas (043 un animal votado, 045 un experimento, 044 un programa). Música «chistosa» 0,59 y «suspenso» 0,59 con 2 cada una: cualquiera gana a «sin música» (0,17, un solo video) y «triste» (0,21).
+- Van ganando: golpe/estafa 0,73 · «año o número» como primera palabra 0,66 · «pide seguir» 0,65. 1 giro (0,70) y «final primero y vuelta atrás» (0,64) solo tienen 2 videos: falta confirmarlos.
+
 ## 2026-12-11 (día 18 · lo escribió la tarea 1, que hace el video 3 del 12/12)
 - 42 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,93, 004 Lustig 0,93 y 013 Poyais 0,84. Entraron las del 08/12: **042 balde de Zappolino 0,12 (el nuevo último)** y 041 Hatton Garden 0,16 (peor crimen). Abajo quedan 035, 039 y 042: los tres sin un personaje que haga algo loco en el primer segundo (un señor que vendió barato, un emperador simpático, dos ciudades peleando por un balde).
 - 042 juntó lista de 3 + subtítulos en caja de papel + texto en pregunta: subtítulos en caja quedan en 0,26 con 2 y texto en pregunta en 0,36 con 3: no vuelven a la base. 041 (gancho «en medio del lío», 0,21 con 2) tampoco: el lío sin explicar no engancha.
