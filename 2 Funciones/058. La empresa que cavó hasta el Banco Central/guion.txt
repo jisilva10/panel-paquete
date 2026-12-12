@@ -1,0 +1,12 @@
+# 058. La empresa que cavó hasta el Banco Central · el robo del Banco Central · Fortaleza, Brasil (2005)
+# Fuentes: 1) BBC News, «'Record' bank robbery in Brazil» (08/08/2005): casa a nombre de una empresa de pasto artificial, tres meses cavando, camionetas cargadas cada día, se descubre el lunes; y la frase del investigador Francisco Queiroga a Reuters («It's something you see in the movies»)  2) Diário do Nordeste, «Furto ao Banco Central em Fortaleza… completa 20 anos» (2025) y «Maior furto a banco no Brasil há 15 anos» (2020): R$ 164 millones, 80 metros, 3,5 toneladas en billetes de 50; el falso dueño dijo a la Policía Federal que la Policía Militar estuvo en la casa y no sospechó  · apoyo: MercoPress 09/08/2005 («no customers ever came to call»), Wikipedia pt (avenida Dom Manuel, luz y aire acondicionado, a una cuadra)
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Dos mil cinco. Un lunes, el Banco Central en Fortaleza, Brasil, abre su bóveda... y le faltan ciento sesenta y cuatro *millones* de reales.
+NARRADOR [confidencial]: Tres meses antes, a una cuadra de ahí, unos hombres alquilan una casa. Ponen un letrero... y dicen que venden *pasto sintético*.
+NARRADOR [burla]: Los vecinos nunca ven un cliente. Solo ven camionetas que salen cargadas... todos los días.
+NARRADOR [tension]: Porque debajo de la casa están cavando un *túnel*. Ochenta metros, por debajo de una avenida... con luz y hasta aire acondicionado.
+NARRADOR [misterio]: Un fin de semana, con el banco cerrado, rompen el piso de la bóveda... y sacan tres toneladas y media de *billetes*.
+NARRADOR [confidencial]: Un investigador dijo...
+INVESTIGADOR [asombro]: Es algo que se ve en las películas.
+NARRADOR [burla]: ¿Y la policía? Según el falso dueño, ya había estado en esa casa antes del robo... y no sospechó *nada*.
+NARRADOR [confidencial]: Síguenos... y fíjate bien en tus vecinos.

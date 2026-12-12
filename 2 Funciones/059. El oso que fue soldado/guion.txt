@@ -1,0 +1,12 @@
+# 059. El oso que fue soldado · Wojtek, el oso de la 22.ª Compañía de Abastecimiento de Artillería polaca, 1942-1963
+# Fuentes: 1) Wikipedia «Wojtek» (cachorro comprado en Irán en abril de 1942, leche condensada en una botella de vodka, anotado como soldado con número y rango para poder subir al barco a Italia, escudo de la compañía)  2) HistoryNet / World War II Magazine, Karen Jensen, «Private Wojtek, Reporting for Duty» (2012: las memorias de Stanislaw Kroczak, jefe de pelotón de la compañía: lo de las municiones fue una broma de los soldados a un periodista; «In spite of everything, he was only a bear»). Apoyo: TIME 2017, Snopes 2023.
+# Kroczak es real y solo dice lo que escribió en sus memorias. Lo de la munición va con «dicen».
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Mil novecientos cuarenta y cuatro. Eres soldado del ejército polaco, con número y rango... y eres un *oso*.
+NARRADOR [tierno]: Dos años antes te encontraron huérfano en Irán, y te criaron con leche en una botella de vodka.
+NARRADOR [confidencial]: Juegas a pelear con los soldados, duermes en su carpa... y te crees uno más.
+NARRADOR [tension]: Pero el barco a Italia no deja subir animales. ¿La solución? Anotarte como *soldado*.
+NARRADOR [asombro]: Dicen que en plena batalla cargaste cajas de munición. ¡Hasta te pusieron en su escudo!
+NARRADOR [burla]: Años después, un jefe de tu compañía lo contó... era una *broma* a un periodista.
+KROCZAK [tierno]: A pesar de todo... era solo un *oso*.
+NARRADOR [confidencial]: Síguenos, que aquí todo es real.
