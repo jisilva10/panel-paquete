@@ -1,3 +1,29 @@
+# Hoy · 15/12/2026
+
+Las 3 historias del día, de 3 temas distintos (historia absurda · latinoamérica · inventos y ciencia). Tres lugares distintos (EE. UU. 1982, Perú 1981, Londres 1928).
+La armó la tarea 2 el 13/12 (le tocó el video 1 del 15/12, en cola con adelanto). Franjas del laboratorio: video 1 noche (~19:00), video 2 noche tarde (~21:45), video 3 mañana (~8:30).
+Candidatas miradas: Larry Walters (la silla con globos), el barco que Herzog subió por un cerro en la selva (Fitzcarraldo), Fleming y el plato sucio, el lago Peigneur, la niña y el puma (UPI 09/12), Barry Marshall (ya salió: 027), Juliane Koepcke (ya salió: 053), ajedrez en el Chimborazo (corta), el asambleísta «no soy un hombre lagarto» (corta).
+
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El hombre que voló en una silla de jardín
+- Tema: historia absurda. San Pedro, California, 2 de julio de 1982: Larry Walters ata 42 globos de helio a una silla de jardín, sube a unos 4.900 metros (16.000 pies), lo ven pilotos de dos aviones, baja reventando globos con una pistola de balines, los cables enredados dejan sin luz a un barrio. Frase real: «A man can't just sit around».
+- Por qué: absurdo de un segundo, altímetro que corre (prueba «contador»), foto real y clip de la tele de 1982.
+- Fuentes: 1) Wikipedia «Lawnchair Larry flight»  2) Los Angeles Times (1993) / Smithsonian (la silla en el museo). Su muerte (1993) no se cuenta.
+
+## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · El barco que subieron por un cerro
+- Tema: latinoamérica. Selva del Perú, 1981: para la película «Fitzcarraldo», Werner Herzog hace subir de verdad un barco de vapor de unas 320 toneladas por un cerro entre dos ríos, sin efectos especiales, con poleas y cientos de personas. Frase real de Herzog en el documental «Burden of Dreams» (Les Blank, 1982).
+- Por qué: obsesión imposible, clips reales de la película y del documental, Perú.
+- Fuentes: 1) Wikipedia «Fitzcarraldo»  2) Wikipedia/Criterion «Burden of Dreams» (o BBC/The Guardian). Contar solo el barco; nada de las acusaciones del rodaje sin dos fuentes.
+
+## #3 · VIDEO 3 · franja mañana (7-10, cerca de las 8:30) · El plato sucio que salvó millones
+- Tema: inventos y ciencia. Londres, septiembre de 1928: Alexander Fleming vuelve de vacaciones, encuentra un plato de cultivo olvidado con moho y alrededor del moho las bacterias muertas: la penicilina. Nobel en 1945.
+- Por qué: descuido que cambia el mundo, fotos de archivo (el plato original existe en el Museo Británico).
+- Fuentes: 1) Wikipedia «History of penicillin» / «Alexander Fleming»  2) American Chemical Society (National Historic Chemical Landmark) o Science Museum de Londres.
+
+## Reservas
+- error de millones · El lago que se fue por un hueco (lago Peigneur, Luisiana, 1980) · Wikipedia + buscar segunda. No el mismo día que otra de EE. UU.
+- noticia/tendencia · La niña que no vio al puma (Calabasas, California, diciembre 2026) · UPI 09/12/2026 + buscar segunda. No nombrar ni dibujar la cara de la niña. No el mismo día que otra de EE. UU.
+
+---
 # Hoy · 14/12/2026
 
 Las 3 historias del día, de 3 temas distintos (golpe/estafa · persona increíble · error de millones). Tres lugares distintos (EE. UU. 1869, Polonia/Italia 1942-1963, Suecia 1628).

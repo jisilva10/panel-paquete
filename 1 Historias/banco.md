@@ -29,7 +29,7 @@ Columnas: tipo · por qué engancha · fuentes por confirmar. Se tacha cuando sa
 - ~~**El inventor que dañó el planeta dos veces** · inventos y ciencia · Thomas Midgley Jr.: gasolina con plomo y CFC. · Smithsonian, Wikipedia~~ · video 3 del 27/11/2026
 - ~~**8.000 bitcoins en la basura** · error de millones · James Howells, Newport (Gales). · BBC, The Guardian~~ (011, 28/11/2026)
 
-- **El hombre que voló en una silla de jardín** · persona increíble / absurda · Larry Walters, San Pedro (California), 02/07/1982: 42 globos, 16.000 pies, lo vieron dos aviones; se le cayó la pistola de balines y dejó sin luz a un barrio. Frase real: «A man can't just sit around». (Murió en 1993 por suicidio: no contarlo.) · Wikipedia «Lawnchair Larry flight», Smithsonian (la silla está en el museo), LA Times 24/11/1993; video: Letterman 1982 (YouTube -wWds5r4DZs) · verificado el 12/12, listo para usar (EE. UU.)
+- ~~**El hombre que voló en una silla de jardín** · persona increíble / absurda · Larry Walters, San Pedro (California), 02/07/1982: 42 globos, 16.000 pies, lo vieron dos aviones; se le cayó la pistola de balines y dejó sin luz a un barrio. Frase real: «A man can't just sit around». (Murió en 1993 por suicidio: no contarlo.) · Wikipedia «Lawnchair Larry flight», Smithsonian (la silla está en el museo), LA Times 24/11/1993; video: Letterman 1982 (YouTube -wWds5r4DZs) · verificado el 12/12, listo para usar (EE. UU.)~~
 
 ## Latinoamérica
 - ~~**Los hipopótamos de Escobar** · crimen + hoy · de 4 a más de 150 en Colombia. · Wikipedia, BBC Mundo~~ (video 3 del 01/12/2026)
