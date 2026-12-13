@@ -1,0 +1,11 @@
+# 061. El hombre que voló en una silla de jardín · Larry Walters, San Pedro (Los Ángeles), 2 de julio de 1982
+# Fuentes: 1) Wikipedia, «Lawnchair Larry flight» (consultada 13/12/2026: 42 globos meteorológicos de helio, unos 16.000 pies / 4.900 m, lo vieron desde dos aviones comerciales, la cuerda al jeep se rompió antes de tiempo, bajó reventando globos con una pistola de balines y se le cayó, se enredó en cables de luz en Long Beach: 20 minutos sin luz, arrestado, multa; frase a la prensa «It was something I had to do… I wouldn't do this again for anything»)  2) Smithsonian National Air and Space Museum, objeto «Chair, Lawn, Larry Walters» (A20181388000: 42 globos, San Pedro, 2 de julio de 1982). Apoyo: Guinness World Records (mayo 2025, «ascended 16,000 ft»).
+# La frase de Larry es la que dijo a la prensa al bajar (traducida). Nada de su muerte (1993). Se omite la parte religiosa de la cita.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú vas en un avión a cinco mil metros... y por la ventana pasa un hombre en una *silla de jardín*.
+NARRADOR [confidencial]: Mil novecientos ochenta y dos. Larry Walters amarra cuarenta y dos globos a su silla.
+NARRADOR [alarma]: Quería subir poquito. Pero la cuerda se *rompe*... y sube, y sube.
+NARRADOR [burla]: Baja a balazos de balines, se enreda en los cables... y deja sin luz a un barrio.
+NARRADOR [asombro]: Lo arrestan, y dice:
+LARRY [cierre]: Era algo que tenía que hacer... pero no lo vuelvo a hacer por *nada*.
+NARRADOR [cierre]: Síguenos: todo esto pasó.

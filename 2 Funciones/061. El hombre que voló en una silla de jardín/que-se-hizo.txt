@@ -1,0 +1,91 @@
+QUÉ SE HIZO · 061. El hombre que voló en una silla de jardín
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 061
+Título: El hombre que voló en una silla de jardín
+Nombre en el panel: 061. El hombre que voló en una silla de jardín
+Creado: 2026-12-13 (tarea 2 de la PC, con adelanto: es el video 1 del 15/12/2026)
+Hora programada: 2026-12-15 19:12 (Ecuador · martes)
+Duración (s): 30.1
+Tipo: historia absurda
+Tema en una frase: Larry Walters, camionero de Los Ángeles, el 2 de julio de 1982 ató 42 globos meteorológicos de helio a una silla de jardín en San Pedro; la cuerda al jeep se rompió antes de tiempo, subió a unos 4.900 m (16.000 pies), lo vieron desde dos aviones comerciales, bajó reventando globos con una pistola de balines, se enredó en cables de luz en Long Beach (20 minutos sin luz), lo arrestaron y a la prensa dijo que era algo que tenía que hacer, pero que no lo volvería a hacer por nada.
+Por qué debería enganchar: la imagen imposible se entiende en un segundo (un señor en silla de jardín al lado de un avión) y el altímetro corre en pantalla; hay clips reales del despegue y del Larry de verdad en la tele.
+Fuentes: 1) Wikipedia, «Lawnchair Larry flight» (consultada 13/12/2026)  2) Smithsonian National Air and Space Museum, objeto «Chair, Lawn, Larry Walters» (A20181388000). Apoyo: Guinness World Records (mayo 2025).
+Datos con cuidado: «cinco mil metros» en la voz = unos 4.900 m / 16.000 pies (el altímetro dice 4.900 m). La frase de Larry es la que dio a la prensa al bajar, traducida, sin la parte religiosa. No se cuenta su muerte (1993). El pasajero y el policía no tienen nombre ni dicen nada.
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú vas en un avión a cinco mil metros... y por la ventana pasa un hombre en una silla de jardín.»
+Tipo de gancho: cifra gigante (PRUEBA)
+Estructura: gancho en el cielo con el avión y Larry a 4.900 m (0-5.1 s) · vuelta atrás: el patio de Los Ángeles 1982, la foto real y los 42 globos (5.3-10.6) · la cuerda se rompe y el visor con los clips reales del despegue (10.7-16.0) · baja a balines, cables, apagón (15.0-20.6) · el arresto (20.6-22.5) · la frase de Larry (22.6-26.5) · llamado a seguir con la tele del Larry real (26.7-30.1)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás (empieza arriba, a 4.900 m, y vuelve al patio)
+Giros (cuántos y cuáles): 1 · la cuerda se rompe antes de tiempo y sube mucho más de lo que quería.
+Narrador en: tercera persona (el gancho le habla a «tú» como pasajero)
+Personajes que hablan: NARRADOR + LARRY (frase real, voz nueva LARRY en voces.py)
+Cierre (estilo): frase del protagonista
+Frase de cierre (literal): «Era algo que tenía que hacer... pero no lo vuelvo a hacer por nada.» + llamado «Síguenos: todo esto pasó.»
+Palabras totales: 87
+Emociones usadas en la voz: asombro, confidencial, alarma, burla, asombro, cierre (Larry), cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.12 (se entiende todo; Whisper puso mal el año: «Mil novecientos ochenta y dos» se corrigió a mano en tiempos-qwen.json mirando la energía de la voz)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo mundo vertical de 1982: abajo el patio de San Pedro (casa, pasto, jeep, la cámara del noticiero), arriba el cielo hasta 4.900 m (se pone más azul con la altura, nubes en 3 capas que se mueven a distinta velocidad), a la derecha la calle de Long Beach (casas con luz, letrero verde LONG BEACH en Rye, dos postes con cables, la casa de la tele).
+Lugares y cómo se entra a cada uno: cielo con el avión al empezar → la cámara se acerca a la ventana del pasajero en «ventana» → a Larry en «silla» → ENTRA por la ventana del avión (zoom 9×) y cae al patio de 1982 en «Mil» → letrero LOS ÁNGELES 1982 → ENTRA por el visor de la cámara TV NEWS en «rompe» (iris) → sale siguiendo a Larry que baja → los cables en «cables» → se abre al barrio en «luz» → el arresto → primer plano de Larry en su frase → la casa de la tele en «Síguenos».
+Personajes dibujados (y a quién se parecen): Larry Walters parecido a su aparición en Letterman (pelo castaño con raya, bigote castaño grueso, polera amarilla con franjas azules en las mangas, jeans), sentado en una silla de jardín de aluminio con correas verdes y blancas, 42 globos meteorológicos color hueso; pistola de balines al bajar. Un pasajero sin nombre en la ventana (se asusta). Un policía sin nombre (azul marino, gorra con placa).
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Larry en Late Night with David Letterman (NBC, 1982), cuadro del video de YouTube -wWds5r4DZs (s. 168), se levanta del suelo en el patio en «Larry» (~6.9 s) y se queda hasta «poquito».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3 · del mismo video (YouTube -wWds5r4DZs, el noticiero que mostró Letterman): el despegue en el patio (s. 64.2, 13.2-14.6 s) y el racimo ya alto en el cielo (s. 73.5, 14.6-16.0 s), por el visor de la cámara TV NEWS con REC rojo; Larry hablando en el programa (s. 166) en la tele de una casa de Long Beach (26.5-30.1 s). Fuente chiquita «Video: Late Night with David Letterman (NBC, 1982)» debajo del visor y en la pared de la casa.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580; sin «...», «:», coma ni punto final (desde este video también se quita el punto final).
+Música (cuál y a qué volumen): chistosa.mp3 (alex-morgan, Funny Bouncy Cartoon Mischief, Pixabay 578469) desde el segundo 0, al 32 % con sidechain a la voz, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · whoosh-corto al inicio, pop en «ventana», papel-aletea en «silla», whoosh-cine al entrar por la ventana, carton-pone en «Mil» (letrero), papel-despliega en «Larry» (foto), pop en «cuarenta» y en «globos», golpe-seco en «rompe», whoosh-cine al entrar al visor, 2 pop en «balines», golpe-grave en «luz», carton-pone en «arrestan». Sin golpe de cine al final.
+Audio original de los clips: el del noticiero (despegue y cielo) y el de Larry en la tele al 35 % (0,55 en la mezcla, fundidos 0,3/0,4 s).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): planos tranquilos de 3-5 s; la cámara entra por objetos (ventana del avión, visor del noticiero) y sigue a Larry cuando baja; parallax profundo: 3 capas de nubes a 0,22 / 0,5 / 0,8 de la velocidad del mundo; sacudida corta en «rompe» y en «luz».
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: el avión avanza, Larry se mece con sus globos y el altímetro marca 4.900 m.
+Portada (escena y titular): el clímax (4,0 s): Larry con sus globos al lado del avión, el pasajero asustado en la ventana y el altímetro en 4.900 m; placas «VOLÓ A 4.900 METROS» (amarilla) y «EN UNA SILLA DE JARDÍN» (tinta). portada_ms 4000.
+Texto de la publicación: «En 1982 un camionero ató 42 globos a una silla de jardín… y lo vieron pasar desde dos aviones.» (98 caracteres; es el título de YouTube) + «Fuentes: Wikipedia «Lawnchair Larry flight» · Smithsonian National Air and Space Museum» + #LarryWalters #historiasreales #globos #LosAngeles #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: duracion, gancho, texto_pantalla
+Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: ★ Tipo de gancho: cifra gigante · Primera palabra: tú · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: frase del protagonista · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: parallax profundo · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · ★ Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 20-30 s · Pausas de la voz: rapido · Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): la forma de 009 y 004 (lo más alto): un solo protagonista con una imagen imposible desde la primera frase, la cámara que entra por objetos, 4 reales dentro del mundo con su fuente chiquita, portada del clímax. Base del laboratorio: primera palabra «tú», final primero y vuelta atrás, 1 giro, narrador + frase real, cierre con la frase del protagonista, pide seguir, planos tranquilos, parallax profundo, música chistosa, voz rápida 1.12.
+Lo nuevo que se probó en este video:
+- duracion · 30-40 s → 20-30 s · probado solo 3 veces: guion de 87 palabras, 30,1 s (justo en el borde; la voz salió 28,9 s y el render 30,1).
+- gancho · final primero → cifra gigante · probado 2 veces: «a cinco mil metros» en la primera frase, y el altímetro en 4.900 m en pantalla desde el primer cuadro.
+- texto_pantalla · pocos → contador o calendario que corre · probado 1 vez: altímetro de papel colgado de la silla que corre de 0 a 4.900 m mientras sube y baja hasta 450 m en los cables.
+Hipótesis (qué espero que pase): el video corto y la cifra en la primera frase suben la retención (se ve entero y se repite); el altímetro que corre da algo que mirar en cada segundo. Riesgo: en 30 s no hay tiempo de encariñarse con Larry y el apagón pasa muy rápido.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 061. El hombre que voló en una silla de jardín · Larry Walters, San Pedro (Los Ángeles), 2 de julio de 1982
+# Fuentes: 1) Wikipedia, «Lawnchair Larry flight» (consultada 13/12/2026: 42 globos meteorológicos de helio, unos 16.000 pies / 4.900 m, lo vieron desde dos aviones comerciales, la cuerda al jeep se rompió antes de tiempo, bajó reventando globos con una pistola de balines y se le cayó, se enredó en cables de luz en Long Beach: 20 minutos sin luz, arrestado, multa; frase a la prensa «It was something I had to do… I wouldn't do this again for anything»)  2) Smithsonian National Air and Space Museum, objeto «Chair, Lawn, Larry Walters» (A20181388000: 42 globos, San Pedro, 2 de julio de 1982). Apoyo: Guinness World Records (mayo 2025, «ascended 16,000 ft»).
+# La frase de Larry es la que dijo a la prensa al bajar (traducida). Nada de su muerte (1993). Se omite la parte religiosa de la cita.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú vas en un avión a cinco mil metros... y por la ventana pasa un hombre en una *silla de jardín*.
+NARRADOR [confidencial]: Mil novecientos ochenta y dos. Larry Walters amarra cuarenta y dos globos a su silla.
+NARRADOR [alarma]: Quería subir poquito. Pero la cuerda se *rompe*... y sube, y sube.
+NARRADOR [burla]: Baja a balazos de balines, se enreda en los cables... y deja sin luz a un barrio.
+NARRADOR [asombro]: Lo arrestan, y dice:
+LARRY [cierre]: Era algo que tenía que hacer... pero no lo vuelvo a hacer por *nada*.
+NARRADOR [cierre]: Síguenos: todo esto pasó.
+
+== CÓMO SE ARMÓ ==
+1. Día y video: laboratorio --dia auto --reservar tarea2 dio DIA 2026-12-15 VIDEO 1 (el 13 y el 14 ya tenían sus 3). Por ser K=1, esta tarea dejó hoy.md del 15/12 (#1 Larry Walters, #2 Fitzcarraldo, #3 Fleming; reservas el lago Peigneur y la niña con el puma). Larry estaba verificado en banco.md (se tachó).
+2. Fuentes: Wikipedia por la API (texto plano) + búsqueda web (Smithsonian NASM, Guinness). La página de imágenes del Smithsonian rechaza descargas (Request Rejected): la foto sale del video de Letterman. En Commons solo hay su foto del anuario de 1966 (97×121 px, muy chica: no se usó).
+3. Voz: Qwen en la tarjeta (libre), rápido 1.12, 28,9 s al primer intento. Voz nueva LARRY en voces.py. Whisper amontonó «Mil novecientos ochenta y dos» en 0,5 s y puso «Larry» 1 s antes: se corrigió en tiempos-qwen.json (año 5.30-6.68, Larry 6.90) mirando la energía de la voz.
+4. Plantilla nueva entera sobre la base (los emús): larryPos(t) dice dónde está la silla en cada momento (arriba, patio, subiendo, bajando, cables, calle) y el altímetro sale de esa altura; cámara por planos [desde, x, y, zoom] donde x=null sigue a Larry; nubes en 3 capas con setTransform propio.
+5. Arreglos vistos en snapshots y hojas (2 renders): el primer clip del despegue empezaba con Letterman en el escritorio (se movió de 63,6 a 64,2 s); el visor duraba 1,7 s (se alargó hasta «balines»: 2,8 s); demasiadas nubes (de 54 a 22); la fuente de la tele quedaba tapada por la puerta (se subió a la pared); el letrero LOS ÁNGELES se cortaba en el borde (más chico y más al centro); el policía tapaba la casa de la tele (se va antes de «Síguenos»); los subtítulos mostraban el punto final (se quita); la cámara se iba a la tele antes de que Larry terminara su frase (ahora espera al final de la frase y la tele se prende ahí).
+6. Revisión: 3 hojas sin fallas, revisar_celeste 0 cuadros vacíos, ffmpeg sin errores, 30,1 s, −14,5 LUFS.
+7. Portada: snapshot a los 4,0 s con subs(g, t) comentado en index.html (construir.py lo vuelve a escribir después), portada.py sin limpio.png.
+8. Programado con --probar y luego de verdad: martes 15/12 19:12.
