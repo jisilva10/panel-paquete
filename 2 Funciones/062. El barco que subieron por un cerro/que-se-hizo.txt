@@ -1,0 +1,92 @@
+QUÉ SE HIZO · 062. El barco que subieron por un cerro
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 062
+Título: El barco que subieron por un cerro
+Nombre en el panel: 062. El barco que subieron por un cerro
+Creado: 2026-12-13 (tarea 3 de la PC, con adelanto: es el video 2 del 15/12/2026)
+Hora programada: 2026-12-15 21:36 (Ecuador · martes)
+Duración (s): 36.1
+Tipo: latinoamérica
+Tema en una frase: Selva del Perú, 1981: para «Fitzcarraldo», Werner Herzog subió de verdad un barco de vapor de unas 320 toneladas por un cerro entre los ríos Urubamba y Camisea, con poleas, cables y un tractor, sin maquetas («una solución de plástico», dijo); un cable de acero reventó por la tensión. El cauchero real que inspiró la película, Carlos Fermín Fitzcarrald, en los 1890 había pasado un barco de solo 30 toneladas, desarmado en pedazos. Herzog se llamó a sí mismo «conquistador de lo inútil».
+Por qué debería enganchar: la imagen imposible (un barco trepando un cerro) se entiende en un segundo, el giro del cauchero real que lo hizo en pedazos lo vuelve absurdo, y hay clips reales del barco en el cerro.
+Fuentes: 1) Wikipedia, «Fitzcarraldo» (consultada 13/12/2026)  2) DGA Quarterly, Jeffrey Ressner, «Werner Herzog: Mountain Climbing» (otoño 2007). Apoyo: documental «Burden of Dreams» (Les Blank, 1982) y el diario de Herzog «Conquista de lo inútil» (2004).
+Datos con cuidado: el peso varía (Wikipedia 320 t, DGA 340 t): la voz dice «trescientas toneladas». «Una solución de plástico» es lo que Herzog dice de las maquetas en DGA; «conquistador de lo inútil» es como se llamó a sí mismo (Wikipedia, y el título de su diario). Nada de las acusaciones del rodaje ni de Kinski. Los trabajadores asháninka no se dibujan (solo se ven en el clip real del tractor).
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú ves un barco de trescientas toneladas subiendo un cerro en la selva... y no es ningún truco.»
+Tipo de gancho: final primero (se ve el barco ya a media subida)
+Estructura: gancho en el cerro con el barco subiendo (0-4.6 s) · vuelta atrás: Perú 1981, Herzog y su cara real, la cámara se aleja y traza el camino de un río a otro (4.6-11.3) · la maqueta que sale volando (11.3-15.7) · lo sube de verdad: visor con el barco real y el tractor real, el cable revienta (15.7-20.9) · giro: el cauchero real y su barquito en pedazos (20.9-27.4) · Herzog con su nombre en la cima (27.5-31.0) · pregunta y llamado con la película en una sábana (31.2-36.1)
+Desarrollo (cómo se cuenta): final primero y vuelta atrás
+Giros (cuántos y cuáles): 1 · el Fitzcarrald real lo había hecho con un barco 10 veces más chico y desarmado.
+Narrador en: tercera persona (el gancho le habla a «tú»)
+Personajes que hablan: NARRADOR + HERZOG (frase real «Conquistador de lo inútil», voz nueva HERZOG en voces.py)
+Cierre (estilo): pregunta (PRUEBA)
+Frase de cierre (literal): «¿Valió la pena?» + llamado «Síguenos para más locuras que sí pasaron.» (antes, la frase de Herzog: «Conquistador de lo inútil.»)
+Palabras totales: 100
+Emociones usadas en la voz: asombro, confidencial, burla, alarma, asombro, confidencial, cierre (Herzog), cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.12 (se entiende todo; Whisper amontonó «mil novecientos ochenta y uno» en 0,9 s: se corrigió a mano en tiempos-qwen.json a 5.16-6.55 mirando la energía de la voz)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo mundo horizontal: a la izquierda el primer río (Camisea), la orilla con el set de filmación, el cerro en medio con un camino de tierra roja y troncos atravesados, polea en la cima y tractor amarillo del otro lado, y a la derecha la otra orilla y el segundo río (Urubamba). Fondo en 3 capas: montes lejanos (0,22), selva (0,55) y el mundo (1).
+Lugares y cómo se entra a cada uno: todos con IRIS (círculo con borde tinta y papel que se abre en 0,55 s): cerro (gancho) → orilla del set en «Perú» → alejamiento a todo el mundo en «cruza» (línea amarilla de un río a otro) → primer plano de Herzog en «¿Usar» → el cerro en «Lo sube» (y el iris del visor en «con») → la otra orilla en «cauchero» → la cima en «Herzog se puso» → la sábana en la orilla en «¿Valió».
+Personajes dibujados (y a quién se parecen): Werner Herzog parecido a Burden of Dreams (1981): pelo castaño ondulado, bigote castaño grueso, cejas serias, camisa celeste; en la cima le cae un morrión de conquistador. Carlos Fermín Fitzcarrald parecido a su foto: pelo negro rizado, barba negra entera, traje oscuro y corbatín.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Carlos Fermín Fitzcarrald (Biblioteca Nacional del Perú, Wikimedia Commons, dominio público), se levanta del suelo en «cauchero» (21.2-24.4 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4 · del tráiler oficial de «Burden of Dreams» (Argot Pictures, YouTube QwcmIZJDQPA): la cara de Herzog en 1981 (s. 24.8) en un recuadro que se levanta del suelo (6.7-9.4 s); el barco en el cerro (s. 27.7) y el tractor con la gente abriendo el camino (s. 57.05) por el visor de la cámara de cine con REC (16.5-20.3 s). De la película «Fitzcarraldo» (YouTube iP-H16OYOqE, s. 60) el barco inclinado echando humo, en una sábana colgada entre dos palos (31.1-36.1 s). Fuente chiquita debajo de cada uno.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580; sin «...», «:», «*», coma ni punto final.
+Música (cuál y a qué volumen): chistosa.mp3 desde el segundo 0, al 32 % con sidechain a la voz, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-swish en 4 iris (Perú, ¿Usar, Lo sube, cauchero), carton-pone (letrero PERÚ 1981), papel-despliega (cara de Herzog y foto de Fitzcarrald), pop (maqueta), whoosh-corto (plástico), whoosh-cine (visor), golpe-seco + metal (revienta), carton-cae (desarmado), pop (Conquistador). Sin golpe de cine al final.
+Audio original de los clips: los 4 clips al 35 % (0,55 en la mezcla, fundidos 0,3/0,4 s).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): 7 planos de 4-6 s con iris; dentro de cada plano la cámara se desliza y acerca un poco (parallax de 3 capas); en el plano 2 se aleja de 0,8 a 0,27 para ver los dos ríos y el cerro; sacudida en «revienta».
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: el barco va subiendo el cerro echando humo, la polea gira y el tractor tiembla.
+Portada (escena y titular): el clímax (2,6 s): el barco a media subida, la polea y el tractor en la cima; placas «SUBIERON UN BARCO» (amarilla) y «POR UN CERRO, SIN TRUCOS» (tinta). portada_ms 2600.
+Texto de la publicación: «¿Una maqueta? Para Herzog era «una solución de plástico»… así que subió el barco de verdad.» (91 caracteres; es el título de YouTube) + «Fuentes: Wikipedia «Fitzcarraldo» · DGA Quarterly (2007), «Werner Herzog: Mountain Climbing»» + #Fitzcarraldo #WernerHerzog #Peru #historiasreales #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: transicion, texto_pub, cierre
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso
+Texto: Tipo de gancho: final primero · Primera palabra: tú · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · ★ Frase final: pregunta · Llamado al público: pide seguir
+Edición y sonido: ★ Transición: iris que se abre · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: parallax profundo · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 30-40 s · Pausas de la voz: rapido · Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · ★ Texto de la publicación: frase del video
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar (3 pruebas, una por grupo)
+Lo que se repitió de los ganadores (y de cuál): la forma de 009 y 004: un solo protagonista con una imagen imposible desde la primera frase, 4-5 reales dentro del mundo con su fuente chiquita, portada del clímax. Base del laboratorio: primera palabra «tú», final primero y vuelta atrás, 1 giro, narrador + frase real, pide seguir, planos tranquilos, parallax profundo, música chistosa, voz rápida 1.12, 30-40 s.
+Lo nuevo que se probó en este video:
+- transicion · cámara entra por un objeto → iris que se abre · probado 1 vez: los 6 cambios de lugar son un círculo que se abre sobre el lugar anterior (más el iris del visor).
+- texto_pub · afirmación que intriga → frase del video · probado 4 veces: el título usa la frase de la maqueta («una solución de plástico») que se oye en el video.
+- cierre · frase del protagonista → pregunta · probado 2 veces: «¿Valió la pena?» justo después de la frase real de Herzog, sobre la película en la sábana.
+Hipótesis (qué espero que pase): el iris marca cada lugar nuevo sin perder el hilo y se siente como cine viejo (va con la historia de una película); la pregunta del final abre comentarios (genio o loco). Riesgo: el iris es más lento que entrar por un objeto; la frase del video en el título puede intrigar menos que una afirmación.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 062. El barco que subieron por un cerro · Werner Herzog y «Fitzcarraldo», istmo entre los ríos Urubamba y Camisea, Perú, 1981
+# Fuentes: 1) Wikipedia, «Fitzcarraldo» (consultada 13/12/2026: barco de vapor de 320 toneladas subido por un cerro sin efectos especiales; el Fitzcarrald real, cauchero peruano de los 1890, pasó un barco de solo 30 toneladas y desarmado en pedazos; Herzog se llamó a sí mismo «Conquistador de lo inútil»; istmo entre el Urubamba y el Camisea)  2) DGA Quarterly, Jeffrey Ressner, «Werner Herzog: Mountain Climbing» (otoño 2007: poleas, un tractor Caterpillar y equipos asháninka; nada de maquetas, «una solución de plástico», dice Herzog; menos de dos semanas para subirlo y bajarlo; un cable de acero se reventó por la tensión). Apoyo: «Burden of Dreams» (Les Blank, 1982) y el diario de Herzog «Conquista de lo inútil» (2004).
+# El peso varía según la fuente (320 o 340 t): la voz dice «trescientas toneladas». Nada de las acusaciones del rodaje ni de Kinski.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú ves un barco de trescientas toneladas subiendo un cerro en la selva... y no es ningún *truco*.
+NARRADOR [confidencial]: Perú, mil novecientos ochenta y uno. Werner Herzog rueda una película donde un barco cruza de un río a otro... por ese cerro.
+NARRADOR [burla]: ¿Usar una maqueta? Para él, eso era una solución de *plástico*.
+NARRADOR [alarma]: Lo sube de verdad, con poleas, cables y un tractor... hasta que un cable *revienta*.
+NARRADOR [asombro]: Y el cauchero real que inspiró la película había pasado un barco de treinta toneladas... desarmado, en *pedazos*.
+NARRADOR [confidencial]: Herzog se puso un nombre.
+HERZOG [cierre]: Conquistador de lo *inútil*.
+NARRADOR [cierre]: ¿Valió la pena? Síguenos para más locuras que sí pasaron.
+
+== CÓMO SE ARMÓ ==
+1. Día y video: laboratorio --dia auto --reservar tarea3 dio DIA 2026-12-15 VIDEO 2 (la #2 de hoy.md: Fitzcarraldo). ya_hecho: Herzog/Fitzcarraldo solo aparecía como clip de apoyo en 053 (Juliane Koepcke) y en hoy.md; historia nueva.
+2. Fuentes: Wikipedia por la API (texto plano) + DGA Quarterly leído con curl (frases reales de Herzog sobre maquetas y storyboard, el cable que reventó, menos de dos semanas). Las frases de Burden of Dreams no se pudieron verificar palabra por palabra: no se usaron.
+3. Voz: Qwen en la tarjeta (libre), rápido 1.12, 34,9 s al primer intento. Voz nueva HERZOG en voces.py (alemán serio, lento). Año corregido a mano en tiempos-qwen.json.
+4. Plantilla nueva entera sobre la base: suelo(x) da la forma del cerro, barcoX(t) dónde está el barco (media subida → río → sube → cima), M.planos son los 7 planos con su centro de iris; pintar() dibuja el mundo dos veces durante el iris (cámara vieja y cámara nueva recortada en un círculo). construir.py: 14 efectos, chistosa.mp3 y 4 audios de clips; tiempos-qwen.json se abre en cp1252.
+5. Arreglos vistos en snapshots y hojas (2 renders): el letrero PERÚ 1981 se cortaba y Herzog lo tapaba (se reacomodó el set y el plano 2 se abrió a 0,8); la cámara de cine se amontonaba con el barco (ahora solo está en el plano 2 y se hunde); el barco grande del río asomaba cortado (se movió a x=40); el barquito del cauchero y el letrero AÑOS 1890 se cortaban en el borde; la sábana final quedaba encima de los subtítulos (subió 180 px); el tractor se cortaba a la derecha en el gancho (plano 1 más abierto).
+6. Revisión: 3 hojas sin fallas, revisar_celeste 0 cuadros vacíos, ffmpeg sin errores, 36,1 s, −14,7 LUFS.
+7. Portada: snapshot a los 2,6 s con subs(g, t) comentado en index.html, portada.py sin limpio.png.
+8. Programado con --probar y luego de verdad: martes 15/12 21:36.

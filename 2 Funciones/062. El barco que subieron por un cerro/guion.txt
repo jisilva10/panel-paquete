@@ -1,0 +1,12 @@
+# 062. El barco que subieron por un cerro · Werner Herzog y «Fitzcarraldo», istmo entre los ríos Urubamba y Camisea, Perú, 1981
+# Fuentes: 1) Wikipedia, «Fitzcarraldo» (consultada 13/12/2026: barco de vapor de 320 toneladas subido por un cerro sin efectos especiales; el Fitzcarrald real, cauchero peruano de los 1890, pasó un barco de solo 30 toneladas y desarmado en pedazos; Herzog se llamó a sí mismo «Conquistador de lo inútil»; istmo entre el Urubamba y el Camisea)  2) DGA Quarterly, Jeffrey Ressner, «Werner Herzog: Mountain Climbing» (otoño 2007: poleas, un tractor Caterpillar y equipos asháninka; nada de maquetas, «una solución de plástico», dice Herzog; menos de dos semanas para subirlo y bajarlo; un cable de acero se reventó por la tensión). Apoyo: «Burden of Dreams» (Les Blank, 1982) y el diario de Herzog «Conquista de lo inútil» (2004).
+# El peso varía según la fuente (320 o 340 t): la voz dice «trescientas toneladas». Nada de las acusaciones del rodaje ni de Kinski.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú ves un barco de trescientas toneladas subiendo un cerro en la selva... y no es ningún *truco*.
+NARRADOR [confidencial]: Perú, mil novecientos ochenta y uno. Werner Herzog rueda una película donde un barco cruza de un río a otro... por ese cerro.
+NARRADOR [burla]: ¿Usar una maqueta? Para él, eso era una solución de *plástico*.
+NARRADOR [alarma]: Lo sube de verdad, con poleas, cables y un tractor... hasta que un cable *revienta*.
+NARRADOR [asombro]: Y el cauchero real que inspiró la película había pasado un barco de treinta toneladas... desarmado, en *pedazos*.
+NARRADOR [confidencial]: Herzog se puso un nombre.
+HERZOG [cierre]: Conquistador de lo *inútil*.
+NARRADOR [cierre]: ¿Valió la pena? Síguenos para más locuras que sí pasaron.
