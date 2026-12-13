@@ -1,0 +1,91 @@
+QUÉ SE HIZO · 060. El buque que se hundió en su estreno
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 060
+Título: El buque que se hundió en su estreno
+Nombre en el panel: 060. El buque que se hundió en su estreno
+Creado: 2026-12-13
+Hora programada: 2026-12-14 15:41 (Ecuador · lunes) · franja tarde (14-17), sugerida 15:30 (hoy.md decía mañana para la #3, pero esa franja ya la tomó 059: se siguió al laboratorio)
+Duración (s): 39.9
+Tipo: error de millones
+Tema en una frase: El Vasa, el barco de guerra más poderoso del rey Gustavo II Adolfo de Suecia, zarpó de Estocolmo el 10 de agosto de 1628 delante de una multitud y se hundió a unos 1.300 metros, en su primer viaje: el rey había pedido más cañones (quedó alto y angosto), en una prueba de estabilidad 30 marineros corrieron de lado a lado y el almirante la paró a la tercera vuelta porque se volcaba, y zarpó con las troneras abiertas para el saludo: una ráfaga lo tumbó y el agua entró por ahí. El rey, que desde Polonia mandaba carta tras carta para que zarpara ya, escribió que la causa fue «imprudencia y negligencia». Lo sacaron en 1961.
+Por qué debería enganchar: error gigante que se entiende en un segundo (se hunde en su estreno, delante de todos), ironía del rey que apuró y después culpó, cuenta regresiva de 3 avisos, y el barco existe de verdad (clip del rescate de 1961).
+Fuentes: 1) Wikipedia «Vasa (ship)» (consultada 13/12/2026)  2) The Irish Times, «The Vasa was one of the most powerful ships in the world for about 20 minutes» (16/05/2023) · apoyo: Discover Magazine. Datos con cuidado: la frase del almirante Fleming («ojalá el rey estuviera en casa») solo está como testimonio indirecto: no se usó. «El más poderoso» = Wikipedia «arguably the most powerful warship of the time» (por el peso de la andanada). Nadie fue castigado (no se contó por largo). La frase del rey es de su carta al Consejo («oförstånd och vårdslöshet»).
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú estás en Estocolmo, en mil seiscientos veintiocho... y el barco más poderoso del rey se hunde delante de ti.»
+Tipo de gancho: final primero (en «tú»)
+Estructura: gancho: puerto de Estocolmo, la multitud en el muelle, el barco navegando; letrero ESTOCOLMO 1628; foto real de la popa en «poderoso»; en «hunde» se tumba y se hunde con burbujas delante de la multitud (0-7 s) · rebobina: el barco vuelve al muelle y avanza dejando la línea amarilla «1.300 m» (7.1-9.8 s) · en «avisos» la cámara entra por una tronera (fundido) (9.8-10.9 s) · AVISO 3 (tarjeta): astillero, el rey y su retrato real, caen cañones y el barco crece alto y angosto; catalejo con el clip real del casco (1961) en «alto y angosto» (10.9-15.8 s) · AVISO 2: 12 marineros en cubierta corren de lado a lado y el barco se mece cada vez más; el almirante pita ¡PRIII! en «pararon» (15.5-21.6 s) · AVISO 1: la salida entre los acantilados; se abren las tapas rojas, salva de humo en «saludo», la nube del viento sopla en «ráfaga», el barco se tumba, el agua entra por las troneras de abajo y se va al fondo (21.7-28 s) · GIRO: Polonia, la tienda del rey, cartas que vuelan en «carta tras carta», escribe con la pluma, primer plano y dice su frase furioso (28-36 s) · llamado: la tele de 1961 en el muelle con el casco real saliendo del agua (36-39.9 s)
+Desarrollo (cómo se cuenta): cuenta regresiva (PRUEBA): final primero + tres avisos contados 3-2-1 con tarjetas amarillas AVISO
+Giros (cuántos y cuáles): 1 · el rey que apuró el barco con cartas es el que escribe que la culpa fue la imprudencia y la negligencia
+Narrador en: tercera persona (el gancho en «tú»)
+Personajes que hablan: NARRADOR y REY (frase real de su carta; voz nueva REY en voces.py)
+Cierre (estilo): frase del protagonista
+Frase de cierre (literal): «Imprudencia y negligencia.» (el rey) + llamado «Síguenos para más desastres de verdad.»
+Palabras totales: 101
+Emociones usadas en la voz: asombro, confidencial, tension, tension, alarma, burla, indignado (rey), cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.12
+
+== EDICIÓN ==
+Mundo (lugar de papel): una franja continua de 1628, de izquierda a derecha: PUERTO de Estocolmo (muelle de madera con 11 personas de sombrero, ciudad de casas de colores y el castillo de las Tres Coronas en la capa media) → ASTILLERO (grúa de madera) → la SALIDA entre los acantilados de Södermalm → POLONIA (tierra ocre, cielo de atardecer, tiendas del campamento, la tienda azul y amarilla del rey con mesa). Parallax de 4 capas: nubes y sol (0,08), colinas azuladas (0,3), ciudad/acantilados/tiendas (0,6), el mundo (1).
+Lugares y cómo se entra a cada uno: cortes secos casi todo (prueba de cortes rápidos), con viajes cortos de 0,25-0,5 s dentro de cada lugar; del puerto al astillero la cámara entra por una tronera del barco (zoom ×6 y fundido a tinta).
+Personajes dibujados (y a quién se parecen): Gustavo II Adolfo (pelo rubio rojizo, bigote con puntas hacia arriba, perilla en punta, cuello de encaje, armadura gris con banda azul, como en su retrato atribuido a Jacob Hoefnagel), el almirante (sin nombre en pantalla: tricornio negro, bigote, casaca azul, silbato), 12 marineros de camiseta a rayas y gorro rojo, la multitud (11, sombreros de copa), la nube del viento con cara. El barco: casco marrón, popa dorada con escudo azul, león de proa, dos filas de troneras con tapas rojas, tres mástiles con banderas de Suecia.
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · la popa del Vasa hoy (Jules Verne Times Two, Wikimedia Commons, CC BY-SA 4.0), se levanta en «poderoso» 4.3-5.7 s · retrato de Gustavo II Adolfo (atrib. Jacob Hoefnagel, dominio público), se levanta en «rey» 11.6-12.8 s
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2, del video «Bärgningen / The Salvage» del Vasamuseet (YouTube yAQSEIfAB1I) · las cuadernas saliendo del agua (42 s del original), 2,1 s, por un catalejo en «alto y angosto» (13.8-15.8 s) · el casco a flote con los pontones (101,3 s), 3,9 s (a 2/3 de velocidad para no llegar al corte del original), en una tele de 1961 en el muelle con «ABRIL DE 1961» (35.9-39.9 s)
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo, y=1580, sin «...» ni «:»
+Música (cuál y a qué volumen): chistosa.mp3 al 32 % con sidechain a la voz (desde el segundo 12 del archivo), se apaga en los últimos 2 s
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0) · carton-pone (Estocolmo) · golpe-seco (hunde) · whoosh-corto (Navegó) · whoosh-cine (avisos, entra a la tronera) · carton-pone (rey) · metal (cañones) · papel-aletea (corrieron) · pop (pararon) · golpe-grave (saludo) · whoosh-grave (ráfaga) · subdrop (agua) · papel-aletea (carta) · carton-pone (Síguenos, la tele)
+Audio original de los clips: bajito (35 %) en los dos trozos del Vasamuseet
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): PRUEBA cortes rápidos: 29 planos en 40 s (un plano nuevo cada ~1,4 s), casi todos cortes secos; dentro de cada plano un empuje lento (+1,8 %/s) y deriva suave; sacudidas en «hunde» y «ráfaga»; parallax profundo de 4 capas.
+El primer segundo (qué se ve y qué se mueve): plano abierto del puerto: la multitud en el muelle y el barco con velas navegando a la derecha; nubes y ciudad se desplazan en parallax; «Tú estás en» en subtítulo.
+Portada (escena y titular): el clímax (26,45 s, con cámara abierta fija y sin la tarjeta del 1): el barco tumbado por la nube del viento entre los acantilados; placas «EL BARCO MÁS PODEROSO» (amarilla) y «SE HUNDIÓ EN SU ESTRENO» (tinta). portada_ms 26450.
+Texto de la publicación: PRUEBA pregunta: «¿Cómo se hunde el barco más poderoso de Suecia en su primer viaje, delante de todos?» + Fuentes + #Vasa #historia #Suecia #historiasreales #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: desarrollo, cortes, texto_pub
+Historia: Tema: error de millones · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: final primero · Primera palabra: tú · ★ Cómo se desarrolla: cuenta regresiva · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: frase del protagonista · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · ★ Cada cuánto cambia la imagen: rápido (1-2 s) · Cámara: parallax profundo · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 30-40 s · Pausas de la voz: rapido · Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · ★ Texto de la publicación: pregunta
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): de 009 y 004: cámara que entra por un objeto, 4 reales en mezcla, efectos normales, portada del clímax; de la base del laboratorio: final primero, primera palabra «tú», 1 giro, narrador + frase real, cierre con la frase del protagonista, pide seguir, parallax profundo, música chistosa, 30-40 s, rápido a 1.12, titular de dos afirmaciones.
+Lo nuevo que se probó en este video:
+- desarrollo · final primero y vuelta atrás → cuenta regresiva (3-2-1 con tarjetas AVISO) · 047 con cuenta regresiva tuvo 58 % de retención en IG; se mide otra vez con 1 giro y 40 s.
+- cortes · tranquilo (4-5 s) → rápido (1-2 s): 29 planos en 40 s, cortes secos · solo 1 video lo había probado.
+- texto_pub · afirmación que intriga → pregunta («¿Cómo se hunde el barco más poderoso de Suecia en su primer viaje, delante de todos?») · iba 0,37 con 3; última medición antes de descartarla.
+Hipótesis (qué espero que pase): la cuenta regresiva y los cortes rápidos sostienen la retención (más de 50 % en IG); el texto en pregunta no cambia mucho las vistas. Error de millones sin un pícaro que engañe puede rendir menos en IG (como 035), pero la ironía del rey hace de «culpable».
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 060. El buque que se hundió en su estreno · el Vasa, Estocolmo, 10 de agosto de 1628
+# Fuentes: 1) Wikipedia, «Vasa (ship)» (consultada 13/12/2026: 1.300 m, la prueba de los 30 hombres y las 3 vueltas, troneras abiertas para el saludo, ráfaga en Tegelviken, cartas del rey desde Polonia, «imprudence and negligence», nadie castigado, rescate de 1961)  2) The Irish Times, «The Vasa was one of the most powerful ships in the world for about 20 minutes» (16/05/2023: la prueba de estabilidad, 1.300 metros, troneras inundadas, 32 m de agua). Apoyo: Discover Magazine («The Vasa warship sank after only 25 minutes of sailing»).
+# La frase del rey es de su carta al Consejo (en sueco «oförstånd och vårdslöshet»; en inglés «imprudence and negligence»).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú estás en Estocolmo, en mil seiscientos veintiocho... y el barco más poderoso del rey se hunde *delante* de ti.
+NARRADOR [confidencial]: Navegó mil trescientos metros. Y hubo tres avisos.
+NARRADOR [tension]: Tres. El rey pidió más cañones... y el barco quedó alto y *angosto*.
+NARRADOR [tension]: Dos. Treinta marineros corrieron de lado a lado para probarlo... y a la tercera vuelta pararon, porque se *volcaba*.
+NARRADOR [alarma]: Uno. Zarpó con las tapas de los cañones abiertas, para el saludo. Vino una ráfaga... y el agua entró por *ahí*.
+NARRADOR [burla]: Y el rey, que mandaba carta tras carta para que zarpara ya, escribió cuál fue la causa...
+REY [indignado]: Imprudencia y *negligencia*.
+NARRADOR [cierre]: Síguenos para más desastres de verdad.
+
+== CÓMO SE ARMÓ ==
+1. Día y video: laboratorio --dia auto dio DIA 2026-12-14 VIDEO 3 (el 14/12 ya tenía 057 y 059). Historia: la #3 de hoy.md (el Vasa); ya_hecho solo dio falsos positivos («vaso», «buque de guerra» en 024/040).
+2. Fuentes: Wikipedia en texto plano por la API (curl) + Irish Times con curl; las páginas del Vasamuseet dieron 404.
+3. Voz: Qwen en la tarjeta (libre), rápido 1.12, 39,9 s al primer intento. Voz nueva REY en voces.py. tiempos-qwen.json está en cp1252: construir.py lo abre con encoding='cp1252'.
+4. Plantilla nueva entera sobre la base (los emús): el barco es una sola función con estados (tapas, velas, alto, cañones, salva, agua, marineros) y estadoBarco(t) lo pone en cada lugar. Cámara por planos [desde, x, y, zoom, viaje] con cy(z) para dejar el agua a la misma altura de pantalla.
+5. Arreglos vistos en snapshots y hojas (3 renders): el barco tapaba la multitud y el letrero (se alejó y se abrieron los planos); en «se hunde» la cámara se iba a la multitud antes de ver el hundimiento (ahora un solo plano con los dos); el rey quedaba detrás de su retrato; los marineros amontonados; el «1.300 m» pisaba el subtítulo; el clip final llegaba a un corte del original (se usaron 80 cuadros a 20 fps).
+6. Revisión: 4 hojas sin fallas, revisar_celeste 0 cuadros vacíos, ffmpeg sin errores, 39,87 s, −13,9 LUFS.
+7. Portada: snapshot con subs y la tarjeta comentados y la cámara fija abierta (en index.html, que construir.py vuelve a escribir), portada.py sin limpio.png.
+8. Programado con --probar y luego de verdad: lunes 14/12 15:41.

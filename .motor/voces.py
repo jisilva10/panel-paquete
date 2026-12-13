@@ -59,6 +59,7 @@ VOZ_QWEN = {
   'JUEZ':'Juez neoyorquino de unos sesenta años, de 1869, hablando español, voz grave, ronca y autoritaria, seco y con sorna, como quien dicta sentencia sin reírse',
   'KROCZAK':'Veterano polaco de unos setenta años hablando español con leve acento, voz grave, cálida y nostálgica, sonriendo al recordar a un viejo amigo',
   'SKINNER':'Psicólogo estadounidense de unos cuarenta años, de 1943, hablando español con leve acento, voz seca, seria y precisa de científico',
+  'REY':'Rey sueco de unos treinta y cuatro años, de 1628, hablando español con leve acento, voz fuerte, grave y autoritaria, furioso pero contenido, como quien dicta una carta de reproche',
   'INVESTIGADOR':'Investigador de policía brasileño de unos cuarenta y cinco años hablando español con leve acento brasileño, voz grave y firme, todavía impresionado por lo que acaba de ver',
 }
 PAUSA = {'...': R['silencio'], ',': 0.10, '.': 0.24, ':': 0.24, '?': 0.24, '!': 0.22}

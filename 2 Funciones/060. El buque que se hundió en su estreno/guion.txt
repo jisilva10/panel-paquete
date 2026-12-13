@@ -1,0 +1,12 @@
+# 060. El buque que se hundió en su estreno · el Vasa, Estocolmo, 10 de agosto de 1628
+# Fuentes: 1) Wikipedia, «Vasa (ship)» (consultada 13/12/2026: 1.300 m, la prueba de los 30 hombres y las 3 vueltas, troneras abiertas para el saludo, ráfaga en Tegelviken, cartas del rey desde Polonia, «imprudence and negligence», nadie castigado, rescate de 1961)  2) The Irish Times, «The Vasa was one of the most powerful ships in the world for about 20 minutes» (16/05/2023: la prueba de estabilidad, 1.300 metros, troneras inundadas, 32 m de agua). Apoyo: Discover Magazine («The Vasa warship sank after only 25 minutes of sailing»).
+# La frase del rey es de su carta al Consejo (en sueco «oförstånd och vårdslöshet»; en inglés «imprudence and negligence»).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú estás en Estocolmo, en mil seiscientos veintiocho... y el barco más poderoso del rey se hunde *delante* de ti.
+NARRADOR [confidencial]: Navegó mil trescientos metros. Y hubo tres avisos.
+NARRADOR [tension]: Tres. El rey pidió más cañones... y el barco quedó alto y *angosto*.
+NARRADOR [tension]: Dos. Treinta marineros corrieron de lado a lado para probarlo... y a la tercera vuelta pararon, porque se *volcaba*.
+NARRADOR [alarma]: Uno. Zarpó con las tapas de los cañones abiertas, para el saludo. Vino una ráfaga... y el agua entró por *ahí*.
+NARRADOR [burla]: Y el rey, que mandaba carta tras carta para que zarpara ya, escribió cuál fue la causa...
+REY [indignado]: Imprudencia y *negligencia*.
+NARRADOR [cierre]: Síguenos para más desastres de verdad.
