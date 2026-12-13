@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-13 (día 20 · lo escribió la tarea 1, que hace el video 3 del 14/12)
+- 48 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,94, 004 Lustig 0,94 y 013 Poyais 0,84; abajo 035, 039 y 042 (sin cambios). Entraron 046 Psalmanazar 0,46 (IG 1.342, retención 50 %) y 047 la presa de Haren 0,40 (IG 1.332, YT 959, **retención IG 58 %, la mejor de estos días**, pero sin TikTok).
+- 047 confirma lo de 048: los videos de ~60 s con cuenta regresiva (3-2-1) se ven enteros en IG; la cuenta regresiva va 0,52 con 2. Se vuelve a medir hoy (060, el Vasa) junto con cortes rápidos (1-2 s), que solo tiene 1 video.
+- 046 (narrador en «tú») quedó en el medio: «tú» como narrador va 0,44 con 2 y no entra a la base; como primera palabra sí (0,67 con 2).
+- Base del laboratorio hoy: final primero, primera palabra «tú», 1 giro, narrador + frase real, cierre con frase del protagonista, pide seguir, parallax profundo, música chistosa, 30-40 s, rápido a 1.12. Golpe/estafa sigue ganando (0,70).
+
 ## 2026-12-12 (día 19 · lo escribió la tarea 1, que hace el video 3 del 13/12)
 - 46 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,94, 004 Lustig 0,93 y 013 Poyais 0,84. Último, 042 balde 0,13. Entraron **048 Copa Jules Rimet 0,53**, 044 Knight Capital 0,42 (YouTube solo 38 vistas), 045 la cueva de Siffre 0,39 y 043 la rinoceronte Cacareco 0,31 (la peor de política).
 - **048 (27,7 s) tiene 50 % de retención en IG, muy por encima de las otras de estos días (24-44 %)**: lo corto se ve más entero. 30-40 s va 0,70 con 2 y 20-30 s 0,53 con 3: el 13/12 se vuelve a medir 20-30 s, ahora con un golpe latino.

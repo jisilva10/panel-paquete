@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-12 10:18
+# Ganadores · 2026-12-13 03:11
 
-46 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+48 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.939
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.942
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.933
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.935
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 013. El país que nunca existió · puntaje 0.836
+### 013. El país que nunca existió · puntaje 0.843
 - Palancas:
   Modo: explorar · Pruebas: portada_escena, gancho, reales
   Historia: Tema: golpe/estafa · Época: antes de 1900 · Dónde pasó: Europa · Tono: indignante
@@ -69,7 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 035. El socio que vendió Apple por 800 dólares · puntaje 0.168
+### 035. El socio que vendió Apple por 800 dólares · puntaje 0.169
 - Palancas:
   Modo: explorar · Pruebas: musica, portada_titular, llamado
   Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
@@ -90,7 +90,7 @@
 - Mundo (lugar de papel): una sola calle de papel que va de California al desierto de Nevada, de izquierda a derecha: edificio de Atari (letrero ATARI en Rye, cartel CALIFORNIA 1976) → casa con garaje (portón que sube; dentro, paredes de madera, repisa y la mesa con la placa verde y la pantallita) → tienda BYTE SHOP (vitrina y reloj) → casa de Wayne con su auto amarillo → edificio SUBASTA con arco rojo → torre de vidrio → arena, cactus, montañas rojizas y la casita de Pahrump. Cerros verdes lejos (parallax 0,5) que se vuelven rojizos; cielo celeste que se vuelve atardecer en el desierto. Vereda gris y calle con líneas delante (tapa los palitos).
 - Portada (escena y titular): el clímax de la venta (segundo 33.2: Wayne frente a su casa con los cheques de $800 y $1.500 y el 10 % arriba; snapshot con window.SUBS = false); PRUEBA «cifra gigante»: placa amarilla «VENDIÓ SU PARTE DE APPLE POR» y debajo la cifra «$800» en placa tinta de 280 px (PORTADA_CIFRA=1 en portada.py). portada_ms 33200.
 
-### 039. El hombre que se nombró emperador · puntaje 0.144
+### 039. El hombre que se nombró emperador · puntaje 0.146
 - Palancas:
   Modo: explorar · Pruebas: gancho, musica, ritmo
   Historia: Tema: persona increíble · Época: antes de 1900 · Dónde pasó: EE. UU. · Tono: chistoso
@@ -112,7 +112,7 @@
 - Portada (escena y titular): la cara de Norton delante del RESTAURANTE con el mozo (segundo 33.9, sin subtítulos, escena subida 220 px para que las placas queden debajo de las caras); placas «SE NOMBRÓ EMPERADOR» (amarilla) y «¿Y LE HICIERON CASO?» (tinta). portada_ms 33900.
 - Lectura: perdió (0,12, último). Tres pruebas juntas hacia abajo: gancho que arranca con un objeto (billete), música triste y ritmo dramático. Historia simpática pero contada lenta y triste.
 
-### 042. La guerra que se ganó un balde · puntaje 0.128
+### 042. La guerra que se ganó un balde · puntaje 0.13
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -134,24 +134,24 @@
 - Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 4 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.814) · peor «014. El jefe que volvió en 11 días» (0.45)
-- historia absurda: 4 piezas · mejor «010. El pollo que vivió sin cabeza» (0.55) · peor «042. La guerra que se ganó un balde» (0.128)
-- persona increíble: 6 piezas · mejor «033. Los cinco misiles que no existían» (0.767) · peor «039. El hombre que se nombró emperador» (0.144)
-- error de millones: 5 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.725) · peor «035. El socio que vendió Apple por 800 dólares» (0.168)
-- golpe/estafa: 6 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.933) · peor «037. El zapatero que se hizo capitán» (0.422)
-- política: 6 piezas · mejor «008. El primer ministro que se fue a nadar» (0.732) · peor «043. La rinoceronte más votada» (0.312)
-- crimen: 5 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.655) · peor «041. Los abuelos que vaciaron una bóveda» (0.25)
-- inventos y ciencia: 5 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.939) · peor «045. El hombre que perdió 25 días en una cueva» (0.388)
-- latinoamérica: 5 piezas · mejor «002. El presidente que enterró su pierna» (0.657) · peor «021. Los hipopótamos que dejó Escobar» (0.452)
+- noticia/tendencia: 5 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.821) · peor «047. La presa que salió vestida de su hija» (0.398)
+- historia absurda: 4 piezas · mejor «010. El pollo que vivió sin cabeza» (0.544) · peor «042. La guerra que se ganó un balde» (0.13)
+- persona increíble: 6 piezas · mejor «033. Los cinco misiles que no existían» (0.777) · peor «039. El hombre que se nombró emperador» (0.146)
+- error de millones: 5 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.724) · peor «035. El socio que vendió Apple por 800 dólares» (0.169)
+- golpe/estafa: 7 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.935) · peor «037. El zapatero que se hizo capitán» (0.421)
+- política: 6 piezas · mejor «008. El primer ministro que se fue a nadar» (0.743) · peor «043. La rinoceronte más votada» (0.318)
+- crimen: 5 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.66) · peor «041. Los abuelos que vaciaron una bóveda» (0.26)
+- inventos y ciencia: 5 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.942) · peor «045. El hombre que perdió 25 días en una cueva» (0.393)
+- latinoamérica: 5 piezas · mejor «002. El presidente que enterró su pierna» (0.657) · peor «036. El partido que acabó en guerra» (0.452)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 052. La herencia que era un ladrillo
+- 054. Las palomas que iban a guiar bombas
 - 053. La chica que cayó del cielo
 - 051. La ciudad de Ford en la selva
 - 050. El jinete que ganó muerto
 - 049. El robo que hizo famosa a la Mona Lisa
-- 047. La presa que salió vestida de su hija
-- 046. El hombre que inventó su propio idioma
