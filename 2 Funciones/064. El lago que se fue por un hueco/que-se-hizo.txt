@@ -1,0 +1,90 @@
+QUÉ SE HIZO · 064. El lago que se fue por un hueco
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 064
+Título: El lago que se fue por un hueco
+Nombre en el panel: 064. El lago que se fue por un hueco
+Creado: 2026-12-14 (tarea 2 de la PC, 4:15, con adelanto: es el video 1 del 16/12/2026)
+Hora programada: 2026-12-16 12:14 (Ecuador · miércoles)
+Duración (s): 26.5
+Tipo: error de millones
+Tema en una frase: Lago Peigneur, Luisiana, 20 de noviembre de 1980: una plataforma contratada por Texaco perfora el lago buscando petróleo y rompe el techo de la mina de sal de Diamond Crystal que estaba debajo; el agua derrite los pilares de sal, se abre un remolino que se traga la plataforma, 11 barcazas, un remolcador y unas 26 hectáreas de la isla Jefferson; el lago se vacía en horas, los 55 mineros (50 según UPI) salen vivos; Susan White, de la radio KANA, lo sobrevuela y dice que las barcazas en el fondo «parecen de juguete».
+Por qué debería enganchar: imagen imposible de un segundo (un lago entero que se va por un hueco), giro de que había una mina debajo, nadie muere y hay video real aéreo del remolino y del lago vacío.
+Fuentes: 1) Wikipedia, «Lake Peigneur» (consultada 14/12/2026)  2) UPI, «Salt company sues over drained lake, ruined saltmine» (21/11/1980; leída por un agente web porque upi.com rechaza curl), con la frase de Susan White. Apoyo: 64 Parishes (Enciclopedia de Luisiana), Damn Interesting («después de tres horas»).
+Datos con cuidado: «en unas horas» (Wikipedia: «over the course of several hours»; Damn Interesting: tres horas). Los mineros: Wikipedia 55, UPI 50 → se dice «todos». Barcazas: Wikipedia 11 (UPI vio 10 en el fondo). La frase de Susan es literal traducida («They just look like toys»). No se culpa a nadie: la MSHA no determinó culpa (Texaco y la perforadora pagaron en acuerdos fuera de corte; no se cuenta).
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú estás pescando en un lago tranquilo... y en unas horas el lago entero se va por un hueco.»
+Tipo de gancho: dato imposible
+Estructura: gancho en el lago con el pescador y la plataforma, el agua baja y aparece el remolino (0-4.8) · rebobina: LUISIANA 1980, la plataforma TEXACO y su foto real (4.9-10.0) · la cámara baja por el taladro: la mina de sal debajo, el taladro rompe el techo (10.1-13.6) · el agua entra a la mina, el remolino → iris al clip real del remolino (13.7-17.6) · el remolino se traga la plataforma y las barcazas, se cae un pedazo de isla y se levanta la foto de los restos (17.6-19.9) · los mineros suben por el pozo y saltan (20.0-21.8) · la avioneta KANA, la cámara entra por su ventana: clip real del lago vacío con las barcazas y Susan dice su frase (21.8-26.5)
+Desarrollo (cómo se cuenta): cronológico (el gancho adelanta el final y se rebobina con un whoosh)
+Giros (cuántos y cuáles): 1 · justo debajo del lago había una mina de sal y el taladro le rompió el techo.
+Narrador en: tercera persona (el gancho le habla a «tú» como el pescador)
+Personajes que hablan: NARRADOR + SUSAN (frase real, voz nueva SUSAN en voces.py)
+Cierre (estilo): frase del protagonista (la testigo que lo sobrevoló)
+Frase de cierre (literal): «Parecen de juguete.» (Susan White)
+Palabras totales: 82
+Emociones usadas en la voz: asombro, confidencial, alarma, tension, asombro, cierre (Susan)
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.17 (base; voz de 25,3 s, se entiende todo; Whisper alineó bien el año en palabras esta vez)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo mundo en corte, de izquierda a derecha: la orilla con robles y el letrero LUISIANA 1980 → el lago (bote del pescador, plataforma TEXACO, 11 barcazas) → la isla Jefferson con el castillete del pozo; debajo del lecho, la tierra, el domo de sal blanco y la mina (4 salas oscuras con lámparas y pilares de sal); arriba, el cielo con la avioneta KANA. Al final, la cabina de la avioneta (pared de papel, ventana grande, tablero).
+Lugares y cómo se entra a cada uno: lago (gancho) → orilla en «Luisiana» → plataforma en «plataforma» → baja siguiendo el taladro a la mina en «debajo» → la mina entera en «agua» → sube al remolino y ENTRA por él (iris) en «remolino» → sale viendo cómo se traga todo → la isla en «isla» → sube al cielo en «periodista» → ENTRA por la ventana de la avioneta en «dice».
+Personajes dibujados (y a quién se parecen): el pescador sin nombre (gorra verde, bigote, camisa roja) en un bote de aluminio con caña; 3 mineros sin nombre (casco amarillo con lámpara, chaleco naranja); Susan White (no hay foto suya pública: mujer de 1980 con melena castaña con flequillo, audífonos de radio, blusa azul).
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · la plataforma en el lago antes del desastre (cuadro del documental de History Channel, YouTube p_iZr2-Coqc s. 173,5) se levanta del agua al lado de la plataforma en «Texaco» (~7.9 s) hasta «debajo» · los restos en la orilla (mismo video, s. 180,5) se levanta en la isla en «isla» (~19.5 s) hasta «salen». Fuente chiquita: «Foto: History Channel · archivo 1980».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · el remolino visto desde un helicóptero (YouTube p_iZr2-Coqc, s. 247,4) por un iris que se abre desde el remolino de papel, de «remolino» a «once» (15.3-17.6 s, 2,3 s); el lago vacío con las barcazas en el barro (s. 261,3) por la ventana de la avioneta, de «dice» al final (23.25-26.5 s, 3,2 s). Fuente chiquita «Video: History Channel · archivo 1980».
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580; sin «...», «:», coma ni punto final.
+Música (cuál y a qué volumen): chistosa.mp3 (alex-morgan, Funny Bouncy Cartoon Mischief, Pixabay 578469) desde su segundo 12, al 45 % con sidechain a la voz, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · pop (pez) en «tranquilo», subdrop en «hueco», whoosh-grave (rebobina) en «Luisiana», carton-pone (letrero) en «mil», papel-despliega (foto) en «Texaco», whoosh-cine (baja) en «debajo», metal en «taladro», golpe-seco en «rompe», riser antes de «remolino», whoosh-cine (iris) en «remolino», carton-cae en «pedazo», papel-despliega (foto) en «isla», pop en «vivos», whoosh-corto (avioneta) en «periodista».
+Audio original de los clips: no (obligado): los dos tramos traen la voz del narrador de History Channel encima (Whisper lo transcribió).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): planos tranquilos de 3-5 s; la cámara entra por objetos (sigue al taladro bajo tierra, entra por el remolino con iris, entra por la ventana de la avioneta con iris); parallax profundo en 3 capas (nubes 0,2, orilla lejana 0,55, mundo 1); sacudidas en «rompe» y al caer la isla.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: el pescador se mece en el bote, un pez salta, el agua brilla y la plataforma está al fondo.
+Portada (escena y titular): el clímax (17,8 s): el remolino traga la plataforma TEXACO y las barcazas se juntan, con la mina llena de agua abajo; escena subida 300 px para que el titular no tape el remolino; placas «SE TRAGÓ UN LAGO ENTERO» (amarilla) y «¿POR UN HUECO?» (tinta). portada_ms 17800.
+Texto de la publicación: «En 1980 un taladro de Texaco hizo un hueco… y un lago entero de Luisiana se fue por ahí.» (88 caracteres; es el título de YouTube) + «Fuentes: Wikipedia «Lake Peigneur» · UPI (21/11/1980)» + #LagoPeigneur #historiasreales #Luisiana #desastres #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: duracion
+Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: suspenso
+Texto: Tipo de gancho: dato imposible · Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: frase del protagonista · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: parallax profundo · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: alta (≈45 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 20-30 s · Pausas de la voz: rapido · Velocidad de la voz: 1.17 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador (base de lo que gana + 1 prueba)
+Lo que se repitió de los ganadores (y de cuál): la forma de 009 y 004: un solo hecho imposible desde la primera frase, cronológico, 1 giro, la cámara que entra por objetos, 4 reales dentro del mundo con su fuente chiquita, portada del clímax, texto que intriga. Base del laboratorio: «tú», narrador + frase real, cierre con la frase de la protagonista, tranquilo, parallax, música chistosa alta, velocidad 1.17.
+Lo nuevo que se probó en este video:
+- duracion · 30-40 s → 20-30 s · probado solo 3 veces (la base dice 30-40 s): guion de 82 palabras, 26,5 s (voz 25,3 s).
+Cambios obligados: audio_real bajito → no (los clips traen al narrador de History Channel).
+Hipótesis (qué espero que pase): a 26 s el video se ve entero y se repite (más retención); la imagen del lago que se va por un hueco se entiende sin contexto. Riesgo: el rebobinado del gancho puede confundir y en 26 s no hay tiempo para el pescador.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 064. El lago que se fue por un hueco · Lago Peigneur, Luisiana (EE. UU.), 20 de noviembre de 1980
+# Fuentes: 1) Wikipedia, «Lake Peigneur» (consultada 14/12/2026: Texaco perforaba desde el lago y rompió el nivel de 1.300 pies de la mina de sal de Diamond Crystal; el remolino se tragó la plataforma, 11 barcazas, un remolcador, árboles y 26 hectáreas de la isla Jefferson; el canal se dio vuelta y hubo una cascada de 50 m; los 55 mineros salieron vivos; días después 9 barcazas volvieron a flotar)  2) UPI, «Salt company sues over drained lake, ruined saltmine» (21/11/1980), con la frase de Susan White, directora de noticias de la radio KANA, que lo sobrevoló: «There are 10 barges, at least one drilling rig and a tugboat in the bottom of it. They just look like toys.» Apoyo: 64 Parishes (Enciclopedia de Luisiana), Damn Interesting («en tres horas»).
+# La única persona real que habla es Susan White, con su frase traducida. El pescador no tiene nombre ni dice nada.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú estás pescando en un lago tranquilo... y en unas horas el lago entero se va por un *hueco*.
+NARRADOR [confidencial]: Luisiana, mil novecientos ochenta. Una plataforma de Texaco busca petróleo en el lago.
+NARRADOR [alarma]: Pero justo debajo había una mina de sal... y el taladro le rompe el *techo*.
+NARRADOR [tension]: El agua derrite la sal, se abre un remolino, y se traga la plataforma, once barcazas y un pedazo de isla.
+NARRADOR [asombro]: Los mineros salen todos vivos. Una periodista lo sobrevuela, y dice:
+SUSAN [cierre]: Parecen de *juguete*.
+
+== CÓMO SE ARMÓ ==
+1. Día y video: laboratorio --dia auto --reservar tarea2 dio DIA 2026-12-16 VIDEO 1 (el 15 ya tenía sus 3). Por ser K=1, esta tarea dejó hoy.md del 16/12 (#1 lago Peigneur, #2 la armada de Bolivia, #3 el robo de Acassuso; reservas la niña y el puma, Bosco). Paso 1 del 14/12 ya estaba hecho (commit d35b81c).
+2. Fuentes: Wikipedia por la API; 64parishes.org y upi.com rechazan curl (Cloudflare): la UPI de 1980 la leyó un agente web; la frase de Susan White es de ahí.
+3. Material: yt-dlp de «Lake Peigneur Drilling Accident» (p_iZr2-Coqc, 480x360, segmento de History Channel) y de sABTJW-ix9k (320x240, mismo material: descartado por chico). Las barcazas empezaban con un entrevistado: el clip se movió de 260 a 261,3 s.
+4. Voz: Qwen en la tarjeta (libre), rápido 1.17, 25,3 s al primer intento. Voz nueva SUSAN en voces.py.
+5. Plantilla nueva sobre la base (los emús) en material/escena.js pegada a plantilla.html: nivel(t) del lago (baja en el gancho y se rebobina; se vacía desde «remolino»), aguaMina(t), fuerzaRemolino(t); taladro dibujado después del agua.
+6. Arreglos vistos en las hojas (3 renders): la cabina mostraba al entrevistado (clip corrido); el iris del remolino dejaba bordes (radio 2600 y centro hacia la pantalla); la cámara se iba a la isla antes de ver el remolino tragarse todo (se agregó un plano que se queda hasta «barcazas»); la fuente de la ventana quedaba bajo la cabeza de Susan (a la derecha); el agua se salía de la cuenca (clip con la forma del lecho); −15,3 LUFS → loudnorm a −12,8 → −14,2.
+7. Revisión: 3 hojas sin fallas, revisar_celeste 0 cuadros vacíos, ffmpeg sin errores, 26,5 s.
+8. Portada: snapshot de hyperframes a los 17,8 s con subs comentado en index.html, escena subida 300 px, portada.py sin limpio.png.
+9. Programado con --probar y luego de verdad: miércoles 16/12 12:14.

@@ -1,0 +1,10 @@
+# 064. El lago que se fue por un hueco · Lago Peigneur, Luisiana (EE. UU.), 20 de noviembre de 1980
+# Fuentes: 1) Wikipedia, «Lake Peigneur» (consultada 14/12/2026: Texaco perforaba desde el lago y rompió el nivel de 1.300 pies de la mina de sal de Diamond Crystal; el remolino se tragó la plataforma, 11 barcazas, un remolcador, árboles y 26 hectáreas de la isla Jefferson; el canal se dio vuelta y hubo una cascada de 50 m; los 55 mineros salieron vivos; días después 9 barcazas volvieron a flotar)  2) UPI, «Salt company sues over drained lake, ruined saltmine» (21/11/1980), con la frase de Susan White, directora de noticias de la radio KANA, que lo sobrevoló: «There are 10 barges, at least one drilling rig and a tugboat in the bottom of it. They just look like toys.» Apoyo: 64 Parishes (Enciclopedia de Luisiana), Damn Interesting («en tres horas»).
+# La única persona real que habla es Susan White, con su frase traducida. El pescador no tiene nombre ni dice nada.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú estás pescando en un lago tranquilo... y en unas horas el lago entero se va por un *hueco*.
+NARRADOR [confidencial]: Luisiana, mil novecientos ochenta. Una plataforma de Texaco busca petróleo en el lago.
+NARRADOR [alarma]: Pero justo debajo había una mina de sal... y el taladro le rompe el *techo*.
+NARRADOR [tension]: El agua derrite la sal, se abre un remolino, y se traga la plataforma, once barcazas y un pedazo de isla.
+NARRADOR [asombro]: Los mineros salen todos vivos. Una periodista lo sobrevuela, y dice:
+SUSAN [cierre]: Parecen de *juguete*.
