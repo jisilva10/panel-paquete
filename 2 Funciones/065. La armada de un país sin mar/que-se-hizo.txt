@@ -1,0 +1,87 @@
+QUÉ SE HIZO · 065. La armada de un país sin mar
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 065
+Título: La armada de un país sin mar
+Nombre en el panel: 065. La armada de un país sin mar
+Creado: 2026-12-14 (tarea 3 de la PC, 5:30, con adelanto: es el video 2 del 16/12/2026)
+Hora programada: 2026-12-16 15:42 (Ecuador · miércoles)
+Duración (s): 39.0
+Tipo: política
+Tema en una frase: Bolivia perdió toda su costa en la Guerra del Pacífico (1879-1883, Chile se quedó con el Litoral) y aun así tiene una armada de unos 5.000 marinos: nació en 1963 como Fuerza Fluvial y Lacustre con cuatro lanchas de EE. UU., patrulla el lago Titicaca (el lago navegable más alto del mundo) y miles de kilómetros de ríos; muchos de sus oficiales aprenden a navegar en el océano en buques de la Armada Argentina; cada año, en el Día del Mar, Bolivia vuelve a reclamar su salida al mar. Un sargento de esa armada, Albaro Machaca, le dijo a AP en 2007: «Imagínate si tuviéramos mar».
+Por qué debería enganchar: contradicción de un segundo (armada sin mar), se entiende en toda Latinoamérica, tiene humor (lanchas en tierra seca, el oficial mareado en un barco ajeno) y muchísimo material real.
+Fuentes: 1) Wikipedia, «Bolivian Navy» (consultada 14/12/2026)  2) BBC Mundo (Boris Miranda), «Qué hace exactamente la Armada de Bolivia, país que perdió su salida al mar ante Chile hace casi 140 años» (28/03/2018, leída en la copia de La Opinión). Apoyo: AP/NBC, «Floods give Bolivia's inland navy a fleeting sea» (25/03/2007): 5.000 marinos, el Día del Mar y la frase del sargento Albaro Machaca, «Just imagine if we had a sea».
+Datos con cuidado: 5.000 marinos (Wikipedia «approximately 5,000», AP «5,000-member force»). 1963 con cuatro lanchas de EE. UU. (Wikipedia). «Muchos de sus oficiales» aprenden el océano en buques argentinos (Wikipedia: «Many Bolivian officers train in ocean sailing on Argentinian seagoing naval ships»). 3.812 m del Titicaca (dato conocido; no está en las dos fuentes, solo en el letrero). No se dice nada de la demanda en La Haya (2018) para no alargar ni tomar partido. La frase del sargento es literal traducida; no hay foto suya, así que su títere va de espaldas.
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú no tienes ni un metro de playa... y aun así tienes una armada con cinco mil marinos.»
+Tipo de gancho: dato imposible
+Estructura: gancho en el altiplano: un marinero con sombrilla y balde de playa en tierra seca, la sombrilla se cae en «playa», la armada aparece en el horizonte en «armada», sello «5.000 MARINOS» en «cinco» y sube la foto del desfile en «marinos» (0-3.9) · «BOLIVIA, UN PAÍS SIN MAR» (4.0-5.4) · viaje de lado a la costa: letrero GUERRA DEL PACÍFICO 1879, bandera de Bolivia en la playa, el mapa real del Litoral se levanta en «Pacífico», en «Chile» baja la de Bolivia y sube la de Chile, sello rojo PERDIDA en «costa» (5.5-12.8) · vuelta a La Paz: sello FUERZA NAVAL 1963, el marinero mira, una gota cae y se seca en «gota», caen cuatro lanchas en tierra seca en «cuatro», sube la foto real de la patrullera en un camión en «lanchas» (12.9-18.8) · la cámara ENTRA por el ojo de buey de una lancha: clip real de una lancha en el Titicaca (18.85-22.25) · sale en el Titicaca: sello 3.812 m, lanchas que patrullan, fotos del Distrito Naval Titicaca y del buque Mosoj Huayna (22.25-23.4) · río abajo a la selva: palmeras, el río y una tele de papel con el clip de La Razón (23.4-25.2) · giro: el océano, un velero blanco, el oficial boliviano sube a cubierta, se pone verde (mareado), sube la foto de la fragata Libertad en «barcos» y se iza la bandera argentina en «Argentina» (25.2-30.1) · viaje de vuelta a La Paz: Día del Mar con la tele del acto real, dos marineros saludan y la flecha «AL MAR» en «salida» (30.1-34.3) · la orilla del Titicaca: el sargento de espaldas mirando el lago, sube la foto del letrero «Titicaca, hacia el mar» (34.3-35.6) · cierre: el sargento dice su frase y el lago se vuelve olas de mar (35.6-39.0)
+Desarrollo (cómo se cuenta): cronológico (1879 → 1963 → hoy → el Día del Mar)
+Giros (cuántos y cuáles): 1 · para aprender a navegar en el océano, sus oficiales se suben a barcos de Argentina.
+Narrador en: tercera persona (el gancho le habla a «tú»)
+Personajes que hablan: NARRADOR + SARGENTO (frase real; voz nueva SARGENTO en voces.py)
+Cierre (estilo): frase del protagonista (un marino de esa armada)
+Frase de cierre (literal): «Imagínate si tuviéramos mar.» (sargento Albaro Machaca, AP 2007)
+Palabras totales: 108
+Emociones usadas en la voz: asombro, confidencial, burla, admiracion, asombro, solemne, cierre (sargento)
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.17 (base; voz de 37,5 s al primer intento, se entiende todo)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo mundo de izquierda a derecha: el Pacífico de 1879 y la playa → el altiplano de La Paz → el lago Titicaca (elipse azul en el altiplano) → la selva con su río → el océano (de Argentina). Al fondo los Andes nevados (parallax 0,3) y lomas que cambian de color por región (0,62); en la loma del altiplano, una fila de marineritos que aparece con «armada» y se queda.
+Lugares y cómo se entra a cada uno: altiplano (gancho) → viaje de lado a la costa en «ochocientos» → vuelta en «sesenta» → ENTRA por el ojo de buey en «Hoy» (iris) y sale en el Titicaca → viaje a la selva en «kilómetros» → viaje al océano en «océano» → viaje de vuelta a La Paz en «Día» → la orilla del lago en «sargento». En los viajes largos la cámara se aleja un poco.
+Personajes dibujados (y a quién se parecen): marineros sin nombre (uniforme blanco, cuello azul, gorra blanca); el oficial del barco (sin nombre, se pone verde); el sargento Albaro Machaca, de espaldas (no hay foto suya).
+Fotos reales (cuántas, de dónde, en qué segundo): 7, todas de Wikimedia Commons, con «· Wikimedia Commons» chiquito: marinos desfilando en Cochabamba (3.2-5.5) · mapa del Litoral de Bolivia en 1879 (9.2-13) · patrullera de la Armada llevada en camión en un desfile (18.3-19.2) · Distrito Naval Titicaca (22.2-23.4) · buque Mosoj Huayna (22.4-23.4) · fragata Libertad de la Armada Argentina (28.3-30.3) · letrero «Fuerza Naval Boliviana, Titicaca, hacia el mar» (34.9-39).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3 · lancha en el Titicaca, Abya Yala TV (YouTube GOyOhh7Bd2w, s. 53-55,3 + 56-57,3), por el ojo de buey, 18.85-22.25 · lancha de combate, La Razón (YouTube gnW8nGRZST8, s. 24,6), en una tele de papel en la selva, 23.4-26.8 · acto del Día del Mar en La Paz, Página Siete (YouTube TdAbowzfib0, s. 0,5), en una tele de papel en La Paz, 31.1-34.2.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo, y=1580; sin «...» ni «:».
+Música (cuál y a qué volumen): chistosa.mp3 desde el segundo 0, al 45 % con sidechain a la voz, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-swish al empezar, papel-aletea (sombrilla) en «playa», pop en «cinco», whoosh-corto en «ochocientos», papel-despliega (mapa) en «Pacífico», carton-pone (PERDIDA) en «costa», whoosh-corto en «sesenta», dos carton-cae en «cuatro», whoosh-cine (ojo de buey), whoosh-grave en «océano», pop en «Argentina», papel-despliega (flecha) en «salida», papel-swish en «dijo».
+Audio original de los clips: bajito (35 %) en los tres clips (motor, agua, el acto).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): planos tranquilos de 3-6 s; cámara entra por un objeto (el ojo de buey); viajes de lado entre regiones; parallax profundo en 3 capas.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la cámara se desliza hacia el marinero con su sombrilla de playa en el altiplano.
+Portada (escena y titular): el clímax (29,7 s): el oficial verde y mareado en el velero con la bandera argentina y la foto de la fragata Libertad; escena subida 250 px; placas «NO TIENE MAR» (amarilla) y «¿Y TIENE ARMADA?» (tinta). portada_ms 29700.
+Texto de la publicación: «Bolivia perdió su mar en 1879… y aun así tiene una armada con cinco mil marinos.» (85 caracteres; título de YouTube) + «Fuentes: Wikipedia «Bolivian Navy» · BBC Mundo (28/03/2018)» + #Bolivia #ArmadaBoliviana #historiasreales #LagoTiticaca #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: reales
+Historia: Tema: política · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: frase del protagonista · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: parallax profundo · ★ Fotos + clips reales: 6 o más · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: alta (≈45 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 30-40 s · Pausas de la voz: rapido · Velocidad de la voz: 1.17 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador (base de lo que gana + 1 prueba)
+Lo que se repitió de los ganadores (y de cuál): de 009 y 004, una contradicción imposible desde la primera frase, cronológico, la cámara que entra por objetos, lo real dentro del mundo con su fuente chiquita, portada del clímax y texto que intriga. Base del laboratorio: «tú», narrador + frase real, cierre con la frase del protagonista, tranquilo, parallax, música chistosa alta, efectos normales, velocidad 1.17 y 30-40 s.
+Lo nuevo que se probó en este video:
+- reales · 4-5 → 6 o más · probado solo 1 vez: 10 piezas reales (7 fotos de Wikimedia + 3 clips de tele boliviana), cada una 1-4 s, una sola a la vez por escena.
+Hipótesis (qué espero que pase): con tanto material real el video se siente documental y creíble («¿en serio?» con prueba), y cambia la imagen a menudo sin cortes rápidos. Riesgo: las fotos le quitan pantalla a los títeres y la historia se ve amontonada.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 065. La armada de un país sin mar · Bolivia, 1879 hasta hoy
+NARRADOR [asombro]: Tú no tienes ni un metro de playa... y aun así tienes una armada con *cinco mil* marinos.
+NARRADOR [confidencial]: Así es Bolivia. En mil ochocientos setenta y nueve estalla la Guerra del Pacífico... y Chile se queda con toda su *costa*.
+NARRADOR [burla]: En mil novecientos sesenta y tres, sin una gota de mar, Bolivia arma su fuerza naval con cuatro lanchas.
+NARRADOR [admiracion]: Hoy patrulla el lago Titicaca, el más alto del mundo que se navega, y miles de kilómetros de ríos en la selva.
+NARRADOR [asombro]: ¿Y el océano? Muchos de sus oficiales lo aprenden en barcos... de *Argentina*.
+NARRADOR [solemne]: Cada año, en el Día del Mar, Bolivia vuelve a pedir su salida. Un sargento lo dijo así:
+SARGENTO [cierre]: Imagínate si tuviéramos *mar*.
+
+== CÓMO SE ARMÓ ==
+1. Día y video: laboratorio --dia auto --reservar tarea3 dio DIA 2026-12-16 VIDEO 2 (la tarea 3 en cola). Se tomó la #2 de hoy.md del 16/12. revisar.py con el python del sistema decía FALTA (sin las librerías); con el del venv, todo bien. npm run estado: Instagram, TikTok y YouTube conectados.
+2. laboratorio --carpeta con una ruta relativa a la carpeta del video escribió el etiquetas.json en la raíz de Titeres (se borró); con la ruta desde la raíz quedó bien.
+3. Fuentes: Wikipedia, la copia en La Opinión del artículo de BBC Mundo y AP/NBC, leídas por un agente web.
+4. Material: 9 fotos de Commons (se usaron 7; «lanchas» con fusiles y «oficiales» quedaron fuera por amontonar). Clip del Titicaca de Leonardo Hannover Rojas (cgkX6R1Aol0) descartado: tiene unas barras de colores encima; se cambió por Abya Yala TV, saltando un corte a negro en el s. 55,3.
+5. Voz: Qwen en la tarjeta (libre), rápido 1.17, 39,0 s al primer intento. Voz nueva SARGENTO en voces.py. «mar» sale 3 veces (gota de mar, Día del Mar, el sargento).
+6. Plantilla nueva sobre la base en material/escena.js (se pega a plantilla.html con material/armar.py).
+7. Arreglos vistos en las hojas (3 renders y 2 rondas de snapshots): letreros 1879, 1963 y 3.812 m cortados en el borde (los de 1963, BOLIVIA y 3.812 m pasaron a sellos colgados arriba); nubes que se veían como anillos; fotos del Titicaca encimadas; olas que tapaban al sargento; la foto de la Libertad encima del oficial; el clip de La Razón empezaba con otro plano (se movió a 24,6 s); escena vacía en 1963 (se agregó el marinero que mira caer las lanchas).
+8. Revisión: 4 hojas sin fallas, revisar_celeste 0 cuadros vacíos, ffmpeg sin errores, 39,0 s, −14,6 LUFS.
+9. Portada: snapshot a los 29,7 s con los subtítulos comentados, escena subida 250 px, portada.py sin limpio.png.

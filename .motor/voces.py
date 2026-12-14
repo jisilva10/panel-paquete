@@ -64,6 +64,7 @@ VOZ_QWEN = {
   'LARRY':'Hombre estadounidense de treinta y tres años, de 1982, camionero de Los Ángeles hablando español con leve acento, voz sencilla y simpática, entre orgulloso y asustado, sonriendo nervioso ante los periodistas',
   'FLEMING':'Científico escocés de unos sesenta años, de 1945, hablando español con leve acento británico, voz tranquila, grave y algo seca, modesto y serio, como un médico que avisa algo importante sin alzar la voz',
   'SUSAN':'Mujer estadounidense de unos treinta años, de 1980, directora de noticias de una radio de Luisiana hablando español con leve acento, voz clara y asombrada, mirando desde una avioneta algo que no puede creer',
+  'SARGENTO':'Sargento boliviano de la armada, de unos treinta y cinco años, de La Paz, voz sencilla, grave y serena, un poco nostálgica, como quien mira un lago y sueña con el mar',
   'INVESTIGADOR':'Investigador de policía brasileño de unos cuarenta y cinco años hablando español con leve acento brasileño, voz grave y firme, todavía impresionado por lo que acaba de ver',
 }
 PAUSA = {'...': R['silencio'], ',': 0.10, '.': 0.24, ':': 0.24, '?': 0.24, '!': 0.22}

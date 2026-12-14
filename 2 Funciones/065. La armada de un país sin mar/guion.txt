@@ -1,0 +1,11 @@
+# 065. La armada de un país sin mar · Bolivia, 1879 hasta hoy
+# Fuentes: 1) Wikipedia, «Bolivian Navy» (consultada 14/12/2026: en la Guerra del Pacífico, 1879-1883, Chile conquistó el Departamento del Litoral con toda la costa boliviana; en 1963 nace la Fuerza Fluvial y Lacustre con cuatro lanchas de Estados Unidos; unos 5.000 efectivos; patrulla el lago Titicaca, «el lago navegable más alto del mundo», y miles de kilómetros de ríos; muchos oficiales aprenden a navegar en el océano en buques de la Armada Argentina)  2) BBC Mundo (Boris Miranda), «Qué hace exactamente la Armada de Bolivia, país que perdió su salida al mar ante Chile hace casi 140 años» (28/03/2018). Apoyo: AP, «Floods give Bolivia's inland navy a fleeting sea» (25/03/2007): unos 5.000 marinos, el Día del Mar anual y la frase del sargento Albaro Machaca: «Just imagine if we had a sea».
+# La única persona real que habla es el sargento Albaro Machaca, con su frase traducida. No hay foto suya: su títere se ve de espaldas, mirando el lago.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú no tienes ni un metro de playa... y aun así tienes una armada con *cinco mil* marinos.
+NARRADOR [confidencial]: Así es Bolivia. En mil ochocientos setenta y nueve estalla la Guerra del Pacífico... y Chile se queda con toda su *costa*.
+NARRADOR [burla]: En mil novecientos sesenta y tres, sin una gota de mar, Bolivia arma su fuerza naval con cuatro lanchas.
+NARRADOR [admiracion]: Hoy patrulla el lago Titicaca, el más alto del mundo que se navega, y miles de kilómetros de ríos en la selva.
+NARRADOR [asombro]: ¿Y el océano? Muchos de sus oficiales lo aprenden en barcos... de *Argentina*.
+NARRADOR [solemne]: Cada año, en el Día del Mar, Bolivia vuelve a pedir su salida. Un sargento lo dijo así:
+SARGENTO [cierre]: Imagínate si tuviéramos *mar*.
