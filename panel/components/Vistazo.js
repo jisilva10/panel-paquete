@@ -18,7 +18,7 @@ export default function Vistazo({ p, ttDirecto = false }) {
       <span className="chip"><i className="punto" style={{ background: 'var(--acento, #ffd23f)' }} />Vistazo · todavía no sale</span>
       <h2 style={{ margin: '12px 0 2px', fontSize: 18 }}>{p.pieza}</h2>
       <div className="nota" style={{ marginBottom: 12 }}>Sale el <b style={{ color: 'var(--tinta)' }}>{hora(p.programada_para)}</b></div>
-      <video className="vistazo-video" src={p.video_url} poster={p.portada_url || undefined} controls playsInline preload="metadata" />
+      <video className="vistazo-video" src={p.video_url} poster={p.portada_url || undefined} controls playsInline preload="none" />
       {p.texto && <div className="texto-listo" style={{ marginTop: 12, whiteSpace: 'pre-wrap', cursor: 'default' }}>{p.texto}</div>}
       {p.portada_url && <div className="fila" style={{ marginTop: 10 }}><a className="enlace" href={p.portada_url} target="_blank" rel="noreferrer">Ver la portada</a></div>}
       {ttDirecto && p.redes?.includes('tiktok') && p.tt_estado === 'pendiente' && <AprobarTikTok p={p} />}

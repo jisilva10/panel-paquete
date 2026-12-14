@@ -43,7 +43,9 @@ export async function PATCH(req) {
   if (accion === 'cancelar') {
     if (p.ig_estado === 'publicado' || ['en_tiktok', 'en_borradores', 'publicado'].includes(p.tt_estado) || ['subiendo', 'publicado'].includes(p.yt_estado)) return NextResponse.json({ error: 'Ya salió en una red' }, { status: 409 });
     cambio = { estado: 'cancelada' };
-    if (p.video_url) { try { await del(p.video_url); } catch {} cambio.video_url = null; }
+    // Se borra del almacén ya (video y portada). Si el borrado falla, la URL se queda y limpiar() lo reintenta.
+    const urls = [p.video_url, p.portada_url].filter(Boolean);
+    if (urls.length) { try { await del(urls); cambio.video_url = null; cambio.portada_url = null; } catch {} }
   } else if (accion === 'reintentar') {
     if (!p.video_url) return NextResponse.json({ error: 'El video ya no está: súbelo de nuevo' }, { status: 409 });
     cambio = { estado: 'programada' };

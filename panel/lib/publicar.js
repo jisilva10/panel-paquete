@@ -147,15 +147,51 @@ async function cerrar(id) {
   await cambiar(p.id, { estado: huboError ? 'con_error' : 'hecha' });
 }
 
-// El video se borra del almacén cuando ya está en todas las redes (YouTube y TikTok los publica él).
-async function limpiar() {
-  const { data } = await db().from('publicaciones').select('*').not('video_url', 'is', null).in('estado', ['hecha']).limit(20);
+// El almacén (Vercel Blob) cobra por lo que se DESCARGA (10 GB gratis al mes) y cada red se baja el video una vez.
+// Así que el video se borra apenas cada red tiene su copia (JIS, 14/12/2026):
+// · Instagram y YouTube: publicados (o no van). · TikTok: ya en la bandeja de borradores (o publicado / no va).
+// En borradores se espera 12 h por si hay que «reenviar» (pasó con el 008 y el 009); guardarlo no gasta descarga.
+// Con error, se guarda 7 días para «reintentar»; después se borra igual (el video.mp4 sigue en la carpeta de la PC).
+// La portada pesa ~0,3 MB y JIS la usa para TikTok: se borra cuando TikTok ya no la pide y el video salió hace 2 días.
+const HORA = 3600000;
+const hace = (iso) => Date.now() - new Date(iso).getTime();
+function videoSobra(p) {
+  if (p.estado === 'cancelada') return true;
+  const enIg = !p.redes.includes('instagram') || ['publicado', 'no_va'].includes(p.ig_estado);
+  const enTt = !p.redes.includes('tiktok') || ['publicado', 'no_va'].includes(p.tt_estado)
+    || (p.tt_estado === 'en_borradores' && hace(p.programada_para) > 12 * HORA);
+  const enYt = !p.redes.includes('youtube') || ['publicado', 'no_va'].includes(p.yt_estado);
+  if (enIg && enTt && enYt) return true;
+  return ['hecha', 'con_error'].includes(p.estado) && hace(p.programada_para) > 7 * 24 * HORA;
+}
+function portadaSobra(p) {
+  if (p.estado === 'cancelada') return true;
+  if (p.video_url) return false;
+  if (hace(p.programada_para) > 7 * 24 * HORA) return true;
+  return p.tt_estado !== 'en_borradores' && hace(p.programada_para) > 48 * HORA;
+}
+export async function limpiar() {
+  const { data } = await db().from('publicaciones').select('*')
+    .in('estado', ['hecha', 'con_error', 'cancelada'])
+    .or('video_url.not.is.null,portada_url.not.is.null')
+    .order('programada_para').limit(50);
+  const borrados = [];
   for (const p of data || []) {
-    const tt = !p.redes.includes('tiktok') || ['publicado', 'no_va'].includes(p.tt_estado);
-    const yt = !p.redes.includes('youtube') || ['publicado', 'no_va'].includes(p.yt_estado);
-    if (!tt || !yt) continue;
-    try { await del(p.video_url); if (p.portada_url) await del(p.portada_url); await cambiar(p.id, { video_url: null, portada_url: null }); } catch {}
+    const cambio = {};
+    if (p.video_url && videoSobra(p)) cambio.video_url = null;
+    if (p.portada_url && portadaSobra({ ...p, ...cambio })) cambio.portada_url = null;
+    const urls = Object.keys(cambio).map((k) => p[k]);
+    if (!urls.length) continue;
+    try {
+      await del(urls);
+      await cambiar(p.id, cambio);
+      borrados.push(`${p.pieza} (${Object.keys(cambio).map((k) => k.replace('_url', '')).join(' + ')})`);
+    } catch (e) {
+      await anotar('error', `No pude borrar del almacén ${p.pieza}: ${e.message}`);
+    }
   }
+  if (borrados.length) await anotar('almacen', `Borrado del almacén: ${borrados.join(' · ')}`);
+  return borrados;
 }
 
 export async function correrCola() {

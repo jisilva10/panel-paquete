@@ -2,10 +2,11 @@
 //   npm run programar -- --carpeta "../2 Funciones/001. La guerra de los emus" --hora "2026-11-28 11:30"
 //   (o a mano: --video <mp4> --pieza "001. Título" --texto-archivo texto.txt --portada <jpg> --etiquetas <json>)
 //   opciones: --portada portada.jpg  --etiquetas etiquetas.json  --texto "…"  --solo instagram|tiktok|youtube
-//             --probar (revisa sin subir)  --cola (muestra la cola)
+//             --probar (revisa sin subir)  --cola (muestra la cola)  --sin-comprimir (sube el MP4 tal cual)
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { put } from '@vercel/blob';
 import { panel } from './panel.mjs';
 
@@ -84,9 +85,33 @@ for (const o of otras) {
   if (new Date(o.programada_para).toISOString().slice(11, 16) === cuando.toISOString().slice(11, 16)) console.log(`⚠ «${o.pieza}» también sale a esa hora otro día`);
 }
 
+// ── Versión liviana para el almacén (JIS, 14/12/2026) ──
+// Vercel Blob cobra lo que se descarga (10 GB gratis al mes) y Instagram, TikTok y YouTube se bajan el video cada una.
+// El render sale a ~6 Mbps; las tres redes lo vuelven a comprimir a menos que eso. A CRF 21 con tope de 4 Mbps pesa
+// ~55 % menos y se ve igual (SSIM 0,996 con el 065). El video.mp4 de la carpeta no se toca.
+let subir = video, bytesSubir = bytes;
+const tasa = (bytes * 8) / duracion;
+if (!args['sin-comprimir'] && v.codec_name === 'h264' && tasa > 4.5e6) {
+  const liviano = path.join(os.tmpdir(), `enserio-liviano-${process.pid}.mp4`);
+  process.stdout.write(`Comprimiendo (${(tasa / 1e6).toFixed(1)} Mbps)… `);
+  try {
+    execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-y', '-i', video, '-map', '0:v:0', '-map', '0:a?', '-c:v', 'libx264', '-preset', 'slow', '-crf', '21',
+      '-maxrate', '4M', '-bufsize', '8M', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', String(v.avg_frame_rate), '-c:a', 'copy', '-movflags', '+faststart', liviano], { stdio: ['ignore', 'ignore', 'pipe'] });
+    // Sano de principio a fin y del mismo largo (el 003 salió cortado en TikTok): si no, se sube el original.
+    const chequeo = spawnSync('ffmpeg', ['-nostdin', '-v', 'error', '-i', liviano, '-f', 'null', '-']);
+    const errores = chequeo.status !== 0 || String(chequeo.stderr).trim();
+    const largo = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', liviano]).toString());
+    const peso = fs.statSync(liviano).size;
+    if (!errores && Math.abs(largo - duracion) < 0.3 && peso < bytes * 0.9) {
+      subir = liviano; bytesSubir = peso;
+      console.log(`${(bytes / 1048576).toFixed(0)} → ${(peso / 1048576).toFixed(0)} MB`);
+    } else console.log('no sirvió, va el original');
+  } catch (e) { console.log(`no se pudo (${String(e.message).split('\n')[0]}), va el original`); }
+}
+
 const nombre = path.basename(video).normalize('NFD').replace(/[^\w.\-]+/g, '-');
 process.stdout.write('Subiendo… ');
-const blob = await put(`videos/${nombre}`, fs.createReadStream(video), {
+const blob = await put(`videos/${nombre}`, fs.createReadStream(subir), {
   access: 'public', multipart: true, addRandomSuffix: true, contentType: 'video/mp4', token: env.BLOB_READ_WRITE_TOKEN,
 });
 let portadaUrl = null;
@@ -95,10 +120,11 @@ if (portada) {
   portadaUrl = p.url;
 }
 console.log('listo');
+if (subir !== video) fs.rmSync(subir, { force: true });
 let data;
 try {
   data = await panel('/api/publicaciones', { method: 'POST', body: {
-    pieza: args.pieza, texto, programada_para: cuando.toISOString(), redes, video_url: blob.url, video_bytes: bytes,
+    pieza: args.pieza, texto, programada_para: cuando.toISOString(), redes, video_url: blob.url, video_bytes: bytesSubir,
     duracion: Math.round(duracion * 100) / 100, portada_url: portadaUrl, etiquetas,
   } });
 } catch (e) { console.error('✗ ' + e.message); process.exit(1); }

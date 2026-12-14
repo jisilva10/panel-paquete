@@ -137,7 +137,7 @@ function VerVideo({ p, ttDirecto }) {
       <div className="ps-hoja-sup">{cuando(p.programada_para)} · {hora(p.programada_para)}</div>
       <h3 className="ps-hoja-tit">{titulo(p.pieza)}</h3>
       <div className="ps-hoja-donde"><DondeSalio p={p} t={22} /></div>
-      {p.video_url ? <video className="ps-video" src={p.video_url} poster={p.portada_url || undefined} controls playsInline preload="metadata" />
+      {p.video_url ? <video className="ps-video" src={p.video_url} poster={p.portada_url || undefined} controls playsInline preload="none" />
         : p.portada_url ? <img className="ps-video" src={p.portada_url} alt="" /> : null}
       <CajaCopiar texto={p.texto} />
       {ttDirecto && p.redes?.includes('tiktok') && p.tt_estado === 'pendiente' && <AprobarTikTok p={p} />}

@@ -37,6 +37,23 @@ Las pruebas de cada video (gancho, música, etc.) NO van aquí: van en `etiqueta
 
 ---
 
+## Arreglo técnico · El almacén de videos ya no se llena ni se gasta (14/12/2026) · HECHO (no es prueba de contenido)
+
+**Qué pasaba**: Vercel avisó el 13/12 que se usó el **75 % de la transferencia gratis de Vercel Blob** (10 GB al mes). Blob cobra lo que se **descarga**, y cada video se descarga entero una vez por red: Instagram (lo baja Meta), TikTok y YouTube (los baja el panel por trozos y los reenvía). Con 3 videos al día de ~25 MB (el render sale a ~6 Mbps) son ~225 MB diarios, ~7 GB al mes, más cada vez que alguien abre el video en el panel. Además los videos casi nunca se borraban: la limpieza esperaba a que TikTok dijera «publicado», y como JIS publica desde borradores (o no publica), se quedaban para siempre (había 11 videos, 284 MB).
+
+**Qué se cambió**:
+- `panel/scripts/programar.mjs`: antes de subir, hace una **copia liviana** (H.264 CRF 21, tope 4 Mbps, `faststart`) si el video pasa de 4,5 Mbps; revisa que esté sana y del mismo largo, y si no, sube el original. El `video.mp4` de la carpeta no se toca. Con el 065: 29,5 → 13 MB (SSIM 0,996, se ve igual); con el 064: 15 → 7 MB. **Cada descarga cuesta la mitad.** `--sin-comprimir` sube el original.
+- `panel/lib/publicar.js` (`limpiar`, corre cada 5 min): el video se borra apenas cada red tiene su copia: Instagram y YouTube publicados, TikTok en borradores (12 h de espera por si hay que «reenviar»; guardarlo no gasta transferencia) o publicado. Con error, 7 días para «reintentar» y después se borra igual (el video sigue en la PC). La portada (~0,3 MB, JIS la usa para TikTok) se borra cuando TikTok ya no la pide y pasaron 2 días (máximo 7). Deja en la bitácora qué borró.
+- `panel/app/api/publicaciones/route.js`: al cancelar se borran video **y** portada (antes quedaba la portada).
+- Panel (`Inicio.js`, `Vistazo.js`): el video ya no se precarga al abrir la hoja (`preload="none"`); solo baja si se toca «play».
+- Se borraron del almacén los 5 videos ya publicados (045, 054, 056, 057, 059). Quedan los 6 que esperan su hora (060-065), subidos antes del cambio, que se borran solos al salir.
+
+**Ojo**: los cambios del panel (`limpiar`, cancelar, `preload`) **corren cuando se despliegue el panel** (`npx vercel deploy --prod --yes` en `panel`). La compresión ya corre desde la próxima vez que se programe un video (es del lado de la PC).
+
+**Cómo se mide**: en Vercel → Storage → Blob, la transferencia del mes siguiente tiene que quedar bajo ~4 GB (antes pasaba de 7,5 GB al 13/12) y el almacén con menos de ~10 videos. Si un video comprimido se ve peor en alguna red, se vuelve a `--sin-comprimir` y se anota.
+
+---
+
 ## La cola (la siguiente entra cuando la anterior esté medida)
 
 1. **La base solo con 3+ videos.** Hoy `laboratorio.py` pone en la BASE la mejor opción con apenas **2 videos con 48 h**, así que la base cambia casi todas las palancas de un día a otro (el 14/12, con el puntaje nuevo, 9 palancas cambiaron de golpe: gancho «pregunta», desarrollo «cuenta regresiva», narrador «tú»… cada una con 2 videos). Cambio: la base usa la opción líder solo si tiene 3+ videos con 48 h; si no, se queda con la más usada que no esté descartada. Medir: cuántas palancas de la base cambian por día (hoy ~5-9) y las mismas 4 medianas de arriba.
