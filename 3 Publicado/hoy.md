@@ -1,3 +1,27 @@
+# Hoy · 16/12/2026
+
+Las 3 historias del día, de 3 temas distintos (error de millones · política · crimen). Tres lugares distintos (EE. UU. 1980, Bolivia 1884-hoy, Argentina 2006).
+La armó la tarea 2 el 14/12 (le tocó el video 1 del 16/12, en cola con adelanto). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 tarde (~15:30), video 3 noche tarde (~21:45).
+Candidatas miradas: el lago Peigneur, la armada de Bolivia sin mar, el robo del Banco Río de Acassuso, Bosco el perro alcalde, la niña y el puma (UPI 09/12), Hiroo Onoda (ya salió: 006). Búsqueda de noticias insólitas de esta semana: nada confirmado por dos medios.
+
+## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · El lago que se fue por un hueco
+- Tema: error de millones. Lago Peigneur, Luisiana, 20 de noviembre de 1980: una plataforma de Texaco perfora el lago buscando petróleo y rompe el techo de una mina de sal que estaba debajo. El lago entero se va por el hueco en horas; un remolino se traga la plataforma, barcazas y un pedazo de tierra; el canal se da vuelta y hace una cascada. Los 55 mineros salen vivos.
+- Por qué: se entiende en un segundo, imposible, hay fotos y video de 1980.
+- Fuentes: 1) Wikipedia «Lake Peigneur»  2) 64 Parishes (Enciclopedia de Luisiana), apoyo UPI 21/11/1980.
+
+## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · La armada de un país sin mar
+- Tema: política. Bolivia perdió su costa en la Guerra del Pacífico (1879-1884) y aun así tiene una armada con miles de marinos, que entrena en el lago Titicaca y en los ríos; cada 23 de marzo, Día del Mar.
+- Fuentes: 1) Wikipedia «Bolivian Navy»  2) BBC (Mundo o News). Verificar cifras antes de escribir.
+
+## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · El robo de Acassuso
+- Tema: crimen. Banco Río de Acassuso, Buenos Aires, 13 de enero de 2006: toman rehenes, piden pizza, y mientras negocian se van por un túnel hacia un desagüe; adentro dejan un mensaje burlón y armas de juguete.
+- Fuentes: 1) Wikipedia «Robo al Banco Río de Acassuso»  2) La Nación / Infobae. Solo nombrar a condenados.
+
+## Reservas
+- noticia/tendencia · La niña que no vio al puma (Calabasas, California, diciembre 2026) · UPI 09/12/2026 + buscar segunda. No con otra de EE. UU. el mismo día. No nombrar ni dibujar la cara de la niña.
+- historia absurda · Bosco, el perro alcalde (Sunol, California) · Wikipedia + Los Angeles Times. No con otra de EE. UU. el mismo día.
+
+---
 # Hoy · 15/12/2026
 
 Las 3 historias del día, de 3 temas distintos (historia absurda · latinoamérica · inventos y ciencia). Tres lugares distintos (EE. UU. 1982, Perú 1981, Londres 1928).
