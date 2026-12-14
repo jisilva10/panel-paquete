@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-14 (día 21 · lo escribió la tarea 1, que hace el video 3 del 15/12)
+- 51 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,95, 004 Lustig 0,94 y 013 Poyais 0,85. Entraron 049 Mona Lisa 0,38 (IG 178 pero **retención IG 63 %**, YT 1.161), 051 Fordlandia 0,30 (IG 1.048, YT 189) y **050 el jinete muerto 0,15, el nuevo penúltimo** (IG 127, retención 31 %).
+- Ojo: 049, 050 y 051 no tienen números de TikTok («—»): si JIS no los publicó desde el panel, su puntaje sale bajo por eso y no por la edición. Leerlas con cuidado.
+- 050 juntó arranque «cámara que cae», texto con frase del video y «narrador + objeto que habla»: frase del video ya va 0,34 con 4 y objeto que habla 0,41 con 2: no a la base. Un caballo que gana con el jinete muerto no tiene a nadie que haga algo a propósito (igual que 035 y 042).
+- Base de hoy: primera palabra «tú», 1 giro, narrador + frase real, cierre con frase del protagonista, parallax, música chistosa alta, 30-40 s, rápido a 1.17. Golpe/estafa sigue ganando (0,71). El 063 (Fleming) prueba 0-1 fotos reales (0,85 con un solo video), llamado a comentar y titular en pregunta sola.
+
 ## 2026-12-13 (día 20 · lo escribió la tarea 1, que hace el video 3 del 14/12)
 - 48 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,94, 004 Lustig 0,94 y 013 Poyais 0,84; abajo 035, 039 y 042 (sin cambios). Entraron 046 Psalmanazar 0,46 (IG 1.342, retención 50 %) y 047 la presa de Haren 0,40 (IG 1.332, YT 959, **retención IG 58 %, la mejor de estos días**, pero sin TikTok).
 - 047 confirma lo de 048: los videos de ~60 s con cuenta regresiva (3-2-1) se ven enteros en IG; la cuenta regresiva va 0,52 con 2. Se vuelve a medir hoy (060, el Vasa) junto con cortes rápidos (1-2 s), que solo tiene 1 video.

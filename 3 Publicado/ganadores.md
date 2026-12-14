@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-13 03:11
+# Ganadores · 2026-12-14 03:11
 
-48 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
+51 piezas con más de 48 h. Puntaje = vistas relativas en cada red (0-1) + compartidos y guardados.
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.942
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.946
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.935
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.938
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 013. El país que nunca existió · puntaje 0.843
+### 013. El país que nunca existió · puntaje 0.85
 - Palancas:
   Modo: explorar · Pruebas: portada_escena, gancho, reales
   Historia: Tema: golpe/estafa · Época: antes de 1900 · Dónde pasó: Europa · Tono: indignante
@@ -69,28 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 035. El socio que vendió Apple por 800 dólares · puntaje 0.169
-- Palancas:
-  Modo: explorar · Pruebas: musica, portada_titular, llamado
-  Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · ★ Llamado al público: pregunta para comentar el video
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · ★ Música: sin música · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · ★ Titular de portada: cifra gigante · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: tarde (14-17)
-- Tipo: error de millones
-- Tema en una frase: El 1/4/1976 Ronald Wayne (41 años, compañero de Jobs en Atari) firma con Jobs y Wozniak la sociedad de Apple: escribe el contrato, dibuja el primer logo (Newton bajo el manzano) y se queda con el 10 %. Jobs pide 15.000 dólares prestados para venderle 50 computadoras a la Byte Shop, una tienda que pagaba tarde; Wayne era el único con bienes que los acreedores podían embargar. Doce días después vende su parte por 800 dólares y al año recibe 1.500 más por renunciar a todo. A comienzos de los 90 vende su copia del contrato por 500; en 2011 se subasta por 1,59 millones. En 2018 (cuando Apple llegó al billón) ese 10 % valía más de 95.000 millones. Dice que no se arrepiente; cuando lo visitó la BBC (2016) no tenía ningún producto de Apple.
-- Duración (s): 60.1 (voz 58.9)
-- Primera palabra: Este
-- Tipo de gancho: dato imposible
-- Estructura: gancho frente al garaje, cae la manzana y el cheque de $800 (0-4.8 s) · 1976 en Atari, Wayne y Jobs (4.9-10.8 s) · el garaje: la cámara entra por el portón; contrato (clip de las firmas), logo (foto), el pastel 45/45/10 (11.0-17.2 s) · la Byte Shop: préstamo de $15.000, cajas, el reloj que gira en «tarde» (17.3-22.4 s) · la casa de Wayne: cobradores, etiquetas rojas de embargo, Wayne suda (22.6-28.0 s) · vende: cheque $800, cheque $1.500, el 10 % se va volando (28.1-35.4 s) · giro 1: la copia del contrato se cambia por $500; viaje a la subasta, la cámara entra por el arco, martillazo y $1.600.000 (35.6-43.9 s) · giro 2: la torre, el clip del billón de Apple y «$95.000 MILLONES» (44.0-49.3 s) · cierre en el desierto de Pahrump: Wayne hoy, su foto, el clip de la BBC, la manzana tachada (49.4-55.6 s) · llamado: globo de comentario (55.8-58.8 s) · quieto hasta 60.1 s
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): dato que remata
-- Frase de cierre (literal): «Él dice que no se arrepiente... y cuando la BBC lo visitó, no tenía ni un solo aparato de Apple.»
-- Mundo (lugar de papel): una sola calle de papel que va de California al desierto de Nevada, de izquierda a derecha: edificio de Atari (letrero ATARI en Rye, cartel CALIFORNIA 1976) → casa con garaje (portón que sube; dentro, paredes de madera, repisa y la mesa con la placa verde y la pantallita) → tienda BYTE SHOP (vitrina y reloj) → casa de Wayne con su auto amarillo → edificio SUBASTA con arco rojo → torre de vidrio → arena, cactus, montañas rojizas y la casita de Pahrump. Cerros verdes lejos (parallax 0,5) que se vuelven rojizos; cielo celeste que se vuelve atardecer en el desierto. Vereda gris y calle con líneas delante (tapa los palitos).
-- Portada (escena y titular): el clímax de la venta (segundo 33.2: Wayne frente a su casa con los cheques de $800 y $1.500 y el 10 % arriba; snapshot con window.SUBS = false); PRUEBA «cifra gigante»: placa amarilla «VENDIÓ SU PARTE DE APPLE POR» y debajo la cifra «$800» en placa tinta de 280 px (PORTADA_CIFRA=1 en portada.py). portada_ms 33200.
-
-### 039. El hombre que se nombró emperador · puntaje 0.146
+### 039. El hombre que se nombró emperador · puntaje 0.16
 - Palancas:
   Modo: explorar · Pruebas: gancho, musica, ritmo
   Historia: Tema: persona increíble · Época: antes de 1900 · Dónde pasó: EE. UU. · Tono: chistoso
@@ -112,7 +91,28 @@
 - Portada (escena y titular): la cara de Norton delante del RESTAURANTE con el mozo (segundo 33.9, sin subtítulos, escena subida 220 px para que las placas queden debajo de las caras); placas «SE NOMBRÓ EMPERADOR» (amarilla) y «¿Y LE HICIERON CASO?» (tinta). portada_ms 33900.
 - Lectura: perdió (0,12, último). Tres pruebas juntas hacia abajo: gancho que arranca con un objeto (billete), música triste y ritmo dramático. Historia simpática pero contada lenta y triste.
 
-### 042. La guerra que se ganó un balde · puntaje 0.13
+### 050. El jinete que ganó muerto · puntaje 0.147
+- Palancas:
+  Modo: explorar · Pruebas: arranque, texto_pub, voces
+  Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
+  Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 2 · Narrador: tercera persona · ★ Quién habla: narrador + objeto o animal que habla · Frase final: dato que remata · Llamado al público: pide seguir
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · ★ El primer segundo: cámara que cae al lugar · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.12 · Escena de portada: el objeto clave · Titular de portada: dos afirmaciones · ★ Texto de la publicación: frase del video
+  Publicación: Hora de subida: tarde (14-17)
+- Tipo: historia absurda
+- Tema en una frase: Belmont Park (Nueva York), 4/6/1923: Frank Hayes, irlandés que trabajaba cuidando y entrenando caballos y nunca había ganado una carrera, monta en una carrera de obstáculos a la yegua Sweet Kiss (20 a 1) tras bajar más de 4,5 kg en pocos días; en plena carrera muere de un ataque al corazón, su cuerpo se queda en la silla y la yegua gana; cae pasada la meta y nadie lo nota hasta que van a felicitarlo; el Jockey Club da el resultado por bueno sin pesarlo; lo entierran con su ropa de jinete y la yegua no vuelve a correr (se dice que la llamaron «Sweet Kiss of Death»).
+- Duración (s): 60.6 (voz 60,57 s; la base pedía 50-60: quedó 0,6 s arriba por la cola de «Síguenos»)
+- Primera palabra: Mil (año o número, base)
+- Tipo de gancho: final primero (base)
+- Estructura: la cámara cae del cielo a la meta (0-1 s) · gancho en la meta: cartel NUEVA YORK 1923, Sweet Kiss cruza con Frank caído sobre el cuello (0-5,8 s) · viaje de lado a Belmont: foto real de la tribuna de 1905 en «hipódromo» (6-8,7 s) · establo BELMONT: Frank con gorra plana cepillando un caballo gris, su foto real de 1923 al lado; nube de sueño con él de jinete en «soñaba» (8,7-16,4 s) · balanza: Frank con la ropa amarilla de jinete; la aguja baja de 64 a 59 kg y él adelgaza en «kilos» (16,4-19,8 s) · pizarra de apuestas: la yegua sube en «yegua», pizarra SWEET KISS 20 a 1 / GIMME favorito en «veinte», 3 apostadores sin nombre se van al favorito en «nadie» (19,8-25 s) · pista: clip real de una llegada (Pathé 1920) se levanta en «Carrera»; sube un espectador con prismáticos en «obstáculos»; la cámara ENTRA al lente → clip real de saltos visto por los prismáticos (26,3-28,7 s) · carrera: la yegua salta la valla con Frank; corazón de papel que late sobre él; en «corazón» se parte en dos y se pone gris, sacudida, Frank cae sobre el cuello (28,7-31,3 s) · la cámara sigue a la yegua a la meta: cruza en «primera» (31,3-35,3 s) · la yegua habla en la meta (35,4-38,4 s) · pasa la meta, sigue unos metros, Frank resbala y queda tendido; llegan la dueña (flores) y un juez de bombín sonriendo; foto real de la portada del New York Times del 5/6/1923 en «felicitarlo»; en «muerto» se asustan y caen las flores (38,7-44,6 s) · tablero GANADOR 1 SWEET KISS y sello rojo OFICIAL en «ganada» (44,6-48,2 s) · la cámara ENTRA por la herradura del poste → el establo al atardecer: la ropa amarilla de jinete colgada en «ropa»; la yegua sale a su puerta con el letrero SWEET KISS en «Sweet», baja la cabeza y cierra los ojos en «nunca» (48,2-56,3 s) · placa SÍGUENOS (57,3-60,6 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: medio
+- Cierre (estilo): dato que remata + llamado «pide seguir»
+- Frase de cierre (literal): «Lo enterraron con su ropa de jinete. Y Sweet Kiss no volvió a correr nunca... dicen que la llamaban el beso de la muerte.» + «Síguenos, que hay más historias como esta.»
+- Mundo (lugar de papel): una sola tira del hipódromo de Belmont con la tribuna larga de papel al fondo (en parallax, con público de puntitos y banderas): establo rojo BELMONT → balanza → pizarra de apuestas → pista de tierra con baranda blanca y una valla de seto → casilla JUECES y poste de la meta con su herradura → donde cae Frank. Al final, el mismo establo con cielo de atardecer.
+- Portada (escena y titular): el objeto clave (34,3 s): Sweet Kiss cruzando junto al poste de la meta con Frank caído sobre el cuello, la casilla JUECES detrás; placas «GANÓ SU PRIMERA CARRERA» (amarilla) y «Y LLEGÓ MUERTO» (tinta). portada_ms 34300.
+
+### 042. La guerra que se ganó un balde · puntaje 0.137
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -134,24 +134,24 @@
 - Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 5 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.821) · peor «047. La presa que salió vestida de su hija» (0.398)
-- historia absurda: 4 piezas · mejor «010. El pollo que vivió sin cabeza» (0.544) · peor «042. La guerra que se ganó un balde» (0.13)
-- persona increíble: 6 piezas · mejor «033. Los cinco misiles que no existían» (0.777) · peor «039. El hombre que se nombró emperador» (0.146)
-- error de millones: 5 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.724) · peor «035. El socio que vendió Apple por 800 dólares» (0.169)
-- golpe/estafa: 7 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.935) · peor «037. El zapatero que se hizo capitán» (0.421)
-- política: 6 piezas · mejor «008. El primer ministro que se fue a nadar» (0.743) · peor «043. La rinoceronte más votada» (0.318)
-- crimen: 5 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.66) · peor «041. Los abuelos que vaciaron una bóveda» (0.26)
-- inventos y ciencia: 5 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.942) · peor «045. El hombre que perdió 25 días en una cueva» (0.393)
-- latinoamérica: 5 piezas · mejor «002. El presidente que enterró su pierna» (0.657) · peor «036. El partido que acabó en guerra» (0.452)
+- noticia/tendencia: 5 piezas · mejor «003. Un ventilador, un gorro y la hipopótama milagro» (0.827) · peor «047. La presa que salió vestida de su hija» (0.424)
+- historia absurda: 5 piezas · mejor «010. El pollo que vivió sin cabeza» (0.554) · peor «042. La guerra que se ganó un balde» (0.137)
+- persona increíble: 6 piezas · mejor «033. Los cinco misiles que no existían» (0.789) · peor «039. El hombre que se nombró emperador» (0.16)
+- error de millones: 6 piezas · mejor «011. Los 8.000 bitcoins que se fueron a la basura» (0.727) · peor «035. El socio que vendió Apple por 800 dólares» (0.183)
+- golpe/estafa: 7 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.938) · peor «037. El zapatero que se hizo capitán» (0.437)
+- política: 6 piezas · mejor «008. El primer ministro que se fue a nadar» (0.759) · peor «043. La rinoceronte más votada» (0.332)
+- crimen: 6 piezas · mejor «007. El robo perfecto que arruinó un sándwich» (0.672) · peor «041. Los abuelos que vaciaron una bóveda» (0.275)
+- inventos y ciencia: 5 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.946) · peor «016. La nave que salvaron con cinta» (0.416)
+- latinoamérica: 5 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.676) · peor «036. El partido que acabó en guerra» (0.467)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 056. La elección con más votos que votantes
+- 058. La empresa que cavó hasta el Banco Central
+- 055. El bebé que nació para reclamar la Antártida
 - 052. La herencia que era un ladrillo
 - 054. Las palomas que iban a guiar bombas
 - 053. La chica que cayó del cielo
-- 051. La ciudad de Ford en la selva
-- 050. El jinete que ganó muerto
-- 049. El robo que hizo famosa a la Mona Lisa
