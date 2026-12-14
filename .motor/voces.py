@@ -62,6 +62,7 @@ VOZ_QWEN = {
   'REY':'Rey sueco de unos treinta y cuatro años, de 1628, hablando español con leve acento, voz fuerte, grave y autoritaria, furioso pero contenido, como quien dicta una carta de reproche',
   'HERZOG':'Cineasta alemán de treinta y nueve años, de 1981, hablando español con marcado acento alemán, voz grave, lenta y serena, muy seria y obstinada, casi solemne, como quien dice algo absurdo sin ironía',
   'LARRY':'Hombre estadounidense de treinta y tres años, de 1982, camionero de Los Ángeles hablando español con leve acento, voz sencilla y simpática, entre orgulloso y asustado, sonriendo nervioso ante los periodistas',
+  'FLEMING':'Científico escocés de unos sesenta años, de 1945, hablando español con leve acento británico, voz tranquila, grave y algo seca, modesto y serio, como un médico que avisa algo importante sin alzar la voz',
   'INVESTIGADOR':'Investigador de policía brasileño de unos cuarenta y cinco años hablando español con leve acento brasileño, voz grave y firme, todavía impresionado por lo que acaba de ver',
 }
 PAUSA = {'...': R['silencio'], ',': 0.10, '.': 0.24, ':': 0.24, '?': 0.24, '!': 0.22}

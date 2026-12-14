@@ -1,0 +1,91 @@
+QUÉ SE HIZO · 063. El plato sucio que salvó millones
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 063
+Título: El plato sucio que salvó millones
+Nombre en el panel: 063. El plato sucio que salvó millones
+Creado: 2026-12-14 (tarea 1 de la PC, 3:00, con adelanto; el laboratorio le dio DIA 2026-12-15 VIDEO 3)
+Hora programada: 2026-12-15 08:37, Ecuador · martes (franja mañana 7-10; sugerida 08:30; el 14/12 la de la mañana fue 08:21)
+Duración (s): 40.2 (voz 39.0)
+Tipo: inventos y ciencia
+Tema en una frase: En septiembre de 1928 Alexander Fleming volvió de vacaciones con su familia a su laboratorio del hospital St Mary's de Londres; había dejado placas con estafilococos en la mesa y en una creció un hongo que mató a las bacterias de alrededor: la penicilina, el primer antibiótico. Nobel 1945 (con Florey y Chain); en su conferencia Nobel avisó que si cualquiera podía comprarla y tomaba poca, los microbios se harían resistentes.
+Por qué debería enganchar: algo de todos los días (no lavar los platos) que salva a millones; un descuido que cambia el mundo; la advertencia del propio Fleming sigue vigente (resistencia a los antibióticos).
+Fuentes: 1) Wikipedia «Alexander Fleming» (consultada 14/12/2026: 3/9/1928, vacaciones en Suffolk, placas en la mesa, «That's funny», Nobel 1945)  2) Fleming, conferencia Nobel «Penicillin», 11/12/1945 (nobelprize.org; la cita literal está también en Wikipedia y en ReAct Group «The discovery of antibiotics»). Apoyo: ACS National Historic Chemical Landmark (1999).
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú te vas de vacaciones sin lavar los platos... y eso salva a millones de personas.»
+Tipo de gancho: dato imposible
+Estructura: gancho en el laboratorio de papel: Fleming con sombrero y maleta saluda junto a la mesa de platitos sucios; en «millones» la cámara se abre y aparece una fila de gente de papel en la vereda (0-4 s) · LONDRES 1928 se levanta en el techo; en «Fleming» sube su foto real del suelo junto al títere (4.1-9.2 s) · vacaciones: aparece la familia en la calle (mujer con sombrero de paja y un niño) y Fleming se va con ellos; la cámara va a la mesa: rayitas de mal olor y una mosca en «sin lavar» (9.3-13.7 s) · vuelve; en «moho» le crece moho verde a un plato (13.8-16.4 s) · GIRO: en «alrededor» la cámara entra por el ocular del microscopio: el plato por dentro, el moho y las colonias; en «muertas» las de alrededor se mueren y queda un halo limpio (16.4-19.2 s) · FLEMING: «Qué curioso», primer plano con el plato en la mano (19.3-20 s) · «penicilina»: sube un frasco PENICILINA brillando sobre la mesa (20.1-23.4 s) · cruza la calle al salón del Nobel: ESTOCOLMO 1945, Fleming de traje gris en el podio; en «Nobel» baja la medalla (23.5-28.8 s) · FLEMING (cita real de la conferencia), primer plano; en «microbios» salen tres microbios verdes y en «resistentes» se ponen casco y sacan músculo (28.9-35.8 s) · llamado: vuelve al laboratorio y el plato con moho flota sobre el tacho de basura; en «basura» se abre la tapa (36-40.2 s)
+Desarrollo (cómo se cuenta): cronológico (base): Londres 1928 → vacaciones → la vuelta → el moho → la penicilina → Nobel 1945 → su aviso.
+Giros (cuántos y cuáles): 1 (base) · el moho mató a las bacterias de alrededor = la penicilina.
+Narrador en: tercera persona (el gancho en «tú» solo como primera palabra)
+Personajes que hablan: NARRADOR + FLEMING (dos frases reales: «Qué curioso», de «That's funny», y su aviso de la conferencia Nobel, traducido y acortado sin cambiar el sentido). Voz nueva FLEMING en voces.py.
+Cierre (estilo): frase del protagonista (base)
+Frase de cierre (literal): «Puede llegar el día en que cualquiera compre penicilina en una tienda... y que, por tomar muy poca, haga a sus microbios resistentes.» + llamado «¿Tú habrías tirado ese plato a la basura? Cuéntanos.»
+Palabras totales: 102
+Emociones usadas en la voz: asombro, confidencial, burla, tension, asombro (Fleming), asombro, solemne, cierre (Fleming), confidencial
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.17
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola calle de Londres de papel, de izquierda a derecha y de día: la vereda donde espera la familia → el laboratorio en corte (pared crema, ventana, estante de frascos, mesa con tres pilas de platitos, microscopio y tacho de basura; techo marrón con el letrero LONDRES 1928) → la calle → el salón del Nobel (telón rojo con franja dorada, letrero ESTOCOLMO 1945, medalla colgada, podio). Tres capas de fondo en parallax profundo: Londres lejano (torre del reloj, cúpula) a 0,25, casas de ladrillo a 0,6, nubes casi quietas.
+Lugares y cómo se entra a cada uno: laboratorio (ya en movimiento) → se abre a la calle en «millones» → se acerca a la foto en «Fleming» → a la familia en «familia» → a la mesa en «deja» → al plato en «moho» → ENTRA por el ocular del microscopio en «alrededor» (círculo que se abre) → sale cerrando el círculo a la cara de Fleming en «Qué curioso» → al frasco → cruza la calle al salón en «cuarenta» → primer plano en la cita → a los microbios → vuelve al tacho en «tirado».
+Personajes dibujados (y a quién se parecen): Fleming (pelo blanco peinado hacia atrás, ojos celestes, moño azul de puntos, bata blanca y chaleco oscuro, como en la foto de 1943 del IWM; en 1945 con saco gris; con sombrero y maleta al irse); la familia sin nombres (mujer con sombrero de paja, niño); gente de papel en la vereda; tres microbios verdes con casco.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Fleming en su laboratorio de St Mary's, 1943 (Imperial War Museums TR 1468, Wikimedia Commons, dominio público), se levanta del suelo en «Fleming» (6,7 s) y baja en «familia» (10,9 s). Fuente chiquita «Foto: IWM · Wikimedia Commons».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0 (prueba «0-1 reales»).
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y 1580), hasta 3 palabras, la que suena en amarillo; se quitan «...», «:» y la coma o punto final (/[,.]+$/, ahora también en .motor/base/plantilla.html).
+Música (cuál y a qué volumen): chistosa.mp3 desde el segundo 0, al 45 %, se aparta con la voz (sidechain), fundido de 2 s al final.
+Efectos de sonido (cuántos y en qué palabras): 13 · papel-despliega al inicio, pop ×2 en «millones», carton-pone en «Londres», papel-swish en «Fleming» (foto), whoosh-corto en «familia», papel-aletea en «sin lavar», whoosh-cine al entrar al microscopio, pop en «muertas», carton-pone en «penicilina», whoosh-grave antes de «Nobel» (cruce), pop en «resistentes», carton-cae en «basura».
+Audio original de los clips: no hay clips (obligado por «0-1 reales»).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): cámara entra por un objeto (el ocular del microscopio); planos tranquilos de ~4 s; cada tramo se mueve en 1,1 s como mucho; parallax profundo con tres capas; respiración suave.
+El primer segundo (qué se ve y qué se mueve): Fleming con sombrero y maleta saluda con la mano, al lado de la mesa con pilas de platitos sucios que tiemblan; la cámara ya se mueve.
+Portada (escena y titular): el clímax (19,75 s): primer plano de Fleming con la boca abierta («Qué curioso»), el microscopio detrás y el plato con moho en la mano; placas «¿UN PLATO SUCIO» (amarilla) y «SALVÓ A MILLONES?» (tinta). portada_ms 19750.
+Texto de la publicación: «En 1928 Fleming dejó sus platos sin lavar… y en uno estaba el primer antibiótico del mundo.» + «¿Tú lo habrías tirado?» (afirmación que intriga + la pregunta del llamado), fuentes y 5 hashtags.
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: explorar · Pruebas: llamado, reales, portada_titular
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: frase del protagonista · ★ Llamado al público: pregunta para comentar el video
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: parallax profundo · ★ Fotos + clips reales: 0-1 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: alta (≈45 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 30-40 s · Pausas de la voz: rapido · Velocidad de la voz: 1.17 · Escena de portada: el clímax · ★ Titular de portada: solo pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: explorar
+Lo que se repitió de los ganadores (y de cuál): gancho «dato imposible» en la primera frase y desarrollo cronológico (009 y 004); inventor con humor como 009 (Midgley); cámara que entra por un objeto (009: por el vidrio del surtidor; aquí por el ocular); portada en el clímax. Base del laboratorio: primera palabra «tú», 1 giro, narrador + frase real, cierre con frase del protagonista, parallax profundo, música chistosa alta, 30-40 s, rápido a 1.17.
+Lo nuevo que se probó en este video:
+- llamado · de «no» a «pregunta para comentar el video» («¿Tú habrías tirado ese plato a la basura? Cuéntanos.») · solo 2 videos con 48 h; una pregunta sobre la historia, fácil de contestar, puede subir los comentarios.
+- reales · de «4-5» a «0-1» (1 foto, 0 clips) · tiene 0,85 con un solo video; ver si el mundo de papel solo sostiene igual. Por eso clip_entra quedó «foto que se levanta» y audio real «no».
+- portada_titular · de «afirmación + pregunta» a «solo pregunta» («¿UN PLATO SUCIO SALVÓ A MILLONES?») · 4 videos, 0,53; falta medir.
+Hipótesis (qué espero que pase): historia conocida por todos pero con un giro de humor (no lavar los platos) y una advertencia actual; si los videos con 0-1 reales rinden igual, se puede hacer más rápido sin buscar clips. La pregunta final debería subir comentarios.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 063. El plato sucio que salvó millones · Alexander Fleming y la penicilina · Londres (1928) → Estocolmo (1945)
+# Fuentes: 1) Wikipedia «Alexander Fleming» (el 3/9/1928 vuelve de vacaciones con su familia en Suffolk; antes dejó placas con estafilococos en un banco del laboratorio; una tenía un hongo y las colonias de alrededor estaban destruidas; «That's funny»; Nobel 1945 con Florey y Chain)  2) Fleming, conferencia Nobel «Penicillin», 11/12/1945 (nobelprize.org): «The time may come when penicillin can be bought by anyone in the shops. Then there is the danger that the ignorant man may easily underdose himself and by exposing his microbes to non-lethal quantities of the drug make them resistant.» Apoyo: ReAct Group «The discovery of antibiotics» (la misma cita) y ACS National Historic Chemical Landmark (1999).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú te vas de vacaciones sin lavar los platos... y eso salva a *millones* de personas.
+NARRADOR [confidencial]: Londres, mil novecientos veintiocho. Alexander Fleming cultiva bacterias en unos platitos.
+NARRADOR [burla]: Se va de vacaciones con su familia... y los deja sobre la mesa, sin lavar.
+NARRADOR [tension]: Vuelve, y en un plato creció *moho*. Pero alrededor del moho... las bacterias están muertas.
+FLEMING [asombro]: Qué curioso.
+NARRADOR [asombro]: Ese moho era la *penicilina*. El primer antibiótico.
+NARRADOR [solemne]: En mil novecientos cuarenta y cinco le dieron el Nobel. Y en su discurso avisó.
+FLEMING [cierre]: Puede llegar el día en que cualquiera compre penicilina en una tienda... y que, por tomar muy poca, haga a sus microbios *resistentes*.
+NARRADOR [confidencial]: ¿Tú habrías tirado ese plato a la basura? Cuéntanos.
+
+== CÓMO SE ARMÓ ==
+1. Día y video: laboratorio --dia auto --reservar tarea1 dio DIA 2026-12-15 VIDEO 3 (el 15/12 ya tenía 061 y 062). Tomó la #3 de hoy.md del 15/12 (Fleming, inventos y ciencia, franja mañana). Antes, paso 1 del 14/12 (ganadores, --guardar, aprendizajes, estilo). ya_hecho.py: solo coincidencias de «Londres»; Fleming y penicilina nunca salieron.
+2. Datos: Wikipedia (texto crudo) para la fecha, las vacaciones y «That's funny»; la cita de la conferencia Nobel, literal en Wikipedia con su referencia a nobelprize.org (nobelprize.org y acs.org no se dejaron leer por el lector automático). La muerte de Fleming y la disputa de mérito con Florey no se cuentan.
+3. Voz: voces.py qwen rapido 1.17 con voz nueva FLEMING. La primera toma dio 41,5 s: se acortaron tres frases («de vidrio», «del mundo», «esto») y quedó en 39,0 s de voz (40,2 s de video). Whisper dejó un hueco raro entre «le» y «dieron» (24,9-26,0) pero se oye bien.
+4. Película: plantilla.html nueva entera (_medio.js): mundo calle de Londres, fleming() (pelo blanco, moño de puntos, bata o saco, maleta, sombrero, plato en la mano), persona() simple para la familia, plato() con moho, microscopio, frasco, salón del Nobel, bicho() con casco, visor del microscopio en pantalla (círculo que se abre, colonias que mueren por distancia al moho). construir.py: chistosa.mp3 al 45 %, 13 efectos, sin clips; tiempos-qwen.json abierto en cp1252.
+5. Arreglos vistos en snapshots y hojas (3 renders): el anillo del ocular dibujaba una cuña negra (faltaba moveTo antes del arco); la gente de «millones» quedaba tapada por el suelo (pasó a la vereda, delante, chiquita, y se va con «Londres»); el letrero LONDRES salía cortado arriba (ahora baja al aparecer la foto); el podio tapaba la boca de Fleming (se subió el títere); la cámara llegaba al salón tarde (ahora en «cuarenta»); ESTOCOLMO y la medalla cortados por el borde (letrero más chico, medalla más al centro); en «resistentes» la cámara ya se iba (se queda hasta que termina la frase); el tercer microbio cortado (más juntos).
+6. Revisión final: hojas de todos los segundos sin fallas, revisar_celeste 0 vacíos de 1206, ffmpeg sin errores, 40,2 s, −14,5 LUFS.
+7. Portada: snapshot a 19,75 s con los subtítulos comentados en index.html (construir.py lo vuelve a escribir) y portada.py sin limpio.png.
+8. Programado con npm run programar (primero --probar) para el martes 15/12 a las 08:37 (IG, TT, YT).

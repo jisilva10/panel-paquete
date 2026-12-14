@@ -1,0 +1,12 @@
+# 063. El plato sucio que salvó millones · Alexander Fleming y la penicilina · Londres (1928) → Estocolmo (1945)
+# Fuentes: 1) Wikipedia «Alexander Fleming» (el 3/9/1928 vuelve de vacaciones con su familia en Suffolk; antes dejó placas con estafilococos en un banco del laboratorio; una tenía un hongo y las colonias de alrededor estaban destruidas; «That's funny»; Nobel 1945 con Florey y Chain)  2) Fleming, conferencia Nobel «Penicillin», 11/12/1945 (nobelprize.org): «The time may come when penicillin can be bought by anyone in the shops. Then there is the danger that the ignorant man may easily underdose himself and by exposing his microbes to non-lethal quantities of the drug make them resistant.» Apoyo: ReAct Group «The discovery of antibiotics» (la misma cita) y ACS National Historic Chemical Landmark (1999).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Tú te vas de vacaciones sin lavar los platos... y eso salva a *millones* de personas.
+NARRADOR [confidencial]: Londres, mil novecientos veintiocho. Alexander Fleming cultiva bacterias en unos platitos.
+NARRADOR [burla]: Se va de vacaciones con su familia... y los deja sobre la mesa, sin lavar.
+NARRADOR [tension]: Vuelve, y en un plato creció *moho*. Pero alrededor del moho... las bacterias están muertas.
+FLEMING [asombro]: Qué curioso.
+NARRADOR [asombro]: Ese moho era la *penicilina*. El primer antibiótico.
+NARRADOR [solemne]: En mil novecientos cuarenta y cinco le dieron el Nobel. Y en su discurso avisó.
+FLEMING [cierre]: Puede llegar el día en que cualquiera compre penicilina en una tienda... y que, por tomar muy poca, haga a sus microbios *resistentes*.
+NARRADOR [confidencial]: ¿Tú habrías tirado ese plato a la basura? Cuéntanos.
