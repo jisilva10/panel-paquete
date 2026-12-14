@@ -2,6 +2,11 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-14 (mediodía · revisión del flujo)
+- **Las vistas de YouTube son ruido**: con 52 videos de 48 h no se relacionan con TikTok (−0,03) ni con la retención (0,14). Desde hoy el puntaje usa TikTok + Instagram + mirada IG (retención y tiempo medio); YouTube se muestra pero no decide (`mejoras.md`, mejora 1, se revisa el 26/12).
+- Con el puntaje nuevo siguen arriba 009 Midgley y 004 Lustig; entra 040 (el cirujano falso). Abajo, 042 balde y 019 melaza. Golpe/estafa gana más claro (0,76) e historia absurda cae a 0,18.
+- La base del laboratorio salta mucho de un día a otro porque usa opciones con solo 2 videos: es la próxima mejora de la cola.
+
 ## 2026-12-14 (día 21 · lo escribió la tarea 1, que hace el video 3 del 15/12)
 - 51 piezas con 48 h (sigue explorando hasta el 16/12). Arriba siguen 009 Midgley 0,95, 004 Lustig 0,94 y 013 Poyais 0,85. Entraron 049 Mona Lisa 0,38 (IG 178 pero **retención IG 63 %**, YT 1.161), 051 Fordlandia 0,30 (IG 1.048, YT 189) y **050 el jinete muerto 0,15, el nuevo penúltimo** (IG 127, retención 31 %).
 - Ojo: 049, 050 y 051 no tienen números de TikTok («—»): si JIS no los publicó desde el panel, su puntaje sale bajo por eso y no por la edición. Leerlas con cuidado.

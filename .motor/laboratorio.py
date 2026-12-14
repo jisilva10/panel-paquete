@@ -16,6 +16,7 @@ Uso:
   --video K   (1, 2 o 3) qué video del día es (si no, se cuenta solo)
 """
 import datetime, hashlib, json, os, re, sys, urllib.request
+import puntaje   # .motor/puntaje.py: la fórmula del puntaje
 try: sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # la consola de Windows no siempre es UTF-8
 except Exception: pass
 
@@ -88,14 +89,7 @@ def puntuar(fs, piezas):
     por_nombre = {p['pieza']: p for p in piezas if p.get('fecha')}
     maduras = [p for p in por_nombre.values()
                if (ahora - datetime.datetime.fromisoformat(p['fecha'].replace('Z', '+00:00'))).total_seconds() > 48 * 3600]
-    def pct(red, v):
-        vals = sorted(x[red]['vistas'] for x in maduras if x.get(red) and x[red].get('vistas') is not None)
-        return sum(1 for x in vals if x <= v) / len(vals) if vals else None
-    for p in maduras:
-        ps = [pct(r, p[r]['vistas']) for r in ('tiktok', 'instagram', 'youtube') if p.get(r) and p[r].get('vistas') is not None]
-        ig = p.get('instagram') or {}
-        empuje = ((ig.get('compartidos') or 0) + (ig.get('guardados') or 0)) / max(1, ig.get('vistas') or 1)
-        p['puntaje'] = round((sum(ps) / len(ps) if ps else 0) + min(0.3, empuje * 10), 3)
+    puntaje.puntuar(maduras)   # la fórmula vive en puntaje.py (la misma de ganadores.py)
     for f in fs:
         p = por_nombre.get(f['nombre'])
         f['madura'] = bool(p and 'puntaje' in p)

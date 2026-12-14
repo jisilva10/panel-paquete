@@ -7,7 +7,7 @@ Lo actualiza la rutina de las 3:00 (paso 1), **después** de leer `ganadores.md`
 Estados: **explorando** (sin datos) · **va ganando** (gana con 3+ videos) · **fijo** (gana con 10+ videos y en varios temas) · **descartado**.
 
 ## Cómo se decide (la regla)
-1. Solo cuentan videos con **48 h** o más (`ganadores.md`). Las 2 primeras semanas son ruido: se explora todo.
+1. Solo cuentan videos con **48 h** o más (`ganadores.md`). Desde el 14/12 el puntaje es TikTok + Instagram + mirada IG (retención y tiempo medio); las vistas de YouTube ya no deciden (ver `mejoras.md`, mejora 1). Las 2 primeras semanas son ruido: se explora todo.
 2. Se compara **dentro del mismo tema** (una noticia contra otras noticias), y después se mira si se repite en varios temas.
 3. Una opción «va ganando» cuando tiene **3+ videos** y su promedio de vistas es **20 % o más** que la rival. Con menos datos, sigue «explorando».
 4. **Cada video prueba algo** (JIS, 26/11/2026). Las palancas son las ~30 de `.motor/variables.json` y cada video anota la suya en `etiquetas.json`: así se puede cambiar más de una cosa por video y igual saber cuál funcionó (el laboratorio promedia cada palanca por separado entre todos los videos). Como mucho **una prueba por grupo** (texto · edición y sonido · voz/duración/portada/publicación) y ninguna palanca en dos videos del mismo día.
