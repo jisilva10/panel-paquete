@@ -1,0 +1,11 @@
+# 066. El robo con armas de juguete
+# Fuentes: 1) Wikipedia, «Robo al Banco Río de Acassuso» (consultada 15/12/2026: 13/01/2006, 23 rehenes, el negociador «el hombre del traje gris», piden comida y bebida a las 16:30, 143 cajas abiertas, boquete detrás de un mueble al desagüe, dos botes, el cartel «En barrio de ricachones, sin armas ni rencores, es sólo plata y no amores», armas de juguete dejadas en el banco)  2) La Capital (Rosario), «A 15 años del Robo del Siglo: se evaporaron 17 millones de dólares y los ladrones ya están libres», 13/01/2021 (armas de juguete, 23 rehenes, unas 150 cajas, 19 millones de dólares, siete horas, gomones por el desagüe, 200 policías). Apoyo: Crónica TV 13/01/2006 («PIDIERON 6 PIZZAS Y 4 GASEOSAS», en el informe TVR 2006) y Archivo DiFilm.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [tension]: Tú eres uno de los doscientos policías que rodean este banco... y adentro los ladrones tienen armas de *juguete*.
+NARRADOR [misterio]: Buenos Aires, trece de enero de dos mil seis. Cinco hombres toman el Banco Río de Acassuso, con veintitrés rehenes.
+NARRADOR [tension]: Afuera llegan patrulleros, francotiradores y la tele en vivo.
+NARRADOR [confidencial]: Uno de traje gris negocia por teléfono, sin apuro... y hasta pide *pizzas* para todos.
+NARRADOR [asombro]: Pero mientras tú esperas, detrás de un mueble hay un *boquete*... que baja al desagüe, donde los esperan unos botes.
+NARRADOR [tension]: Siete horas después, entras. Ciento cuarenta y tres cajas vacías... y ni un ladrón.
+NARRADOR [burla]: Solo un cartel. En barrio de ricachones, sin armas ni rencores, es solo plata y no amores.
+NARRADOR [cierre]: Se llevaron unos diecinueve millones de dólares... y diecisiete *nunca* aparecieron.
