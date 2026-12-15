@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-14 09:48
+# Ganadores · 2026-12-15 03:11
 
-52 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
+54 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.96
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.962
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.869
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.87
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 040. El cirujano que nunca estudió medicina · puntaje 0.842
+### 040. El cirujano que nunca estudió medicina · puntaje 0.844
 - Palancas:
   Modo: explorar · Pruebas: velocidad, primera_palabra, clip_entra
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
@@ -69,28 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 050. El jinete que ganó muerto · puntaje 0.149
-- Palancas:
-  Modo: explorar · Pruebas: arranque, texto_pub, voces
-  Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
-  Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 2 · Narrador: tercera persona · ★ Quién habla: narrador + objeto o animal que habla · Frase final: dato que remata · Llamado al público: pide seguir
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · ★ El primer segundo: cámara que cae al lugar · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.12 · Escena de portada: el objeto clave · Titular de portada: dos afirmaciones · ★ Texto de la publicación: frase del video
-  Publicación: Hora de subida: tarde (14-17)
-- Tipo: historia absurda
-- Tema en una frase: Belmont Park (Nueva York), 4/6/1923: Frank Hayes, irlandés que trabajaba cuidando y entrenando caballos y nunca había ganado una carrera, monta en una carrera de obstáculos a la yegua Sweet Kiss (20 a 1) tras bajar más de 4,5 kg en pocos días; en plena carrera muere de un ataque al corazón, su cuerpo se queda en la silla y la yegua gana; cae pasada la meta y nadie lo nota hasta que van a felicitarlo; el Jockey Club da el resultado por bueno sin pesarlo; lo entierran con su ropa de jinete y la yegua no vuelve a correr (se dice que la llamaron «Sweet Kiss of Death»).
-- Duración (s): 60.6 (voz 60,57 s; la base pedía 50-60: quedó 0,6 s arriba por la cola de «Síguenos»)
-- Primera palabra: Mil (año o número, base)
-- Tipo de gancho: final primero (base)
-- Estructura: la cámara cae del cielo a la meta (0-1 s) · gancho en la meta: cartel NUEVA YORK 1923, Sweet Kiss cruza con Frank caído sobre el cuello (0-5,8 s) · viaje de lado a Belmont: foto real de la tribuna de 1905 en «hipódromo» (6-8,7 s) · establo BELMONT: Frank con gorra plana cepillando un caballo gris, su foto real de 1923 al lado; nube de sueño con él de jinete en «soñaba» (8,7-16,4 s) · balanza: Frank con la ropa amarilla de jinete; la aguja baja de 64 a 59 kg y él adelgaza en «kilos» (16,4-19,8 s) · pizarra de apuestas: la yegua sube en «yegua», pizarra SWEET KISS 20 a 1 / GIMME favorito en «veinte», 3 apostadores sin nombre se van al favorito en «nadie» (19,8-25 s) · pista: clip real de una llegada (Pathé 1920) se levanta en «Carrera»; sube un espectador con prismáticos en «obstáculos»; la cámara ENTRA al lente → clip real de saltos visto por los prismáticos (26,3-28,7 s) · carrera: la yegua salta la valla con Frank; corazón de papel que late sobre él; en «corazón» se parte en dos y se pone gris, sacudida, Frank cae sobre el cuello (28,7-31,3 s) · la cámara sigue a la yegua a la meta: cruza en «primera» (31,3-35,3 s) · la yegua habla en la meta (35,4-38,4 s) · pasa la meta, sigue unos metros, Frank resbala y queda tendido; llegan la dueña (flores) y un juez de bombín sonriendo; foto real de la portada del New York Times del 5/6/1923 en «felicitarlo»; en «muerto» se asustan y caen las flores (38,7-44,6 s) · tablero GANADOR 1 SWEET KISS y sello rojo OFICIAL en «ganada» (44,6-48,2 s) · la cámara ENTRA por la herradura del poste → el establo al atardecer: la ropa amarilla de jinete colgada en «ropa»; la yegua sale a su puerta con el letrero SWEET KISS en «Sweet», baja la cabeza y cierra los ojos en «nunca» (48,2-56,3 s) · placa SÍGUENOS (57,3-60,6 s)
-- Narrador en: tercera persona
-- Ritmo de la voz: medio
-- Cierre (estilo): dato que remata + llamado «pide seguir»
-- Frase de cierre (literal): «Lo enterraron con su ropa de jinete. Y Sweet Kiss no volvió a correr nunca... dicen que la llamaban el beso de la muerte.» + «Síguenos, que hay más historias como esta.»
-- Mundo (lugar de papel): una sola tira del hipódromo de Belmont con la tribuna larga de papel al fondo (en parallax, con público de puntitos y banderas): establo rojo BELMONT → balanza → pizarra de apuestas → pista de tierra con baranda blanca y una valla de seto → casilla JUECES y poste de la meta con su herradura → donde cae Frank. Al final, el mismo establo con cielo de atardecer.
-- Portada (escena y titular): el objeto clave (34,3 s): Sweet Kiss cruzando junto al poste de la meta con Frank caído sobre el cuello, la casilla JUECES detrás; placas «GANÓ SU PRIMERA CARRERA» (amarilla) y «Y LLEGÓ MUERTO» (tinta). portada_ms 34300.
-
-### 019. La ola de melaza que arrasó Boston · puntaje 0.146
+### 019. La ola de melaza que arrasó Boston · puntaje 0.159
 - Palancas:
   Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
   Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -111,7 +90,7 @@
 - Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
 - Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
 
-### 042. La guerra que se ganó un balde · puntaje 0.057
+### 042. La guerra que se ganó un balde · puntaje 0.065
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -132,25 +111,46 @@
 - Mundo (lugar de papel): una sola llanura verde de papel (Emilia) con un camino de tierra: de izquierda a derecha, el poeta en Módena (x 0) → la torre Ghirlandina con casitas (600) → la loma con el castillo de Monteveglio (1450) → el campo de Zappolino (1900) → el pozo (2050) → la muralla de Bolonia con su puerta y las dos torres (2900). Colinas lejanas con parallax, nubes y sol de papel.
 - Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
 
+### 054. Las palomas que iban a guiar bombas · puntaje 0.023
+- Palancas:
+  Modo: explorar · Pruebas: narrador, subtitulos, portada_titular
+  Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
+  Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · ★ Narrador: primera persona · Quién habla: narrador + frase real · Frase final: dato que remata · Llamado al público: pide seguir
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · ★ Subtítulos: más grandes al centro · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.12 · Escena de portada: el clímax · ★ Titular de portada: solo pregunta · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: mediodía (11-13)
+- Tipo: inventos y ciencia
+- Tema en una frase: Estados Unidos, 1943-1953: el sicólogo B. F. Skinner ve una bandada volar en formación y piensa que las palomas pueden guiar misiles; con 25.000 dólares del NDRC entrena palomas a picotear la imagen del blanco en una pantalla (una picoteó más de 10.000 veces en 45 minutos); en la punta de la bomba van tres y «votan» (la que se equivoca queda en minoría); la bomba no tenía salida; en la demostración funcionó, pero los jefes no lo tomaron en serio y lo cancelaron en octubre de 1944; la Marina lo revivió en 1948 (Proyecto Orcon) y lo canceló en 1953. En 2024 le dieron a Skinner (póstumo) el Ig Nobel de la Paz por eso.
+- Duración (s): 54.0
+- Primera palabra: Mil (año: «Mil novecientos cuarenta y cuatro»)
+- Tipo de gancho: final primero (empieza con la cancelación de 1944 y vuelve atrás)
+- Estructura: gancho en el hangar: letrero «ESTADOS UNIDOS 1944» baja del techo, la paloma parada sobre la bomba, el sello CANCELADO cae sobre el papel ARMA SECRETA en «cancela» y la cámara va a la paloma en «yo» (0-6.4 s) · «Una paloma»: la cámara se mete por la ventana del hangar (7.6 s) → cielo y parque de ciudad: Skinner sube en «Skinner» y su foto real se levanta al lado; en «bandada» cruza una bandada en V; Skinner dice su frase y en «aparatos» a las palomas les salen miras amarillas y hélices (7.6-15.3 s) · la cámara se mete por sus lentes → laboratorio: cae la bolsa «$25.000» en «veinticinco», tres granitos en «granos» (la paloma frunce el ceño), picotea la pantallita en «Picoteaba» y la cámara entra por la pantallita: clip real de Orcon (paloma picoteando) (15.3-22.7 s) · la compañera picotea como loca, el contador corre hasta 10.000 en «diez mil» y el reloj «45 MIN» (22.3-25.9 s) · la cámara se mete por el plano azul de la pared → la punta de la bomba por dentro, en corte: tres palomas aparecen en «tres», la foto real de la Pelican se levanta en «bomba», la pantallita de la tercera se pone roja en «equivocaba» y las otras dos levantan el ala en «votación»; en «salida» una X roja tapa la puerta SALIDA y se asustan (26-33.7 s) · la cámara entra por el lente de la punta: clip real de Orcon (la silueta de la paloma con el barco en la pantalla) y un ✓ verde en «funcionamos» (34-37.3 s) · la oficina: dos jefes militares sin nombre se ríen en «creyeron»; primer plano de Skinner triste diciendo su frase (36.8-41.2 s) · «1948 LA MARINA» baja, el teléfono suena, la paloma salta al escritorio feliz en «llamar» y en «despedir» el sello CANCELADO cae sobre «PROYECTO ORCON» (41.4-45 s) · la cámara se mete por el papel → escenario de los Ig Nobel 2024 (telones azules, letrero): en la pantalla del escenario el clip real de AP de la ceremonia; en «Paz» sube la paloma con rama de olivo y medalla; en «meternos» cae una bombita a su lado y la paloma frunce el ceño (45.5-51.2 s) · llamado: la paloma saluda con el ala (51.4-54 s)
+- Narrador en: primera persona (PRUEBA): cuenta una paloma sin nombre que fue parte del proyecto (un animal: puede hablar; no es nadie real)
+- Ritmo de la voz: rapido
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Y en dos mil veinticuatro, a Skinner le dieron el Ig Nobel de la Paz... por meternos dentro de una bomba.» + llamado «Síguenos para la de mañana.»
+- Mundo (lugar de papel): una sola franja de Estados Unidos de 1943 a 2024, de izquierda a derecha: el HANGAR gris de tablas (ventana, letrero colgado, escritorio con el papel ARMA SECRETA, la bomba Pelican de papel en su carrito) → el PARQUE con la ciudad de los 40 detrás (árbol, banco, cielo con nubes) → el LABORATORIO crema (estantes con frascos, mesa larga, dos cajas de madera con pantallita, el plano azul en la pared) → la sala de PLANOS azul cuadriculada con la punta de la bomba en corte (tres compartimentos, pantallitas, lente, puerta SALIDA) → la OFICINA verde (bandera, escritorio, teléfono negro) → el ESCENARIO bordó con telones azules y la pantalla grande.
+- Portada (escena y titular): el clímax (32.7 s, sin subtítulos): la punta de la bomba en corte con las tres palomas en sus compartimentos, la tercera triste y su pantallita roja, la puerta SALIDA; placas «¿UNA BOMBA MANEJADA» (amarilla) y «POR PALOMAS?» (tinta): PRUEBA «solo pregunta». portada_ms 32700.
+
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 5 piezas · mejor «047. La presa que salió vestida de su hija» (0.758) · peor «014. El jefe que volvió en 11 días» (0.169)
-- historia absurda: 5 piezas · mejor «010. El pollo que vivió sin cabeza» (0.345) · peor «042. La guerra que se ganó un balde» (0.057)
-- persona increíble: 7 piezas · mejor «033. Los cinco misiles que no existían» (0.758) · peor «039. El hombre que se nombró emperador» (0.173)
-- error de millones: 6 piezas · mejor «020. El dedo que costó millones» (0.749) · peor «035. El socio que vendió Apple por 800 dólares» (0.198)
-- golpe/estafa: 7 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.869) · peor «037. El zapatero que se hizo capitán» (0.409)
-- política: 6 piezas · mejor «029. El presidente al que declararon loco» (0.737) · peor «017. El hombre que fue presidente 45 minutos» (0.314)
-- crimen: 6 piezas · mejor «032. El preso que se fue por la ducha» (0.657) · peor «041. Los abuelos que vaciaron una bóveda» (0.202)
-- inventos y ciencia: 5 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.96) · peor «016. La nave que salvaron con cinta» (0.218)
-- latinoamérica: 5 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.731) · peor «036. El partido que acabó en guerra» (0.304)
+- noticia/tendencia: 5 piezas · mejor «047. La presa que salió vestida de su hija» (0.768) · peor «014. El jefe que volvió en 11 días» (0.176)
+- historia absurda: 5 piezas · mejor «010. El pollo que vivió sin cabeza» (0.353) · peor «042. La guerra que se ganó un balde» (0.065)
+- persona increíble: 7 piezas · mejor «033. Los cinco misiles que no existían» (0.764) · peor «039. El hombre que se nombró emperador» (0.185)
+- error de millones: 6 piezas · mejor «020. El dedo que costó millones» (0.746) · peor «035. El socio que vendió Apple por 800 dólares» (0.21)
+- golpe/estafa: 8 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.87) · peor «037. El zapatero que se hizo capitán» (0.415)
+- política: 6 piezas · mejor «029. El presidente al que declararon loco» (0.743) · peor «017. El hombre que fue presidente 45 minutos» (0.322)
+- crimen: 6 piezas · mejor «032. El preso que se fue por la ducha» (0.658) · peor «041. Los abuelos que vaciaron una bóveda» (0.218)
+- inventos y ciencia: 6 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.962) · peor «054. Las palomas que iban a guiar bombas» (0.023)
+- latinoamérica: 5 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.741) · peor «036. El partido que acabó en guerra» (0.314)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 060. El buque que se hundió en su estreno
+- 057. El gigante falso que tuvo copia pirata
 - 059. El oso que fue soldado
 - 056. La elección con más votos que votantes
 - 058. La empresa que cavó hasta el Banco Central
 - 055. El bebé que nació para reclamar la Antártida
-- 052. La herencia que era un ladrillo
-- 054. Las palomas que iban a guiar bombas

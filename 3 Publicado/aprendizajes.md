@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-15 (día 22 · lo escribió la tarea 1, que hace el video 3 del 16/12)
+- 54 piezas con 48 h (último día de explorar: desde el 17/12 entra la fase «ganador»). Arriba siguen 009 Midgley 0,96, 004 Lustig 0,87 y 040 el cirujano falso 0,84. **054 las palomas de Skinner es el nuevo último (0,02)**: IG 122, retención 17 %, sin TikTok. Lo contaba una paloma en primera persona: narrador «primera persona» queda en el fondo.
+- 053 Juliane Koepcke 0,60 (IG 911, retención 43 %) y 052 el ladrillo de Humbert 0,49 (37,6 s, **retención IG 50 %**): lo de 30-40 s sigue viéndose más entero que lo de 50-60.
+- Golpe/estafa va ganando (0,72); latinoamérica sube a 0,57. Historia absurda sigue abajo (0,19): si sale, que tenga a alguien haciendo algo a propósito (como 061, Larry Walters).
+- Patrón de los peores (054, 042, 019): el primer segundo no muestra a una persona haciendo algo loco. El 066 (Acassuso) arranca con los ladrones haciendo algo imposible.
+
 ## 2026-12-14 (mediodía · revisión del flujo)
 - **Las vistas de YouTube son ruido**: con 52 videos de 48 h no se relacionan con TikTok (−0,03) ni con la retención (0,14). Desde hoy el puntaje usa TikTok + Instagram + mirada IG (retención y tiempo medio); YouTube se muestra pero no decide (`mejoras.md`, mejora 1, se revisa el 26/12).
 - Con el puntaje nuevo siguen arriba 009 Midgley y 004 Lustig; entra 040 (el cirujano falso). Abajo, 042 balde y 019 melaza. Golpe/estafa gana más claro (0,76) e historia absurda cae a 0,18.
