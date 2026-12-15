@@ -1,3 +1,28 @@
+# Hoy · 17/12/2026
+
+Las 3 historias del día, de 3 temas distintos (golpe/estafa · noticia/tendencia · persona increíble). Tres lugares distintos (Portugal 1925, EE. UU. diciembre 2026, Nigeria 2013).
+La armó la tarea 2 el 15/12 (le tocó el video 1 del 17/12, en cola con adelanto). Franjas del laboratorio: video 1 noche (~19:00), video 2 mañana (~8:30), video 3 mediodía (~12:00).
+Candidatas miradas: Alves dos Reis y los billetes de Portugal, la lechuza de Brookline (UPI/Boston Globe 08-12/12), Harrison Okene (60 h bajo el mar en un remolcador), Roy Sullivan (7 rayos), Tino De Angelis (tanques de aceite con agua), el puente más chocado de Gran Bretaña (UPI 08/12), Jadav Payeng (el bosque de un hombre), la niña y el puma (UPI 09/12), Petrov (ya salió: 033), Poyais (ya salió: 013).
+
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · Los billetes falsos que eran de verdad
+- Tema: golpe/estafa (va ganando). Lisboa, 1925: Artur Alves Reis falsifica un contrato del Banco de Portugal (copia las firmas de los billetes de su bolsillo) y consigue que Waterlow & Sons, la imprenta de Londres que hacía los billetes de verdad, le imprima 200.000 billetes de 500 escudos con las mismas planchas. Eran billetes reales: nadie podía decir que eran falsos. Lo descubren en diciembre de 1925 por números de serie repetidos.
+- Por qué: giro imposible (el falso era de verdad), Europa, hay fotos del billete y de Reis.
+- Fuentes: 1) Wikipedia «Portuguese Bank Note Crisis» / «Alves dos Reis»  2) British Historical Society of Portugal «The Portuguese Banknote Scandal» (apoyo PMG 2023, Bloom «The Man Who Stole Portugal» 1966).
+
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · La lechuza de Brookline
+- Tema: noticia/tendencia (la más atrasada de la semana). Brookline, Massachusetts, nov-dic 2026: una lechuza barrada ataca a 42 personas (corredores, en la cabeza); el 8/12 la atrapan, muere el 9/12 por veneno para ratas, y 45 minutos después de la captura hubo otro ataque: «hay una segunda lechuza allá afuera» (Brian Bridges, control animal, a CBS Boston).
+- Por qué: fresca, chistosa, se entiende en un segundo, hay videos de las noticias.
+- Fuentes: 1) Boston Globe 12/12/2026  2) WBUR 09/12/2026 (apoyo NHPR, UPI 10/12). Solo lo que dicen las noticias; sin nombrar a los atacados.
+
+## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · El cocinero que vivió 60 horas bajo el mar
+- Tema: persona increíble. Nigeria, mayo de 2013: el remolcador Jascon-4 se da vuelta y se hunde a 30 m; el cocinero Harrison Okene sobrevive casi 3 días en una burbuja de aire en la oscuridad, hasta que un buzo que buscaba cuerpos le toca la mano (hay video del rescate).
+- Fuentes: 1) Wikipedia «Harrison Okene» / BBC News (2013)  2) The Guardian o National Geographic. Verificar horas exactas.
+
+## Reservas
+- persona increíble · Roy Sullivan, el guardabosques al que le cayeron 7 rayos (Virginia, 1942-1977) · Wikipedia + Guinness. No con otra de EE. UU. el mismo día.
+- golpe/estafa · Tino De Angelis y los tanques de aceite que eran agua (Nueva Jersey, 1963) · Wikipedia «Salad Oil Scandal» + NYT.
+
+---
 # Hoy · 16/12/2026
 
 Las 3 historias del día, de 3 temas distintos (error de millones · política · crimen). Tres lugares distintos (EE. UU. 1980, Bolivia 1884-hoy, Argentina 2006).
