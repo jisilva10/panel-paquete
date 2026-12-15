@@ -1,0 +1,14 @@
+# 067. Los billetes falsos que eran de verdad · Artur Alves Reis y el Banco de Portugal · Lisboa → Londres → Oporto, 1924-1925 (y 1945)
+# Fuentes: 1) Wikipedia, «Portuguese Bank Note Crisis» / «Alves dos Reis» (consultada 15/12/2026): contrato falso del Banco de Portugal con firmas copiadas de los billetes de su bolsillo; Waterlow & Sons (Londres), que ya imprimía los billetes de 500 escudos «Vasco da Gama», imprime 200.000 con las mismas planchas; Reis compra el «Palácio do Menino de Ouro», tres haciendas y una flota de taxis y funda el Banco de Angola e Metrópole; diciembre de 1925, en Oporto, un inspector del banco encuentra por casualidad billetes con el número de serie repetido; condena de 20 años (1930); libre en mayo de 1945, le ofrecen trabajo de empleado de banco y dice que no.
+#           2) British Historical Society of Portugal, «The Portuguese Banknote Scandal» (apoyo: PMG Notes «Stranger than Fiction: The Portuguese Bank Note Crisis of 1925»; Murray Teigh Bloom, «The Man Who Stole Portugal», 1966).
+# Narrador en segunda persona: «tú» eres Alves Reis. Él no dice nada inventado: solo narra el narrador.
+NARRADOR [misterio]: Tú pagas con un billete falso... y nadie en el mundo puede probarlo. Lo hizo la *misma* imprenta que hace los de verdad.
+NARRADOR [confidencial]: Lisboa, mil novecientos veinticuatro. Eres Artur Alves Reis, y escribes un contrato falso del Banco de Portugal.
+NARRADOR [burla]: Las firmas, las copias de los billetes que llevas en el bolsillo.
+NARRADOR [tension]: Tus socios llevan ese papel a Londres, a la imprenta que hace los billetes de Portugal.
+NARRADOR [asombro]: Y la imprenta dice que sí. Con las mismas planchas, te hace *doscientos mil* billetes de quinientos escudos.
+NARRADOR [burla]: Te compras un palacio, tres haciendas, una flota de taxis... y hasta abres tu propio banco.
+NARRADOR [tension]: Nadie nota nada... porque los billetes son de verdad.
+NARRADOR [asombro]: Hasta que un inspector, en Oporto, ve dos billetes... con el *mismo* número.
+NARRADOR [solemne]: Te condenan a veinte años.
+NARRADOR [cierre]: Y cuando sales... te ofrecen trabajo en un banco.

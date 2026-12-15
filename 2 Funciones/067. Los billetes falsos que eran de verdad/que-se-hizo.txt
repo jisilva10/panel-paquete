@@ -1,0 +1,88 @@
+QUÉ SE HIZO · 067. Los billetes falsos que eran de verdad
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 067
+Título: Los billetes falsos que eran de verdad
+Nombre en el panel: 067. Los billetes falsos que eran de verdad
+Creado: 2026-12-15 (tarea 2 de la PC, 4:15, con adelanto: es el video 1 del 17/12/2026)
+Hora programada: 2026-12-17 18:52 (Ecuador · jueves)
+Duración (s): 45.2 (voz 44.0)
+Tipo: golpe/estafa
+Tema en una frase: Lisboa, 1924-1925: Artur Alves Reis falsifica un contrato del Banco de Portugal (con las firmas calcadas de los billetes de su bolsillo) y consigue que Waterlow & Sons, la imprenta de Londres que hacía los billetes de 500 escudos de verdad, le imprima 200.000 con las mismas planchas. Se compra un palacio, tres haciendas, taxis y funda su propio banco; en diciembre de 1925 un inspector en Oporto ve dos billetes con el mismo número. 20 años de cárcel; al salir (1945) le ofrecen trabajo de empleado de banco.
+Por qué debería enganchar: la contradicción del título se entiende en un segundo (un billete falso que es de verdad), golpe/estafa es el tema que va ganando, y el cierre irónico (trabajo en un banco) es un dato real.
+Fuentes: 1) Wikipedia «Portuguese Bank Note Crisis» / «Alves dos Reis» (consultada 15/12/2026)  2) British Historical Society of Portugal «The Portuguese Banknote Scandal» (apoyo: PMG Notes 2023; Murray Teigh Bloom, «The Man Who Stole Portugal», 1966).
+Datos con cuidado: «doscientos mil billetes» y «mismas planchas»: Wikipedia (200.000 de 500 escudos Vasco da Gama; la imprenta ya tenía las planchas). «Copias las firmas de los billetes del bolsillo»: Wikipedia (traced them from the currency in his pocket). «Un inspector en Oporto»: Wikipedia (inspector João Teixeira Direito, 4/12/1925, depósitos en la casa de cambio Pinto da Cunha; los números repetidos se vieron por casualidad). «Veinte años»: Wikipedia (condena de mayo de 1930). «Te ofrecen trabajo en un banco»: Wikipedia (released in May 1945, offered, but refused, a job as a bank employee). Su conversión en la cárcel no se cuenta (nada religioso).
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú pagas con un billete falso... y nadie en el mundo puede probarlo. Lo hizo la misma imprenta que hace los de verdad.»
+Tipo de gancho: dato imposible
+Estructura: gancho en la tienda de Lisboa (0-6.1 s) · el contrato falso y las firmas (6.4-16.6) · los socios a Londres y la imprenta dice que sí, 200.000 billetes (16.7-26.9) · la vida de rico: palacio, haciendas, taxis, su banco (27.1-31.4) · «nadie nota nada porque son de verdad» (31.5-34.6) · giro: el inspector de Oporto y el mismo número (34.7-39.3) · 20 años (39.4-41.1) · cierre (41.2-43.7)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 1 · un inspector en Oporto ve dos billetes con el mismo número.
+Narrador en: segunda persona «tú» (tú eres Alves Reis)
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Y cuando sales... te ofrecen trabajo en un banco.»
+Palabras totales: 121
+Emociones usadas en la voz: misterio, confidencial, burla, tension, asombro, burla, tension, asombro, solemne, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.17 (base; se entiende todo: Whisper transcribió todas las palabras)
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de izquierda a derecha y de día: la tienda «MERCEARIA» de Lisboa (estante de colores, mostrador) → calle de Lisboa con el escritorio de Reis (mesa, lámpara, contrato) → el muelle y el barco (agua) → la imprenta «WATERLOW & SONS» de ladrillo con la ventana grande y la prensa adentro → Lisboa rica (palacio rosado, tres haciendas en la loma, taxis, «BANCO ANGOLA E METRÓPOLE») → la casa de cambio «CÂMBIO» de Oporto → la cárcel gris → el banco del final con «SE BUSCA EMPLEADO». Al fondo, parallax: casitas de Lisboa, el mar, Londres gris con su reloj, Oporto de casas angostas de colores.
+Lugares y cómo se entra a cada uno: tienda al empezar → la cámara se mete por el billete del mostrador (zoom 3,2) y sale en Lisboa en «Lisboa» (letrero LISBOA 1924) → viaja al barco en «socios» → letrero LONDRES 1924 → la imprenta en «imprenta» → la cámara se mete por la ventana de la imprenta (zoom 5,2) y aparece el diario «NOTICIAS» con la prensa (detrás ya es Lisboa) → al irse el diario, Lisboa rica → viaja al banco de Reis → segundo diario (Oporto 1921) en «Hasta que» → la casa de cambio de Oporto → viaja a la cárcel en «condenan» → viaja al banco del final en «sales».
+Personajes dibujados (y a quién se parecen): Artur Alves Reis, parecido a su foto (cara redonda, pelo negro, sombrero blanco con cinta oscura, traje oscuro, moño negro y pañuelo blanco en el bolsillo; en la cárcel, de rayas y sin sombrero; al final, con canas). Sin nombre: el dueño de la tienda (bigote, lentes), dos socios de bombín en el barco, el cajero con lupa, el inspector de Oporto (gorra azul, lentes, bigote).
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · el billete de 500 escudos de la emisión de Alves Reis (Wikimedia Commons «Quinhentos Escudos, 1922 - Emissão Alves dos Reis.png», Banco de Portugal, dominio público): cae de golpe en el segundo 0, el segundo billete en «misma» (4.4 s), sale del bolsillo en «copias» (14.2), bajo la lupa del cajero (31.5) y los dos de Oporto con el número en círculo rojo (37.0-38.4) · retrato de Alves Reis (Wikimedia Commons «Alves dos Reis.png», dominio público) se levanta del suelo en «Reis» (9.9 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3 · todos como la foto de un diario «NOTICIAS» que sube de abajo (palanca «diario o pantalla»), con la fuente chiquita abajo · 1) la prensa que imprime pliegos («Making Money», 1935, YouTube Q5WNCssP2og, 16mm Time Machine, segundo 84-87), 21.4-24.3 s · 2) manos que cuentan fajos de billetes (mismo film, segundo 102.5-105.5), 24.3-26.7 s, con la cifra 200.000 que cae encima en «doscientos» · 3) una calle de Oporto con carretas («Porto», 1921, M. R. Alexandre, Pathé-Baby, YouTube uVcUPQ3KNOw, segundo 27.1-29.9), 34.6-37.0 s.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...», «:», «*» ni coma o punto final.
+Música (cuál y a qué volumen): chistosa.mp3 (de .motor/musica) al 45 % con sidechain a la voz, desde el segundo 0, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 42 · golpe-seco + papel-aletea + cartón al caer el billete (0 s), papel-swish en «nadie», pop en «misma», cartón en el «=», whoosh-cine al entrar por el billete, cartón del letrero LISBOA, pop en «Eres», papel-despliega en «Reis» (foto) y «contrato», golpe-seco en el sello FALSO, papel-swish en «firmas», pop en «copias», whoosh-corto en «socios», cartón en el letrero LONDRES, whoosh a la imprenta, whoosh-cine al entrar por la ventana, metal en «planchas», golpe-grave + 2 pop en «doscientos», whoosh al irse el diario, cartón en «palacio», 3 pop en «haciendas», whoosh de taxis, cartón en «banco», papel-swish en «Nadie», golpe-seco en el sello DE VERDAD, whoosh-cine y whoosh-corto del segundo diario, cartón del letrero OPORTO, papel-despliega en «dos» (billetes), subdrop + golpe-seco en «mismo», metal en «condenan», golpe-grave en «veinte», metal de la reja que se abre en «sales», papel-aletea del cartel SE BUSCA EMPLEADO, pop en «banco». Sin braam: cierra con la voz y la música.
+Audio original de los clips: los tres al 35 % (0,55 en la mezcla, fundidos 0,3/0,4 s): el de «Making Money» (narración y música de 1935, bajito debajo de la voz) y el de «Porto» (música agregada al film).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): siempre en movimiento (nunca se queda quieta: avanza un 14 % del tramo despacio y termina el viaje en el último segundo, más una respiración de zoom), la cámara entra por objetos (el billete de la tienda, la ventana de la imprenta) y viaja por la franja; sacudidas en el billete que cae, «doscientos», «mismo» y «veinte». Cambia cada 2-3 s.
+El primer segundo (qué se ve y qué se mueve): la tienda de Lisboa; el billete de 500 escudos cae de golpe desde arriba y aterriza en el mostrador entre Reis sonriendo y el dueño (golpe-seco).
+Portada (escena y titular): el gancho (5.5 s): Reis y el dueño en el mostrador, los dos billetes iguales y el signo «=» entre ellos; placas «LOS BILLETES ERAN FALSOS» (amarilla) y «Y TAMBIÉN DE VERDAD» (tinta). portada_ms 5500.
+Texto de la publicación: «¿Y si tu billete falso lo imprime la misma imprenta que hace los de verdad? Portugal, 1925.» (92 caracteres; es el título de YouTube) + «Fuentes: Wikipedia «Portuguese Bank Note Crisis» · British Historical Society of Portugal» + #AlvesReis #Portugal #historiasreales #estafa #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: texto_pub
+Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 1 · Narrador: segunda persona «tú» · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: alta (≈45 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.17 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · ★ Texto de la publicación: pregunta
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador (fase 7 ganador · 2 rival · 1 nuevo; 54 piezas con 48 h)
+Lo que se repitió de los ganadores (y de cuál): la BASE del laboratorio entera: gancho «dato imposible» (fijo), primera palabra «tú» y narrador en segunda persona (como 059-066), cronológico (fijo), 1 giro, solo narrador (fijo), cierre «dato que remata» (fijo), sin llamado, 4-5 reales (fijo), lo real entra por un diario (como el 009, el primero), sellos o cifra en cada giro, algo cae de golpe al empezar, música chistosa alta, muchos efectos, audio real bajito, 40-50 s, voz rápida a 1.17, portada en el gancho con dos afirmaciones. Tema golpe/estafa, el que va ganando (004, el segundo ganador, también es una estafa con un documento oficial falso: se copió su forma —el estafador sonriente que engaña a una institución— pero no su texto).
+Lo nuevo que se probó en este video: 
+- Texto de la publicación (texto_pub) · de «cifra» (la base, va mejor: 0.61) a «pregunta» (probada 4 veces, 0.34) · porque es la opción menos probada del grupo C y una pregunta en segunda persona («¿Y si tu billete falso…?») puede subir comentarios; también es el título de YouTube.
+Hipótesis (qué espero que pase): el gancho y el tema van con lo que gana, así que las vistas deberían quedar sobre la media; si la pregunta en el texto sube los comentarios sin bajar las vistas de YouTube, «pregunta» sale de último puesto.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 067. Los billetes falsos que eran de verdad · Artur Alves Reis y el Banco de Portugal · Lisboa → Londres → Oporto, 1924-1925 (y 1945)
+# Fuentes: 1) Wikipedia, «Portuguese Bank Note Crisis» / «Alves dos Reis» (consultada 15/12/2026): contrato falso del Banco de Portugal con firmas copiadas de los billetes de su bolsillo; Waterlow & Sons (Londres), que ya imprimía los billetes de 500 escudos «Vasco da Gama», imprime 200.000 con las mismas planchas; Reis compra el «Palácio do Menino de Ouro», tres haciendas y una flota de taxis y funda el Banco de Angola e Metrópole; diciembre de 1925, en Oporto, un inspector del banco encuentra por casualidad billetes con el número de serie repetido; condena de 20 años (1930); libre en mayo de 1945, le ofrecen trabajo de empleado de banco y dice que no.
+#           2) British Historical Society of Portugal, «The Portuguese Banknote Scandal» (apoyo: PMG Notes «Stranger than Fiction: The Portuguese Bank Note Crisis of 1925»; Murray Teigh Bloom, «The Man Who Stole Portugal», 1966).
+# Narrador en segunda persona: «tú» eres Alves Reis. Él no dice nada inventado: solo narra el narrador.
+NARRADOR [misterio]: Tú pagas con un billete falso... y nadie en el mundo puede probarlo. Lo hizo la *misma* imprenta que hace los de verdad.
+NARRADOR [confidencial]: Lisboa, mil novecientos veinticuatro. Eres Artur Alves Reis, y escribes un contrato falso del Banco de Portugal.
+NARRADOR [burla]: Las firmas, las copias de los billetes que llevas en el bolsillo.
+NARRADOR [tension]: Tus socios llevan ese papel a Londres, a la imprenta que hace los billetes de Portugal.
+NARRADOR [asombro]: Y la imprenta dice que sí. Con las mismas planchas, te hace *doscientos mil* billetes de quinientos escudos.
+NARRADOR [burla]: Te compras un palacio, tres haciendas, una flota de taxis... y hasta abres tu propio banco.
+NARRADOR [tension]: Nadie nota nada... porque los billetes son de verdad.
+NARRADOR [asombro]: Hasta que un inspector, en Oporto, ve dos billetes... con el *mismo* número.
+NARRADOR [solemne]: Te condenan a veinte años.
+NARRADOR [cierre]: Y cuando sales... te ofrecen trabajo en un banco.
+
+== CÓMO SE ARMÓ ==
+1. Historia: esta corrida (tarea 2, 15/12 4:15) recibió del laboratorio DIA 2026-12-17 VIDEO 1, así que armó hoy.md del 17/12 (golpe/estafa · noticia/tendencia · persona increíble; reservas Roy Sullivan y Tino De Angelis) y montó la #1. ya_hecho.py «Alves dos Reis» / «Waterlow» → nuevo (Petrov y Poyais ya estaban: 033 y 013).
+2. Voz: voces.py . qwen rapido 1.17 → 44.0 s al primer intento.
+3. Película: plantilla.html nueva sobre la base (persona() con sombrero fedora/bombín/gorra, lentes, moño, pañuelo, rayas, brazo; billeteFoto(), fotoReis(), diario() para los clips, sello(), letrero()). construir.py con 42 efectos, música chistosa al 45 %, 3 tramos de audio real y loudnorm I=−14.1 → −13.8 LUFS.
+4. Lo que falló y cómo se arregló (5 renders/snapshots): el clip de Oporto en el segundo 48 era un cartel de texto (intertítulo) → se cambió al segundo 27.1 (la calle con carretas); W("hasta") tomaba el «hasta» de «hasta abres» → W("hasta", 2); la cámara dejaba la mitad de arriba vacía → y +150; el sello FALSO, MISMO NÚMERO y 20 AÑOS salían cortados arriba → más abajo; Reis quedaba detrás de la pata de la mesa → la mesa se pinta antes y Reis va más a la izquierda; Londres se veía detrás de la Lisboa rica y el barco aparecía encima del escritorio → se reubicó el fondo lejano (factor 0.55) y la franja (ESCRIT 1900, MAR 3050, IMPR 4200); el letrero LISBOA se pegaba a la tienda → la tienda se borra apenas cruza la cámara. Hojas de fotogramas 1-4 revisadas, revisar_celeste: 1355 cuadros, 0 vacíos; ffmpeg sin errores; 45.17 s.
