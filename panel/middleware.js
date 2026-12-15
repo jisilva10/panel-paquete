@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { COOKIE, sesionValida, esLaMac } from './lib/sesion';
 
-const LIBRES = ['/entrar', '/api/entrar', '/privacidad', '/terminos', '/api/cron/', '/api/subida', '/favicon', '/icono', '/icon', '/apple-icon', '/manifest.webmanifest', '/logo-'];
+const LIBRES = ['/entrar', '/api/entrar', '/privacidad', '/terminos', '/api/cron/', '/api/subida', '/numeros', '/favicon', '/icono', '/icon', '/apple-icon', '/manifest.webmanifest', '/logo-'];
 
 export async function middleware(req) {
   const { pathname } = req.nextUrl;

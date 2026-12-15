@@ -54,6 +54,8 @@ export async function resumen() {
     .filter((f) => { const d = (Date.now() - new Date(f.publicado_en)) / DIA; return d >= hastaDias && d < desdeDias; })
     .reduce((s, f) => s + (Number(f.n[campo]) || 0), 0);
   const likes = (red) => ({ likes: ventana(red, 7, 0, 'me_gusta'), likesAntes: ventana(red, 14, 7, 'me_gusta') });
+  // ¿Hay algún número leído de esa red en los últimos 7 días? (si no, el widget muestra «sin dato», no un 0)
+  const conDato = (red, campo) => filas.some((f) => f.red === red && f.publicado_en && (Date.now() - new Date(f.publicado_en)) / DIA < 7 && f.n[campo] != null);
 
   const seguidores = (red) => {
     const s = (diarias || []).filter((d) => d.red === red && d.seguidores != null);
@@ -64,9 +66,9 @@ export async function resumen() {
 
   return {
     redes: {
-      instagram: { seguidores: seguidores('instagram'), semana: ventana('instagram', 7, 0), semanaAntes: ventana('instagram', 14, 7), vistas7d: (diarias || []).filter((d) => d.red === 'instagram').at(-1)?.vistas_7d ?? null, ...likes('instagram') },
-      tiktok: { seguidores: seguidores('tiktok'), semana: ventana('tiktok', 7, 0), semanaAntes: ventana('tiktok', 14, 7), ...likes('tiktok') },
-      youtube: { seguidores: seguidores('youtube'), semana: ventana('youtube', 7, 0), semanaAntes: ventana('youtube', 14, 7), ...likes('youtube') },
+      instagram: { seguidores: seguidores('instagram'), semana: ventana('instagram', 7, 0), semanaAntes: ventana('instagram', 14, 7), vistas7d: (diarias || []).filter((d) => d.red === 'instagram').at(-1)?.vistas_7d ?? null, ...likes('instagram'), datoVistas: conDato('instagram', 'vistas'), datoLikes: conDato('instagram', 'me_gusta') },
+      tiktok: { seguidores: seguidores('tiktok'), semana: ventana('tiktok', 7, 0), semanaAntes: ventana('tiktok', 14, 7), ...likes('tiktok'), datoVistas: conDato('tiktok', 'vistas'), datoLikes: conDato('tiktok', 'me_gusta') },
+      youtube: { seguidores: seguidores('youtube'), semana: ventana('youtube', 7, 0), semanaAntes: ventana('youtube', 14, 7), ...likes('youtube'), datoVistas: conDato('youtube', 'vistas'), datoLikes: conDato('youtube', 'me_gusta') },
     },
     piezas: lista.slice(0, 120),
     cola: (cola || []).sort((a, b) => new Date(a.programada_para) - new Date(b.programada_para)),

@@ -1,4 +1,4 @@
-# Ganadores · 2026-12-15 03:11
+# Ganadores · 2026-12-15 11:19
 
 54 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
@@ -148,6 +148,7 @@
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 063. El plato sucio que salvó millones
 - 060. El buque que se hundió en su estreno
 - 057. El gigante falso que tuvo copia pirata
 - 059. El oso que fue soldado

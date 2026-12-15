@@ -35,6 +35,7 @@ def ficha(nombre):
     return p, campos
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")  # la consola de Windows no sabe escribir ★
     r = resumen()
     ahora = datetime.datetime.now(datetime.timezone.utc)
     piezas = [p for p in r.get('piezas', []) if p.get('fecha')]
@@ -46,11 +47,15 @@ def main():
     for p in maduras:
         ruta, _ = ficha(p['pieza'])
         if not ruta: continue
-        v = lambda red: (p.get(red) or {}).get('vistas')
+        # Línea exacta que lee el widget del iPhone: «48 h · TikTok: 1.234  Instagram: 567  YouTube: 1.100»
+        # (miles con punto, «—» si falta). La retención y el puntaje van en la línea de abajo.
+        def v(red):
+            n = (p.get(red) or {}).get('vistas')
+            return '—' if n is None else f"{int(n):,}".replace(',', '.')
         ret = f"{round(p['retencion'] * 100)} %" if p.get('retencion') else '—'
-        linea = f"48 h · TikTok: {v('tiktok') or '—'}  Instagram: {v('instagram') or '—'}  YouTube: {v('youtube') or '—'}  Retención IG: {ret}  · puntaje {p['puntaje']} (puesto {maduras.index(p) + 1} de {len(maduras)})"
+        linea = f"48 h · TikTok: {v('tiktok')}  Instagram: {v('instagram')}  YouTube: {v('youtube')}\nRetención IG: {ret}  · puntaje {p['puntaje']} (puesto {maduras.index(p) + 1} de {len(maduras)})"
         t = open(ruta, encoding='utf8').read()
-        t = re.sub(r'^48 h · TikTok:.*$', linea, t, count=1, flags=re.M)
+        t = re.sub(r'^48 h · TikTok:.*$(\nRetención IG:.*$)?', lambda _: linea, t, count=1, flags=re.M)
         open(ruta, 'w', encoding='utf8').write(t)
     # el resumen para la rutina
     out = [f'# Ganadores · {ahora.astimezone().strftime("%Y-%m-%d %H:%M")}', '',
