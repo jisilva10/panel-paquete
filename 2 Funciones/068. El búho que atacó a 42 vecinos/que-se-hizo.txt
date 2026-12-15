@@ -1,0 +1,90 @@
+QUÉ SE HIZO · 068. El búho que atacó a 42 vecinos
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 068
+Título: El búho que atacó a 42 vecinos
+Nombre en el panel: 068. El búho que atacó a 42 vecinos
+Creado: 2026-12-15 (tarea 3 de la PC, 5:30, con adelanto: el laboratorio le dio DIA 2026-12-17 VIDEO 2)
+Hora programada: 2026-12-17 08:40 (Ecuador · jueves)
+Duración (s): 47.4
+Tipo: noticia/tendencia
+Tema en una frase: En Brookline (al lado de Boston, EE. UU.), desde Halloween de 2026 un búho barrado se tira a la cabeza de la gente que pasa (unas 42 personas, según Brookline News; varios fueron a urgencias por precaución); el 8 de diciembre lo atrapan cerca de Griggs Park, 45 minutos después un chico reporta otro ataque (perdió una pantufla), al día siguiente el búho detenido muere por veneno para ratas y la autopsia dice que era muy joven para tener pareja; el oficial de control animal dice que hay un segundo búho suelto.
+Por qué debería enganchar: se entiende en un segundo (un búho te ataca la cabeza), cifra que sorprende (42), giro de comedia policial (detienen al sospechoso y el crimen sigue), y la gente real lo cuenta con su propia voz.
+Fuentes: 1) CBS News Boston / WBZ, Mike Sullivan, «"There is a second owl out there": Attacks continue in Brookline, Massachusetts despite owl being captured» (10/12/2026) y su video (YouTube zIx4qyTM7WM)  2) GBH / NHPR, Hannah Reale, «More Brookline owl attacks since capture: Alleged perpetrator could be innocent, or in cahoots» (09/12/2026). Apoyo: Boston Globe 12/12/2026 (los 45 minutos y la pantufla, según Brookline.News; MassWildlife dijo que no hay contactos confirmados desde la captura), WCVB (macho de un año, sangrado interno compatible con veneno para ratas).
+Datos con cuidado: «42» es la cuenta de Fernsler («41 others» + ella); NHPR dice «casi 40». La fecha de captura (martes 8/12) sale de NHPR. El ataque de los 45 minutos es un reporte (el guion dice «un chico reporta»), no confirmado por MassWildlife; no se nombra al chico. «El verdadero sigue suelto» = lo que dice Bridges («the serial swooper»); «quizás nunca atacó a nadie» = «We are not sure that it is the owl» (NHPR).
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú vas caminando por tu barrio... y desde un árbol, un búho se te tira a la cabeza.» + «Ya le pasó a cuarenta y dos personas.»
+Tipo de gancho: dato imposible
+Estructura: gancho en la calle: tú caminas, el búho en la rama, se tira a la cabeza (¡ZAS!, la gorra vuela) (0-4.1 s) · 42: diario BROOKLINE NEWS con el búho real en el árbol y sello «42 PERSONAS», detrás 42 vecinos rasguñados en fila (4.4-6.6) · letrero BROOKLINE AL LADO DE BOSTON (6.4-8.5) · la periodista con disfraz de lámpara frente a su casa con calabazas, el búho le rasguña la lámpara (8.6-10.9) · la cámara entra por la ventana a un televisor: Milena Fernsler con su voz (11.2-15.3) · corredores, vecinos, gente con su perro, cada uno con su ¡ZAS!; urgencias (15.7-20.2) · 8 DIC GRIGGS PARK, dos guardas con la red y el búho adentro; diario con el clip real de la red y sello CASO CERRADO (20.3-24.4) · giro: «+45 MIN», el chico, ¡ZAS! en la cara, la pantufla vuela (24.5-30.2) · clínica de fauna: el búho en la jaula se duerme, caja VENENO PARA RATAS, corazón tachado (30.3-35.9) · camioneta ANIMAL CONTROL, la cámara entra por el parabrisas a un televisor: Brian Bridges con su voz (36.0-41.3) · cierre de noche: el búho detenido con aureola y «¿INOCENTE?», cartel SE BUSCA BÚHO #2 y dos ojos amarillos que se abren en el árbol (41.7-47.4)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 1 · 45 minutos después de atraparlo, otro ataque (y lo que sigue: el detenido muere, era muy joven para tener pareja, hay un segundo búho).
+Narrador en: segunda persona «tú» (solo en el gancho; después narra)
+Personajes que hablan: NARRADOR (solo) + la voz real de Milena Fernsler y de Brian Bridges en los clips (no es voz IA ni frase inventada)
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «O sea... el que atraparon quizás nunca atacó a nadie. Y el verdadero sigue suelto.»
+Palabras totales: 104 (narrador)
+Emociones usadas en la voz: misterio, asombro, confidencial, burla, tension, burla, asombro, tension, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.17 (base; Whisper transcribió todo bien; «Brookline» lo oye «Brooklyn»)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo barrio de Brookline en otoño-invierno (árboles sin hojas con copas naranjas, hojas secas en la vereda, calle de asfalto), de izquierda a derecha y de día hasta que al final se hace de noche: la calle del gancho → letrero BROOKLINE → la casa de la periodista con calabazas → calle con corredores y el hospital URGENCIAS → Griggs Park → la calle de la pantufla → CLÍNICA DE FAUNA → camioneta ANIMAL CONTROL → el árbol final con SE BUSCA. Al fondo, en parallax, edificios de Boston y lomas.
+Lugares y cómo se entra a cada uno: la calle al empezar → se aleja para ver a los 42 → viaja al letrero en «Brookline» → a la casa en «periodista» → se mete por la ventana (zoom 4,6) y aparece el televisor (iris) → detrás ya es la calle 2 → viaja por la calle a urgencias → al parque en «ocho» → a la calle de la pantufla en «Cuarenta» → a la clínica en «siguiente» → a la camioneta en «control» → se mete por el parabrisas (zoom 4,4) al segundo televisor → sale de noche al árbol final y sube a los ojos en «verdadero».
+Personajes dibujados (y a quién se parecen): Milena Fernsler (periodista de Brookline News), parecida a su video: pelo largo oscuro con raya al medio, bufanda roja, y su disfraz real de Halloween (una lámpara: pantalla en la cabeza). Sin nombre: tú (gorra roja), 42 vecinos chiquitos, un corredor, una vecina, un vecino con su perro, tres heridos en urgencias, dos guardas de fauna (verde), el chico de la pantufla (sin cara de nadie real). Búhos barrados de papel (cabeza redonda sin orejas, barras blancas, ojos negros). Brian Bridges no se dibuja: sale en el clip.
+Fotos reales (cuántas, de dónde, en qué segundo): 0
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4, todos del video de CBS News Boston/WBZ del 10/12/2026 (YouTube zIx4qyTM7WM, recortado el 20 % de abajo para sacar el zócalo), con la fuente chiquita abajo · 1) el búho barrado en un árbol (segundo 115.4-118.8), en el diario BROOKLINE NEWS que sube, 4.9-7.0 s, con el sello 42 encima · 2) Milena Fernsler hablando (36.35-40.45), en un televisor de papel, 11.2-15.3 s · 3) el búho en la red de control animal (0.0-3.3), en el diario, 21.6-24.5 s, con el sello CASO CERRADO · 4) la voz de Brian Bridges con su foto (103.95-107.2), en el televisor, 38.0-41.3 s.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...», «:», «*». Durante los clips con voz real, lo que dicen en español en el mismo lugar, todo en amarillo, en trozos de 2-3 palabras («Me golpeó / en la cabeza / volviendo a casa / en Halloween»; «Hay un segundo / búho allá afuera / el atacante / en serie»).
+Música (cuál y a qué volumen): chistosa.mp3 al 45 % con sidechain a la voz; baja al 10 % mientras hablan Fernsler y Bridges; se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 43 · golpe-seco + pop al aparecer el búho (0 s), papel-swish en «árbol», whoosh + golpe-seco + papel-aletea en «cabeza», papel-despliega + golpe-grave + 2 pop en «cuarenta y dos personas», cartón del letrero en «Brookline», pop en «periodista», whoosh + papel-aletea en «primeras», whoosh-cine al entrar al televisor y whoosh-corto al salir, pop + whoosh en «Corredores» y «vecinos», pop en «perro», cartón en «urgencias» y en «ocho», whoosh + papel-despliega en «atrapan», golpe-seco en «Caso», riser + golpe-grave en «Cuarenta» (45 min), whoosh + golpe-seco en «cara», papel-swish + cartón-cae en «pantufla», subdrop en «muere», cartón-cae + golpe-seco en «veneno», pop en «pareja», whoosh en «control», whoosh-cine al segundo televisor, whoosh-grave al salir, papel-despliega en «sea», pop en «atraparon» y «nadie», subdrop en «verdadero». Sin braam.
+Audio original de los clips: PRUEBA: protagonista. La voz IA se calla (se metió silencio en la voz: 4,65 s y 3,8 s) y se oyen claros Fernsler («I was hit on the head walking home on Halloween») y Bridges («There is the second owl out there, the serial swooper») a volumen 1,6 en la mezcla, música al 10 %. Los dos clips solo de imagen (árbol, red) van mudos.
+Silencios: no (la voz calla solo para dejar hablar a la gente real).
+Transiciones y cámara (cómo cambia y cada cuánto): siempre en movimiento (avanza un 14 % del tramo despacio y termina el viaje al final, más respiración de zoom), la cámara entra por objetos (ventana de la casa, parabrisas de la camioneta) y viaja por la franja; sacudidas en «cabeza», «cuarenta», «Caso», «cara» y «verdadero». Cambia cada 2-3 s.
+El primer segundo (qué se ve y qué se mueve): tú caminando con gorra roja; el búho aparece de golpe en la rama del árbol (golpe-seco + pop).
+Portada (escena y titular): el gancho (3.75 s): el búho sobre la cabeza de «tú», ¡ZAS! y la gorra volando; placas «ATRAPARON AL BÚHO» (amarilla) y «Y LOS ATAQUES SIGUIERON» (tinta). portada_ms 3750.
+Texto de la publicación: «42 personas atacadas por un búho en Brookline… y 45 minutos después de atraparlo, otro ataque.» (98 caracteres; es el título de YouTube) + «Fuentes: CBS News Boston (WBZ, 10/12/2026) · GBH/NHPR (09/12/2026)» + #búho #Boston #noticiasraras #historiasreales #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: audio_real
+Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 1 · Narrador: segunda persona «tú» · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: alta (≈45 %) · Efectos de sonido: muchos (15 o más) · ★ Audio original del clip: protagonista (se oye claro) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.17 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador (fase 7 ganador · 2 rival · 1 nuevo; 54 piezas con 48 h)
+Lo que se repitió de los ganadores (y de cuál): la BASE del laboratorio entera: gancho «dato imposible» (fijo), «tú» en la primera palabra (como 059-067), cronológico (fijo), 1 giro, solo narrador (fijo), cierre «dato que remata» (fijo), sin llamado, 4-5 reales (fijo), lo real entra en un diario y en un televisor (diario o pantalla), sello o cifra en cada giro, algo aparece de golpe al empezar, música chistosa alta, muchos efectos, 40-50 s, voz rápida a 1.17, portada en el gancho con dos afirmaciones, texto con cifra. De los ganadores (009, 004, 040): la forma «institución que cree resolverlo y queda en ridículo» con la cifra arriba; del 009, entrar por objetos (ventana, parabrisas). Se evitó lo de los peores (042, 054): animal que habla y cierre de frase rara.
+Lo nuevo que se probó en este video:
+- Audio original del clip (audio_real) · de «bajito (≈35 %)» (la base, 53 videos) a «protagonista (se oye claro)» (probado 1 vez) · porque es la menos probada del grupo B: la voz IA se calla 4,1 s y 3,25 s y las dos personas reales cuentan su parte con su voz, en inglés, con lo que dicen en español abajo. Es también lo que pide la regla de oro: la gente real solo dice lo que dijo.
+Hipótesis (qué espero que pase): la voz real da credibilidad («¿en serio?» → sí, mira) y sube compartidos; el riesgo es que el inglés corte la retención en los segundos 11-15 y 38-41 (público de Latinoamérica). Si la retención se cae justo ahí, «protagonista» va solo con clips en español.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___  Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 068. El búho que atacó a 42 vecinos · el búho barrado de Brookline (Massachusetts, EE. UU.) · Halloween 2026 → 8-10 de diciembre de 2026
+# Fuentes: 1) CBS Boston / WBZ, Mike Sullivan, «"There is a second owl out there": Attacks continue in Brookline, Massachusetts despite owl being captured» (10/12/2026) y su video (YouTube zIx4qyTM7WM): Milena Fernsler (Brookline News) atacada volviendo a casa en Halloween, «41 others»; capturado esta semana cerca de Griggs Park (DCR, MassWildlife y control animal); demasiado joven para tener pareja; Brian Bridges: «There is the second owl out there, the serial swooper»; gente en urgencias «por precaución»; murió, probablemente por veneno para ratas (Tufts).
+#           2) GBH / NHPR, Hannah Reale, «More Brookline owl attacks since capture: Alleged perpetrator could be innocent, or in cahoots» (09/12/2026): capturado el martes 8/12, Tufts Wildlife Clinic; Bridges: «We are not sure that it is the owl». Apoyo: Boston Globe 12/12/2026 (45 minutos después de la captura, un adolescente reporta que un búho le atacó la cara y pierde una pantufla, según Brookline.News; MassWildlife dice que no hay ataques confirmados desde la captura), WCVB (macho de un año, murió con sangrado interno compatible con veneno para ratas).
+# La gente real solo dice lo que dijo: Fernsler y Bridges hablan con su propia voz, en los clips de CBS (audio real protagonista). El narrador no pone frases en su boca. No se nombra al adolescente.
+NARRADOR [misterio]: Tú vas caminando por tu barrio... y desde un árbol, un búho se te tira a la *cabeza*.
+NARRADOR [asombro]: Ya le pasó a cuarenta y dos personas.
+NARRADOR [confidencial]: Brookline, al lado de Boston. Una periodista del barrio fue de las primeras.
+NARRADOR [burla]: Corredores, vecinos, gente con su perro... y varios terminan en urgencias.
+NARRADOR [tension]: El ocho de diciembre, por fin lo atrapan. Un búho joven. *Caso cerrado*.
+NARRADOR [burla]: Cuarenta y cinco minutos después... un chico reporta que un búho le atacó la cara. Y pierde una pantufla huyendo.
+NARRADOR [asombro]: Al día siguiente, el búho detenido se muere: veneno para ratas. Y era muy joven para tener pareja.
+NARRADOR [tension]: El de control animal lo dice así.
+NARRADOR [cierre]: O sea... el que atraparon quizás nunca atacó a nadie. Y el *verdadero* sigue suelto.
+
+== CÓMO SE ARMÓ ==
+1. Historia: la #2 de hoy.md del 17/12 (la dejó la tarea 2 el 15/12). Esta corrida (tarea 3, 15/12 5:30) recibió DIA 2026-12-17 VIDEO 2. ya_hecho.py «lechuza/búho» «Brookline» → solo aparece en la nota del plan (hoy.md), no hecho. Datos leídos de CBS Boston y NHPR (web-fetch) y Boston Globe/WCVB por búsqueda. Se dice «búho» (barred owl) y no «lechuza».
+2. Material: 4 videos de noticias con yt-dlp (CBS Boston zIx4qyTM7WM y BXf-3A72OXA, WCVB O-j-xGOM1-I y nDe-rEFqy3Q); se transcribieron con faster-whisper (CPU) con tiempos por palabra para cortar las frases exactas de Fernsler y Bridges. Solo se usó el de CBS del 10/12. La página de CBS no deja bajar con yt-dlp (406): se bajó de YouTube.
+3. Voz: voces.py . qwen rapido 1.17 → 37,7 s al primer intento. Después un script (scratchpad) metió silencio en la voz después de la línea 3 (4,65 s) y de la línea 8 (3,8 s), corriendo los tiempos de palabras, la boca y la duración, y anotó T.clips (entra y largo) para la plantilla y la mezcla. Primero el clip de Bridges iba con «...locate and interrogate» (6,35 s) pero dejaba 50,5 s: se cortó en «serial swooper» para quedar en 40-50 s. Un primer intento del script corría mal los tiempos (las palabras de la línea 4 y la 9 no se movían): se arregló calculando los cortes antes de tocar las líneas.
+4. Película: plantilla.html nueva sobre la base: árbol sin hojas, búho barrado con alas que se abren y vuelo en arco (buhoVuela), persona() con pelo largo/corto, gorra, bufanda, pantalla de lámpara con rasguño, rasguños en la cara, brazos; letrero Rye, ¡ZAS!, sellos en pantalla, diario BROOKLINE NEWS para los clips mudos, televisor de papel con iris para los clips con voz y las frases en español; la noche al final (cielo y velo azul). construir.py con música chistosa al 45 % que baja al 10 % en los clips, 43 efectos y los dos tramos de audio real a 1,6; loudnorm → −13,4 LUFS.
+5. Lo que se vio mal en los snapshots y se arregló: el búho de la rama se cortaba a la derecha (cámara más a la derecha y rama más adentro); los 42 vecinos quedaban amontonados debajo del letrero BROOKLINE (se van antes); el corredor salía cortado a la izquierda; la pantufla caía en la calle detrás del borde delantero (ahora cae en la vereda); el chico seguía asomando en la clínica (se va antes); el corazón tapaba el letrero de la clínica y la caja de veneno se cortaba; la cámara entraba por el letrero de la camioneta y no por el parabrisas; la cámara se iba del «¿INOCENTE?» antes de tiempo; el nombre de Fernsler se salía del televisor; en el render el subtítulo final pisaba el cartel SE BUSCA (cartel más arriba).
+6. Render: hyperframes 0.8.33, 2 renders (~1 min 23 s; en el segundo el modo drawElement falló su autoverificación y se volvió a hacer solo por captura de pantalla). revisar_celeste.py: 1422 cuadros, 0 vacíos, todo bien. ffmpeg sin errores; 47,40 s. Se miraron las 4 hojas (un fotograma por segundo) del primer render y el final del segundo.
+7. Portada: snapshot en 3.75 s con window.SUBS = false en index.html (y se volvió a true), portada.py con las dos placas.
