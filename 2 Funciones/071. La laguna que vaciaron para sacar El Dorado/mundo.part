@@ -39,7 +39,7 @@
         else if (x < 2350) y = GY - 260 + 260 * eIO((x - RR) / 300);
         else y = GY;
         const n = corteHondo(t);
-        if (n > 0) y += n * 240 * Math.max(0, 1 - Math.abs(x - RR) / 140);
+        if (n > 0 && Math.abs(x - RR) < 140) y = Math.max(y, GY - 260 + n * 240 * (1 - Math.abs(x - RR) / 140));
         return y;
       }
       function nivel(t) {
@@ -118,6 +118,15 @@
         g.beginPath(); g.moveTo(-1500, GY - 300); for (let x = -1500; x <= 4000; x += 50) g.lineTo(x, GY - 330 - Math.abs(Math.sin(x * 0.0021)) * 260 - Math.sin(x * 0.009) * 30); g.lineTo(4000, GY + 2000); g.lineTo(-1500, GY + 2000); g.closePath(); g.fill(); g.stroke();
         g.restore();
       }
+      function paredAtras(g, t) { // el interior del cráter visto de frente: la pared del fondo, más oscura
+        g.save(); g.beginPath(); g.moveTo(RL, GY - 260);
+        for (let x = RL; x <= RR; x += 10) g.lineTo(x, GY - 262 - Math.sin(Math.PI * (x - RL) / (RR - RL)) * 40);
+        for (let x = RR; x >= RL; x -= 10) g.lineTo(x, perfil(x, t));
+        g.closePath(); g.fillStyle = "#56703f"; g.fill(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke();
+        g.clip(); g.fillStyle = "rgba(40,60,30,.35)";
+        for (let i = 0; i < 40; i++) { const x = RL + rnd(i) * 900, y = GY - 250 + rnd(i + 50) * 560; g.beginPath(); g.ellipse(x, y, 30, 18, 0, 0, 7); g.fill(); }
+        g.restore();
+      }
       function agua(g, t) {
         const L = nivel(t); if (L >= BOT + 5) return;
         g.save(); g.beginPath(); g.moveTo(RL, L);
@@ -144,7 +153,7 @@
         g.lineWidth = 26; g.strokeStyle = "#5f8f45"; g.stroke(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke();
         g.restore();
         // frailejones en los bordes (detrás de nada: van en la loma)
-        for (const [x, s] of [[930, 0.8], [1040, 0.6], [2180, 0.7], [2300, 0.85], [-100, 0.9], [3300, 0.8]]) {
+        for (const [x, s] of [[-100, 0.9], [240, 0.75], [3350, 0.8]]) {
           const y = perfil(x, t);
           recorte(g, "frai" + x, 200, 300, 100, 280, (c) => { forma(c, "#7a5c3a", (p) => p.rect(-14, -150, 28, 150), 4); forma(c, "#a9b98a", (p) => { for (let a = 0; a < 9; a++) { const an = -Math.PI / 2 + (a - 4) * 0.32; p.moveTo(0, -150); p.ellipse(Math.cos(an) * 60, -150 + Math.sin(an) * 60, 62, 16, an, 0, 7); } }, 3); }, x, y + 6, 0, s);
         }
@@ -223,7 +232,7 @@
         }
         // sello «−£» con «plata»
         const ks = sube(t, M.plata - 0.05, 0.3);
-        if (ks > 0) recorte(g, "selloP", 420, 240, 210, 120, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-180, -90, 360, 180, 20)); c.font = "120px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("−£££", 0, 8); }, x + 150, base - 470, -0.12, 0.55 * ks);
+        if (ks > 0) recorte(g, "selloP", 420, 240, 210, 120, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-180, -90, 360, 180, 20)); c.font = "120px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("−£££", 0, 8); }, x - 230, base - 430, -0.12, 0.5 * ks);
       }
 
       // ---------- era 1: los muiscas ----------
@@ -333,14 +342,14 @@
         for (const [i, x] of [[0, 820], [1, 960]]) {
           const k = sube(t, M.espanoles - 0.2 + i * 0.15, 0.4); if (k <= 0) continue;
           const salta = Math.abs(Math.sin(t * 11 + i)) * 26 * locos;
-          titere(g, "conq" + i, x, perfil(x, t) - salta, k, CONQ({ ojosOro: locos > 0.3, boca: 0.5 * locos, ropa: i ? "#5a4a7a" : "#7a3b2e", barba: i ? "#2b2020" : "#5a3a22" }), Math.sin(t * 9 + i) * 0.06 * locos, 0.5);
+          titere(g, "conq" + i, x, perfil(x, t) - 70 - salta, k, CONQ({ ojosOro: locos > 0.3, boca: 0.5 * locos, ropa: i ? "#5a4a7a" : "#7a3b2e", barba: i ? "#2b2020" : "#5a3a22" }), Math.sin(t * 9 + i) * 0.06 * locos, 0.5);
         }
       }
       function sepulveda(g, t) {
         const k = sube(t, M.sepulveda - 0.25, 0.4); if (k <= 0) return;
         // con el pico en el borde; con «saco» baja a la orilla; con «derrumbaron» sale corriendo cuesta arriba
         const baja = eIO(prog(t, M.saco - 0.5, M.saco + 0.1)), huye = eIO(prog(t, M.derrumbaron, M.derrumbaron + 0.8));
-        const x = lerp(lerp(RR + 160, RR - 200, baja), RR + 220, huye), base = perfil(x, t);
+        const x = lerp(lerp(RR + 160, RR - 60, baja), RR + 220, huye), base = perfil(x, t) - 60;
         const golpe = t < M.bajo ? Math.sin(t * 10) * 0.35 * prog(t, M.corte - 0.4, M.corte) : 0;
         titere(g, "sep", x, base, k, CONQ({ herr: "pico", golpe, sorpresa: prog(t, M.paredes - 0.1, M.derrumbaron), boca: 0, ojosOro: baja > 0.5 && huye < 0.2 }), Math.sin(t * 1.5) * 0.03, 0.5);
         // el oro en la mano, en la orilla
@@ -371,7 +380,7 @@
         g.restore();
         // «400 m»
         const kc = sube(t, M.cuatrocientos - 0.1, 0.35);
-        if (kc > 0) recorte(g, "m400", 360, 180, 180, 90, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-150, -66, 300, 132, 18)); c.font = "86px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("400 m", 0, 6); }, (x0 + 2620) / 2 + 40, GY + 300, 0.04, 0.8 * kc);
+        if (kc > 0) recorte(g, "m400", 360, 180, 180, 90, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-150, -66, 300, 132, 18)); c.font = "86px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("400 m", 0, 6); }, 2380, GY + 80, 0.04, 0.7 * kc * (1 - prog(t, M.barro, M.barro + 0.4)));
       }
       function ano1910(g, t) {
         const k = sube(t, M.mil - 0.05, 0.4), fu = prog(t, M.seca, M.seca + 0.4); if (k <= 0 || fu >= 1) return;
@@ -388,15 +397,15 @@
         const vete = prog(t, M.llenar - 0.4, M.llenar + 0.4);
         for (let i = 0; i < 12; i++) {
           const k = sube(t, M.doce - 0.3 + i * 0.05, 0.35); if (k <= 0) continue;
-          const x = RL + 230 + i * 48 + (i % 2) * 10, base = perfil(x, t) + 30 - vete * 0 ;
+          const x = RL + 230 + i * 48 + (i % 2) * 10, base = perfil(x, t);
           const golpe = Math.sin(t * 9 + i * 1.7) * 0.4;
-          const y = base + 70 + (1 - Math.min(1, k)) * 400 + vete * 500;
+          const y = base + 45 + (1 - Math.min(1, k)) * 400 + vete * 500;
           palito(g, x, y - 30, 0, 300);
-          recorte(g, "peon" + i, 600, 900, 300, 820, (c) => persona(c, { cara: i % 3 ? "#b9805a" : "#a06a48", ropa: i % 2 ? "#e6dcc6" : "#cdbf9e", sombrero: "paja", herr: "pico", golpe }), x, y, Math.sin(t * 2 + i) * 0.04, 0.27);
+          recorte(g, "peon" + i, 600, 900, 300, 820, (c) => persona(c, { cara: i % 3 ? "#b9805a" : "#a06a48", ropa: i % 2 ? "#e6dcc6" : "#cdbf9e", sombrero: "paja", herr: "pico", golpe }), x, y, Math.sin(t * 2 + i) * 0.04, 0.31);
         }
         // «12»
         const kc = sube(t, M.doce - 0.05, 0.3), fu = prog(t, M.barro + 0.3, M.barro + 0.7);
-        if (kc > 0 && fu < 1) recorte(g, "c12", 240, 200, 120, 100, (c) => { forma(c, "#fff3d6", (p) => p.arc(0, 0, 80, 0, 7)); c.font = "96px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("12", 0, 8); }, CX + 330, BOT - 300, 0.05, 0.85 * kc * (1 - fu));
+        if (kc > 0 && fu < 1) recorte(g, "c12", 240, 200, 120, 100, (c) => { forma(c, "#fff3d6", (p) => p.arc(0, 0, 80, 0, 7)); c.font = "96px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("12", 0, 8); }, CX + 170, BOT - 420, 0.05, 0.85 * kc * (1 - fu));
       }
       function barro(g, t) { // el fondo seco: barro marrón
         if (t < M.seca) return;
@@ -446,6 +455,7 @@
 
       function mundo(g, t) {
         const e = era(t);
+        paredAtras(g, t);
         agua(g, t);
         oroFondo(g, t);
         if (e >= 3) barro(g, t);

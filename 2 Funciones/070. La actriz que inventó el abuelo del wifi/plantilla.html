@@ -65,7 +65,8 @@
       const CL_CINE = clip("cine", 56), CL_BONOS = clip("bonos2", 90), CL_CUBA = clip("cuba", 90);
       const F_HEDY = carga("fotos/hedy1940.jpg"), F_PAT = carga("fotos/patente.png");
       const TODAS = [F_HEDY, F_PAT, ...CL_CINE, ...CL_BONOS, ...CL_CUBA];
-      const cuadro = (arr, t, t0) => arr[Math.max(0, Math.min(arr.length - 1, Math.floor((t - t0) * 30)))];
+      // si un cuadro todavía no cargó (pasa al empezar el tramo de un trabajador del render), usa el cargado más cercano
+      const cuadro = (arr, t, t0) => { const i = Math.max(0, Math.min(arr.length - 1, Math.floor((t - t0) * 30))); for (let d = 0; d < arr.length; d++) for (const j of [i - d, i + d]) { const im = arr[j]; if (im && im.complete && im.naturalWidth) return im; } return arr[i]; };
 
       // momentos (salen de las palabras)
       const M = {};
