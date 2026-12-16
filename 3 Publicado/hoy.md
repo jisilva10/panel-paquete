@@ -1,3 +1,27 @@
+# Hoy · 18/12/2026
+
+Las 3 historias del día, de 3 temas distintos (inventos y ciencia · latinoamérica · historia absurda). Tres lugares distintos (Austria/EE. UU. 1937-1942, Colombia 1580-1910, Gran Bretaña/Caribe 1731-1739).
+La armó la tarea 2 el 16/12 (la PC despertó tarde, a las 9:31; el laboratorio le dio DIA 2026-12-18 VIDEO 1). Franjas del laboratorio: video 1 tarde (~15:30), video 2 mediodía (~12:00), video 3 noche tarde (~21:45).
+Candidatas miradas: Hedy Lamarr (la actriz del salto de frecuencias), la laguna de Guatavita (El Dorado drenado), la guerra de la oreja de Jenkins, la ballena que explotó en Oregón (1970), Roy Sullivan (7 rayos), Percy Spencer (el chocolate y el microondas), Tino De Angelis (reserva del 17), la guerra de los pasteles (descartada: Santa Anna ya salió en 002). Noticias insólitas de esta semana: nada confirmado por dos medios (la búsqueda solo trae páginas viejas).
+
+## #1 · VIDEO 1 · franja tarde (14-17, cerca de las 15:30) · La estrella de cine que inventó lo de tu celular
+- Tema: inventos y ciencia. Hedy Lamarr, la actriz que Hollywood vendía como «la mujer más linda del mundo», escapó en 1937 de su esposo, un vendedor de armas austríaco; en 1941 inventó con el compositor George Antheil un sistema para que no se pudieran interferir los torpedos (saltar de frecuencia, sincronizado como una pianola). Patente 2.292.387 (1942). La Marina no la usó y le dijeron que mejor vendiera bonos de guerra; la idea se usó después (1962) y hoy es antepasada del Wi-Fi y el Bluetooth. Nunca ganó un centavo.
+- Por qué: giro imposible (la estrella era inventora), se entiende en un segundo, fotos públicas y el plano de la patente.
+- Fuentes: 1) National Geographic «Who was Hedy Lamarr?»  2) Wikipedia «Hedy Lamarr» (apoyo: National Archives, blog Prologue 2020; Scientific American).
+
+## #2 · VIDEO 2 · franja mediodía (11-13, cerca de las 12:00) · La laguna que vaciaron para sacar El Dorado
+- Tema: latinoamérica. Laguna de Guatavita, Colombia: la de la ceremonia muisca del cacique cubierto de oro. En 1580 Antonio de Sepúlveda le abrió un corte (la muesca se ve todavía) y sacó algo de oro; en 1898-1910 una empresa inglesa (Contractors Ltd.) la vació por un túnel, el barro se secó al sol y quedó duro como cemento; sacaron poco y quebraron. Hoy está protegida (1965).
+- Fuentes: 1) Wikipedia «Lake Guatavita»  2) BBC (Travel o Mundo) o Banco de la República (Museo del Oro). Verificar cifras antes de escribir.
+
+## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · La guerra que empezó por una oreja
+- Tema: historia absurda. 1731: un guardacostas español le corta la oreja al capitán inglés Robert Jenkins; en 1738 él (según la historia) la muestra en un frasco en el Parlamento, y en 1739 Gran Bretaña le declara la guerra a España: «la guerra de la oreja de Jenkins» (Cartagena de Indias 1741, Blas de Lezo).
+- Fuentes: 1) Wikipedia «War of Jenkins' Ear»  2) Britannica. Ojo: lo del frasco es «según se cuenta»; no inventar frases.
+
+## Reservas
+- historia absurda · la ballena que volaron con dinamita (Florence, Oregón, 1970; hay video de KATU) · Wikipedia + Smithsonian/Oregon Encyclopedia. No el mismo día que otra de EE. UU.
+- persona increíble · Roy Sullivan, el guardabosques al que le cayeron 7 rayos (Virginia, 1942-1977) · Wikipedia + Guinness.
+
+---
 # Hoy · 17/12/2026
 
 Las 3 historias del día, de 3 temas distintos (golpe/estafa · noticia/tendencia · persona increíble). Tres lugares distintos (Portugal 1925, EE. UU. diciembre 2026, Nigeria 2013).
