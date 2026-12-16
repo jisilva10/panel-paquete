@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "latinoamérica",
+ "epoca": "antes de 1900",
+ "region": "latinoamérica",
+ "tono": "chistoso",
  "gancho": "dato imposible",
  "primera_palabra": "tú",
  "desarrollo": "cronológico",
@@ -37,7 +37,8 @@
   "clip_entra"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "la laguna en corte como maqueta: el agua sube y baja con cada intento; ventanas con persianas para lo real",
  "dia": "2026-12-18",
- "hora_sugerida": "21:45"
+ "hora_sugerida": "21:45",
+ "portada_ms": 1200
 }

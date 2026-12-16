@@ -5,53 +5,61 @@ QUÉ SE HIZO · 071. La laguna que vaciaron para sacar El Dorado
 Número: 071
 Título: La laguna que vaciaron para sacar El Dorado
 Nombre en el panel: 071. La laguna que vaciaron para sacar El Dorado
-Creado: 2026-12-16
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-16 (tarea 1 de la PC; la PC despertó a las 9:31 y las 3 tareas arrancaron juntas; el laboratorio le dio DIA 2026-12-18, VIDEO 2)
+Hora programada: 2026-12-18 21:38 (Ecuador · viernes) · franja noche tarde (21-23), sugerida 21:45 (hoy.md decía mediodía, pero con --carpeta el laboratorio la cambió a noche tarde y se siguió el etiquetas.json)
+Duración (s): 44.8 (voz 43,3 + 1,5 s de cola con música para que el último clip se vea entero)
+Tipo: latinoamérica
+Tema en una frase: La laguna de Guatavita (Sesquilé, Cundinamarca), donde el nuevo cacique muisca se cubría de polvo de oro y en una balsa le echaban oro y esmeraldas al agua (el origen de El Dorado). Antonio de Sepúlveda, con licencia del rey Felipe II, le abrió un corte al borde (se ve todavía), bajó el agua y sacó oro de las orillas hasta que los lados se derrumbaron y el agua volvió. En 1910 una empresa inglesa (Contractors Ltd.) la dejó seca con un túnel de 400 m y una docena de peones buscando en el lodo; sacaron unas 500 libras esterlinas de oro y, al final, ganaron menos de lo que invirtieron. Hoy la laguna está llena otra vez.
+Por qué debería enganchar: «vaciaron una laguna entera para sacar el oro de El Dorado y perdieron plata» se entiende en un segundo; latinoamérica (va 0,59, segunda); el mismo lugar visto en tres épocas, con el agua subiendo y bajando.
+Fuentes: 1) Wikipedia «El Dorado» (y «Lake Guatavita»)  2) J. E. Ramírez, S.J., «La laguna de Guatavita», Boletín de la Sociedad Geográfica de Colombia n.º 107 (1975), con citas de Rodríguez Freyle, Hamilton, Beissmanger y K. Romoli. Apoyo: BBC News Magazine, Jago Cooper (2013), la ceremonia. Descartado: «el barro se secó duro como cemento» (solo lo dicen sitios de divulgación, no las dos fuentes).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú vacías una laguna entera para sacar el oro de El Dorado... y al final pierdes plata.»
+Tipo de gancho: dato imposible
+Estructura: gancho en 1910: primer plano de la cara del inglés en el borde, la cámara se abre y la laguna se vacía, brilla el oro del fondo, se le cae la plata de la bolsa y sello «−£££» (0-5,6 s) · destello → bohío muisca, la ventana se abre con el dron de la laguna real (5,6-8,4 s) · el cacique en la balsa se vuelve dorado con «polvo de oro», sube la foto de la balsa muisca, el oro y las esmeraldas caen al fondo (8,4-14,6 s) · destello → los españoles con ojos de oro (14,6-17 s) · Sepúlveda con el pico en el borde; la ventana de la casa colonial muestra el corte real (18,3-20,9 s) · baja el agua, saca oro de la orilla (20,9-22,8 s) · GIRO pequeño: «¡DERRUMBE!», piedras al corte, el agua vuelve (22,9-25 s) · destello → 1910: cartel GUATAVITA 1910 y la casa CONTRACTORS LTD.; el túnel se abre por debajo y la laguna queda seca (25-28,4 s) · «400 m», doce peones en el barro con su «12» (28,4-32,1 s) · GIRO: el cofre se abre con tres monedas, «£500», cartel SACARON/GASTARON y sello PÉRDIDA (32,2-37,5 s) · «+300 AÑOS», la laguna se llena sola (37,6-41,8 s) · la ventana de la casa inglesa muestra la laguna hoy desde arriba, con el corte abajo (41,7-44,8 s)
+Desarrollo (cómo se cuenta): cronológico (con el gancho adelantado de 1910)
+Giros (cuántos y cuáles): 1 · el gran tesoro de la laguna seca eran 500 libras y perdieron plata (el derrumbe de Sepúlveda es un tropiezo, no un giro)
+Narrador en: tercera persona (el gancho en «tú»)
+Personajes que hablan: solo el narrador. Los títeres no hablan.
+Cierre (estilo): ironía
+Frase de cierre (literal): «Más de trescientos años cavando... y la laguna se volvió a llenar sola.»
+Palabras totales: 120
+Emociones usadas en la voz: asombro, misterio, burla, alarma, asombro, burla, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): uno solo: la laguna en CORTE, como una maqueta (cráter con la tierra cortada a la vista, vetas, pasto de páramo arriba, frailejones a los lados, la pared del fondo del cráter más oscura). Izquierda: el bohío muisca; centro: el cráter; derecha: la casa (colonial de tejas rojas en el siglo XVI, la de madera «CONTRACTORS LTD.» en 1910). El agua sube y baja según la época; el corte de Sepúlveda se abre en el borde derecho y queda; el túnel de 1910 cruza la tierra por debajo.
+Lugares y cómo se entra a cada uno: la cámara siempre se mueve (deriva lenta + empujoncito de zoom); entre épocas, destello (3: en «Guatavita», «españoles» y «mil»); se entra a las ventanas con zoom (×3,4 el bohío, ×2,3 la casa).
+Personajes dibujados (y a quién se parecen): «tú», el inglés de 1910 (sin nombre: salacot, bigote, pico y bolsa con £); el cacique muisca dorado con corona y dos acompañantes (como la balsa muisca del Museo del Oro); dos conquistadores con morrión; Antonio de Sepúlveda (no hay retrato: conquistador genérico con barba y pico); doce peones con sombrero de paja.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · la balsa muisca del Museo del Oro (Tisquesusa, Wikimedia, CC BY 4.0) se levanta del suelo en el borde derecho en «balsa» (11,1-14,6 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3, mudos, por VENTANAS (la prueba): 1) la laguna desde el dron, apareciendo detrás de la loma (Construdrone / Reza Kachoian, YouTube MbCGDD2v4ns, 36-39,5 s del original), por la ventana del bohío, 5,7-8,3 s; 2) el corte de Sepúlveda visto de lado (Trans-Americas Journey, YouTube 9ccH-XSjNbo, 100-103,3 s), por la ventana de la casa colonial, 18,3-20,9 s; 3) la laguna llena desde arriba con el corte abajo (Construdrone, 160-163,3 s), por la ventana de la casa inglesa, 41,7-44,8 s. Las persianas de madera se abren hacia afuera; la fuente va chiquita en la pared, debajo. Total reales: 4.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...», «:» ni punto final.
+Música (cuál y a qué volumen): chistosa.mp3 desde su segundo 12, al 45 %, se aparta de la voz (sidechain) y cae en los 2 s finales.
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-cine en los tres destellos («Guatavita», «españoles», «mil»), papel-despliega en «balsa» (sube la foto), golpe-grave en «derrumbaron», carton-pone con el sello PÉRDIDA («gastaron»).
+Audio original de los clips: no (son de dron, con la música del que los subió).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): destello blanco con rayos amarillos entre épocas; planos nuevos cada 2-3 s; sacudida corta en el derrumbe.
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara del inglés (zoom ×3) con el pico golpeando; a los 0,4 s la cámara se abre y la laguna empieza a bajar.
+Letreros: −£££ (gancho), «¡DERRUMBE!», GUATAVITA 1910, 400 m, 12, £500, SACARON/GASTARON + sello PÉRDIDA, +300 AÑOS.
+Portada (escena y titular): el gancho (1,2 s): el inglés en el borde con la laguna y el oro del fondo, sin subtítulos (index sin subs + hyperframes snapshot). Placas «VACIARON LA LAGUNA DE EL DORADO» (amarilla) y «Y PERDIERON PLATA» (tinta). portada_ms 1200.
+Texto de la publicación: «Más de 300 años tratando de vaciar la laguna de El Dorado. La secaron… y perdieron plata.» (cifra, 93 caracteres; es el título de YouTube) + fuentes + #Guatavita #ElDorado #Colombia #historiasreales #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: clip_entra
+Historia: Tema: latinoamérica · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 1 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: no
+Edición y sonido: Transición: destello · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · ★ Cómo entra lo real: ventana · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: alta (≈45 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): la base del laboratorio entera (dato imposible con «tú», cronológico, 1 giro, cierre en ironía, destello, cámara siempre en movimiento, 4-5 reales, sello o cifra en cada giro, primer plano de la cara, música chistosa alta, pocos efectos, 40-50 s, rápido a 1.07, portada del gancho con dos afirmaciones, texto con cifra). De 009 (Midgley, 0,96): un solo lugar que cambia con la historia (aquí el agua de la laguna) y la cámara que entra por un objeto (las ventanas). De 004 (Lustig): cifras en cada vuelta (£500, 400 m, 12).
+Lo nuevo que se probó en este video:
+- clip_entra · diario o pantalla → ventana · solo 1 video con 48 h; aquí lo real se ve por la ventana de un edificio del mundo de papel (bohío, casa colonial, casa inglesa) con persianas que se abren: lo real queda «dentro» del lugar y cada ventana es de su época.
+Hipótesis (qué espero que pase): la ventana se siente parte del mundo y no corta el ritmo; si la retención de IG pasa de ~45 % en el tramo de la ventana del bohío (5-8 s), la ventana sirve tanto como el diario.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +67,24 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 071. La laguna que vaciaron para sacar El Dorado · laguna de Guatavita (Sesquilé, Cundinamarca, Colombia) · ceremonia muisca → Sepúlveda (siglo XVI) → Contractors Ltd. (1904-1914)
+# Fuentes: 1) Wikipedia «El Dorado» (y «Lake Guatavita»): el nuevo zipa cubierto de polvo de oro, en una balsa, ofrendas de oro y esmeraldas; Antonio de Sepúlveda recibió licencia real para desaguarla (1562) y sacó oro y esmeraldas del barro; a comienzos del siglo XX una operación financiada por ingleses, con lo sacado enviado a Londres para exhibir y rematar.
+#           2) J. E. Ramírez, S.J., «La laguna de Guatavita», Boletín de la Sociedad Geográfica de Colombia n.º 107 (1975): Sepúlveda «capituló con la Majestad de Felipe II desaguar esta laguna», abrió el desaguadero que se ve hoy y sacó más de 12.000 pesos de las orillas; luego «se hundieron los lados en un tremendo derrumbe y las aguas resurgieron» (The Modern Traveller, 1825); en 1910 W. Cooper, de la compañía inglesa (Contractors Limited), la tenía desaguada con un túnel de 400 m y una docena de peones en el lodo; el oro hallado desde 1909 sumaba 500 libras; «al fin de cuentas las utilidades fueron menores de lo que invirtieron» (K. Romoli, 1944) y la guerra de 1914 terminó la empresa.
+#           Apoyo: BBC News Magazine, Jago Cooper, «El Dorado: The truth behind the myth» (2013): la ceremonia muisca en la laguna, el líder cubierto de polvo de oro y las ofrendas de oro y esmeraldas.
+# Nadie real habla: solo el narrador.
+NARRADOR [asombro]: Tú vacías una laguna entera para sacar el oro de El Dorado... y al final *pierdes* plata.
+NARRADOR [misterio]: Guatavita, en Colombia. El nuevo cacique muisca se cubría de polvo de oro, subía a una balsa... y al agua iban oro y esmeraldas.
+NARRADOR [burla]: Los españoles se volvieron locos. Antonio de Sepúlveda le abrió un *corte* a la montaña, bajó el agua y sacó oro de la orilla...
+NARRADOR [alarma]: hasta que las paredes se derrumbaron.
+NARRADOR [asombro]: En mil novecientos diez, una empresa inglesa por fin la dejó *seca*. Un túnel de cuatrocientos metros, y doce peones buscando en el barro.
+NARRADOR [burla]: ¿El gran tesoro? Unas quinientas libras esterlinas... y ganaron menos de lo que gastaron.
+NARRADOR [cierre]: Más de trescientos años cavando... y la laguna se volvió a llenar *sola*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #2 de hoy.md del 18/12 (la armó la tarea 2). ya_hecho.py: Guatavita / El Dorado / Sepúlveda nuevos. Fuentes leídas: Wikipedia (API, en inglés y español) y el PDF de la Sociedad Geográfica de Colombia; BBC leída con curl. worldhistory.org y atlasobscura dan 403.
+2. Voz: voces.py qwen rapido 1.07 (esperó la tarjeta mientras otra sesión hacía su voz; luego ~6 min). 42,1 s de voz, 43,3 con cola. Tiempos de Whisper bien (ni el año ni «Tú» se movieron).
+3. Plantilla nueva desde la base (cabeza, subtítulos y reloj de la base; el mundo entero nuevo): perfil del terreno con el cráter; el corte de Sepúlveda baja el borde con un V (Math.max sobre el perfil, para no hundir el interior); nivel del agua por época; la pared del fondo del cráter para que no se vea el cerro verde «dentro» de la laguna; persona() con salacot, morrión, corona y ojos de oro.
+4. Revisiones: 1.ª pasada con snapshots: el cerro de atrás llenaba el cráter de verde, el «−£££» salía cortado, los frailejones tapaban la cara del gancho, los españoles quedaban enterrados, el «12» cortado y el «400 m» encima de los subtítulos → arreglado. 2.ª pasada: las ventanas duraban 1,3-1,6 s → se alargaron (v1 desde «Guatavita» hasta «cacique»+0,75; v2 desde «abrió» hasta «bajó»+0,55) y se pegaron 1,5 s de silencio a voz-qwen.wav (dura 44,78; boca rellenada con ceros) para que la última ventana dure 3 s.
+5. Falla: un solo cuadro (7,45 s) con la ventana del bohío vacía, en el mismo lugar en dos renders: es el primer cuadro del 2.º trabajador del render (1344/6 = 224 cuadros = 7,47 s), que pinta antes de tener las imágenes. Ni im.decode() en la carga ni usar el último cuadro listo lo arreglaron. Se arregló renderizando con `-w 5` (bordes en 8,96 · 17,92 · 26,88 · 35,84 s, fuera de las ventanas). Ojo para los próximos: si un clip cae en un borde de trabajador, cambiar -w.
+6. Render final: 44,8 s, −14,0 LUFS, 0 cuadros vacíos (revisar_celeste), ffmpeg sin errores, hojas de 1 cuadro por segundo revisadas, más las tres ventanas cuadro a cuadro. 4 renders en total.
+7. Programado con programar.mjs (comprimido 34 → 13 MB).
