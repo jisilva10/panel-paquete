@@ -69,7 +69,7 @@
       function momentos() {
         M.tu = W("tu"); M.vacias = W("vacias"); M.entera = W("entera"); M.oro1 = W("oro", 1); M.dorado = W("dorado"); M.final = W("final"); M.pierdes = W("pierdes"); M.plata = W("plata");
         M.guatavita = W("guatavita"); M.colombia = W("colombia"); M.cacique = W("cacique"); M.cubria = W("cubria"); M.polvo = W("polvo"); M.balsa = W("balsa"); M.agua1 = W("agua", 1); M.esmeraldas = W("esmeraldas");
-        M.espanoles = W("espanoles"); M.locos = W("locos"); M.sepulveda = W("sepulveda"); M.corte = W("corte"); M.montana = W("montana"); M.bajo = W("bajo"); M.saco = W("saco"); M.orilla = W("orilla");
+        M.espanoles = W("espanoles"); M.locos = W("locos"); M.sepulveda = W("sepulveda"); M.abrio = W("abrio"); M.corte = W("corte"); M.montana = W("montana"); M.bajo = W("bajo"); M.saco = W("saco"); M.orilla = W("orilla");
         M.paredes = W("paredes"); M.derrumbaron = W("derrumbaron");
         M.mil = W("mil"); M.inglesa = W("inglesa"); M.seca = W("seca"); M.tunel = W("tunel"); M.cuatrocientos = W("cuatrocientos"); M.doce = W("doce"); M.peones = W("peones"); M.barro = W("barro");
         M.tesoro = W("tesoro"); M.quinientas = W("quinientas"); M.ganaron = W("ganaron"); M.menos = W("menos"); M.gastaron = W("gastaron");
@@ -78,9 +78,9 @@
         M.e1 = M.guatavita - 0.12; M.e2 = M.espanoles - 0.12; M.e3 = M.mil - 0.12; M.e4 = M.trescientos - 0.12;
         M.flash = [M.e1, M.e2, M.e3];
         // ventanas con lo real (la prueba): el lago hoy, el corte de Sepúlveda, y al final el lago lleno visto desde arriba
-        M.v1 = M.guatavita + 0.25; M.v1b = Math.min(M.v1 + 3.4, M.cacique - 0.15);
-        M.v2 = M.corte + 0.05; M.v2b = Math.min(M.v2 + 3.2, M.bajo - 0.1);
-        M.v3 = M.sola + 0.35; M.v3b = Math.min(M.v3 + 3.2, M.fin);
+        M.v1 = M.guatavita + 0.0; M.v1b = M.cacique + 0.75;
+        M.v2 = M.abrio - 0.1; M.v2b = M.bajo + 0.55;
+        M.v3 = M.sola + 0.3; M.v3b = M.fin + 1;
       }
       const era = (t) => (t < M.e1 ? 0 : t < M.e2 ? 1 : t < M.e3 ? 2 : t < M.e4 ? 3 : 4);
 
@@ -104,7 +104,7 @@
         const e = era(t);
         if (e === 0) return lerp(LLENO, BOT - 20, eIO(prog(t, M.vacias - 0.1, M.dorado)));
         if (e === 1) return LLENO;
-        if (e === 2) return lerp(lerp(LLENO, GY - 30, eIO(prog(t, M.bajo - 0.2, M.bajo + 0.9))), LLENO, eIO(prog(t, M.derrumbaron, M.derrumbaron + 1.0)));
+        if (e === 2) return lerp(lerp(LLENO, GY - 30, eIO(prog(t, M.bajo + 0.6, M.saco + 0.4))), LLENO, eIO(prog(t, M.derrumbaron, M.derrumbaron + 1.0)));
         if (e === 3) return lerp(LLENO, BOT + 10, eIO(prog(t, M.seca - 0.3, M.seca + 1.1)));
         return lerp(BOT + 10, LLENO, eIO(prog(t, M.llenar - 0.4, M.sola + 0.4)));
       }
@@ -118,18 +118,18 @@
           [M.dorado + 0.1, CX, BOT - 200, 1.1],                  // el oro en el fondo
           [M.pierdes - 0.25, RL - 30, GY - 370, 2.4],            // y su cara cuando pierde plata
           [M.e1, BOHIO - 20, GY - 250, 1.2],                     // destello → el bohío muisca
-          [M.v1 + 0.45, BOHIO - 70, GY - 200, 3.4],              // la ventana del bohío: la laguna de verdad
+          [M.v1 + 0.5, BOHIO - 70, GY - 200, 3.4],              // la ventana del bohío: la laguna de verdad
           [M.v1b + 0.05, BOHIO - 70, GY - 200, 3.5],
-          [M.cacique + 0.2, CX - 40, LLENO - 150, 1.3],          // la balsa del cacique
+          [M.cacique + 1.0, CX - 40, LLENO - 150, 1.3],          // la balsa del cacique
           [M.balsa + 0.1, CX + 300, GY - 380, 1.05],             // y la balsa de oro de verdad
           [M.agua1 + 0.2, CX, GY - 60, 1.0],
           [M.esmeraldas + 0.3, CX, BOT - 150, 1.2],              // el oro baja al fondo
           [M.e2, 900, GY - 330, 1.3],                            // destello → los españoles
           [M.locos + 0.3, 900, GY - 340, 1.45],
           [M.sepulveda + 0.2, RR + 100, GY - 380, 1.2],
-          [M.v2 + 0.4, CASA - 70, GY - 190, 2.3],                // la ventana de la casa: el corte de verdad
+          [M.v2 + 0.45, CASA - 70, GY - 190, 2.3],                // la ventana de la casa: el corte de verdad
           [M.v2b, CASA - 70, GY - 190, 2.35],
-          [M.bajo + 0.3, CX + 100, GY - 100, 0.85],              // baja el agua
+          [M.bajo + 1.4, CX + 100, GY - 100, 0.85],              // baja el agua
           [M.orilla + 0.1, RR - 150, GY - 150, 1.3],
           [M.derrumbaron + 0.3, RR - 60, GY - 260, 1.0],
           [M.e3, CASA - 250, GY - 350, 1.0],                     // destello → 1910, la empresa inglesa
@@ -427,7 +427,8 @@
 
       // ---------- era 3: la empresa inglesa, 1910 ----------
       function tunel(g, t) { // el túnel por debajo del cerro (dentro de la tierra en corte)
-        const k = eOut(prog(t, M.e3 + 0.1, M.seca - 0.2)); if (k <= 0) return;
+        const k = eOut(prog(t, M.e3 + 0.1, M.seca - 0.2)), fuera = prog(t, M.quinientas, M.ganaron - 0.2); if (k <= 0 || fuera >= 1) return;
+        g.save(); g.globalAlpha = 1 - fuera;
         const x0 = RR - 160, y0 = BOT - 40, x1 = lerp(x0, 2620, k), y1 = lerp(y0, GY + 140, k);
         g.save(); g.lineCap = "round";
         g.lineWidth = 70; g.strokeStyle = INK; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke();
@@ -439,6 +440,7 @@
         // «400 m»
         const kc = sube(t, M.cuatrocientos - 0.1, 0.35);
         if (kc > 0) recorte(g, "m400", 360, 180, 180, 90, (c) => { forma(c, "#fff3d6", (p) => p.roundRect(-150, -66, 300, 132, 18)); c.font = "86px Bagel"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#b3262f"; c.fillText("400 m", 0, 6); }, 2380, GY + 80, 0.04, 0.7 * kc * (1 - prog(t, M.barro, M.barro + 0.4)));
+        g.restore();
       }
       function ano1910(g, t) {
         const k = sube(t, M.mil - 0.05, 0.4), fu = prog(t, M.seca, M.seca + 0.4); if (k <= 0 || fu >= 1) return;
@@ -495,10 +497,10 @@
         const x = 2350, y = GY + 20, gas = eOut(prog(t, M.gastaron - 0.3, M.gastaron + 0.3));
         g.save(); g.globalAlpha = 1 - fu;
         recorte(g, "cuentas", 560, 640, 280, 560, (c) => {
-          forma(c, "#fff3d6", (p) => p.roundRect(-240, -540, 480, 560, 24));
+          forma(c, "#fff3d6", (p) => p.roundRect(-240, -540, 480, 600, 24));
           forma(c, "#f2c230", (p) => p.rect(-170, -110, 120, 90));
           forma(c, "#d8483b", (p) => p.rect(40, -20 - 400 * gas, 120, 400 * gas));
-          c.font = "38px Lilita"; c.textAlign = "center"; c.fillStyle = INK; c.fillText("SACARON", -110, -2 + 0); c.fillText("GASTARON", 100, -2);
+          c.font = "38px Lilita"; c.textAlign = "center"; c.fillStyle = INK; c.fillText("SACARON", -110, 34); c.fillText("GASTARON", 100, 34);
           c.lineWidth = 5; c.strokeStyle = INK; c.beginPath(); c.moveTo(-210, -20); c.lineTo(210, -20); c.stroke();
         }, x, y, 0.03, 0.75 * k);
         const ks = sube(t, M.gastaron + 0.15, 0.25);

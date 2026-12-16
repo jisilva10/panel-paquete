@@ -6,7 +6,7 @@ Número: 070
 Título: La actriz que inventó el abuelo del wifi
 Nombre en el panel: 070. La actriz que inventó el abuelo del wifi
 Creado: 2026-12-16 (tarea 2 de la PC, arrancó 9:31 porque la PC despertó tarde; con adelanto: es el video 1 del 18/12/2026)
-Hora programada: __HORA__
+Hora programada: 2026-12-18 15:37 (Ecuador · viernes; franja tarde, hora sugerida 15:30 ±20)
 Duración (s): 50.0 (voz 48.8)
 Tipo: inventos y ciencia
 Tema en una frase: Hedy Lamarr (Viena 1914 - Florida 2000), a la que Hollywood vendía como «la mujer más linda del mundo», se casó en 1933 con un vendedor de armas austríaco (Fritz Mandl; en sus cenas se hablaba de armas), se escapó en 1937 y, de noche, inventó con el compositor George Antheil un sistema para que no se pudiera interferir la guía de un torpedo: la señal salta de frecuencia en frecuencia, sincronizada como el rollo de una pianola. Patente US 2.292.387 (11/08/1942, a nombre de Hedy Kiesler Markey). La Marina no la usó; a ella la pusieron a vender bonos de guerra. Una tecnología así se usó desde 1962 (barcos del bloqueo a Cuba) y el salto de frecuencias es antepasado del wifi y el Bluetooth. Ni ella ni Antheil cobraron por el invento.
@@ -43,7 +43,7 @@ Audio original de los clips: no (base).
 Silencios: no.
 Transiciones y cámara (cómo cambia y cada cuánto): 16 planos en 50 s (cada ~3 s); la cámara siempre se mueve (cada plano se acerca un 7 % y corre 40 px, más un vaivén suave); zoom rápido entre lugares, paneos dentro del lugar.
 El primer segundo (qué se ve y qué se mueve): primer plano de la cara de Hedy (labios rojos, perlas) que respira; en «bolsillo» (~0.9 s) la cámara se abre y sube el celular.
-Portada (escena y titular): __PORTADA__
+Portada (escena y titular): el gancho (3.9 s): Hedy al lado del celular de papel con el wifi azul y las estrellitas; placas «INVENTÓ LO DE TU WIFI Y COBRÓ» (amarilla) y «$0» enorme (tinta, PORTADA_CIFRA=1). portada_ms 3900.
 Texto de la publicación: «Inventó la abuela del wifi y cobró 0 dólares: Hedy Lamarr, estrella de Hollywood, 1942.» (88 caracteres; es el título de YouTube; texto «cifra», base) + «Fuentes: National Geographic «Who was Hedy Lamarr?» · Wikipedia «Hedy Lamarr»» + #HedyLamarr #inventos #historiasreales #wifi #esenserio
 
 == PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
@@ -92,4 +92,7 @@ NARRADOR [confidencial]: Dale like... que a Hedy nunca le pagaron.
 3. Voz: `voces.py . qwen rapido 1.07`; esperó la tarjeta (otra sesión hacía su voz) y salió en 48.8 s. Whisper volvió a amontonar los años en palabras: «mil novecientos treinta y tres» y «mil novecientos cuarenta y dos» se corrigieron a mano en tiempos-qwen.json mirando los silencios (silencedetect −35 dB): «Hedy» 7.27, «Mil» 27.1, «Patente» 29.6.
 4. Película: plantilla.html nueva sobre la base (se dejaron las utilidades, los subtítulos y el reloj): planos [desde, x, y, zoom, lugar] con zoom rápido cuando cambia el lugar; hedy() nueva; persona() con pelo liso/flequillo y gorra de marina; fotoPie() (foto que se levanta), clipEn() (clip dentro de pantalla o diario), sello(), letrero(). construir.py: 6 efectos, música chistosa al 45 %, sin audio de clips.
 5. Lo que se vio mal en los snapshots y se arregló (2 tandas): la lámpara quedaba detrás del letrero de Viena; torpedos e invitados cortados a la derecha; las cajas ARMAS tapaban la cara del esposo (ahora apiladas en la mesa, a la izquierda, y se van con la cena); la foto de Hedy quedaba detrás de la cortina del cine; el sello «N.º 1» tapaba la fuente del clip y el subtítulo del sello se salía de la caja (sello() ahora mide también el subtítulo); el final del clip de Algiers pasaba a los ojos de Charles Boyer (se cortó a 56 cuadros); la fuente de la patente se cortaba (se acortó).
-__RENDER__
+6. Render: 2 renders (1m46 y 1m31; Hyperframes cae a modo screenshot porque «drawElement self-verify failed», normal). En los dos, el cuadro 1004 (33,47 s, el primero del tramo de un trabajador) salía con el diario de los bonos en negro: las imágenes del clip no habían cargado todavía. clipEn() ahora usa el cuadro cargado más cercano, pero igual pasó; se arregló con ffmpeg reemplazando el cuadro 1004 por el 1003 (freezeframes, crf 16, audio copiado). Aviso para la base: un clip que empieza justo en el borde de un tramo puede salir negro un cuadro; buscarlo con signalstats (YAVG) en la zona del clip.
+7. Revisión: 5 hojas de 1 cuadro por segundo + hojas de 30 cuadros por segundo en los tramos de clips; revisar_celeste: 1501 cuadros, 0 vacíos; ffmpeg sin errores; 50,03 s; −14,2 LUFS.
+8. Programado con panel (primero --probar): viernes 18/12 15:37, IG + TT + YT, comprimido 27 → 14 MB.
+
