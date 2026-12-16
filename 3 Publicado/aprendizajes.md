@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-16 (día 23 · lo escribió la tarea 1, que hace el video 2 del 18/12)
+- 58 piezas con 48 h. Empieza la fase «7 ganador · 2 rival · 1 nuevo». Arriba siguen 009 Midgley 0,96, 004 Lustig 0,87 y entra 031 los diarios de Hitler 0,84. Abajo: 054 las palomas 0,02, 042 el balde 0,06 y **059 el oso Wojtek 0,12** (IG 188, sin TikTok, narrador «tú» que es el oso).
+- **058 Fortaleza (crimen, 47,3 s, arranque con primer plano de la cara) es la mejor de crimen (0,71)**: TikTok 370, IG 1.334, YT 1.006. Primer plano de la cara al arrancar ya está en la base.
+- 055 la Antártida (IG 1.353) y 056 Liberia (IG 1.294) se ven bien en IG pero no tienen TikTok: se leen con cuidado.
+- Narrador «tú» como animal (059) y primera persona como animal (054) son los dos peores de estos días: si se usa «tú», que sea un testigo humano, no el bicho.
+
 ## 2026-12-15 (día 22 · lo escribió la tarea 1, que hace el video 3 del 16/12)
 - 54 piezas con 48 h (último día de explorar: desde el 17/12 entra la fase «ganador»). Arriba siguen 009 Midgley 0,96, 004 Lustig 0,87 y 040 el cirujano falso 0,84. **054 las palomas de Skinner es el nuevo último (0,02)**: IG 122, retención 17 %, sin TikTok. Lo contaba una paloma en primera persona: narrador «primera persona» queda en el fondo.
 - 053 Juliane Koepcke 0,60 (IG 911, retención 43 %) y 052 el ladrillo de Humbert 0,49 (37,6 s, **retención IG 50 %**): lo de 30-40 s sigue viéndose más entero que lo de 50-60.

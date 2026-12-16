@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-15 11:19
+# Ganadores · 2026-12-16 09:33
 
-54 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
+58 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.962
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.963
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.87
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.867
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,51 +46,51 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 040. El cirujano que nunca estudió medicina · puntaje 0.844
+### 031. Los diarios de Hitler que escribió un vendedor · puntaje 0.842
 - Palancas:
-  Modo: explorar · Pruebas: velocidad, primera_palabra, clip_entra
-  Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
-  Texto: Tipo de gancho: dato imposible · ★ Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · ★ Cómo entra lo real: diario o pantalla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · ★ Velocidad de la voz: 1.12 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: tarde (14-17)
+  Modo: explorar · Pruebas: portada_titular, giros, arranque
+  Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · ★ Giros: 1 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · ★ El primer segundo: cámara que cae al lugar · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · ★ Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: noche (18-20)
 - Tipo: golpe/estafa
-- Tema en una frase: Ferdinand Waldo Demara, un estadounidense que ya había vivido como profesor y psicólogo con nombres falsos, conoció al médico canadiense Joseph Cyr, se ganó su confianza y se quedó con copias de sus títulos; en 1951 la Marina de Canadá lo hizo cirujano del destructor HMCS Cayuga en la guerra de Corea, donde operó a soldados heridos y sacó en diez minutos una bala a menos de un centímetro del corazón; la Marina publicitó sus operaciones y así se descubrió el engaño: consejo de guerra, baja con deshonra y lo dejaron en la frontera con EE. UU.; años después trabajaba con otro nombre en la cárcel de Huntsville (Texas) y lo descubrió un preso con un número viejo de la revista LIFE con su foto.
-- Duración (s): 59.3 (voz 58.1)
-- Primera palabra: Tú
+- Tema en una frase: En 1983 la revista alemana Stern pagó 9,3 millones de marcos por 60 cuadernos «escritos por Hitler»; los había escrito Konrad Kujau, un vendedor de recuerdos de la guerra de Stuttgart, con cuadernos baratos, té para envejecerlos y golpes contra la mesa; el periodista Gerd Heidemann se los compró; el historiador Hugh Trevor-Roper dijo que eran verdaderos («¿quién falsificaría sesenta, si con seis bastaba?»); el laboratorio del Archivo Federal encontró que el papel brillaba con luz ultravioleta como papel moderno y que las tapas tenían un hilo de poliéster que no se fabricaba antes de 1953; en la tapa, las iniciales decían «FH» en vez de «AH» (letras de plástico mal elegidas); los dos fueron presos más de cuatro años y Kujau, al salir, abrió una galería para vender cuadros falsos de Dalí y Miró firmados con su propio nombre.
+- Duración (s): 58.3
+- Primera palabra: Esta
 - Tipo de gancho: dato imposible
-- Estructura: gancho en el quirófano del barco: Demara de cirujano con mascarilla, el soldado en la camilla, el libro MEDICINA tachado en «medicina», sacudida en «guerra» (0-5.3 s) · la cámara entra por el negatoscopio a la calle: Demara de traje, el diario con su foto real de 1962 en «Demara», gira en «persona», pizarra 2+2=4 en «profesor» que se da vuelta y muestra un cerebro en «psicólogo» (5.3-13.6 s) · consultorio con el cartel DR. JOSEPH CYR: Cyr de bata y lentes, Demara llega con maletín, sonrisa en «confianza», dos diplomas vuelan de la pared al maletín en «títulos» (13.8-20 s) · la Marina (edificio con ancla): cartel CANADÁ 1951, Demara pasa a uniforme de oficial en «Marina» (20.2-25.6 s) · el destructor 218 en el mar, cartel COREA (25.6-28 s) · la pantalla del NOTICIERO sobre la cubierta con el clip real de heridos subidos al barco en camilla (28.1-30.8 s) · la cámara entra por un ojo de buey al quirófano: bisturí arriba en «bisturí» (30.8-33.1 s) · el negatoscopio se prende con el clip real de cirujanos mirando rayos X (33.2-35.9 s) · corazón de papel que late y la bala al lado en «corazón»; el reloj de pared da la vuelta en «minutos» y la bala vuela a la bandeja (35.8-37.7 s) · sale por el ojo de buey a la prensa: oficial de la Marina orgulloso, el diario «EL CIRUJANO HÉROE» con la foto real del Cayuga en «operaciones», sello FALSO en «error», Demara suda en «descubrió» (37.7-45.7 s) · la frontera CANADÁ | EE. UU.: el oficial señala, se le vuela la gorra en «deshonra», cruza y baja la barrera en «frontera» (45.9-49.8 s) · cárcel de TEXAS: Demara de guardia con placa y llaves, el preso detrás de los barrotes, la revista roja «REVISTA 1952» se abre en «revista» y la cámara se mete en la foto real de 1951 en «cara»; el preso con la boca abierta (50.1-59.3 s)
-- Narrador en: tercera persona (solo el gancho le habla al «tú»)
-- Ritmo de la voz: medio (base nueva del laboratorio desde el 06/12)
-- Cierre (estilo): dato que remata
-- Frase de cierre (literal): «Años después, trabajaba en una cárcel de Texas, con otro nombre... hasta que un preso abrió una revista vieja... y ahí estaba su cara.»
-- Mundo (lugar de papel): una sola franja de papel con cielo, nubes y lomas lejanas: el quirófano del barco (pared de metal verde agua con remaches, lámpara, reloj, ojo de buey, negatoscopio, camilla, bandeja) → calle con dos casitas → consultorio del Dr. Cyr → edificio de la Marina con ancla → muelle y mar con el destructor gris 218 → la prensa (imprenta) → la frontera con su barrera → la cárcel de Texas (muro de bloques y celda con barrotes).
-- Portada (escena y titular): el objeto clave: el corazón de papel con la bala al lado, el soldado y Demara con mascarilla (segundo 36.6, sin subtítulos, escena agrandada 1.18× desde abajo para que el corazón quede encima de las placas); placas «NUNCA ESTUDIÓ MEDICINA» (amarilla) y «¿Y LE SACÓ UNA BALA?» (tinta). portada_ms 36600.
+- Estructura: gancho en Hamburgo (0-7,6 s) · Kujau en su tienda de Stuttgart: cuadernos, la letra, el té y los golpes (7,8-19,1 s) · el periodista compra hasta 60 (19,2-24,5 s) · la cámara entra por un cuaderno al estudio del historiador: «verdaderos» y 60 contra 6 (24,6-30,5 s) · GIRO: el laboratorio con luz ultravioleta y el hilo de 1953, sello FALSOS (30,7-38,4 s) · la tapa gigante: AH fantasma → FH con círculo rojo (38,5-44,5 s) · cárcel, +4 AÑOS (44,6-48,6 s) · cierre en la galería (49,0-56,8 s) · final quieto hasta 58,3 s
+- Narrador en: tercera persona
+- Ritmo de la voz: rapido
+- Cierre (estilo): dato que remata (ironía real)
+- Frase de cierre (literal): «Y al salir, Kujau abrió una galería... para vender cuadros falsos de Dalí y Miró, firmados con su propio nombre.»
+- Mundo (lugar de papel): una sola calle de papel que va de Hamburgo a Stuttgart y sigue: edificio de la revista Stern (cortado, se ve la oficina; letrero rojo con estrella) → tienda «RECUERDOS · KUJAU» (estante con casco viejo, radio y medallas, sin símbolos; escritorio) → estudio del historiador (biblioteca de colores) → laboratorio «ARCHIVO FEDERAL» → la tapa gigante del cuaderno → la cárcel → «GALERÍA KUJAU».
+- Portada (escena y titular): el clímax: la tapa gigante con «FH» y el círculo rojo en la F (43,45 s, index sin subtítulos y hyperframes snapshot). No hay caras en esa escena: las placas van debajo de la tapa. PRUEBA titular «dos afirmaciones»: «PAGARON 9 MILLONES» (amarilla) y «Y LOS ESCRIBIÓ UN VENDEDOR» (tinta). portada_ms 43450.
 
 ## Los que menos (evitar)
 
-### 019. La ola de melaza que arrasó Boston · puntaje 0.159
+### 059. El oso que fue soldado · puntaje 0.116
 - Palancas:
-  Modo: explorar · Pruebas: texto_pub, desarrollo, transicion
-  Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · ★ Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: ★ Transición: hoja de papel que pasa · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: no · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
-  Publicación: Hora de subida: mediodía (11-13)
-- Tipo: historia absurda
-- Tema en una frase: El 15 de enero de 1919, en el North End de Boston, reventó un tanque de 15 m con 8,7 millones de litros de melaza; una ola de unos 8 m a 56 km/h se llevó casas, caballos y dobló el tren elevado; murieron 21 personas. La empresa (USIA) dijo que unos anarquistas pusieron una bomba; tras 3 años de audiencias el auditor Hugh Ogden la declaró responsable (1925): el tanque goteaba tanto que lo pintaron de marrón para esconderlo, nunca lo llenaron de agua para probarlo y la obra la dirigió el tesorero, sin experiencia en ingeniería. Pagó 628.000 dólares. Durante décadas, en los días de calor, el barrio olía a melaza.
-- Duración (s): 54.7
-- Primera palabra: Esta
-- Tipo de gancho: dato imposible
-- Estructura: gancho (0-3.7 s, flash-forward de la ola en la calle) · Boston 1919 y el tanque (3.9-12.3 s) · revienta y la ola (12.4-20.8 s) · 21 muertos (20.9-22.8 s) · VERSIÓN 1, la bomba (23.0-29.2 s) · el juicio de 3 años y la otra versión (29.3-32.7 s) · VERSIÓN 2: goteaba y lo pintaron (33.0-37.9 s) · nunca lo probaron, el tesorero (38.0-43.9 s) · el fallo, 628.000 dólares (44.1-47.6 s) · cierre, el olor (47.8-53.2 s) · final quieto hasta 54.7 s
-- Narrador en: tercera persona
+  Modo: explorar · Pruebas: camara, velocidad, narrador
+  Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Europa · Tono: tierno
+  Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · ★ Narrador: segunda persona «tú» · Quién habla: narrador + frase real · Frase final: frase del protagonista · Llamado al público: pide seguir
+  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · ★ Cámara: zooms y sacudidas · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 30-40 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.17 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
+  Publicación: Hora de subida: mañana (7-10)
+- Tipo: persona increíble
+- Tema en una frase: Wojtek, un oso que soldados polacos adoptaron de cachorro en Irán en 1942 y criaron con leche en una botella de vodka; para poder llevarlo en barco de Egipto a Italia en 1944 lo anotaron como soldado, con número y rango; la leyenda dice que cargó munición en Montecassino y la compañía lo puso en su escudo, pero Stanislaw Kroczak, jefe de pelotón de su compañía, escribió en sus memorias que eso fue una broma de los soldados a un periodista.
+- Duración (s): 37.7
+- Primera palabra: Mil (año: «Mil novecientos cuarenta y cuatro»)
+- Tipo de gancho: final primero (y en «tú»)
+- Estructura: gancho en el puerto de Egipto: Wojtek con gorra junto a un soldado, saluda y sube su libreta militar en «número»; zoom con sacudida en «oso» (0-6.8 s) · entra por la foto de la libreta → Irán 1942: el cachorro triste, la foto real en «criaron», la botella de vodka con leche en «leche» (6.9-11.9 s) · entra por la puerta de la carpa → película real de Wojtek jugando con los soldados (12.0-13.9 s) → la carpa de noche, duerme entre dos soldados; abre los ojos en «crees» (13.9-16.5 s) · entra por el farol → el puerto otra vez: el marinero con el cartel ANIMALES tachado; el oficial escribe WOJTEK en la lista y cae el sello SOLDADO (16.6-21.5 s) · entra por la puerta del barco → Montecassino bombardeado visto por binoculares (21.6-23.4 s) → el oso carga la caja MUNICIÓN bajo las explosiones (23.4-24.8 s) → se levanta el escudo real en «Hasta» (24.9-26.6 s) · GIRO, entra por el escudo → el viejo Kroczak escribe (26.6-29.5 s) → barrido al campamento: dos soldados se mueren de risa, el periodista apunta con los ojos enormes y el oso come una naranja (29.5-30.9 s) · Kroczak mira el cuadro, que cobra vida con la película real, y dice su frase (31.0-33.6 s) · llamado: el oso sale detrás del escritorio y saluda (33.8-37.7 s)
+- Narrador en: segunda persona «tú»: tú eres el oso (PRUEBA)
 - Ritmo de la voz: rapido
-- Cierre (estilo): dato que remata
-- Frase de cierre (literal): «Y durante décadas, en los días de calor... el barrio todavía olía a melaza.»
-- Mundo (lugar de papel): una sola franja del North End de Boston, de izquierda a derecha: el puerto (agua azul y un barco) → el tanque de melaza con su tubo de nivel → la calle empedrada con el tren elevado detrás y 4 edificios de ladrillo (rojo, naranja, morado, rojo), una carreta y un caballo → más a la derecha, la sala del tribunal (pared de madera, ventanas altas, calendario, estrado «TRIBUNAL» con el juez y dos caballetes). Ciudad lejana en parallax. En «décadas después» el cielo se vuelve anaranjado de calor y el tren elevado ya no está.
-- Portada (escena y titular): el clímax (18,1 s): la ola entre los edificios torcidos, el tren elevado doblado y el caballo cayendo; escena subida 330 px para que las placas no tapen la cresta; placas «UNA OLA DE MELAZA ARRASÓ BOSTON» (amarilla) y «¿Y DIJERON QUE FUE UNA BOMBA?» (tinta). portada_ms 18100.
+- Cierre (estilo): frase del protagonista
+- Frase de cierre (literal): «A pesar de todo... era solo un oso.» + llamado «Síguenos, que aquí todo es real.»
+- Mundo (lugar de papel): cinco lugares de papel: el PUERTO de Egipto (muelle, mar con olas que se mueven, ciudad de arena, barco gris A ITALIA con chimeneas rojas) · IRÁN (montañas ocres en dos capas, sol, carpa) · la CARPA de noche (lonas moradas, farol amarillo) · MONTECASSINO (el monasterio roto en la cima, explosiones de papel) · el CAMPAMENTO de la broma y, pegado a su derecha, el CUARTO de Kroczak (papel tapiz ladrillo, escritorio, cuadro).
+- Portada (escena y titular): el clímax (24.45 s): el oso con la caja MUNICIÓN, la explosión y el monasterio detrás, un soldado con los ojos enormes; placas «SOLDADO DEL EJÉRCITO POLACO» (amarilla) y «Y ERA UN OSO» (tinta). portada_ms 24450.
 
-### 042. La guerra que se ganó un balde · puntaje 0.065
+### 042. La guerra que se ganó un balde · puntaje 0.062
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -111,7 +111,7 @@
 - Mundo (lugar de papel): una sola llanura verde de papel (Emilia) con un camino de tierra: de izquierda a derecha, el poeta en Módena (x 0) → la torre Ghirlandina con casitas (600) → la loma con el castillo de Monteveglio (1450) → el campo de Zappolino (1900) → el pozo (2050) → la muralla de Bolonia con su puerta y las dos torres (2900). Colinas lejanas con parallax, nubes y sol de papel.
 - Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
 
-### 054. Las palomas que iban a guiar bombas · puntaje 0.023
+### 054. Las palomas que iban a guiar bombas · puntaje 0.022
 - Palancas:
   Modo: explorar · Pruebas: narrador, subtitulos, portada_titular
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
@@ -133,25 +133,23 @@
 - Portada (escena y titular): el clímax (32.7 s, sin subtítulos): la punta de la bomba en corte con las tres palomas en sus compartimentos, la tercera triste y su pantallita roja, la puerta SALIDA; placas «¿UNA BOMBA MANEJADA» (amarilla) y «POR PALOMAS?» (tinta): PRUEBA «solo pregunta». portada_ms 32700.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 5 piezas · mejor «047. La presa que salió vestida de su hija» (0.768) · peor «014. El jefe que volvió en 11 días» (0.176)
-- historia absurda: 5 piezas · mejor «010. El pollo que vivió sin cabeza» (0.353) · peor «042. La guerra que se ganó un balde» (0.065)
-- persona increíble: 7 piezas · mejor «033. Los cinco misiles que no existían» (0.764) · peor «039. El hombre que se nombró emperador» (0.185)
-- error de millones: 6 piezas · mejor «020. El dedo que costó millones» (0.746) · peor «035. El socio que vendió Apple por 800 dólares» (0.21)
-- golpe/estafa: 8 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.87) · peor «037. El zapatero que se hizo capitán» (0.415)
-- política: 6 piezas · mejor «029. El presidente al que declararon loco» (0.743) · peor «017. El hombre que fue presidente 45 minutos» (0.322)
-- crimen: 6 piezas · mejor «032. El preso que se fue por la ducha» (0.658) · peor «041. Los abuelos que vaciaron una bóveda» (0.218)
-- inventos y ciencia: 6 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.962) · peor «054. Las palomas que iban a guiar bombas» (0.023)
-- latinoamérica: 5 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.741) · peor «036. El partido que acabó en guerra» (0.314)
+- noticia/tendencia: 5 piezas · mejor «047. La presa que salió vestida de su hija» (0.772) · peor «014. El jefe que volvió en 11 días» (0.172)
+- historia absurda: 5 piezas · mejor «010. El pollo que vivió sin cabeza» (0.348) · peor «042. La guerra que se ganó un balde» (0.062)
+- persona increíble: 8 piezas · mejor «033. Los cinco misiles que no existían» (0.765) · peor «059. El oso que fue soldado» (0.116)
+- error de millones: 6 piezas · mejor «020. El dedo que costó millones» (0.732) · peor «035. El socio que vendió Apple por 800 dólares» (0.21)
+- golpe/estafa: 8 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.867) · peor «037. El zapatero que se hizo capitán» (0.407)
+- política: 7 piezas · mejor «029. El presidente al que declararon loco» (0.74) · peor «017. El hombre que fue presidente 45 minutos» (0.321)
+- crimen: 7 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.712) · peor «041. Los abuelos que vaciaron una bóveda» (0.216)
+- inventos y ciencia: 6 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.963) · peor «054. Las palomas que iban a guiar bombas» (0.022)
+- latinoamérica: 6 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.754) · peor «036. El partido que acabó en guerra» (0.308)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 062. El barco que subieron por un cerro
+- 061. El hombre que voló en una silla de jardín
 - 063. El plato sucio que salvó millones
 - 060. El buque que se hundió en su estreno
 - 057. El gigante falso que tuvo copia pirata
-- 059. El oso que fue soldado
-- 056. La elección con más votos que votantes
-- 058. La empresa que cavó hasta el Banco Central
-- 055. El bebé que nació para reclamar la Antártida
