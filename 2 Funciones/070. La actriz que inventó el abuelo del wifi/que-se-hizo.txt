@@ -1,0 +1,95 @@
+QUÉ SE HIZO · 070. La actriz que inventó el abuelo del wifi
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 070
+Título: La actriz que inventó el abuelo del wifi
+Nombre en el panel: 070. La actriz que inventó el abuelo del wifi
+Creado: 2026-12-16 (tarea 2 de la PC, arrancó 9:31 porque la PC despertó tarde; con adelanto: es el video 1 del 18/12/2026)
+Hora programada: __HORA__
+Duración (s): 50.0 (voz 48.8)
+Tipo: inventos y ciencia
+Tema en una frase: Hedy Lamarr (Viena 1914 - Florida 2000), a la que Hollywood vendía como «la mujer más linda del mundo», se casó en 1933 con un vendedor de armas austríaco (Fritz Mandl; en sus cenas se hablaba de armas), se escapó en 1937 y, de noche, inventó con el compositor George Antheil un sistema para que no se pudiera interferir la guía de un torpedo: la señal salta de frecuencia en frecuencia, sincronizada como el rollo de una pianola. Patente US 2.292.387 (11/08/1942, a nombre de Hedy Kiesler Markey). La Marina no la usó; a ella la pusieron a vender bonos de guerra. Una tecnología así se usó desde 1962 (barcos del bloqueo a Cuba) y el salto de frecuencias es antepasado del wifi y el Bluetooth. Ni ella ni Antheil cobraron por el invento.
+Por qué debería enganchar: el «¿en serio?» está en la primera frase (lo que tienes en el bolsillo lo inventó una estrella de cine), el objeto de hoy (el celular) se ve desde el primer segundo, y el cierre le da la vuelta al que mira (lo estás usando ahora para ver esto).
+Fuentes: 1) National Geographic, «Who was Hedy Lamarr? The Hollywood star who helped invent Wi-Fi»  2) Wikipedia, «Hedy Lamarr» (consultadas 16/12/2026). Apoyo: National Archives, blog Prologue (26/05/2020: la patente y su uso en los 60, cerca de la crisis de los misiles), Scientific American («Hop, Skip and a Jump»), National Inventors Hall of Fame vía National Geographic («never profited from their invention during their lifetime»).
+Datos con cuidado: «la venden como la mujer más linda del mundo» = la publicidad del estudio (Louis B. Mayer), no un juicio. No se nombra a Mandl en pantalla (solo «un vendedor de armas», como dicen las dos fuentes). «Abuela del wifi»: el salto de frecuencias no lo inventó ella sola (hay antecedentes de Tesla y de la I Guerra), pero su patente es la que las fuentes señalan como antepasada del wifi, el Bluetooth y el GPS. «La guarda en un cajón»: la Marina no la adoptó en la guerra (NG, Wikipedia). «Cobró nada»: Hall of Fame vía NG. No se mencionan su película de 1933 ni los besos por bonos (nada sexual). Nadie dice frases inventadas.
+
+== TEXTO ==
+Primera palabra: Tú
+Gancho (primera frase, literal): «Tú tienes en el bolsillo... algo que inventó una estrella de cine.»
+Tipo de gancho: dato imposible
+Estructura: gancho: primer plano de la cara de Hedy; en «bolsillo» la cámara se abre y sube el celular de papel con el wifi al lado; estrellitas en «estrella» (0-4.6 s) · zoom rápido por el ícono del wifi a VIENA 1933: salón, mesa larga, el esposo sube en «casa», cajas ARMAS en la mesa en «armas» (4.6-9.6 s) · «cenas»: llegan dos invitados de uniforme, las cajas se van, torpedos de papel flotan sobre la mesa en «torpedos»; en «escucha» la cámara se acerca a la cara de Hedy, que pone ojos grandes y le llegan ondas amarillas (9.6-12.5 s) · zoom rápido por su oreja a HOLLYWOOD: llega con su maleta, su foto real se levanta en «Hollywood», en «venden» la cámara va a la pantalla del cine y pasa el clip de Algiers (1938); sello «N.º 1 · LA MÁS LINDA» en «linda» (12.5-16.4 s) · zoom rápido por la pantalla al TALLER de noche: en «inventa» se le prende un foco; en «pianista» sube Antheil al lado de la pianola; en «torpedo» aparece la pizarra de CANALES con un torpedo; en «señal… salta» una línea amarilla salta de canal en canal; en «teclas» se prenden las teclas (16.4-27 s) · «Mil novecientos cuarenta y dos»: la patente real se levanta y en «Patente» le cae el sello PATENTE · 11 DE AGOSTO DE 1942 (27-30.3 s) · zoom rápido por la patente a la MARINA DE EE. UU.: el oficial (ceño), la hoja PATENTE vuela al cajón, el cajón se cierra en «cajón» y sello ARCHIVADO; en «bonos» se despliega EL DIARIO «¡COMPRE BONOS DE GUERRA!» con el clip del tren de 1942 y Hedy triste al lado (30.3-34 s) · zoom rápido por el diario a CUBA 1962: el mar, diario «BLOQUEO A CUBA» con el clip de Pathé, tres barcos de papel en «barcos» (34-39.3 s) · zoom rápido de vuelta al celular: el wifi se pone amarillo y late en «abuela», letras WI-FI (39.3-40.6 s) · «¿Cuánto cobró Hedy?» acercamiento a ella, triste con una lágrima; sello «$ 0 · COBRÓ» en «Nada» (40.6-42.5 s) · cierre: la cámara va a la pantalla del celular, que ahora muestra la foto de Hedy con una barra de video que avanza (este video) (42.5-45.7 s) · llamado: en «like» sale un corazón rojo en la pantalla (45.9-50 s)
+Desarrollo (cómo se cuenta): cronológico (Viena → Hollywood → la idea → patente → Marina → 1962 → hoy)
+Giros (cuántos y cuáles): 1 · la Marina guarda la patente en un cajón y a ella la ponen a vender bonos (y no cobra nada)
+Narrador en: tercera persona (el gancho y el cierre hablan de «tú»)
+Personajes que hablan: NARRADOR (solo)
+Cierre (estilo): ironía
+Frase de cierre (literal): «Y tú la estás usando ahora mismo para ver este video.» + llamado «Dale like... que a Hedy nunca le pagaron.»
+Palabras totales: 146
+Emociones usadas en la voz: misterio, tension, confidencial, tension, asombro, solemne, indignado, asombro, resignado, cierre, confidencial
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de suelo de madera de papel, de izquierda a derecha: el CELULAR de hoy (cielo celeste, Hedy y un celular gigante de papel con el wifi) → el SALÓN de Viena (pared en corte con rayas color crema, ventana con cortinas granate, lámpara de araña, mesa larga con platos y vela, letrero VIENA 1933) → el CINE de Hollywood (pared morada, marquesina roja con focos que titilan y HOLLYWOOD en Rye, pantalla con cortinas rojas) → el TALLER de noche (el cielo se hace azul oscuro, pared azul, ventana con luna, pizarra verde de CANALES, piano vertical con rollo de pianola) → la oficina de la MARINA (pared gris celeste, ancla, escritorio con cajón, letrero MARINA DE EE. UU.) → el MAR de Cuba (agua azul con olas, letrero CUBA 1962, barcos grises). Al final se vuelve al celular.
+Lugares y cómo se entra a cada uno: ZOOM RÁPIDO (prueba): en los últimos 0,28 s de un lugar la cámara se mete de golpe (×4,2) en un objeto del centro y sale del otro lado (0,3 s), con 28 líneas de velocidad de papel: por el ícono del wifi → Viena; por la oreja de Hedy → Hollywood; por la pantalla del cine → taller; por la patente → Marina; por el diario de los bonos → Cuba; por el diario de Cuba → el celular. Dentro de cada lugar, paneos suaves de 0,6 s.
+Personajes dibujados (y a quién se parecen): Hedy Lamarr parecida a sus fotos de 1938-1940 (pelo oscuro ondulado con raya al medio hasta los hombros, cejas arqueadas con pestañas, labios rojos, collar de perlas; vestido granate, azul, naranja con maleta o lila según el lugar; triste con lágrima en la Marina y en «Nada»). El esposo (sin nombre en pantalla), pelo negro engominado, traje gris oscuro y corbata granate, sonriente. Dos invitados de uniforme verde (uno con bigote gris). George Antheil parecido a su foto de los años 20 (pelo rubio con flequillo, traje café, corbata azul). Oficial de la Marina (gorra blanca, uniforme azul con botones dorados, ceño fruncido).
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · retrato de Hedy Lamarr 1940 (MGM, Clarence Bull, Wikimedia Commons «Hedy lamarr - 1940.jpg», dominio público) se levanta en «Hollywood» (~13.3 s) y vuelve dentro de la pantalla del celular al final (42.5-50 s) · la patente US 2.292.387 (Wikimedia Commons «Lamarr patent.png», Oficina de Patentes de EE. UU., dominio público) se levanta en «Mil» (~27 s), con sello en «Patente».
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3, todos por «diario o pantalla» (base) · Hedy sonriendo con su collar de perlas en el tráiler de «Algiers» (1938, United Artists; YouTube vGFFItr9_8I, The Film Detective, desde 72.8 s, 56 cuadros ≈1,9 s y queda en el último) en la PANTALLA del cine, ~13.6-16.4 s, fuente «Video: Algiers (1938) · United Artists» · el tren «I BUY WAR BONDS» de 1942 (YouTube QjonYqZoLN0, PublicDomainFootage, 33-36 s; trae la marca de agua de ese sitio) como foto de EL DIARIO, ~32.6-34 s · un barco soviético visto desde un avión de la Marina (British Pathé, «U.S. Checks Vessels Outbound With Missiles», 1962, YouTube Aqrrm_PwLnM, 33.8-36.8 s) en el diario BLOQUEO A CUBA, ~34.1-37 s.
+Subtítulos (estilo, tamaño, posición): Lilita One 84 px, hasta 3 palabras, la que suena en amarillo #ffd23f, borde tinta, y=1580, sin «...», «:», «*» ni coma o punto final.
+Música (cuál y a qué volumen): chistosa.mp3 (Pixabay, la de siempre de la base) al 45 % (alta, base) con sidechain a la voz, desde el segundo 0, se apaga en los últimos 2 s.
+Efectos de sonido (cuántos y en qué palabras): 6 (pocos, base) · papel-despliega al empezar, whoosh-corto al zoom a Viena, carton-pone en «Patente» (sello), golpe-seco en «cajón», carton-pone en «Nada» (sello $0), pop en «like». Los otros zooms van sin efecto. Sin braam ni golpes al final.
+Audio original de los clips: no (base).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): 16 planos en 50 s (cada ~3 s); la cámara siempre se mueve (cada plano se acerca un 7 % y corre 40 px, más un vaivén suave); zoom rápido entre lugares, paneos dentro del lugar.
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara de Hedy (labios rojos, perlas) que respira; en «bolsillo» (~0.9 s) la cámara se abre y sube el celular.
+Portada (escena y titular): __PORTADA__
+Texto de la publicación: «Inventó la abuela del wifi y cobró 0 dólares: Hedy Lamarr, estrella de Hollywood, 1942.» (88 caracteres; es el título de YouTube; texto «cifra», base) + «Fuentes: National Geographic «Who was Hedy Lamarr?» · Wikipedia «Hedy Lamarr»» + #HedyLamarr #inventos #historiasreales #wifi #esenserio
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: nuevo · Pruebas: portada_titular, llamado, transicion
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
+Texto: Tipo de gancho: dato imposible · Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 1 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · ★ Llamado al público: pide like
+Edición y sonido: ★ Transición: zoom rápido · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: alta (≈45 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el gancho · ★ Titular de portada: cifra gigante · Texto de la publicación: cifra
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: nuevo (3 pruebas + una idea que nunca se hizo)
+Lo que se repitió de los ganadores (y de cuál): la BASE entera: gancho «dato imposible» con «Tú» (como 059-068), cronológico (fijo), 1 giro, solo narrador (fijo), cierre «ironía» (como el 007, el que más gana en frase final), 4-5 reales (fijo: 2 fotos + 3 clips), lo real entra por pantalla o diario (como 009, el primer ganador, y 067), sello o cifra en cada giro (PATENTE, ARCHIVADO, 1962, $0), primer plano de la cara, música chistosa alta, efectos pocos (6), sin audio real, 40-50 s, voz rápida a 1.07, portada en el gancho. Del 009 (ganador 1, también inventos y ciencia, también EE. UU.) se copió la forma: un inventor con un giro indignante y un remate que da vuelta todo; del 004 (ganador 2) el documento oficial (aquí la patente de verdad) como objeto clave. Del 042 y 054 (los peores) se evitó: escenas lentas sin cifra y narrador en primera persona.
+Lo nuevo que se probó en este video:
+- transicion · destello → zoom rápido · lo menos probado del grupo B (1 vez): la cámara se mete de golpe en un objeto (wifi, oreja, pantalla, patente, diarios) y sale en el lugar siguiente, con líneas de velocidad; que se note: 6 zooms en 50 s.
+- llamado · no → pide like · casi sin probar (2 veces): «Dale like... que a Hedy nunca le pagaron», atado a la historia (el like como pago simbólico), con un corazón que sale en el celular.
+- portada_titular · dos afirmaciones → cifra gigante · menos probado del grupo C: placa de abajo enorme con «$0».
+- novedad (idea nueva, no está en variables.json): el objeto de hoy abre y cierra el video: el celular de papel con el wifi está desde el segundo 1, la cámara entra al pasado por su ícono, y al final el celular muestra este mismo video (lo que tienes en la mano es el invento).
+Hipótesis (qué espero que pase): el celular del primer segundo y el cierre «lo estás usando ahora» suben la retención final y los compartidos (te nombra a ti); el zoom rápido mantiene el ritmo sin aburrir en 50 s; el like atado a «nunca le pagaron» sube los likes por video. Riesgo: 50 s con 6 lugares puede sentirse amontonado; la portada de «$0» sin contexto puede no explicar nada.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 070. La actriz que inventó el abuelo del wifi · Hedy Lamarr, Viena → Hollywood, 1933-1962
+# Fuentes: 1) National Geographic, «Who was Hedy Lamarr? The Hollywood star who helped invent Wi-Fi»  2) Wikipedia, «Hedy Lamarr» (consultada 16/12/2026). Apoyo: National Archives, blog Prologue (26/05/2020), Scientific American «Hop, Skip and a Jump».
+# Nadie habla con frases inventadas: solo el narrador. «La mujer más linda del mundo» era la publicidad del estudio (Louis B. Mayer). Nunca cobró: National Inventors Hall of Fame vía National Geographic.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Tú tienes en el bolsillo... algo que inventó una estrella de cine.
+NARRADOR [tension]: Viena, mil novecientos treinta y tres. Hedy Lamarr se casa con un vendedor de armas.
+NARRADOR [confidencial]: En sus cenas se habla de torpedos... y ella escucha todo.
+NARRADOR [tension]: Se escapa a Hollywood y la venden como la mujer más linda del mundo.
+NARRADOR [asombro]: Pero de noche, *inventa*. Con un pianista arma un sistema para que nadie desvíe un torpedo. La señal salta de canal en canal, como las teclas de una pianola.
+NARRADOR [solemne]: Mil novecientos cuarenta y dos. *Patente*.
+NARRADOR [indignado]: Y la Marina la guarda en un cajón. A ella la ponen a vender bonos de guerra.
+NARRADOR [asombro]: Veinte años después, la idea viaja en los barcos que rodean Cuba... y hoy es la abuela del wifi.
+NARRADOR [resignado]: ¿Cuánto cobró Hedy?... *Nada*.
+NARRADOR [cierre]: Y tú la estás usando ahora mismo para ver este video.
+NARRADOR [confidencial]: Dale like... que a Hedy nunca le pagaron.
+
+== CÓMO SE ARMÓ ==
+1. Historia: la tarea 2 del 16/12 (arrancó 9:31, la PC despertó tarde) recibió DIA 2026-12-18 VIDEO 1, así que armó hoy.md del 18/12 (inventos y ciencia · latinoamérica · historia absurda: Hedy Lamarr, la laguna de Guatavita, la oreja de Jenkins; reservas la ballena de Oregón y Roy Sullivan). Búsqueda de noticias de esta semana: nada confirmado por dos medios. ya_hecho: Lamarr, Guatavita y Jenkins, nuevos. Fuentes leídas con el agente web (NG, Wikipedia, National Archives). El laboratorio, con la carpeta, cambió el plan a modo «nuevo» (3 pruebas + novedad).
+2. Material: Wikimedia (API con pausas de 2-6 s; el buscador dio «too busy» una vez): retrato de 1940 y la patente; clips con yt-dlp a 480p y hojas de 1 cuadro por segundo para elegir el tramo; a fotogramas con ffmpeg fps=30 en clips/cine, clips/bonos2 (el primer corte de bonos salió en las puertas del tren, no en el cartel; se rehizo en bonos2) y clips/cuba.
+3. Voz: `voces.py . qwen rapido 1.07`; esperó la tarjeta (otra sesión hacía su voz) y salió en 48.8 s. Whisper volvió a amontonar los años en palabras: «mil novecientos treinta y tres» y «mil novecientos cuarenta y dos» se corrigieron a mano en tiempos-qwen.json mirando los silencios (silencedetect −35 dB): «Hedy» 7.27, «Mil» 27.1, «Patente» 29.6.
+4. Película: plantilla.html nueva sobre la base (se dejaron las utilidades, los subtítulos y el reloj): planos [desde, x, y, zoom, lugar] con zoom rápido cuando cambia el lugar; hedy() nueva; persona() con pelo liso/flequillo y gorra de marina; fotoPie() (foto que se levanta), clipEn() (clip dentro de pantalla o diario), sello(), letrero(). construir.py: 6 efectos, música chistosa al 45 %, sin audio de clips.
+5. Lo que se vio mal en los snapshots y se arregló (2 tandas): la lámpara quedaba detrás del letrero de Viena; torpedos e invitados cortados a la derecha; las cajas ARMAS tapaban la cara del esposo (ahora apiladas en la mesa, a la izquierda, y se van con la cena); la foto de Hedy quedaba detrás de la cortina del cine; el sello «N.º 1» tapaba la fuente del clip y el subtítulo del sello se salía de la caja (sello() ahora mide también el subtítulo); el final del clip de Algiers pasaba a los ojos de Charles Boyer (se cortó a 56 cuadros); la fuente de la patente se cortaba (se acortó).
+__RENDER__

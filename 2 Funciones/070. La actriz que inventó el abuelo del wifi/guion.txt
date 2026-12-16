@@ -1,0 +1,15 @@
+# 070. La actriz que inventó el abuelo del wifi · Hedy Lamarr, Viena → Hollywood, 1933-1962
+# Fuentes: 1) National Geographic, «Who was Hedy Lamarr? The Hollywood star who helped invent Wi-Fi»  2) Wikipedia, «Hedy Lamarr» (consultada 16/12/2026). Apoyo: National Archives, blog Prologue (26/05/2020), Scientific American «Hop, Skip and a Jump».
+# Nadie habla con frases inventadas: solo el narrador. «La mujer más linda del mundo» era la publicidad del estudio (Louis B. Mayer). Nunca cobró: National Inventors Hall of Fame vía National Geographic.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Tú tienes en el bolsillo... algo que inventó una estrella de cine.
+NARRADOR [tension]: Viena, mil novecientos treinta y tres. Hedy Lamarr se casa con un vendedor de armas.
+NARRADOR [confidencial]: En sus cenas se habla de torpedos... y ella escucha todo.
+NARRADOR [tension]: Se escapa a Hollywood y la venden como la mujer más linda del mundo.
+NARRADOR [asombro]: Pero de noche, *inventa*. Con un pianista arma un sistema para que nadie desvíe un torpedo. La señal salta de canal en canal, como las teclas de una pianola.
+NARRADOR [solemne]: Mil novecientos cuarenta y dos. *Patente*.
+NARRADOR [indignado]: Y la Marina la guarda en un cajón. A ella la ponen a vender bonos de guerra.
+NARRADOR [asombro]: Veinte años después, la idea viaja en los barcos que rodean Cuba... y hoy es la abuela del wifi.
+NARRADOR [resignado]: ¿Cuánto cobró Hedy?... *Nada*.
+NARRADOR [cierre]: Y tú la estás usando ahora mismo para ver este video.
+NARRADOR [confidencial]: Dale like... que a Hedy nunca le pagaron.

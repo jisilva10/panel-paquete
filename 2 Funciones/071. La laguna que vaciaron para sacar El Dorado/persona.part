@@ -1,0 +1,28 @@
+      // persona de papel genérica (granjero, soldados, el mayor)
+      function persona(c, o) {
+        forma(c, o.ropa, (p) => { p.moveTo(-120, 0); p.lineTo(-96, -265); p.quadraticCurveTo(0, -300, 96, -265); p.lineTo(120, 0); p.closePath(); });
+        if (o.botones) for (const s of [-1, 1]) forma(c, "#c9a24a", (p) => p.arc(s * 38, -200, 10, 0, 7), 3);
+        if (o.puño) { c.save(); c.translate(120, -230); c.rotate(-1.2 + Math.sin(Date.now() * 0) * 0); forma(c, o.ropa, (p) => p.roundRect(-20, -120 * o.puño, 40, 130 * o.puño, 16)); forma(c, o.cara, (p) => p.arc(0, -125 * o.puño, 30, 0, 7)); c.restore(); }
+        forma(c, o.cara, (p) => p.ellipse(0, -400, 120, 130, 0, 0, 7));
+        if (o.sombrero === "paja") {
+          forma(c, "#e9c46a", (p) => p.ellipse(0, -478, 185, 36, 0, 0, 7));
+          forma(c, "#e9c46a", (p) => { p.moveTo(-100, -478); p.quadraticCurveTo(-90, -590, 0, -590); p.quadraticCurveTo(90, -590, 100, -478); p.closePath(); });
+          forma(c, "#b3262f", (p) => p.rect(-102, -510, 204, 22), 3);
+        } else if (o.sombrero === "militar") {
+          forma(c, "#6e5a35", (p) => p.ellipse(0, -480, 190, 40, 0, 0, 7));
+          forma(c, "#7d6840", (p) => { p.moveTo(-108, -480); p.quadraticCurveTo(-100, -600, 0, -600); p.quadraticCurveTo(100, -600, 108, -480); p.closePath(); });
+          forma(c, "#3b2d1c", (p) => p.rect(-110, -510, 220, 26), 3);
+          forma(c, "#7d6840", (p) => { p.moveTo(108, -490); p.quadraticCurveTo(170, -560, 160, -600); p.quadraticCurveTo(120, -540, 70, -500); p.closePath(); });
+        }
+        const sorpresa = o.sorpresa || 0, triste = o.triste || 0;
+        for (const s of [-1, 1]) {
+          forma(c, "#fff", (p) => p.ellipse(s * 44, -420, 27 + sorpresa * 9, (triste ? 18 : 29) + sorpresa * 12, 0, 0, 7), 4);
+          c.fillStyle = INK; c.beginPath(); c.arc(s * 44 + (o.mira || 0) * 8, triste ? -414 : -418, 12 - sorpresa * 3, 0, 7); c.fill();
+        }
+        if (o.ceño) { c.lineWidth = 10; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 82, -470 + 6 * (1 - o.ceño)); c.lineTo(s * 16, -450 + 10 * (1 - o.ceño) - 14 * o.ceño * 0); c.stroke(); } }
+        if (triste) { c.lineWidth = 9; for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * 80, -448); c.lineTo(s * 16, -468); c.stroke(); } forma(c, "#9fd3f0", (p) => { p.moveTo(104, -470); p.quadraticCurveTo(124, -432, 104, -420); p.quadraticCurveTo(84, -432, 104, -470); }, 3); }
+        forma(c, "#e49a72", (p) => p.ellipse(0, -362, 32, 27, 0, 0, 7));
+        const ab = 8 + (o.boca || 0) * 60 + sorpresa * 30;
+        forma(c, "#5a1a22", (p) => p.ellipse(0, -300 + ab * 0.25, 42, ab * 0.5, 0, 0, 7));
+        if (o.bigote) forma(c, o.bigote, (p) => { p.moveTo(0, -336); p.bezierCurveTo(-70, -368, -130, -318, -120, -288); p.bezierCurveTo(-80, -316, -40, -312, 0, -320); p.bezierCurveTo(40, -312, 80, -316, 120, -288); p.bezierCurveTo(130, -318, 70, -368, 0, -336); });
+      }

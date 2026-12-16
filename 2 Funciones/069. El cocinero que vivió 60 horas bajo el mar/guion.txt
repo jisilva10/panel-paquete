@@ -1,5 +1,14 @@
-# 069. El cocinero que vivió 60 horas bajo el mar
-# Fuentes: 1) …  2) …
-# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
-# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
-NARRADOR [misterio]: …
+# 069. El cocinero que vivió 60 horas bajo el mar · Harrison Okene y el remolcador Jascon-4 · golfo de Guinea, frente a Nigeria · 26 de mayo de 2013
+# Fuentes: 1) Wikipedia, «Aquanaut» → sección «Accidental aquanaut» (Harrison Okene; consultada 16/12/2026): 26/05/2013, el remolcador Jascon-4 se da vuelta por mar bravo junto a una plataforma de Chevron frente a Nigeria y queda boca abajo a 30 m; mueren once tripulantes; Okene llega a tientas a la oficina del ingeniero, con una bolsa de aire de 1,2 m; sobrevive unas 60 horas; lo encuentran tres buzos sudafricanos que buscaban cuerpos; luego se hace buzo comercial y dice que trabajó para la misma empresa que lo rescató.
+#           2) ExplorersWeb, «Great Survival Stories: Harrison Okene, the Accidental Aquanaut» (05/03/2021): «It was around 5 am and I was on the toilet»; 12 hombres, solo él vive; en calzoncillos, a oscuras, con frío; 30 m, a 32 km de la costa; más de 60 horas; le toca el brazo a un buzo; dos días en cámara de descompresión; buzo certificado en 2015, y el diploma se lo entrega el buzo que lo encontró.
+#           Clips: Associated Press, «Raw: Divers Find Man Alive in Sunken Tugboat» (YouTube ArWGILmKCqE, imágenes cortesía de DCN Diving).
+# Narra en primera persona la BURBUJA de aire (un objeto: puede hablar). Okene, los buzos y la empresa no dicen frases inventadas.
+NARRADOR [misterio]: Tú ves una burbuja de aire... pero yo mantuve vivo a un hombre *sesenta horas* en el fondo del mar.
+NARRADOR [confidencial]: Nigeria, dos mil trece. Un remolcador trabaja en alta mar, y su cocinero, Harrison Okene, está en el baño.
+NARRADOR [tension]: Cerca de las cinco de la mañana, el mar lo da vuelta... y el barco se hunde boca abajo hasta los treinta metros.
+NARRADOR [triste]: Eran doce. Solo uno sigue vivo.
+NARRADOR [confidencial]: Harrison, en calzoncillos y a oscuras, avanza a tientas... y me encuentra a mí: un metro de aire atrapado en una oficina.
+NARRADOR [tension]: Frío, hambre, oscuridad. Un día... dos días.
+NARRADOR [asombro]: Al tercero llegan buzos a sacar los *cuerpos*. Y una mano le toca el brazo a uno.
+NARRADOR [asombro]: Estaba vivo.
+NARRADOR [cierre]: Dos años después, Harrison se graduó de buzo... y hoy baja al fondo del mar por trabajo.

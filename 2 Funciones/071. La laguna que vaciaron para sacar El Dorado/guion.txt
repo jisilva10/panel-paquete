@@ -1,0 +1,12 @@
+# 071. La laguna que vaciaron para sacar El Dorado · laguna de Guatavita (Sesquilé, Cundinamarca, Colombia) · ceremonia muisca → Sepúlveda (siglo XVI) → Contractors Ltd. (1904-1914)
+# Fuentes: 1) Wikipedia «El Dorado» (y «Lake Guatavita»): el nuevo zipa cubierto de polvo de oro, en una balsa, ofrendas de oro y esmeraldas; Antonio de Sepúlveda recibió licencia real para desaguarla (1562) y sacó oro y esmeraldas del barro; a comienzos del siglo XX una operación financiada por ingleses, con lo sacado enviado a Londres para exhibir y rematar.
+#           2) J. E. Ramírez, S.J., «La laguna de Guatavita», Boletín de la Sociedad Geográfica de Colombia n.º 107 (1975): Sepúlveda «capituló con la Majestad de Felipe II desaguar esta laguna», abrió el desaguadero que se ve hoy y sacó más de 12.000 pesos de las orillas; luego «se hundieron los lados en un tremendo derrumbe y las aguas resurgieron» (The Modern Traveller, 1825); en 1910 W. Cooper, de la compañía inglesa (Contractors Limited), la tenía desaguada con un túnel de 400 m y una docena de peones en el lodo; el oro hallado desde 1909 sumaba 500 libras; «al fin de cuentas las utilidades fueron menores de lo que invirtieron» (K. Romoli, 1944) y la guerra de 1914 terminó la empresa.
+#           Apoyo: BBC News Magazine, Jago Cooper, «El Dorado: The truth behind the myth» (2013): la ceremonia muisca en la laguna, el líder cubierto de polvo de oro y las ofrendas de oro y esmeraldas.
+# Nadie real habla: solo el narrador.
+NARRADOR [asombro]: Tú vacías una laguna entera para sacar el oro de El Dorado... y al final *pierdes* plata.
+NARRADOR [misterio]: Guatavita, en Colombia. El nuevo cacique muisca se cubría de polvo de oro, subía a una balsa... y al agua iban oro y esmeraldas.
+NARRADOR [burla]: Los españoles se volvieron locos. Antonio de Sepúlveda le abrió un *corte* a la montaña, bajó el agua y sacó oro de la orilla...
+NARRADOR [alarma]: hasta que las paredes se derrumbaron.
+NARRADOR [asombro]: En mil novecientos diez, una empresa inglesa por fin la dejó *seca*. Un túnel de cuatrocientos metros, y doce peones buscando en el barro.
+NARRADOR [burla]: ¿El gran tesoro? Unas quinientas libras esterlinas... y ganaron menos de lo que gastaron.
+NARRADOR [cierre]: Más de trescientos años cavando... y la laguna se volvió a llenar *sola*.
