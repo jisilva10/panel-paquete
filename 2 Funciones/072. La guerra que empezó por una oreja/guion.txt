@@ -1,0 +1,13 @@
+# 072. La guerra que empezó por una oreja · el Rebecca frente a La Habana (1731) → Londres (1738) → la guerra con España (1739-1748) → la caída de Walpole (1742)
+# Fuentes: 1) Wikipedia «War of Jenkins' Ear», «Robert Jenkins (master mariner)» y «Guerra del Asiento» (es): el 9/20 de abril de 1731 un guardacostas español (Juan de León Fandiño) aborda el Rebecca frente a La Habana; según la declaración de Jenkins (18/06/1731) le cortaron la oreja izquierda «but gave him the Piece of his Ear again»; en 1731 casi nadie le hizo caso; en 1738 la oposición a Walpole usó el caso; «no evidence» de que mostrara la oreja en un frasco ante los Comunes (se cuenta); guerra declarada en octubre de 1739; en 1741 una flota de 186 barcos ataca Cartagena de Indias y fracasa; en Londres se acuñaron medallas de la victoria antes de tiempo.
+#           2) EBSCO Research Starters «War of Jenkins's Ear» (Great Events from History): Fandiño corta la oreja izquierda (9/04/1731, frente a La Habana); en 1738 «is said to have» mostrado la oreja en vinagre a una comisión de los Comunes; Walpole no veía ventaja en la guerra; la guerra «brought about the fall of Robert Walpole».
+# Nadie real habla: solo el narrador. Cartagena no se nombra (el 18/12 ya salió Colombia con 071): «un puerto del Caribe».
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Robert Jenkins perdió una oreja... y ocho años después, esa oreja empezó una *guerra*.
+NARRADOR [misterio]: Mil setecientos treinta y uno, frente a La Habana. Unos guardacostas españoles suben a su barco buscando contrabando, le cortan la oreja izquierda... y se la *devuelven*.
+NARRADOR [burla]: Jenkins vuelve a Londres, se queja... y a nadie le importa.
+NARRADOR [misterio]: Siete años después, los rivales del primer ministro sacan la historia otra vez. Se cuenta que Jenkins llevó la oreja al Parlamento... en un *frasco*.
+NARRADOR [alarma]: En mil setecientos treinta y nueve, Gran Bretaña le declara la guerra a España.
+NARRADOR [asombro]: Mandan ciento ochenta y seis barcos contra un puerto del Caribe. En Londres hasta hacen *medallas* de la victoria...
+NARRADOR [burla]: y pierden.
+NARRADOR [cierre]: Y el primer ministro, que nunca quiso esa guerra, terminó perdiendo el *puesto* por ella.
