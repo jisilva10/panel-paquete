@@ -1,3 +1,28 @@
+# Hoy · 19/12/2026
+
+Las 3 historias del día, de 3 temas distintos (golpe/estafa · historia absurda · política). Tres lugares distintos (EE. UU. 1963, Tanganica/Tanzania 1962, Mar del Norte frente a Inglaterra 1967-1978).
+La armó la tarea 3 el 17/12 (la PC despertó a las 16:42; la tarea 1 tomó el video 3 del 18/12 —072, la oreja de Jenkins— a la vez, así que el laboratorio le dio a esta DIA 2026-12-19 VIDEO 1). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 mañana (~8:30), video 3 tarde (~15:30).
+Candidatas miradas: Tino De Angelis y los tanques de aceite que eran agua, la epidemia de risa de Tanganica, Sealand (el país en un fuerte del mar), Bélgica 541 días sin gobierno, la ballena que volaron con dinamita (Oregón), Roy Sullivan (7 rayos), Mars Climate Orbiter (millas contra metros), Harold Holt (ya salió: 008).
+
+## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · Los tanques de aceite que eran de agua
+- Tema: golpe/estafa (va ganando). Bayonne, Nueva Jersey, 1963: Tino De Angelis (Allied Crude Vegetable Oil) pide préstamos con recibos de aceite que no existe: decía tener más aceite que todo el país; los tanques eran agua de mar con un tubo escondido lleno de aceite donde los inspectores metían la sonda. Al abrir un tanque salió agua 12 días. Más de 150 millones perdidos; American Express se desploma (−43 %) y Warren Buffett compra sus acciones, que en dos años y medio casi se triplican.
+- Por qué: estafa de un segundo («tanques de agua»), giro final con un nombre que todos conocen.
+- Fuentes: 1) Wikipedia «Salad oil scandal»  2) Fortune, «Warren Buffett's investing strategy… American Express stock scandal» (22/09/2024).
+
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · La epidemia de risa
+- Tema: historia absurda. Kashasha, Tanganica (hoy Tanzania), 30 de enero de 1962: tres alumnas de un internado empiezan a reírse y no paran; se contagian 95 de 159, cierran la escuela, se pasa a los pueblos (217 en Nshamba), 14 escuelas cerradas y unas 1.000 personas en 18 meses. Histeria colectiva por estrés (la independencia recién llegada).
+- Ojo: no nombrar la escuela como misión ni entrar en religión; no burlarse de las chicas (es estrés, no locura).
+- Fuentes: 1) Wikipedia «Tanganyika laughter epidemic»  2) NPR / Radiolab «An epidemic of laughter» o Smithsonian (buscar).
+
+## #3 · VIDEO 3 · franja tarde (14-17, cerca de las 15:30) · El país que cabe en una plataforma
+- Tema: política. Paddy Roy Bates ocupa en 1967 un fuerte de la II Guerra en el mar del Norte, fuera de las aguas británicas, y lo declara el Principado de Sealand: constitución, bandera, himno, moneda y pasaportes; en 1968 un juez inglés dice que no tiene jurisdicción; en 1978 mercenarios alemanes y holandeses toman el fuerte y secuestran al hijo, Bates lo recupera en helicóptero y Alemania manda un diplomático a negociar.
+- Fuentes: 1) Wikipedia «Principality of Sealand»  2) BBC (obituario de Roy Bates, 2012) o The Guardian. Verificar lo del diplomático.
+
+## Reservas
+- error de millones · la sonda que se perdió por mezclar millas y metros (Mars Climate Orbiter, 1999, 125 millones) · Wikipedia + NASA. No con otra de EE. UU. el mismo día.
+- persona increíble · Roy Sullivan, el guardabosques al que le cayeron 7 rayos (Virginia, 1942-1977) · Wikipedia + Guinness. No con otra de EE. UU. el mismo día.
+
+---
 # Hoy · 18/12/2026
 
 Las 3 historias del día, de 3 temas distintos (inventos y ciencia · latinoamérica · historia absurda). Tres lugares distintos (Austria/EE. UU. 1937-1942, Colombia 1580-1910, Gran Bretaña/Caribe 1731-1739).
