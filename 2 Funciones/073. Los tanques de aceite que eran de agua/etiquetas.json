@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "golpe/estafa",
+ "epoca": "siglo XX",
+ "region": "EE. UU.",
+ "tono": "indignante",
  "gancho": "dato imposible",
  "primera_palabra": "pregunta",
  "desarrollo": "cronológico",
@@ -38,7 +38,8 @@
   "giros"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "un solo mundo de papel: puerto de Bayonne (tanques ALLIED) → banco → Wall Street (diario y pizarra AMEX) → tele de los 60; destellos para saltar a Wall Street y volver al tanque",
  "dia": "2026-12-19",
- "hora_sugerida": "12:00"
+ "hora_sugerida": "12:00",
+ "portada_ms": 4750
 }

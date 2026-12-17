@@ -22,7 +22,7 @@ lin = lambda q: [l for l in T['lineas'] if l['quien'] == q][0]
 # 6 efectos (pocos): whoosh-cine en los dos destellos, papel-despliega cuando sube la foto de De Angelis,
 # carton-pone en el sello AGUA DE MAR y en el $35 → $92, golpe-grave cuando se desploman las acciones.
 FX = [('papel-despliega', W('tino') - .25, .6), ('carton-pone', W('mar') - .05, .7), ('whoosh-cine', W('mas', 2) - .45, .6),
-      ('golpe-grave', W('desploman') - .05, .6), ('carton-pone', W('triple') - .05, .6), ('whoosh-cine', W('gracias') - .45, .55)]
+      ('golpe-grave', W('desploman') - .05, .6), ('carton-pone', W('valian') + .15, .6), ('whoosh-cine', W('gracias') - .45, .55)]
 dura = T['dura']
 h = open('plantilla.html', encoding='utf8').read().replace('__TIEMPOS__', json.dumps(T, ensure_ascii=False)).replace('__DURA__', str(dura))
 if 'sin-subs' in sys.argv:

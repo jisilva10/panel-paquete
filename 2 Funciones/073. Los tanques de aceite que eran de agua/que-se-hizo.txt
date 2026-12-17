@@ -45,7 +45,13 @@ El primer segundo (qué se ve y qué se mueve):
 Portada (escena y titular):
 Texto de la publicación:
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: texto_pub, giros
+Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
+Texto: Tipo de gancho: dato imposible · Primera palabra: pregunta · Cómo se desarrolla: cronológico · ★ Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: destello · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · ★ Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mediodía (11-13)
 
 == QUÉ SE PROBÓ ==
 Modo del laboratorio: (explorar | ganador | rival | nuevo)

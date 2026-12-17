@@ -59,7 +59,7 @@
 
       // ================= el mundo: el puerto de Bayonne → el banco → Wall Street → la tele de Buffett =================
       const GY = 1250;
-      const DEA = 560, TQ = 1150, BANCO = 1850, DIARIO = 3150, PIZARRA = 3740, BUF = 4060, TELE = 4440;
+      const DEA = 560, TQ = 1150, BANCO = 2120, DIARIO = 3150, PIZARRA = 3740, BUF = 4060, TELE = 4440;
       const carga = (src) => { const im = new Image(); im.src = src; return im; };
       const FOTO_TQ = carga("fotos/tanques_c.jpg"), FOTO_DEA = carga("fotos/deangelis.png");
       const CLIP_BOLSA = [], CLIP_BUF = [];
@@ -74,7 +74,7 @@
         M.cuando = W("cuando"); M.abren = W("abren"); M.sale2 = W("sale", 2); M.doce = W("doce"); M.dias = W("dias");
         M.mas = W("mas", 2); M.perdidos = W("perdidos"); M.acciones = W("acciones", 1); M.desploman = W("desploman");
         M.entonces = W("entonces"); M.compra = W("compra"); M.llamaba = W("llamaba"); M.warren = W("warren");
-        M.dos = W("dos"); M.triple = W("triple"); M.gracias = W("gracias"); M.fin = T.dura;
+        M.dos = W("dos"); M.valian = W("valian"); M.triple = W("triple"); M.gracias = W("gracias"); M.fin = T.dura;
         M.cut1 = M.mas - 0.12; M.cut2 = M.gracias - 0.1;                 // los dos destellos
         M.clip1 = M.perdidos - 0.6; M.clip2 = M.llamaba - 0.1;            // los dos clips (3,4 s cada uno)
       }
@@ -86,15 +86,15 @@
           [M.tanques + 0.2, 820, 900, 1.0], [M.agua - 0.2, 900, 880, 1.06],
           [M.nueva + 0.6, -90, 900, 0.95], [M.tino - 0.5, -70, 900, 1.0],
           [M.tino + 0.4, DEA, 930, 1.2], [M.todo - 0.3, 780, 860, 0.92], [M.unidos + 0.8, 800, 860, 0.95],
-          [M.bancos + 0.5, 1380, 900, 0.68], [M.inspector - 0.4, 1380, 900, 0.71],
+          [M.bancos + 0.5, 1560, 900, 0.6], [M.inspector - 0.4, 1560, 900, 0.62],
           [M.inspector + 0.4, TQ + 40, 700, 1.3], [M.aceite3 + 0.4, TQ + 40, 700, 1.32],
           [M.pero + 0.4, TQ, 850, 0.98], [M.cuando - 0.2, TQ, 850, 1.04],
           [M.abren + 0.3, TQ + 330, 880, 0.95], [M.cut1 - 0.01, TQ + 340, 880, 0.98],
           [M.cut1, DIARIO, 870, 1.12], [M.acciones - 0.3, DIARIO, 870, 1.18],
           [M.acciones + 0.6, PIZARRA, 860, 1.05], [M.desploman + 0.5, PIZARRA, 860, 1.12],
           [M.entonces + 0.8, 3900, 880, 0.9], [M.llamaba - 0.4, 3910, 880, 0.94],
-          [M.llamaba + 0.5, TELE, 860, 1.16], [M.dos + 0.9, TELE, 860, 1.2],
-          [M.triple - 0.3, PIZARRA + 60, 860, 1.05], [M.cut2 - 0.01, PIZARRA + 60, 860, 1.1],
+          [M.llamaba + 0.5, TELE, 860, 1.16], [M.dos + 0.6, TELE, 860, 1.2],
+          [M.valian + 0.1, PIZARRA + 60, 860, 1.05], [M.cut2 - 0.01, PIZARRA + 60, 860, 1.1],
           [M.cut2, TQ + 220, 880, 0.92], [M.fin, TQ + 230, 880, 1.0],
         ];
         let i = 0; while (i < K.length - 1 && t > K[i + 1][0]) i++;
@@ -233,7 +233,7 @@
           forma(g, "#3d86c4", (p) => p.ellipse(TQ + 470, GY + 160, 60 + 200 * prog(t, M.abren, M.dias + 1), 22, 0, 0, 7), 4);
           // calendario que corre del día 1 al 12
           const kc = eBack(prog(t, M.sale2 - 0.3, M.sale2 + 0.1));
-          if (kc > 0) { const n = Math.min(12, 1 + Math.floor(11 * prog(t, M.sale2, M.dias))); recorte(g, "cal" + n, 360, 400, 180, 200, (c) => { forma(c, "#fffaf0", (p) => p.rect(-150, -160, 300, 330), 5); forma(c, "#b3262f", (p) => p.rect(-150, -160, 300, 80), 5); c.font = "52px Lilita"; c.fillStyle = PAPEL; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("DÍA", 0, -118); c.font = "150px Bagel"; c.fillStyle = INK; c.fillText(String(n), 0, 50); }, TQ + 560, GY - 430, -0.05, kc * 0.95); }
+          if (kc > 0) { const n = Math.min(12, 1 + Math.floor(11 * prog(t, M.sale2, M.dias))); recorte(g, "cal" + n, 360, 400, 180, 200, (c) => { forma(c, "#fffaf0", (p) => p.rect(-150, -160, 300, 330), 5); forma(c, "#b3262f", (p) => p.rect(-150, -160, 300, 80), 5); c.font = "52px Lilita"; c.fillStyle = PAPEL; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("DÍA", 0, -118); c.font = "150px Bagel"; c.fillStyle = INK; c.fillText(String(n), 0, 50); }, TQ + 500, GY - 430, -0.05, kc * 0.95); }
         }
       }
       // ---------- De Angelis (títere) y su foto ----------
@@ -332,7 +332,7 @@
             c.font = "36px Lilita"; c.fillStyle = PAPEL; c.textAlign = "left"; c.fillText("$61", -270, yv(60) - 22);
           }, PIZARRA, GY + 170 + (1 - Math.min(1, kp)) * 900, 0, 1);
         }
-        sello(g, t, "s43", M.desploman - 0.05, M.dos + 0.6, PIZARRA + 10, GY - 650 + 0, "−43 %", "#b3262f", 120, 0.1);
+        sello(g, t, "s43", M.desploman - 0.05, M.valian + 0.1, PIZARRA + 10, GY - 650 + 0, "−43 %", "#b3262f", 120, 0.1);
         // Buffett joven
         const kb = eBack(prog(t, M.entonces - 0.1, M.entonces + 0.4));
         titere(g, "buf", { ...BUF_O, papel: t > M.compra - 0.1, sonrisa: t > M.compra ? 0.6 : 0 }, BUF, GY + 170, 0.95, kb, Math.sin(t * 1.4) * 0.03);
@@ -351,7 +351,7 @@
           }, TELE, GY + 170 + (1 - Math.min(1, kt)) * 900, 0, 1);
           if (kt >= 0.99) clipEn(g, t, CLIP_BUF, M.clip2, TELE - 250, GY + 170 - 860 + 192, 426, 320, true);
         }
-        sello(g, t, "s92", M.triple - 0.05, M.fin + 1, PIZARRA, GY - 950, "$35 → $92", "#2e6b3a", 96, -0.06);
+        sello(g, t, "s92", M.valian + 0.15, M.fin + 1, PIZARRA, GY - 950, "$35 → $92", "#2e6b3a", 96, -0.06);
       }
       // el clip dentro de un objeto del mundo (cuadro cargado más cercano si falta alguno)
       function clipEn(g, t, frames, t0, x, y, w, h, redondo) {
