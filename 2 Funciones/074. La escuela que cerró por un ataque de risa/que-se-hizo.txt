@@ -5,53 +5,62 @@ QUÉ SE HIZO · 074. La escuela que cerró por un ataque de risa
 Número: 074
 Título: La escuela que cerró por un ataque de risa
 Nombre en el panel: 074. La escuela que cerró por un ataque de risa
-Creado: 2026-12-17
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-17 (tarea 1 de la PC; la PC despertó a las 16:42 y las 3 tareas arrancaron juntas. El laboratorio le dio primero DIA 2026-12-18 VIDEO 3, pero la tarea 2 ya estaba haciendo ese lugar (072, la oreja de Jenkins: las dos reservas chocaron en reservas.txt); se le dejó el lugar y esta sesión volvió a reservar: DIA 2026-12-19 VIDEO 2, la #2 de hoy.md de la tarea 3)
+Hora programada: 2026-12-19 08:41 (Ecuador · sábado) · franja mañana (7-10), sugerida 08:30
+Duración (s): 48.8
+Tipo: historia absurda
+Tema en una frase: El 30 de enero de 1962, en un internado de chicas de Kashasha, cerca de Bukoba (Tanganica, hoy Tanzania), tres alumnas empiezan a reírse y no paran; se contagian 95 de 159 (a algunas les dura hasta 16 días); el 18 de marzo cierran la escuela y las mandan a sus casas, y la «epidemia» se va con ellas: 217 personas en el pueblo de Nshamba; al final más de 14 escuelas cerradas y unas 1.000 personas en 18 meses. No era alegría: risa, llanto, correr, inquietud; hoy se lo explica como histeria colectiva (enfermedad psicógena masiva) por estrés; «la risa no la causaba nada gracioso».
+Por qué debería enganchar: «cerraron una escuela porque nadie podía parar de reírse» se entiende en un segundo; el giro (cerrarla la contagió más) y el remate (no hubo ni un chiste). Historia absurda (el tema más flojo, 0,19): aquí hay gente haciendo algo imposible desde el primer segundo.
+Fuentes: 1) Wikipedia «Tanganyika laughter epidemic»  2) C. F. Hempelmann, «The laughter of the 1962 Tanganyika "laughter epidemic"», Humor 20-1 (2007), que reproduce el informe original de Rankin y Philip (Central African Journal of Medicine, 1963). Material: mapa del Departamento de Estado de EE. UU. (1965, dominio público, Wikimedia), foto «Bukoba beach» (Bugsinmyfood, 2021, CC BY-SA 4.0, Wikimedia), clip del lago Victoria de los años 60 (YouTube WGVv1wOqKjg, canal makumbuko, 4-7 s) y clip «Tanganyika Independent» (British Pathé 1961, YouTube JxQ46KycJhg, 79,6-82,3 s).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: ¿Y (pregunta)
+Gancho (primera frase, literal): «¿Y si cerraran tu escuela... porque nadie puede parar de reírse?»
+Tipo de gancho: dato imposible (en pregunta)
+Estructura: gancho en el aula: primer plano de la cara de una chica que aguanta la risa (×4,3), en «cerraran» la cámara se abre al INTERNADO entero y en «reírse» las cinco estallan, con los «JA» de papel (0-3,6 s) · destello → el televisor de papel con el lago Victoria de los 60 y el mapa de 1965 que se levanta con un círculo rojo en Bukoba (3,8-5,9 s) · baja el letrero ENERO 1962, la cámara entra a la pantalla: Tanganica 1961 (Pathé) (5,9-8,9 s) · destello → el aula: en «tres» se ríen tres y el pizarrón dice 3 / 159 (8,9-13,4 s) · se contagian: la cuenta sube a 95 / 159 y la fila de atrás también se ríe; el calendario «16 DÍAS» (13,5-17,5 s) · GIRO 1: sello CERRADA en el pizarrón y las chicas salen caminando al camión (17,6-21 s) · el camión las lleva por la orilla del lago y los «JA» vuelan a las chozas (21-23,5 s) · el pueblo: la foto de Bukoba se levanta, la gente también se ríe, placa «217 EN UN SOLO PUEBLO» (23,6-26,5 s) · la cámara se aleja a toda la orilla: 14 escuelitas en las colinas se tachan con X roja, placas «14 ESCUELAS CERRADAS» y «1.000 PERSONAS» (26,7-31,2 s) · GIRO 2: destello → el aula: «no era alegría», la risa se vuelve llanto con lágrimas, corren de un lado a otro, sello HISTERIA COLECTIVA (31,3-41,7 s) · GIRO 3 / cierre: quietas, con lágrimas, sello «0 CHISTES» en «chiste» (41,9-48,8 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 3 · cerrar la escuela la contagió más (se fue con ellas a los pueblos) · no era alegría: lloraban, corrían, era estrés (histeria colectiva) · no hubo ni un solo chiste
+Narrador en: tercera persona (el gancho le habla a «tu escuela»)
+Personajes que hablan: solo el narrador. Los títeres no hablan.
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «La epidemia de risa más famosa del mundo... y no hubo ni un solo chiste.»
+Palabras totales: 117
+Emociones usadas en la voz: misterio, asombro, alarma, burla, alarma, asombro, misterio, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola orilla del lago Victoria en 1962, de izquierda a derecha: el INTERNADO en corte (techo rojo con letrero Rye, pared verde clara, pizarrón, dos ventanas, fila de atrás de 7 chicas y fila de adelante de 5 con pupitres) → el camino de tierra con el camión verde → el televisor de papel en patas (con antena) → el pueblo (cuatro chozas de barro con techo de paja cónico y bananos). Detrás, colinas verdes y el lago con olitas, en parallax.
+Lugares y cómo se entra a cada uno: destello blanco con rayos amarillos en «Tanganica», «internado» y «alegría»; la cámara entra a la pantalla del televisor con zoom (×1,85); sigue al camión; en «final» se aleja hasta ver toda la orilla (×0,36). La cámara nunca está quieta (deriva lenta + empujón de zoom) y se sacude en «paran» y «histeria».
+Personajes dibujados (y a quién se parecen): alumnas sin nombre de 12-18 años con uniforme azul y cuello blanco, piel en cinco tonos de marrón, pelo corto o con dos moños; ojos cerrados (^ ^) y boca abierta cuando se ríen, cejas caídas y lágrimas cuando lloran. Gente del pueblo sin nombre con kangas de colores y pañuelos. No hay personas reales con nombre.
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · el mapa de la frontera Tanzania-Uganda del Departamento de Estado (1965) con un círculo rojo que se dibuja sobre Bukoba, se levanta en «África» (4,7-6,4 s) · la playa de Bukoba hoy (2021) se levanta en «pueblo» (23,4 s hasta el plano general).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2, mudos, en el TELEVISOR de papel (la prueba): 1) el lago Victoria con las colinas en los años 60 (película casera, makumbuko, 3,0 s del original, 3,7-6,6 s); 2) mujeres que aplauden en la independencia de Tanganica (British Pathé 1961, 2,7 s, 6,6-8,9 s; antes se ve un tramo de dos hombres caminando). Con rayas de tele vieja y la fuente chiquita abajo de la pantalla. Total reales: 4.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...», «:», «*» ni punto final.
+Música (cuál y a qué volumen): epica.mp3 desde el principio, al 20 %, se aparta de la voz (sidechain) y cae en los 2 s finales.
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-cine en los destellos de «Tanganica» e «internado», carton-pone con el sello CERRADA («cierran»), pop en «doscientas», golpe-grave con HISTERIA COLECTIVA, carton-pone con «0 CHISTES».
+Audio original de los clips: no (uno es película casera muda y el otro la narración de Pathé).
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): destello entre lugares (3) y zooms; planos nuevos cada 2-3 s.
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara de una alumna que aguanta la risa (se sacude), con dos compañeras a los lados y el pizarrón «1962» arriba; a los 0,2 s la cámara empieza a abrirse.
+Letreros: 1962 y 3 → 95 / 159 (tiza en el pizarrón), ENERO 1962, calendario 16 DÍAS, sello CERRADA, placas 217 EN UN SOLO PUEBLO, 14 ESCUELAS CERRADAS, 1.000 PERSONAS, sellos HISTERIA COLECTIVA y 0 CHISTES.
+Portada (escena y titular): el gancho (3,4 s): las cinco alumnas riéndose con los «JA» y el pizarrón 1962, sin subtítulos (index sin subs + hyperframes snapshot). Placas «NO PODÍAN PARAR DE REÍR» (amarilla) y «Y CERRARON 14 ESCUELAS» (tinta). portada_ms 3400.
+Texto de la publicación: «Cerraron 14 escuelas porque 1.000 personas no podían parar de reírse. Y no hubo ni un chiste.» (cifra, 95 caracteres; es el título de YouTube) + fuentes + #Tanzania #historiasreales #histeriacolectiva #enserio #risa
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: clip_entra
+Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: África/Oceanía · Tono: chistoso
+Texto: Tipo de gancho: dato imposible · Primera palabra: pregunta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: destello · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · ★ Cómo entra lo real: televisor · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador (al reservar, el plan era «rival» con giros 2 y texto «afirmación que intriga»; al crear la carpeta ya existía 073 y el laboratorio lo pasó a «ganador» con la prueba clip_entra: se siguió el etiquetas.json)
+Lo que se repitió de los ganadores (y de cuál): la base entera (dato imposible con primera palabra en pregunta, cronológico, 3 giros, cierre «dato que remata», destello, cámara siempre en movimiento, 4 reales, sello o cifra en cada giro, primer plano de la cara, música épica baja, pocos efectos, 40-50 s, rápido a 1.07, portada del gancho con dos afirmaciones, texto con cifra). De 009 (Midgley, 0,96): un solo lugar que se recorre y cifras que suben. De 004 (Lustig): cierre con un dato irónico. De 031 (los diarios de Hitler): una cuenta que sube en pantalla (3 → 95).
+Lo nuevo que se probó en este video:
+- clip_entra · diario o pantalla → televisor · solo 1 video con 48 h (0,77): lo real se ve en un televisor de papel parado en el mundo, con rayas de tele vieja, y la cámara entra a su pantalla.
+Novedad: las letras «JA» de papel que salen de cada chica y vuelan del camión a las chozas (la risa que se contagia se ve).
+Hipótesis (qué espero que pase): el televisor se lee como «esto es de verdad» igual que el diario; si la retención de IG pasa de ~45 % en el tramo del televisor (4-9 s), el televisor sirve tanto como el diario. Y una historia absurda con gente haciendo algo imposible en el primer segundo debería salir del fondo del tema (0,19).
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +68,24 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 074. La escuela que cerró por un ataque de risa · Kashasha, cerca de Bukoba (Tanganica, hoy Tanzania), 1962-1964
+# Fuentes: 1) Wikipedia «Tanganyika laughter epidemic» (consultada 17/12/2026): empieza el 30/01/1962 en un internado de chicas de Kashasha con tres alumnas; 95 de 159 afectadas; de unas horas a 16 días; la escuela cierra el 18/03/1962; se pasa a Nshamba (217 personas en 34 días), donde vivían varias de las chicas; 14 escuelas cerradas y unas 1.000 personas; risa y llanto, inquietud, desmayos; estrés (la independencia recién llegada, Hempelmann).
+#           2) Christian F. Hempelmann, «The laughter of the 1962 Tanganyika "laughter epidemic"», Humor 20-1 (2007), con el informe original de Rankin y Philip (Central African Journal of Medicine, 1963): mismas cifras (95/159, 217 en Nshamba, más de 14 escuelas, unas 1.000 personas); síntomas: risa, llanto, correr, inquietud; el patrón descarta un virus; «la risa no la causa nada gracioso»: histeria colectiva (enfermedad psicógena masiva).
+# Nadie real habla: solo el narrador. No se nombra a la escuela como misión (nada religioso) y no se burla de las chicas.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: ¿Y si cerraran tu escuela... porque nadie puede parar de *reírse*?
+NARRADOR [asombro]: Tanganica, África, enero de mil novecientos sesenta y dos. En un internado de chicas, tres alumnas empiezan a reírse... y no paran.
+NARRADOR [alarma]: Se contagian noventa y cinco de ciento cincuenta y nueve. A algunas les dura dieciséis días.
+NARRADOR [burla]: Así que cierran la escuela y mandan a todas a sus casas...
+NARRADOR [alarma]: y la risa se va *con ellas*. En un solo pueblo, doscientas diecisiete personas más.
+NARRADOR [asombro]: Al final, más de catorce escuelas cerradas y unas mil personas.
+NARRADOR [misterio]: Pero no era alegría. Se reían, lloraban, corrían... y no podían parar. Hoy se cree que era estrés... histeria colectiva.
+NARRADOR [cierre]: La epidemia de risa más famosa del mundo... y no hubo ni un solo *chiste*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #2 de hoy.md del 19/12 (la armó la tarea 3 mientras esta sesión esperaba). ya_hecho.py: Tanganica / Kashasha / epidemia de risa nuevos. Fuentes: Wikipedia (API) y el PDF de Hempelmann (argia.eus) leído con pypdf. Se descartó «demandaron a la escuela» (solo lo dice Wikipedia).
+2. Voz: esperó la tarjeta (la usaba la voz del 072); voces.py qwen rapido 1.07 → 47,6 s de voz, 48,8 con la cola. Tiempos de Whisper bien (el año no se amontonó). Ojo: tiempos-qwen.json está en cp1252, no en utf-8: abrirlo sin encoding (como la base).
+3. Plantilla nueva desde la base (cabeza, recorte, subtítulos y reloj de la base): internado en corte, chica() con risa/llanto/lágrimas, jaja() de letras que suben, televisor() con dos clips, mapa con círculo que se dibuja, camión, chozas y bananos, 14 escuelitas en las colinas, placas de cifras en pantalla, destello. construir.py con «sin-subs» para la portada.
+4. Revisión con snapshots: el primer plano no era tan cerca (×3,1 → ×4,3), el mapa salía cortado a la izquierda, ENERO 1962 tocaba el borde, «95 / 159» cortado con la cámara en el calendario, el camión tapaba la foto de Bukoba (se paró antes, en 2650), la fuente de la foto se salía del marco (se acortó) → arreglado.
+5. Render con -w 3 (bordes de trabajador en 16,3 y 32,5 s, fuera de los clips, el mapa y la foto: el problema del cuadro vacío del 071). 1 render: 48,8 s, −14,5 LUFS (loudnorm a −12,8), 0 cuadros vacíos (revisar_celeste), ffmpeg sin errores, 5 hojas de 1 cuadro por segundo revisadas.
+6. Programado con programar.mjs (comprimido 37 → 17 MB) para el sábado 19/12 a las 08:41.

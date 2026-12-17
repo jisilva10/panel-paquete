@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "historia absurda",
+ "epoca": "siglo XX",
+ "region": "África/Oceanía",
+ "tono": "chistoso",
  "gancho": "dato imposible",
  "primera_palabra": "pregunta",
  "desarrollo": "cronológico",
@@ -36,8 +36,9 @@
  "pruebas": [
   "clip_entra"
  ],
- "novedad": "",
- "edicion": "",
+ "novedad": "las letras «JA» de papel salen de cada chica que se ríe y vuelan del camión a las chozas: la risa se ve como algo que se contagia",
+ "edicion": "destello entre lugares (3: «Tanganica», «internado», «alegría»); cámara siempre en movimiento; lo real en un televisor de papel en el mundo (lago 60s → Tanganica 1961), mapa de 1965 y foto de Bukoba que se levantan; sellos y cifras: 3→95/159, 16 DÍAS, CERRADA, 217, 14 ESCUELAS, 1.000, HISTERIA COLECTIVA, 0 CHISTES",
  "dia": "2026-12-19",
- "hora_sugerida": "08:30"
+ "hora_sugerida": "08:30",
+ "portada_ms": 3400
 }
