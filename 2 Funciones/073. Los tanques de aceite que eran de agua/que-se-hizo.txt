@@ -5,45 +5,46 @@ QUÉ SE HIZO · 073. Los tanques de aceite que eran de agua
 Número: 073
 Título: Los tanques de aceite que eran de agua
 Nombre en el panel: 073. Los tanques de aceite que eran de agua
-Creado: 2026-12-17
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-17 (tarea programada «video 3», que corrió a las 16:42 porque la PC despertó tarde; primero recibió DIA 2026-12-18 VIDEO 3, pero otra sesión ya hacía ese lugar con la misma historia (072, Jenkins): se borró la carpeta repetida y el laboratorio le dio DIA 2026-12-19 VIDEO 1; armó hoy.md del 19/12)
+Hora programada: 2026-12-19 12:13 (Ecuador · sábado) · franja mediodía (11-13), sugerida 12:00
+Duración (s): 49.8
+Tipo: golpe/estafa
+Tema en una frase: El escándalo del aceite de ensalada (1963): Tino De Angelis (Allied Crude Vegetable Oil, Bayonne, Nueva Jersey) pidió préstamos contra tanques de aceite que en realidad eran agua de mar con un tubo escondido lleno de aceite donde el inspector metía la sonda; decía tener más aceite que todo el país; al abrir un tanque salió agua 12 días; más de 150 millones perdidos, la acción de American Express cayó 43 % y Warren Buffett la compró: dos años y medio después valía casi el triple ($35 → $92).
+Por qué debería enganchar: «le prestaron millones por tanques de agua» se entiende en un segundo; golpe/estafa va ganando (0,72); el segundo giro trae un nombre que todos conocen (Buffett).
+Fuentes: 1) Wikipedia «Salad oil scandal» (consultada 17/12/2026)  2) Fortune, «Warren Buffett's investing strategy … American Express stock scandal» (22/09/2024, fortune.com/2024/09/22/warren-buffett-investing-strategy-american-express-stock-scandal). Datos con cuidado: «más aceite que todo Estados Unidos» = Wikipedia (en un solo depósito, más aceite de soya y algodón que el país); «agua de mar» y «12 días» = Fortune; pérdidas: Wikipedia dice más de 180 M en préstamos, Fortune reclamos por más de 150 M → se dijo «más de ciento cincuenta»; «casi el triple» = de 35 (fondo, junio 1964) a 92 (dos años y medio después) según Fortune. De la condena de De Angelis no se habla.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: ¿Cómo (pregunta, la base)
+Gancho (primera frase, literal): «¿Cómo le prestas millones a un hombre por unos tanques de aceite... que estaban llenos de agua?»
+Tipo de gancho: dato imposible (dicho como pregunta)
+Estructura: gancho con primer plano de la cara de De Angelis (títere calvo de lentes gruesos), la cámara se abre en «millones» al tanque ALLIED; en «agua» el tanque se ve por dentro un instante y cae el sello AGUA (0-4,9 s) · letrero BAYONNE · NUEVA JERSEY · 1963 y la foto de los tanques de Bayonne hoy (5-9,6 s) · el títere baja y sube su foto real en «Tino»; sello «MÁS QUE / TODO EE. UU.» sobre el tanque (10-15,6 s) · plano abierto: billetes vuelan del BANCO al títere (16,2-18,5 s) · el inspector de sombrero sobre el tanque mete la sonda y sale amarilla (18,7-21,3 s) · GIRO 1: el tanque se vuelve transparente: agua de mar azul con peces, capa fina de aceite arriba y el tubo escondido lleno de aceite; sello AGUA DE MAR (21,4-27 s) · abren la llave, chorro y charco que crece, calendario DÍA 1→12 (27,2-30,5 s) · destello → Wall Street: EL DIARIO «$150 MILLONES ¡ERA AGUA!» con el clip de la bolsa (30,6-33,4 s) · pizarra AMEX: la línea cae y sello −43 % en «desploman» (33,4-36,9 s) · GIRO 2: entra Buffett joven (títere de lentes), le vuelan certificados AMEX en «compra» (36,9-41,3 s) · la tele de los 60 con Buffett de verdad (41,4-44 s) · la pizarra: la línea sube y sello $35 → $92 en «valían» (44-46,1 s) · destello → el tanque de agua con Buffett al lado sonriendo con sus acciones (46,2-49,8 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · (1) la sonda caía en un tubo escondido y el resto era agua de mar; (2) el que gana con el desastre es Warren Buffett
+Narrador en: tercera persona (el gancho en «tú» implícito: «le prestas»)
+Personajes que hablan: solo el narrador. Los títeres no hablan.
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Dos años y medio después, valían casi el triple... gracias a un tanque de agua.»
+Palabras totales: 124
+Emociones usadas en la voz: asombro, misterio, confidencial, burla, alarma, indignado, misterio, cierre
+Ritmo de la voz: rapido
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): uno solo, de izquierda a derecha: el puerto de Bayonne (suelo de tierra, mar y grúas al fondo, letrero 1963, dos tanques chicos y el grande ALLIED · ACEITE VEGETAL con escalera, escotilla arriba y llave roja abajo) → el BANCO de columnas → Wall Street (suelo gris, la fachada WALL STREET, edificios con ventanas al fondo, EL DIARIO en un poste, la pizarra verde AMEX) → la tele de madera de los 60.
+Lugares y cómo se entra a cada uno: la cámara siempre se mueve (deriva lenta + respiración de zoom); dentro del puerto, paneos de ≤1 s entre planos; dos destellos (blanco con rayos amarillos): al ir a Wall Street («Más», 30,5 s) y al volver al tanque («gracias», 46,2 s).
+Personajes dibujados (y a quién se parecen): Tino De Angelis (calvo con pelo gris a los lados, lentes negros gruesos, gordo, traje oscuro y corbata negra, como en su foto); el inspector (sin nombre: sombrero gris, saco gris, corbata roja); Warren Buffett joven (pelo oscuro corto, lentes negros, traje oscuro, como en la entrevista de los 60).
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · tanques de Bayonne hoy (Jim Henderson, Wikimedia Commons «Constable Hook tanks jeh.JPG», dominio público; recortada) se levanta en «Nueva Jersey» (5,8-9,7 s) · Tino De Angelis (Wikimedia Commons «Anthony "Tino" De Angelis.png», dominio público) sube en lugar del títere en «Tino» (9,8-15,3 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2, mudos, por «diario o pantalla» (base) · el piso de la Bolsa de Nueva York en 1962 (YouTube L1N92A7wzY0, Retrofootage/DVarchive, 12,3-15,7 s del original; trae su marca de agua) dentro de EL DIARIO, ~32,2-35,6 s (queda en el último cuadro hasta que el diario baja) · Warren Buffett joven hablando (YouTube cWMi5ZgDEh4, «Warren Buffett's First Ever Interview | 1962», Investor Archive, 20-23,4 s) en la pantalla de la tele, ~41,5-44,9 s. Total reales: 4.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...», «:» ni punto final.
+Música (cuál y a qué volumen): epica.mp3 desde el segundo 0, al 20 % (baja), se aparta de la voz (sidechain) y cae en los 2 s finales.
+Efectos de sonido (cuántos y en qué palabras): 6 · papel-despliega en «Tino» (sube la foto), carton-pone en «mar» (sello AGUA DE MAR), whoosh-cine en los dos destellos («Más», «gracias»), golpe-grave en «desploman», carton-pone en «valían» (sello $35 → $92).
+Audio original de los clips: no.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): planos nuevos cada 2-3 s; destello entre los dos mundos grandes.
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara de De Angelis (zoom ×3) que respira; en «millones» (0,9 s) la cámara se abre y aparece el tanque.
+Letreros: AGUA (gancho), BAYONNE NUEVA JERSEY 1963, MÁS QUE TODO EE. UU., AGUA DE MAR (giro 1), calendario DÍA 1→12, $150 MILLONES ¡ERA AGUA!, −43 %, $35 → $92 (giro 2).
+Portada (escena y titular): el gancho (4,75 s): De Angelis al lado del tanque visto por dentro (agua, peces, tubo de aceite) y el sello AGUA, sin subtítulos (index sin subs + hyperframes snapshot). Placas «PRESTARON MILLONES POR SU ACEITE» (amarilla) y «Y ERA AGUA DE MAR» (tinta). portada_ms 4750.
+Texto de la publicación: «Le prestaron millones por sus tanques de aceite… y adentro había agua de mar. / Lo que pasó después hizo rico a Warren Buffett.» (afirmación que intriga, 125 caracteres; la primera línea, 78, es el título de YouTube) + fuentes + #estafa #WarrenBuffett #historiasreales #enserio #historia
 
 == PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
 Modo: rival · Pruebas: texto_pub, giros
@@ -54,10 +55,12 @@ Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Veloc
 Publicación: Hora de subida: mediodía (11-13)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): la base entera del laboratorio (dato imposible abriendo con pregunta, cronológico, solo narrador, cierre que remata, destello, cámara siempre en movimiento, 4-5 reales por diario o pantalla, sello o cifra en cada giro, primer plano de la cara, épica baja, pocos efectos, 40-50 s, rápido a 1.07, portada del gancho con dos afirmaciones). De 004 (Lustig, la Torre Eiffel, 0,87): estafa con cifras en cada vuelta. De 009 (Midgley, 0,96): un solo lugar que cambia por dentro (el tanque que se vuelve transparente). De 031 (los diarios de Hitler): lo real dentro de un diario del mundo.
+Lo nuevo que se probó en este video:
+- giros · 3 o más → 2 · la rival más cercana: solo dos vueltas grandes (el tubo escondido con agua de mar; Buffett), sin giros chicos en medio.
+- texto_pub · cifra → afirmación que intriga · la rival más cercana: el texto no da números, promete lo de Buffett sin contarlo.
+Hipótesis (qué espero que pase): con 2 giros bien separados (21 s y 37 s) la retención no cae en el medio; si el video pasa el 0,56 medio de golpe/estafa sin la cifra en el texto, la afirmación que intriga vale lo mismo que la cifra. Riesgo: 49,8 s, al borde de 40-50.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -65,7 +68,26 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 073. Los tanques de aceite que eran de agua · Allied Crude Vegetable Oil, Bayonne (Nueva Jersey, EE. UU.), 1960-1963 → Warren Buffett y American Express (1964-1966)
+# Fuentes: 1) Wikipedia «Salad oil scandal» (consultada 17/12/2026): Tino De Angelis pidió préstamos con aceite que no existía; en 1963 decía tener en un solo depósito más aceite de soya y de algodón que todo el país; tanques con compartimentos escondidos, el mismo aceite contado varias veces y «the tanks were otherwise filled with water»; más de 180 millones de dólares perdidos; 51 instituciones; la acción de American Express cayó más de un tercio; De Angelis, 20 años de condena (salió en 1972).
+#           2) Fortune, «Warren Buffett's investing strategy … American Express stock scandal» (22/09/2024): los inspectores dejaban caer la sonda en una cámara de metal llena de aceite de soya «but the balance of the tank had water in it»; tubos con compartimentos falsos; al abrir un tanque «seawater poured out for 12 days»; reclamos por más de 150 millones; la acción bajó 43 % (de 61 a 35 dólares, 1964); Buffett puso en American Express la mayor inversión de su sociedad; dos años y medio después la acción valía 92 dólares.
+# Nadie real habla: solo el narrador.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cómo le prestas millones a un hombre por unos tanques de aceite... que estaban llenos de *agua*?
+NARRADOR [misterio]: Nueva Jersey, mil novecientos sesenta y tres. Tino De Angelis dice tener más aceite que todo Estados Unidos.
+NARRADOR [confidencial]: Los bancos le prestan contra sus tanques. El inspector mete la sonda... y sale aceite.
+NARRADOR [burla]: Pero la sonda caía en un tubo escondido, lleno de aceite. El resto del tanque era agua de *mar*.
+NARRADOR [alarma]: Cuando por fin abren uno, sale agua durante doce días.
+NARRADOR [indignado]: Más de ciento cincuenta millones de dólares perdidos... y las acciones de American Express se *desploman*.
+NARRADOR [misterio]: Entonces, un inversionista joven compra justo esas acciones. Se llamaba Warren *Buffett*.
+NARRADOR [cierre]: Dos años y medio después, valían casi el triple... gracias a un tanque de agua.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la corrida chocó con la tarea que ya hacía 072 (la oreja de Jenkins, la #3 del 18/12): el laboratorio le había dado a esta el mismo DIA/VIDEO (2026-12-18, 3) con segundos de diferencia. Se borró la carpeta 073 repetida (vacía) y se volvió a reservar: DIA 2026-12-19 VIDEO 1. Se armó hoy.md del 19/12 (De Angelis · la epidemia de risa · Sealand) y se hizo push. ya_hecho: De Angelis, Buffett, Bayonne nuevos.
+2. Fuentes: Wikipedia por la API; Fortune con curl (Britannica, Investopedia y Smithsonian no se pueden leer).
+3. Material: fotos por la API de Wikipedia (la búsqueda de Commons dio «too busy»); clips con yt-dlp a 480p, hojas de 1 cuadro por segundo para elegir el tramo, a fotogramas con ffmpeg fps=30 en clips/bolsa (recortado al centro 4:3) y clips/buffett.
+4. Voz: esperó a que otra sesión soltara la tarjeta; `voces.py . qwen rapido 1.07` → 48,6 s (49,8 con cola). Whisper juntó el año en «1960»: «novecientos», «sesenta», «y», «tres» se corrigieron a mano en tiempos-qwen.json (cp1252).
+5. Película: plantilla.html nueva (cabeza, subtítulos y reloj de la base): tanque() con corte (agua con peces, capa de aceite, tubo escondido) y cáscara que se vuelve transparente; persona() con calvo/pelo corto, lentes, fedora, panza y papel de acciones; fotoPie(), sello(), clipEn() (cuadro cargado más cercano), destello(). construir.py: épica al 20 %, 6 efectos, sin audio de clips, opción `sin-subs` para la portada.
+6. Revisiones: 1.ª tanda de snapshots: las nubes mostraban las líneas de cada óvalo, la foto de los tanques no bajaba y quedaba detrás de la de De Angelis, su fuente se cortaba, el banco salía cortado, el −43 % se montaba sobre el $35 → $92 y en el gancho el tanque no mostraba el agua → arreglado. 2.º render: el sello $35 → $92 duraba 0,25 s antes del destello y el calendario tapaba el banco → el sello pasa a «valían» (1,4 s) y el banco se corre a la derecha. 2 renders (-w 4: bordes en 12,4 · 24,9 · 37,4 s, fuera de los clips).
+7. Revisión final: 5 hojas de 1 cuadro por segundo + 2 hojas de los tramos con clips; revisar_celeste 1495 cuadros, 0 vacíos; ffmpeg sin errores; 49,83 s; −14,2 LUFS.
+8. Programado con el panel (primero --probar): sábado 19/12 12:13, IG + TT + YT.
