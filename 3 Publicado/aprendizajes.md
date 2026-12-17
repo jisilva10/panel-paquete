@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-17 (día 24 · lo escribió la tarea 1, que hace el video 3 del 18/12; la PC despertó a las 16:42)
+- 61 piezas con 48 h. Arriba siguen 009 Midgley 0,96, 004 Lustig 0,87 y 031 los diarios de Hitler 0,84. **060 el Vasa entra antepenúltimo (0,10)**: IG 163, retención 29 %, sin TikTok; juntó «final primero», primera palabra «tú», cuenta regresiva, cortes rápidos (1-2 s) y parallax: cortes rápidos quedan en 0,31 con 2 y cuenta regresiva en 0,43.
+- 063 Fleming queda en el medio (0,42; IG 624, retención 42 %, sin TikTok): 0-1 fotos reales baja de 0,85 a 0,63 con 2.
+- Lo que más sube en la base: cámara «siempre en movimiento» (0,62, va ganando), arranque «primer plano de la cara» (0,69), entrada por «diario o pantalla» (0,79 con 2), efectos pocos (0,70), texto «cifra» (0,61). Historia absurda sigue última (0,19): la de hoy (la oreja de Jenkins) tiene que arrancar con una persona haciendo algo loco (mostrar la oreja), no con un mapa.
+- Sigue faltando TikTok en casi todo lo de diciembre: los puntajes de 055-063 se apoyan en IG.
+
 ## 2026-12-16 (día 23 · lo escribió la tarea 1, que hace el video 2 del 18/12)
 - 58 piezas con 48 h. Empieza la fase «7 ganador · 2 rival · 1 nuevo». Arriba siguen 009 Midgley 0,96, 004 Lustig 0,87 y entra 031 los diarios de Hitler 0,84. Abajo: 054 las palomas 0,02, 042 el balde 0,06 y **059 el oso Wojtek 0,12** (IG 188, sin TikTok, narrador «tú» que es el oso).
 - **058 Fortaleza (crimen, 47,3 s, arranque con primer plano de la cara) es la mejor de crimen (0,71)**: TikTok 370, IG 1.334, YT 1.006. Primer plano de la cara al arrancar ya está en la base.

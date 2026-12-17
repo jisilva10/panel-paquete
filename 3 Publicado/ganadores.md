@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-16 09:33
+# Ganadores · 2026-12-17 16:44
 
-58 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
+61 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.963
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.962
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.867
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.87
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 031. Los diarios de Hitler que escribió un vendedor · puntaje 0.842
+### 031. Los diarios de Hitler que escribió un vendedor · puntaje 0.839
 - Palancas:
   Modo: explorar · Pruebas: portada_titular, giros, arranque
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -69,28 +69,28 @@
 
 ## Los que menos (evitar)
 
-### 059. El oso que fue soldado · puntaje 0.116
+### 060. El buque que se hundió en su estreno · puntaje 0.098
 - Palancas:
-  Modo: explorar · Pruebas: camara, velocidad, narrador
-  Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Europa · Tono: tierno
-  Texto: Tipo de gancho: final primero · Primera palabra: año o número · Cómo se desarrolla: final primero y vuelta atrás · Giros: 1 · ★ Narrador: segunda persona «tú» · Quién habla: narrador + frase real · Frase final: frase del protagonista · Llamado al público: pide seguir
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · ★ Cámara: zooms y sacudidas · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 30-40 s · Pausas de la voz: rapido · ★ Velocidad de la voz: 1.17 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: mañana (7-10)
-- Tipo: persona increíble
-- Tema en una frase: Wojtek, un oso que soldados polacos adoptaron de cachorro en Irán en 1942 y criaron con leche en una botella de vodka; para poder llevarlo en barco de Egipto a Italia en 1944 lo anotaron como soldado, con número y rango; la leyenda dice que cargó munición en Montecassino y la compañía lo puso en su escudo, pero Stanislaw Kroczak, jefe de pelotón de su compañía, escribió en sus memorias que eso fue una broma de los soldados a un periodista.
-- Duración (s): 37.7
-- Primera palabra: Mil (año: «Mil novecientos cuarenta y cuatro»)
-- Tipo de gancho: final primero (y en «tú»)
-- Estructura: gancho en el puerto de Egipto: Wojtek con gorra junto a un soldado, saluda y sube su libreta militar en «número»; zoom con sacudida en «oso» (0-6.8 s) · entra por la foto de la libreta → Irán 1942: el cachorro triste, la foto real en «criaron», la botella de vodka con leche en «leche» (6.9-11.9 s) · entra por la puerta de la carpa → película real de Wojtek jugando con los soldados (12.0-13.9 s) → la carpa de noche, duerme entre dos soldados; abre los ojos en «crees» (13.9-16.5 s) · entra por el farol → el puerto otra vez: el marinero con el cartel ANIMALES tachado; el oficial escribe WOJTEK en la lista y cae el sello SOLDADO (16.6-21.5 s) · entra por la puerta del barco → Montecassino bombardeado visto por binoculares (21.6-23.4 s) → el oso carga la caja MUNICIÓN bajo las explosiones (23.4-24.8 s) → se levanta el escudo real en «Hasta» (24.9-26.6 s) · GIRO, entra por el escudo → el viejo Kroczak escribe (26.6-29.5 s) → barrido al campamento: dos soldados se mueren de risa, el periodista apunta con los ojos enormes y el oso come una naranja (29.5-30.9 s) · Kroczak mira el cuadro, que cobra vida con la película real, y dice su frase (31.0-33.6 s) · llamado: el oso sale detrás del escritorio y saluda (33.8-37.7 s)
-- Narrador en: segunda persona «tú»: tú eres el oso (PRUEBA)
+  Modo: explorar · Pruebas: desarrollo, cortes, texto_pub
+  Historia: Tema: error de millones · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
+  Texto: Tipo de gancho: final primero · Primera palabra: tú · ★ Cómo se desarrolla: cuenta regresiva · Giros: 1 · Narrador: tercera persona · Quién habla: narrador + frase real · Frase final: frase del protagonista · Llamado al público: pide seguir
+  Edición y sonido: Transición: cámara entra por un objeto · ★ Cada cuánto cambia la imagen: rápido (1-2 s) · Cámara: parallax profundo · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 30-40 s · Pausas de la voz: rapido · Velocidad de la voz: 1.12 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · ★ Texto de la publicación: pregunta
+  Publicación: Hora de subida: tarde (14-17)
+- Tipo: error de millones
+- Tema en una frase: El Vasa, el barco de guerra más poderoso del rey Gustavo II Adolfo de Suecia, zarpó de Estocolmo el 10 de agosto de 1628 delante de una multitud y se hundió a unos 1.300 metros, en su primer viaje: el rey había pedido más cañones (quedó alto y angosto), en una prueba de estabilidad 30 marineros corrieron de lado a lado y el almirante la paró a la tercera vuelta porque se volcaba, y zarpó con las troneras abiertas para el saludo: una ráfaga lo tumbó y el agua entró por ahí. El rey, que desde Polonia mandaba carta tras carta para que zarpara ya, escribió que la causa fue «imprudencia y negligencia». Lo sacaron en 1961.
+- Duración (s): 39.9
+- Primera palabra: Tú
+- Tipo de gancho: final primero (en «tú»)
+- Estructura: gancho: puerto de Estocolmo, la multitud en el muelle, el barco navegando; letrero ESTOCOLMO 1628; foto real de la popa en «poderoso»; en «hunde» se tumba y se hunde con burbujas delante de la multitud (0-7 s) · rebobina: el barco vuelve al muelle y avanza dejando la línea amarilla «1.300 m» (7.1-9.8 s) · en «avisos» la cámara entra por una tronera (fundido) (9.8-10.9 s) · AVISO 3 (tarjeta): astillero, el rey y su retrato real, caen cañones y el barco crece alto y angosto; catalejo con el clip real del casco (1961) en «alto y angosto» (10.9-15.8 s) · AVISO 2: 12 marineros en cubierta corren de lado a lado y el barco se mece cada vez más; el almirante pita ¡PRIII! en «pararon» (15.5-21.6 s) · AVISO 1: la salida entre los acantilados; se abren las tapas rojas, salva de humo en «saludo», la nube del viento sopla en «ráfaga», el barco se tumba, el agua entra por las troneras de abajo y se va al fondo (21.7-28 s) · GIRO: Polonia, la tienda del rey, cartas que vuelan en «carta tras carta», escribe con la pluma, primer plano y dice su frase furioso (28-36 s) · llamado: la tele de 1961 en el muelle con el casco real saliendo del agua (36-39.9 s)
+- Narrador en: tercera persona (el gancho en «tú»)
 - Ritmo de la voz: rapido
 - Cierre (estilo): frase del protagonista
-- Frase de cierre (literal): «A pesar de todo... era solo un oso.» + llamado «Síguenos, que aquí todo es real.»
-- Mundo (lugar de papel): cinco lugares de papel: el PUERTO de Egipto (muelle, mar con olas que se mueven, ciudad de arena, barco gris A ITALIA con chimeneas rojas) · IRÁN (montañas ocres en dos capas, sol, carpa) · la CARPA de noche (lonas moradas, farol amarillo) · MONTECASSINO (el monasterio roto en la cima, explosiones de papel) · el CAMPAMENTO de la broma y, pegado a su derecha, el CUARTO de Kroczak (papel tapiz ladrillo, escritorio, cuadro).
-- Portada (escena y titular): el clímax (24.45 s): el oso con la caja MUNICIÓN, la explosión y el monasterio detrás, un soldado con los ojos enormes; placas «SOLDADO DEL EJÉRCITO POLACO» (amarilla) y «Y ERA UN OSO» (tinta). portada_ms 24450.
+- Frase de cierre (literal): «Imprudencia y negligencia.» (el rey) + llamado «Síguenos para más desastres de verdad.»
+- Mundo (lugar de papel): una franja continua de 1628, de izquierda a derecha: PUERTO de Estocolmo (muelle de madera con 11 personas de sombrero, ciudad de casas de colores y el castillo de las Tres Coronas en la capa media) → ASTILLERO (grúa de madera) → la SALIDA entre los acantilados de Södermalm → POLONIA (tierra ocre, cielo de atardecer, tiendas del campamento, la tienda azul y amarilla del rey con mesa). Parallax de 4 capas: nubes y sol (0,08), colinas azuladas (0,3), ciudad/acantilados/tiendas (0,6), el mundo (1).
+- Portada (escena y titular): el clímax (26,45 s, con cámara abierta fija y sin la tarjeta del 1): el barco tumbado por la nube del viento entre los acantilados; placas «EL BARCO MÁS PODEROSO» (amarilla) y «SE HUNDIÓ EN SU ESTRENO» (tinta). portada_ms 26450.
 
-### 042. La guerra que se ganó un balde · puntaje 0.062
+### 042. La guerra que se ganó un balde · puntaje 0.065
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -111,7 +111,7 @@
 - Mundo (lugar de papel): una sola llanura verde de papel (Emilia) con un camino de tierra: de izquierda a derecha, el poeta en Módena (x 0) → la torre Ghirlandina con casitas (600) → la loma con el castillo de Monteveglio (1450) → el campo de Zappolino (1900) → el pozo (2050) → la muralla de Bolonia con su puerta y las dos torres (2900). Colinas lejanas con parallax, nubes y sol de papel.
 - Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
 
-### 054. Las palomas que iban a guiar bombas · puntaje 0.022
+### 054. Las palomas que iban a guiar bombas · puntaje 0.02
 - Palancas:
   Modo: explorar · Pruebas: narrador, subtitulos, portada_titular
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
@@ -133,23 +133,25 @@
 - Portada (escena y titular): el clímax (32.7 s, sin subtítulos): la punta de la bomba en corte con las tres palomas en sus compartimentos, la tercera triste y su pantallita roja, la puerta SALIDA; placas «¿UNA BOMBA MANEJADA» (amarilla) y «POR PALOMAS?» (tinta): PRUEBA «solo pregunta». portada_ms 32700.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 5 piezas · mejor «047. La presa que salió vestida de su hija» (0.772) · peor «014. El jefe que volvió en 11 días» (0.172)
-- historia absurda: 5 piezas · mejor «010. El pollo que vivió sin cabeza» (0.348) · peor «042. La guerra que se ganó un balde» (0.062)
-- persona increíble: 8 piezas · mejor «033. Los cinco misiles que no existían» (0.765) · peor «059. El oso que fue soldado» (0.116)
-- error de millones: 6 piezas · mejor «020. El dedo que costó millones» (0.732) · peor «035. El socio que vendió Apple por 800 dólares» (0.21)
-- golpe/estafa: 8 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.867) · peor «037. El zapatero que se hizo capitán» (0.407)
-- política: 7 piezas · mejor «029. El presidente al que declararon loco» (0.74) · peor «017. El hombre que fue presidente 45 minutos» (0.321)
-- crimen: 7 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.712) · peor «041. Los abuelos que vaciaron una bóveda» (0.216)
-- inventos y ciencia: 6 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.963) · peor «054. Las palomas que iban a guiar bombas» (0.022)
-- latinoamérica: 6 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.754) · peor «036. El partido que acabó en guerra» (0.308)
+- noticia/tendencia: 5 piezas · mejor «047. La presa que salió vestida de su hija» (0.781) · peor «014. El jefe que volvió en 11 días» (0.169)
+- historia absurda: 5 piezas · mejor «010. El pollo que vivió sin cabeza» (0.344) · peor «042. La guerra que se ganó un balde» (0.065)
+- persona increíble: 8 piezas · mejor «033. Los cinco misiles que no existían» (0.774) · peor «059. El oso que fue soldado» (0.123)
+- error de millones: 7 piezas · mejor «020. El dedo que costó millones» (0.732) · peor «060. El buque que se hundió en su estreno» (0.098)
+- golpe/estafa: 9 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.87) · peor «037. El zapatero que se hizo capitán» (0.419)
+- política: 7 piezas · mejor «029. El presidente al que declararon loco» (0.739) · peor «017. El hombre que fue presidente 45 minutos» (0.335)
+- crimen: 7 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.716) · peor «041. Los abuelos que vaciaron una bóveda» (0.23)
+- inventos y ciencia: 7 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.962) · peor «054. Las palomas que iban a guiar bombas» (0.02)
+- latinoamérica: 6 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.762) · peor «036. El partido que acabó en guerra» (0.316)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 069. El cocinero que vivió 60 horas bajo el mar
+- 068. El búho que atacó a 42 vecinos
+- 066. El robo con armas de juguete
+- 065. La armada de un país sin mar
+- 064. El lago que se fue por un hueco
 - 062. El barco que subieron por un cerro
 - 061. El hombre que voló en una silla de jardín
-- 063. El plato sucio que salvó millones
-- 060. El buque que se hundió en su estreno
-- 057. El gigante falso que tuvo copia pirata
