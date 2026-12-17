@@ -1,0 +1,13 @@
+# 074. La escuela que cerró por un ataque de risa · Kashasha, cerca de Bukoba (Tanganica, hoy Tanzania), 1962-1964
+# Fuentes: 1) Wikipedia «Tanganyika laughter epidemic» (consultada 17/12/2026): empieza el 30/01/1962 en un internado de chicas de Kashasha con tres alumnas; 95 de 159 afectadas; de unas horas a 16 días; la escuela cierra el 18/03/1962; se pasa a Nshamba (217 personas en 34 días), donde vivían varias de las chicas; 14 escuelas cerradas y unas 1.000 personas; risa y llanto, inquietud, desmayos; estrés (la independencia recién llegada, Hempelmann).
+#           2) Christian F. Hempelmann, «The laughter of the 1962 Tanganyika "laughter epidemic"», Humor 20-1 (2007), con el informe original de Rankin y Philip (Central African Journal of Medicine, 1963): mismas cifras (95/159, 217 en Nshamba, más de 14 escuelas, unas 1.000 personas); síntomas: risa, llanto, correr, inquietud; el patrón descarta un virus; «la risa no la causa nada gracioso»: histeria colectiva (enfermedad psicógena masiva).
+# Nadie real habla: solo el narrador. No se nombra a la escuela como misión (nada religioso) y no se burla de las chicas.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: ¿Y si cerraran tu escuela... porque nadie puede parar de *reírse*?
+NARRADOR [asombro]: Tanganica, África, enero de mil novecientos sesenta y dos. En un internado de chicas, tres alumnas empiezan a reírse... y no paran.
+NARRADOR [alarma]: Se contagian noventa y cinco de ciento cincuenta y nueve. A algunas les dura dieciséis días.
+NARRADOR [burla]: Así que cierran la escuela y mandan a todas a sus casas...
+NARRADOR [alarma]: y la risa se va *con ellas*. En un solo pueblo, doscientas diecisiete personas más.
+NARRADOR [asombro]: Al final, más de catorce escuelas cerradas y unas mil personas.
+NARRADOR [misterio]: Pero no era alegría. Se reían, lloraban, corrían... y no podían parar. Hoy se cree que era estrés... histeria colectiva.
+NARRADOR [cierre]: La epidemia de risa más famosa del mundo... y no hubo ni un solo *chiste*.

@@ -1,0 +1,13 @@
+# 073. Los tanques de aceite que eran de agua · Allied Crude Vegetable Oil, Bayonne (Nueva Jersey, EE. UU.), 1960-1963 → Warren Buffett y American Express (1964-1966)
+# Fuentes: 1) Wikipedia «Salad oil scandal» (consultada 17/12/2026): Tino De Angelis pidió préstamos con aceite que no existía; en 1963 decía tener en un solo depósito más aceite de soya y de algodón que todo el país; tanques con compartimentos escondidos, el mismo aceite contado varias veces y «the tanks were otherwise filled with water»; más de 180 millones de dólares perdidos; 51 instituciones; la acción de American Express cayó más de un tercio; De Angelis, 20 años de condena (salió en 1972).
+#           2) Fortune, «Warren Buffett's investing strategy … American Express stock scandal» (22/09/2024): los inspectores dejaban caer la sonda en una cámara de metal llena de aceite de soya «but the balance of the tank had water in it»; tubos con compartimentos falsos; al abrir un tanque «seawater poured out for 12 days»; reclamos por más de 150 millones; la acción bajó 43 % (de 61 a 35 dólares, 1964); Buffett puso en American Express la mayor inversión de su sociedad; dos años y medio después la acción valía 92 dólares.
+# Nadie real habla: solo el narrador.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cómo le prestas millones a un hombre por unos tanques de aceite... que estaban llenos de *agua*?
+NARRADOR [misterio]: Nueva Jersey, mil novecientos sesenta y tres. Tino De Angelis dice tener más aceite que todo Estados Unidos.
+NARRADOR [confidencial]: Los bancos le prestan contra sus tanques. El inspector mete la sonda... y sale aceite.
+NARRADOR [burla]: Pero la sonda caía en un tubo escondido, lleno de aceite. El resto del tanque era agua de *mar*.
+NARRADOR [alarma]: Cuando por fin abren uno, sale agua durante doce días.
+NARRADOR [indignado]: Más de ciento cincuenta millones de dólares perdidos... y las acciones de American Express se *desploman*.
+NARRADOR [misterio]: Entonces, un inversionista joven compra justo esas acciones. Se llamaba Warren *Buffett*.
+NARRADOR [cierre]: Dos años y medio después, valían casi el triple... gracias a un tanque de agua.
