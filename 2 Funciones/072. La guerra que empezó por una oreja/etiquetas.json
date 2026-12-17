@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "historia absurda",
+ "epoca": "antes de 1900",
+ "region": "Europa",
+ "tono": "chistoso",
  "gancho": "dato imposible",
  "primera_palabra": "nombre propio",
  "desarrollo": "cronológico",
@@ -37,7 +37,8 @@
   "primera_palabra"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "un mapa de papel del Atlántico: el fuerte del Caribe y La Habana a la izquierda, Londres y el Parlamento a la derecha; la cámara cruza el océano; 186 barquitos en plano general; lo real entra en diarios de papel",
  "dia": "2026-12-18",
- "hora_sugerida": "19:00"
+ "hora_sugerida": "19:00",
+ "portada_ms": 2000
 }
