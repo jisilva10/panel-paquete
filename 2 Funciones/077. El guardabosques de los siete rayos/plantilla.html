@@ -58,7 +58,7 @@
 
       // ================= el mundo: las montañas de Shenandoah, de izquierda a derecha =================
       const GY = 1250, PIE = GY + 170;
-      const GAN = 0, TV1 = 1400, TOR = 2500, CAM = 4700, PAT = 6000, OFI = 7200, DIA = 8150, TV2 = 8950, CA2 = 10100, SEX = 12100, LAGO = 13300, TV3 = 14600;
+      const GAN = 0, TV1 = 1400, TOR = 2500, CAM = 4700, PAT = 6000, OFI = 7200, DIA = 8150, TV2 = 8950, CA2 = 10100, SEX = 12700, LAGO = 13900, TV3 = 15200;
       const carga = (src) => { const im = new Image(); im.src = src; return im; };
       const FOTO = carga("fotos/roy.jpg");
       const serie = (d, n) => Array.from({ length: n }, (_, i) => carga(`clips/${d}/${String(i + 1).padStart(3, "0")}.jpg`));
@@ -84,14 +84,14 @@
       function camara(t) {
         const K = [
           [0, GAN, -2150, 1.15], [0.12, GAN, -2110, 1.15], [0.95, GAN, 880, 1.0], [M.vida + 0.1, GAN, 860, 1.06], [M.mata + 0.4, GAN, 800, 1.45], [M.i1 - 0.01, GAN, 800, 1.55],
-          [M.i1, TV1 - 20, 960, 1.2], [M.agarra - 0.5, TV1 + 10, 960, 1.3], [M.agarra + 0.5, TOR, 830, 0.9], [M.parar + 0.2, TOR + 10, 800, 1.0], [M.r1 + 0.1, TOR + 150, 900, 1.15], [M.i2 - 0.01, TOR + 160, 930, 1.25],
+          [M.i1, TV1 - 20, 960, 1.2], [M.agarra - 0.5, TV1 + 10, 960, 1.3], [M.agarra + 0.5, TOR, 830, 0.9], [M.parar + 0.2, TOR + 10, 800, 1.0], [M.r1 + 0.1, TOR + 250, 850, 0.98], [M.i2 - 0.01, TOR + 255, 860, 1.04],
           [M.i2, CAM - 20, 900, 0.96], [M.r2 + 0.5, CAM + 60, 900, 1.04], [M.cejas - 0.1, CAM + 190, 1000, 2.1], [M.i3 - 0.01, CAM + 190, 1000, 2.2],
           [M.i3, PAT, 860, 0.95], [M.i4 - 0.01, PAT + 30, 880, 1.06],
           [M.i4, OFI, 860, 1.0], [M.prende - 0.2, OFI, 840, 1.12], [M.prende + 0.5, DIA, 880, 1.15], [M.i5 - 0.01, DIA, 900, 1.28],
           [M.i5, CA2 + 60, 900, 1.0], [M.lata + 0.3, CA2 + 190, 980, 1.6], [M.despues - 0.35, CA2 + 190, 980, 1.7], [M.despues + 0.1, TV2, 960, 1.2], [M.acelera + 0.1, TV2 + 10, 960, 1.28],
           [M.acelera + 0.75, CA2 + 130, 800, 0.9], [M.cree, CA2 + 1010, 800, 0.9, "lin"], [M.baja + 0.2, CA2 + 1250, 860, 1.0], [M.i6 - 0.01, CA2 + 1250, 840, 1.1],
           [M.i6, SEX - 60, 860, 1.0], [M.i7 - 0.01, SEX + 60, 860, 1.06],
-          [M.i7, LAGO, 880, 0.98], [M.llamas - 0.25, LAGO - 60, 860, 1.12], [M.llamas + 0.35, TV3, 960, 1.22], [M.robarle - 0.35, TV3 + 10, 960, 1.3], [M.robarle + 0.2, LAGO + 60, 890, 1.0], [M.royF, LAGO + 40, 890, 1.04], [M.pega + 0.3, LAGO + 60, 880, 1.12], [M.numero - 0.2, LAGO + 50, 880, 1.16], [M.numero + 0.5, LAGO + 30, 850, 0.96], [M.fin, LAGO + 30, 850, 1.04],
+          [M.i7, LAGO, 880, 0.98], [M.llamas - 0.25, LAGO - 60, 860, 1.12], [M.llamas + 0.35, TV3, 960, 1.22], [M.robarle - 0.35, TV3 + 10, 960, 1.3], [M.robarle + 0.2, LAGO + 60, 890, 1.0], [M.royF, LAGO + 40, 890, 1.04], [M.pega + 0.3, LAGO + 60, 880, 1.04], [M.numero - 0.2, LAGO + 60, 880, 1.08], [M.numero + 0.5, LAGO + 30, 850, 0.96], [M.fin, LAGO + 30, 850, 1.04],
         ];
         let i = 0; while (i < K.length - 1 && t > K[i + 1][0]) i++;
         const a = K[i], b = K[Math.min(i + 1, K.length - 1)], dur = Math.max(0.01, b[0] - a[0]);
@@ -129,7 +129,7 @@
         g.fillStyle = "#86a862"; g.fillRect(a, GY - 40, b, 900); g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(a, GY - 40); g.lineTo(a + b, GY - 40); g.stroke();
         g.strokeStyle = "#6d8f4d"; g.lineWidth = 4; for (let i = Math.floor(a / 60); i < (a + b) / 60; i++) { const x = i * 60 + rnd(i) * 20, y = GY + rnd(i + 7) * 100; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 8, y - 16); g.lineTo(x + 16, y); g.stroke(); }
         // la carretera de la sierra (dos tramos)
-        for (const [x, w] of [[CAM - 580, 1150], [CA2 - 560, 2300]]) { forma(g, "#8d8f96", (p) => p.rect(x, GY + 40, w, 180), 5); g.strokeStyle = "#ffe9a8"; g.lineWidth = 8; g.setLineDash([60, 40]); g.beginPath(); g.moveTo(x + 10, GY + 70); g.lineTo(x + w - 10, GY + 70); g.stroke(); g.setLineDash([]); }
+        for (const [x, w] of [[CAM - 650, 1400], [CA2 - 560, 2440]]) { forma(g, "#8d8f96", (p) => p.rect(x, GY + 40, w, 180), 5); g.strokeStyle = "#ffe9a8"; g.lineWidth = 8; g.setLineDash([60, 40]); g.beginPath(); g.moveTo(x + 10, GY + 70); g.lineTo(x + w - 10, GY + 70); g.stroke(); g.setLineDash([]); }
       }
       function delante(g, cam) { const a = cam.x - 1400; g.fillStyle = "#6f9350"; g.fillRect(a, PIE, 2800, 4000); g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(a, PIE); g.lineTo(a + 2800, PIE); g.stroke(); }
 
@@ -209,7 +209,7 @@
         roy(g, t, "rG", { ...ROY, susto: pego && t < M.mata ? 1 : 0, sonrisa: t >= M.mata ? 1 : 0, hollin: pego, hueco: pego, izq: 0.25, der: t > M.mata ? -2.5 : -0.25 }, GAN, PIE, 0.82, Math.sin(t * 1.6) * 0.02);
         if (pego) humo(g, t, GAN + 40, 740);
         sello(g, t, "s7", M.siete + 0.1, M.mata + 0.1, GAN, 440, "7 RAYOS", "#b3262f", 130, -0.06);
-        sello(g, t, "sV", M.ninguno - 0.15, M.i1 + 1, GAN, 1200, "RÉCORD GUINNESS", "#2e6b3a", 58, -0.05);
+        sello(g, t, "sV", M.ninguno - 0.15, M.i1 + 1, GAN, 430, "RÉCORD GUINNESS", "#2e6b3a", 50, -0.05);
       }
       function tele(g, t, id, x, frames, t0, f1, f2) {
         recorte(g, id, 760, 960, 380, 900, (c) => {
@@ -232,14 +232,14 @@
           c.font = "40px Rye"; c.fillStyle = INK; c.textAlign = "center"; c.fillText("TORRE 1942", 0, -856);
         }, X, PIE - 60, 0, 0.92);
         const k = eBack(prog(t, M.sin, M.sin + 0.25)) * (1 - prog(t, M.r1 - 0.2, M.r1));
-        if (k > 0) recorte(g, "sinp", 560, 260, 280, 130, (c) => { forma(c, "#fff8ea", (p) => p.roundRect(-230, -56, 460, 112, 22), 5); c.font = "48px Lilita"; c.fillStyle = "#b3262f"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("SIN PARARRAYOS", 0, 4); }, X + 60, 190, 0.05, k);
-        nube(g, "nT", TOR + 60, -120, 0.95, t);
+        if (k > 0) recorte(g, "sinp", 560, 260, 280, 130, (c) => { forma(c, "#fff8ea", (p) => p.roundRect(-230, -56, 460, 112, 22), 5); c.font = "48px Lilita"; c.fillStyle = "#b3262f"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("SIN PARARRAYOS", 0, 4); }, X + 60, 225, 0.05, k);
+        nube(g, "nT", TOR + 60, -30, 0.95, t);
         const q = t > M.r1;
         roy(g, t, "rT", { ...R42, susto: q ? 1 : t > M.agarra ? 0.5 : 0, pierna: q, mira: -0.6, izq: q ? 2.4 : 0.2, der: q ? -2.4 : -0.2 }, TOR + 260, PIE, 0.72, q ? 0.07 * Math.sin(t * 20) * (1 - prog(t, M.r1, M.r1 + 1)) : 0);
-        rayo(g, t, M.torre, TOR - 90, -40, X, 230, { dur: 0.5, n: 4, w: 34 });
-        rayo(g, t, M.r1 - 0.05, TOR + 150, -30, TOR + 318, PIE - 90, { dur: 0.75, n: 7, w: 46, s: 5 });
+        rayo(g, t, M.torre, TOR - 90, 50, X, 270, { dur: 0.5, n: 4, w: 34 });
+        rayo(g, t, M.r1 - 0.05, TOR + 400, 60, TOR + 318, PIE - 90, { dur: 0.75, n: 7, w: 46, s: 5 });
         if (q) humo(g, t, TOR + 310, PIE - 110);
-        calendario(g, t, 1, "1942", TOR - 130, 640, M.r1 + 0.05, M.i2 + 0.3);
+        calendario(g, t, 1, "1942", TOR + 570, 620, M.r1 + 0.05, M.i2 + 0.3);
       }
       function lata(c, x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); c.lineWidth = 8; c.strokeStyle = INK; c.beginPath(); c.arc(0, -70, 46, Math.PI, 0); c.stroke(); forma(c, "#4f9bd0", (p) => p.roundRect(-64, -70, 128, 150, 12)); c.font = "46px Lilita"; c.fillStyle = PAPEL; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("AGUA", 0, 8); c.textBaseline = "alphabetic"; c.restore(); }
       function camioneta(g, t, id, x, o, rueda, col = "#5f7a5a") {
@@ -266,8 +266,8 @@
         nube(g, "nP", PAT + 130, -10, 0.9, t);
         const a = M.r3 - 0.1, q = t > a + 0.1;
         roy(g, t, "rP", { ...ROY, civil: true, ropa: "#7d9cc0", sombrero: false, susto: q ? 1 : 0, sonrisa: q ? 0 : 0.6, hollin: q, izq: q ? 2.2 : 0.2, der: q ? -2.3 : -0.2 }, PAT + 40, PIE, 0.78, q ? 0.06 * Math.sin(t * 22) * (1 - prog(t, a, a + 0.9)) : 0);
-        rayo(g, t, a, PAT + 240, 80, PAT + 450, 330, { dur: 0.7, n: 4, w: 44 }); rayo(g, t, a + 0.08, PAT + 440, 400, PAT + 130, PIE - 400, { dur: 0.65, n: 6, w: 34, s: 4 });
-        calendario(g, t, 3, "1970", PAT - 330, 560, a + 0.1, M.i4 + 0.3);
+        rayo(g, t, a, PAT + 240, 80, PAT + 455, 530, { dur: 0.7, n: 4, w: 44 }); rayo(g, t, a + 0.08, PAT + 440, 580, PAT + 130, PIE - 400, { dur: 0.65, n: 6, w: 34, s: 4 });
+        calendario(g, t, 3, "1970", PAT - 270, 540, a + 0.1, M.i4 + 0.3);
       }
       function oficina(g, t) {
         recorte(g, "ofi", 1080, 1000, 540, 940, (c) => {
@@ -310,7 +310,7 @@
         const a = M.r6 - 0.05, q = t > a, x = SEX - 150 + 170 * prog(t, M.i6, a);
         roy(g, t, "rS", { ...ROY, paso: q ? 0.3 : Math.sin(t * 11), susto: q ? 1 : 0.1, fuego: q, sombrero: !q, hollin: q, izq: q ? 2.3 : 0.5 * Math.sin(t * 11), der: q ? -2.3 : -0.5 * Math.sin(t * 11) }, x, PIE, 0.8);
         rayo(g, t, a, SEX + 210, 180, x + 10, PIE - 660, { dur: 0.6, n: 5, w: 46, s: 6 });
-        calendario(g, t, 6, "1976", SEX + 350, 640, a + 0.05, M.i7 + 0.3);
+        calendario(g, t, 6, "1976", SEX + 310, 600, a + 0.05, M.i7 + 0.3);
       }
       // el oso negro
       function oso(c, t, o) {
@@ -326,7 +326,7 @@
       function lago(g, t) {
         const elip = () => { g.beginPath(); g.ellipse(LAGO + 90, GY + 85, 420, 74, 0, 0, 7); };
         elip(); g.lineWidth = 22; g.strokeStyle = PAPEL; g.stroke(); g.fillStyle = "#4f95bd"; g.fill(); g.lineWidth = 5; g.strokeStyle = INK; g.stroke(); g.strokeStyle = "#cfe8f6"; for (let i = 0; i < 7; i++) { const x = LAGO - 190 + i * 80 + Math.sin(t * 1.5 + i) * 12, y = GY + 55 + (i % 3) * 28; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 46, y); g.stroke(); }
-        nube(g, "nL", LAGO - 60, 20, 0.95, t);
+        nube(g, "nL", LAGO - 60, 60, 0.95, t);
         const a = M.r7 - 0.05, q = t > a, conRama = t > M.royF - 0.1, rx = LAGO - 270;
         const alza = eIO(prog(t, M.royF - 0.1, M.pega - 0.15)), baja = prog(t, M.pega, M.pega + 0.14), der = !conRama ? -1.15 : lerp(lerp(-1.15, -2.75, alza), -1.55, baja);
         const palo = (c, w, col, tr) => { c.lineCap = "round"; c.beginPath(); tr(); c.lineWidth = w + 9; c.strokeStyle = INK; c.stroke(); c.lineWidth = w; c.strokeStyle = col; c.stroke(); };
@@ -337,7 +337,7 @@
           palito(g, bx, PIE - 30, 0, 400); recorte(g, "oso", 800, 820, 420, 760, (c) => oso(c, t, { garra: t > M.robarle - 0.2 ? 1.2 : 0.4, peces: t > M.robarle - 0.1 && !golpe, golpe }), bx, PIE, golpe ? 0.16 * eOut(prog(t, M.pega, M.pega + 0.3)) : Math.sin(t * 3) * 0.03, 1.02);
           if (golpe) for (let i = 0; i < 5; i++) { const an = t * 4 + (i * Math.PI * 2) / 5; g.save(); g.translate(bx + 100 + Math.cos(an) * 130, PIE - 720 + Math.sin(an) * 34); forma(g, "#ffd23f", (p) => { for (let j = 0; j < 10; j++) { const r = j % 2 ? 13 : 30, b = (j * Math.PI) / 5; p.lineTo(Math.sin(b) * r, -Math.cos(b) * r); } p.closePath(); }, 4); g.restore(); } }
         roy(g, t, "rL", { ...ROY, sombrero: !q, civil: true, ropa: "#b5685a", susto: q && !conRama ? 0.9 : 0, sonrisa: t > M.numero || !q ? 0.8 : 0, hollin: q, fuego: q, mira: t > M.oso - 0.3 ? 1 : 0.5, izq: q && t < M.ahi ? 2.3 : 0.3, der, itemD: conRama ? rama : cana }, rx, PIE, 0.76);
-        rayo(g, t, a, LAGO - 130, 140, rx + 6, PIE - 630, { dur: 0.6, n: 5, w: 50, s: 9 });
+        rayo(g, t, a, LAGO - 130, 160, rx + 6, PIE - 630, { dur: 0.6, n: 5, w: 50, s: 9 });
         calendario(g, t, 7, "1977", LAGO + 330, 560, a + 0.05, M.ahi + 0.2);
         if (t > M.numero) { const n = Math.round(lerp(1, 22, eOut(prog(t, M.numero + 0.1, M.vd + 0.25)))); sello(g, t, n < 10 ? "s22a" : "s22b", M.numero, M.fin + 1, LAGO + 30, 420, "OSO N.º " + n, "#b3262f", 120, -0.05); }
       }
@@ -366,7 +366,7 @@
       function iris(g, t) {
         for (const c of M.iris) {
           const d = t - c; if (d < -0.16 || d > 0.5) continue;
-          const r = d < 0 ? 1250 * (1 - eIO(prog(d, -0.16, 0))) : 1250 * eIO(prog(d, 0.02, 0.5));
+          const r = d < 0 ? 1250 * (1 - eIO(prog(d, -0.16, 0))) : 1250 * Math.pow(prog(d, 0, 0.45), 1.5);
           g.save(); g.beginPath(); g.rect(0, 0, 1080, 1920); g.moveTo(540 + r, 900); g.arc(540, 900, r, 0, Math.PI * 2, true); g.fillStyle = INK; g.fill("evenodd");
           if (r > 2) { g.beginPath(); g.arc(540, 900, r, 0, 7); g.lineWidth = 22; g.strokeStyle = "#ffd23f"; g.stroke(); } g.restore();
         }

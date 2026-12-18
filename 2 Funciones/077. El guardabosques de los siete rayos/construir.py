@@ -8,7 +8,7 @@ _d = os.path.abspath('.')
 while not os.path.isdir(os.path.join(_d, '.motor')) and _d != os.path.dirname(_d): _d = os.path.dirname(_d)
 # braam.mp3 ya no existe (JIS, 26/11/2026: «suena durísimo»; salía al final de 001, 004, 005 y 006). Nada de golpes de cine fuertes al final.
 S = os.path.join(_d, '.motor', 'sonidos') + os.sep; MUS = os.path.join(_d, '.motor', 'musica', 'epica.mp3')
-T = json.load(open(f'tiempos-{MOTOR}.json'))
+T = json.load(open(f'tiempos-{MOTOR}.json', encoding='utf8'))
 norm = lambda s: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode())
 PAL = [(norm(w['p']), w['a']) for l in T['lineas'] for w in l['palabras']]
 def W(p, k=1):
