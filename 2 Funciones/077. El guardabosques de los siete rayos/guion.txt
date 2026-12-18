@@ -1,0 +1,15 @@
+# 077. El guardabosques de los siete rayos · Roy C. Sullivan, parque nacional Shenandoah (Virginia, EE. UU.), 1942-1977
+# Fuentes: 1) Wikipedia «Roy Sullivan» (Washington Post, Tom Dunkel 2013; John Friedman, «Out of the Blue», 2008): guardabosques desde 1936; la torre nueva sin pararrayos (abril de 1942, le quema la pierna); la camioneta con la ventana abierta (julio de 1969, cejas y pestañas); el patio (julio de 1970); dentro de una caseta del parque (1972, pelo en llamas); la lata de agua; la nube que sentía que lo seguía (7/8/1973); el tobillo (5/6/1976); pescando (25/6/1977), el oso que quiere robarle las truchas, el golpe con la rama y la vez veintidós («afirmó que»).
+#           2) Guinness World Records, «Incredible story of man who survived being struck by lightning SEVEN times» (26/01/2023): los siete rayos con sus fechas y heridas; récord de rayos sobrevividos.
+#           Apoyo: Mental Floss, «Meet the man struck by lightning 7 times» (sin pararrayos, las dos ventanas abiertas, intentó escapar de la nube, pescaba truchas, el oso negro). Nadie más vio caer los rayos: lo de la nube y lo del oso se cuenta «según él».
+# Su muerte (1983) no se cuenta. Nadie real habla: solo el narrador.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cómo te caen siete rayos en la vida... y no te mata *ninguno*?
+NARRADOR [misterio]: Virginia, mil novecientos cuarenta y dos. Una tormenta agarra al guardabosques Roy Sullivan en una torre sin pararrayos. Le quema la pierna.
+NARRADOR [burla]: El segundo le entra por la ventana de la camioneta... y lo deja sin cejas.
+NARRADOR [alarma]: El tercero, en el patio de su casa. El cuarto, *adentro* de la oficina... le prende fuego al pelo.
+NARRADOR [confidencial]: Desde ese día maneja con una lata de agua... por si se vuelve a encender.
+NARRADOR [tension]: Ve una nube y acelera. Según él, la nube lo persigue. Cree que la perdió, se baja... y cae el quinto.
+NARRADOR [burla]: El sexto, caminando. Y el séptimo... pescando.
+NARRADOR [asombro]: Y ahí, con el pelo en llamas, aparece un oso... a robarle las truchas.
+NARRADOR [cierre]: Roy le pega con una rama. Y según él, con ese... ya iban veintidós.
