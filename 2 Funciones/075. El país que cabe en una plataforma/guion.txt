@@ -1,0 +1,14 @@
+# 075. El país que cabe en una plataforma
+# Fuentes: 1) Wikipedia «Principality of Sealand» (en.wikipedia.org/wiki/Principality_of_Sealand)  2) CBS News · 60 Minutes, «Meet the daring royal family behind Sealand, the world's smallest nation»
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Prueba: desarrollo «dos versiones» (lo que creían vs. lo que pasó), tres veces: chatarra / juez / empresarios.
+NARRADOR [asombro]: ¿Un país del tamaño de dos canchas de tenis... que sufrió un golpe de Estado?
+NARRADOR [misterio]: Frente a Inglaterra, en el mar, hay un fuerte viejo de la guerra... que todos creían chatarra.
+NARRADOR [confidencial]: Pero Roy Bates se sube... y lo declara un *país*.
+NARRADOR [burla]: Inglaterra creía que un juez lo sacaba de ahí... pero el juez dijo que el fuerte estaba *fuera* de sus aguas.
+NARRADOR [solemne]: Y Sealand saca bandera, himno, moneda... y pasaportes.
+NARRADOR [tension]: Unos empresarios alemanes y holandeses creían que quitárselo era fácil.
+NARRADOR [alarma]: Llegan en helicóptero, amarran al hijo... y se quedan con el país.
+NARRADOR [asombro]: Pero padre e hijo vuelven en otro helicóptero... y el hijo baja por una cuerda con *escopeta*.
+NARRADOR [burla]: Al invasor con pasaporte de Sealand lo juzgan por traición... y lo ponen a hacer café.
+NARRADOR [cierre]: Y Alemania tuvo que mandar un diplomático... a negociar con un país que no existe.
