@@ -5,59 +5,74 @@ QUÉ SE HIZO · 077. El guardabosques de los siete rayos
 Número: 077
 Título: El guardabosques de los siete rayos
 Nombre en el panel: 077. El guardabosques de los siete rayos
-Creado: 2026-12-18
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-18 (tarea programada «video 3», 5:30; con adelanto: el laboratorio le dio DIA 2026-12-20 VIDEO 2)
+Hora programada: 2026-12-20 21:33 (Ecuador · domingo) · franja noche tarde (21-23), sugerida 21:45
+Duración (s): 52.4
+Tipo: persona increíble
+Tema en una frase: Roy Sullivan, guardabosques del parque Shenandoah (Virginia), recibió siete rayos entre 1942 y 1977 y sobrevivió a todos (récord Guinness); con el séptimo, el pelo en llamas, le pegó con una rama a un oso que quería robarle las truchas.
+Por qué debería enganchar: se entiende en un segundo (siete rayos, un hombre vivo), sube de absurdo en absurdo y remata con un oso.
+Fuentes: 1) Wikipedia «Roy Sullivan» (Washington Post 2013; John Friedman, «Out of the Blue», 2008)  2) Guinness World Records (26/01/2023). Apoyo: Mental Floss (2015).
+Datos con cuidado: nadie más vio caer los rayos (solo las heridas): la nube que lo persigue y el oso número veintidós se cuentan «según él». No se cuenta su muerte (1983). La foto del sombrero quemado no dice de qué rayo es: el diario solo dice «SOMBRERO QUEMADO». El clip de la carretera es de 1953 y el de los guardabosques de 1961: la tele lo dice abajo.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: ¿Cómo (pregunta, la base)
+Gancho (primera frase, literal): «¿Cómo te caen siete rayos en la vida... y no te mata ninguno?»
+Tipo de gancho: contradicción (la base)
+Estructura: gancho: la cámara cae desde una nube con cara siguiendo un rayo, siete rayos rodean a Roy, sello 7 RAYOS, sonríe, sello RÉCORD GUINNESS (0-3,5 s) · tele con un guardabosques real y la torre de 1942, SIN PARARRAYOS, rayo 1 a la pierna (3,5-12 s) · camioneta, rayo 2 por la ventana y primer plano sin cejas (12-17,3 s) · patio, rayo 3 rebota en el poste de luz (17,3-19,8 s) · oficina, rayo 4, pelo en llamas y diario con su foto real (19,8-23,5 s) · camioneta con la lata AGUA, tele con la carretera, la nube lo persigue, se baja y rayo 5 (23,5-35,3 s) · sendero, rayo 6 (35,3-36,9 s) · lago, rayo 7, tele con un oso real, el oso roba las truchas (36,9-44,7 s) · palazo y contador OSO N.º 1→22 (44,7-52 s)
+Desarrollo (cómo se cuenta): cronológico (la base)
+Giros (cuántos y cuáles): 4 · (1) el cuarto le cae adentro de la oficina, (2) la nube lo persigue y le cae al bajarse, (3) aparece un oso, (4) ya iban veintidós
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador.
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Y según él, con ese... ya iban veintidós.»
+Palabras totales: 140
+Emociones usadas en la voz: asombro, misterio, burla, alarma, confidencial, tension, burla, asombro, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.07
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola sierra de papel (montañas azules en dos capas, pinos, pasto) bajo la misma nube mala con ojos, que está en cada rayo: claro del bosque → torre → carretera → patio → oficina de troncos → diario → carretera → sendero → lago.
+Lugares y cómo se entra a cada uno: 7 iris (círculo de tinta con borde amarillo) en «Virginia», «segundo», «tercero», «cuarto», «día», «sexto» y «séptimo»; dentro de cada lugar, paneos (tele → torre, oficina → diario, camioneta → tele → carretera, lago → tele → lago).
+Personajes dibujados (y a quién se parecen): Roy Sullivan como en su foto (cara ancha, pelo blanco al rape, uniforme caqui, corbata oscura, placa, sombrero de guardabosques con el hueco quemado); en 1942 con pelo castaño; en casa y pescando, de civil. El oso negro. La nube con cara.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Roy con su sombrero quemado (Shenandoah NPS, Wikimedia Commons, dominio público) en el diario, en «prende fuego al pelo» (~22-24 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3, mudos, por teles de patas · guardabosques y auto en Shenandoah, 1961 (travelfilmarchive, YouTube qaPmEXvBNkQ, 193,6-197 s; recortado sin el código de tiempo) 3,5-7 s · carretera Skyline Drive, 1953 (Lost and Found Home Movies, YouTube 3c3-2w-lLVM, 80,4-83,7 s) ~27,3-28,8 s · oso negro de Shenandoah (VPM, YouTube S_8OPYXD18I, 170,8-174,3 s) ~41,3-43,2 s. Total reales: 4.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo.
+Música (cuál y a qué volumen): epica.mp3 al 20 % (baja), se aparta de la voz y cae en los 2 s finales.
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-cine en la caída (0 s), golpe-grave en «siete», golpe-seco en «ventana», golpe-grave en «adentro» y en «cae», golpe-seco en «pega».
+Audio original de los clips: no.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): siempre en movimiento; imagen nueva cada 2-3 s; sacudida corta y destello suave en cada rayo.
+El primer segundo (qué se ve y qué se mueve): ★ PRUEBA «cámara que cae al lugar»: en 0 s la nube enojada arriba en el cielo; suelta un rayo y la cámara cae con él unos 3.000 px hasta Roy, que aterriza en 0,95 s con los siete rayos cayendo alrededor.
+Letreros: calendario con el año y RAYO 1→7 (1942, 1969, 1970, 1972, 1973, 1976, 1977), sellos 7 RAYOS y RÉCORD GUINNESS, SIN PARARRAYOS, contador OSO N.º 1→22.
+Portada (escena y titular): el gancho (2,1 s, sin subtítulos): Roy asustado entre los rayos con el sello 7 RAYOS. Placas «SOBREVIVIÓ A TODOS» (amarilla) y «¿CÓMO LO HIZO?» (tinta). portada_ms 2100.
+Texto de la publicación: «A Roy Sullivan le cayeron 7 rayos en 35 años... y ninguno lo mató. / El último, con un oso mirando.» (cifra, la base) + fuentes + 5 hashtags
 
-== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
-Modo: ganador · Pruebas: arranque
-Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
-Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-Edición y sonido: Transición: iris que se abre · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: contador o calendario que corre · ★ El primer segundo: cámara que cae al lugar · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
-Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
-Publicación: Hora de subida: noche tarde (21-23)
+== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): la base del laboratorio (contradicción con pregunta, cronológico, 3 o más giros, solo narrador, dato que remata, sin llamado, iris, cámara siempre en movimiento, 4-5 reales por pantalla, calendario que corre, épica baja, pocos efectos, 1.07 y ritmo medio). De 009 (Midgley, 0,96): un hombre al que le pasa algo peor cada vez. De 004 y 031: lo real dentro de un objeto del mundo.
+Lo nuevo que se probó en este video:
+- arranque · primer plano de la cara → cámara que cae al lugar · solo 2 videos lo usaron (0,50); aquí la caída tiene sentido (sigue al rayo) y dura menos de un segundo.
+Fuera de la base sin ser prueba: duración 50-60 s (la base pedía 40-50; la voz final quedó en 51 s después de recortar el guion una vez).
+Hipótesis (qué espero que pase): caer con el rayo retiene más que la cara quieta en el primer segundo; si la retención baja frente a 073, 075 y 076 (primer plano de la cara), la cara manda.
+
+== CÓMO SE ARMÓ ==
+1. hoy.md del 20/12 ya traía la historia (#2). La página de Wikipedia y la de Guinness se leyeron enteras; lo del oso y la lata de agua sale de la primera y del libro de Friedman que cita.
+2. Voz: la primera salió de 57 s; se recortó el guion (14 palabras) y la segunda quedó en 51 s. Revisada con faster-whisper: están todas las palabras.
+3. Película: mundo nuevo entero sobre las utilidades del 073 (sello, clipEn, subtítulos) más el iris.
+4. Dos renders: en el primero la foto de Roy se veía menos de 1 s (ahora 2 s: el diario entra antes y el iris espera a «día»). Fallas corregidas antes: pantalla celeste entera porque construir.py leía tiempos-qwen.json con otra codificación (se puso encoding utf8); el sello de Guinness tapado por el subtítulo; calendarios cortados en el borde; el rayo 1 cruzaba la cara; la carretera se acababa a la vista; el iris quedaba negro demasiado tiempo.
+
+== GUION COMPLETO ==
+NARRADOR [asombro]: ¿Cómo te caen siete rayos en la vida... y no te mata *ninguno*?
+NARRADOR [misterio]: Virginia, mil novecientos cuarenta y dos. Una tormenta agarra al guardabosques Roy Sullivan en una torre sin pararrayos. Le quema la pierna.
+NARRADOR [burla]: El segundo le entra por la ventana de la camioneta... y lo deja sin cejas.
+NARRADOR [alarma]: El tercero, en el patio de su casa. El cuarto, *adentro* de la oficina... le prende fuego al pelo.
+NARRADOR [confidencial]: Desde ese día maneja con una lata de agua... por si se vuelve a encender.
+NARRADOR [tension]: Ve una nube y acelera. Según él, la nube lo persigue. Cree que la perdió, se baja... y cae el quinto.
+NARRADOR [burla]: El sexto, caminando. Y el séptimo... pescando.
+NARRADOR [asombro]: Y ahí, con el pelo en llamas, aparece un oso... a robarle las truchas.
+NARRADOR [cierre]: Roy le pega con una rama. Y según él, con ese... ya iban veintidós.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___

@@ -24,7 +24,7 @@
  "efectos": "pocos (≤6)",
  "audio_real": "no",
  "silencio": "no",
- "duracion": "40-50 s",
+ "duracion": "50-60 s",
  "ritmo": "medio",
  "velocidad": "1.07",
  "portada_escena": "el gancho",
@@ -39,5 +39,6 @@
  "novedad": "",
  "edicion": "una sola sierra de papel (Shenandoah) bajo una nube mala con ojos: la cámara cae desde la nube siguiendo un rayo hasta Roy (7 rayos alrededor) → tele y torre de 1942 → camioneta → patio con poste de luz → oficina y diario con la foto del sombrero quemado → carretera con la nube que lo persigue → sendero → lago con el oso; 7 iris; calendario año + RAYO 1→7 y contador OSO N.º 1→22",
  "dia": "2026-12-20",
- "hora_sugerida": "21:45"
+ "hora_sugerida": "21:45",
+ "portada_ms": 2100
 }
