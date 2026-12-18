@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-17 16:44
+# Ganadores · 2026-12-18 03:11
 
-61 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
+63 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.962
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.964
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.87
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.872
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 031. Los diarios de Hitler que escribió un vendedor · puntaje 0.839
+### 031. Los diarios de Hitler que escribió un vendedor · puntaje 0.835
 - Palancas:
   Modo: explorar · Pruebas: portada_titular, giros, arranque
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -69,7 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 060. El buque que se hundió en su estreno · puntaje 0.098
+### 060. El buque que se hundió en su estreno · puntaje 0.107
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, cortes, texto_pub
   Historia: Tema: error de millones · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -90,7 +90,7 @@
 - Mundo (lugar de papel): una franja continua de 1628, de izquierda a derecha: PUERTO de Estocolmo (muelle de madera con 11 personas de sombrero, ciudad de casas de colores y el castillo de las Tres Coronas en la capa media) → ASTILLERO (grúa de madera) → la SALIDA entre los acantilados de Södermalm → POLONIA (tierra ocre, cielo de atardecer, tiendas del campamento, la tienda azul y amarilla del rey con mesa). Parallax de 4 capas: nubes y sol (0,08), colinas azuladas (0,3), ciudad/acantilados/tiendas (0,6), el mundo (1).
 - Portada (escena y titular): el clímax (26,45 s, con cámara abierta fija y sin la tarjeta del 1): el barco tumbado por la nube del viento entre los acantilados; placas «EL BARCO MÁS PODEROSO» (amarilla) y «SE HUNDIÓ EN SU ESTRENO» (tinta). portada_ms 26450.
 
-### 042. La guerra que se ganó un balde · puntaje 0.065
+### 042. La guerra que se ganó un balde · puntaje 0.068
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -133,25 +133,24 @@
 - Portada (escena y titular): el clímax (32.7 s, sin subtítulos): la punta de la bomba en corte con las tres palomas en sus compartimentos, la tercera triste y su pantallita roja, la puerta SALIDA; placas «¿UNA BOMBA MANEJADA» (amarilla) y «POR PALOMAS?» (tinta): PRUEBA «solo pregunta». portada_ms 32700.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 5 piezas · mejor «047. La presa que salió vestida de su hija» (0.781) · peor «014. El jefe que volvió en 11 días» (0.169)
-- historia absurda: 5 piezas · mejor «010. El pollo que vivió sin cabeza» (0.344) · peor «042. La guerra que se ganó un balde» (0.065)
-- persona increíble: 8 piezas · mejor «033. Los cinco misiles que no existían» (0.774) · peor «059. El oso que fue soldado» (0.123)
-- error de millones: 7 piezas · mejor «020. El dedo que costó millones» (0.732) · peor «060. El buque que se hundió en su estreno» (0.098)
-- golpe/estafa: 9 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.87) · peor «037. El zapatero que se hizo capitán» (0.419)
-- política: 7 piezas · mejor «029. El presidente al que declararon loco» (0.739) · peor «017. El hombre que fue presidente 45 minutos» (0.335)
-- crimen: 7 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.716) · peor «041. Los abuelos que vaciaron una bóveda» (0.23)
-- inventos y ciencia: 7 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.962) · peor «054. Las palomas que iban a guiar bombas» (0.02)
-- latinoamérica: 6 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.762) · peor «036. El partido que acabó en guerra» (0.316)
+- noticia/tendencia: 5 piezas · mejor «047. La presa que salió vestida de su hija» (0.788) · peor «014. El jefe que volvió en 11 días» (0.171)
+- historia absurda: 6 piezas · mejor «061. El hombre que voló en una silla de jardín» (0.424) · peor «042. La guerra que se ganó un balde» (0.068)
+- persona increíble: 8 piezas · mejor «033. Los cinco misiles que no existían» (0.781) · peor «059. El oso que fue soldado» (0.127)
+- error de millones: 7 piezas · mejor «020. El dedo que costó millones» (0.728) · peor «060. El buque que se hundió en su estreno» (0.107)
+- golpe/estafa: 9 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.872) · peor «037. El zapatero que se hizo capitán» (0.421)
+- política: 7 piezas · mejor «008. El primer ministro que se fue a nadar» (0.74) · peor «017. El hombre que fue presidente 45 minutos» (0.341)
+- crimen: 7 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.712) · peor «041. Los abuelos que vaciaron una bóveda» (0.238)
+- inventos y ciencia: 7 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.964) · peor «054. Las palomas que iban a guiar bombas» (0.02)
+- latinoamérica: 7 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.77) · peor «036. El partido que acabó en guerra» (0.318)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 067. Los billetes falsos que eran de verdad
 - 069. El cocinero que vivió 60 horas bajo el mar
 - 068. El búho que atacó a 42 vecinos
 - 066. El robo con armas de juguete
 - 065. La armada de un país sin mar
 - 064. El lago que se fue por un hueco
-- 062. El barco que subieron por un cerro
-- 061. El hombre que voló en una silla de jardín

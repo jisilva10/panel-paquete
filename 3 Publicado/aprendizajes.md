@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-18 (día 25 · lo escribió la tarea 1, que hace el video 3 del 19/12)
+- 63 piezas con 48 h (entran 061 la silla de jardín y 062 el barco por el cerro). Arriba siguen 009 Midgley 0,96, 004 Lustig 0,87 y 031 los diarios de Hitler 0,84; abajo 060 el Vasa 0,11, 042 el balde 0,07 y 054 las palomas 0,02. Historia absurda sube un poco su mejor (061, 0,42) pero el tema sigue último (0,23).
+- La base de hoy suma dos opciones nuevas con solo 2 videos: gancho «contradicción» (0,61), primera palabra «pregunta» (0,62), transición «iris» (0,62) y letreros «contador que corre» (0,58). Son las que el laboratorio pone y se usan, pero con 2 datos: no fijar nada todavía (mejora 1 de la cola: base con 3+).
+- Lo que más sube con pocos datos: entrada «diario o pantalla» 0,79, «televisor» 0,78, efectos pocos 0,71, primer plano de la cara 0,68. Todo apunta a lo mismo: videos más limpios (menos ruido, menos cortes, una cara al principio) le ganan a los recargados (060 y 042).
+- Política (0,52) no sale desde el 16/12: la de hoy (Sealand) se cuenta con «dos versiones» (lo que el mundo creía de una plataforma vieja vs. lo que pasó) y con la cara de Roy Bates en el primer segundo.
+
 ## 2026-12-17 (día 24 · lo escribió la tarea 1, que hace el video 3 del 18/12; la PC despertó a las 16:42)
 - 61 piezas con 48 h. Arriba siguen 009 Midgley 0,96, 004 Lustig 0,87 y 031 los diarios de Hitler 0,84. **060 el Vasa entra antepenúltimo (0,10)**: IG 163, retención 29 %, sin TikTok; juntó «final primero», primera palabra «tú», cuenta regresiva, cortes rápidos (1-2 s) y parallax: cortes rápidos quedan en 0,31 con 2 y cuenta regresiva en 0,43.
 - 063 Fleming queda en el medio (0,42; IG 624, retención 42 %, sin TikTok): 0-1 fotos reales baja de 0,85 a 0,63 con 2.
