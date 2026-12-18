@@ -1,3 +1,27 @@
+# Hoy · 20/12/2026
+
+Las 3 historias del día, de 3 temas distintos (error de millones · persona increíble · crimen). Tres lugares distintos (España 2019-2023, EE. UU. 1942-1977, Francia/Suiza 1995-2001).
+La armó la tarea 2 el 18/12 a las 4:15 (el laboratorio le dio DIA 2026-12-20 VIDEO 1, en cola con adelanto). Franjas del laboratorio: video 1 noche (~19:00), video 2 noche tarde (~21:45), video 3 mañana (~8:30).
+Candidatas miradas: los trenes de Renfe que no cabían en los túneles, Roy Sullivan (7 rayos), Stéphane Breitwieser (el ladrón de 239 obras), Mizuho y J-Com (ya salió: 020), la Mona Lisa (ya salió: 049), Mars Climate Orbiter (ya salió: 030), Percy Spencer (el chocolate y el microondas), Jadav Payeng (el bosque de un hombre). Noticias insólitas de esta semana: la búsqueda no trae nada de diciembre de 2026 confirmado por dos medios.
+
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · Los trenes que no cabían en los túneles
+- Tema: error de millones. España: en 2020 Renfe encarga a CAF 31 trenes de cercanías para Cantabria y Asturias por 258 millones de euros; las medidas venían de una norma que no tenía las de los túneles viejos de la vía estrecha. El fabricante avisa que no caben; la noticia sale en febrero de 2023, caen el presidente de Renfe (Isaías Táboas) y la secretaria de Estado de Transportes (Isabel Pardo de Vera). Los trenes, rediseñados, se esperaban para 2026.
+- Por qué: se entiende en un segundo (un tren que no entra en el túnel), error carísimo y reciente, Europa.
+- Fuentes: 1) Público, «Las claves del error de los trenes de Cercanías de Cantabria y Asturias»  2) El Independiente (03/02/2023 y 20/02/2023: dimisiones). Apoyo: elDiario.es, 3Cat, auditoría del Ministerio (marzo 2024).
+
+## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · El guardabosques de los 7 rayos
+- Tema: persona increíble. Roy Sullivan, guardabosques del parque Shenandoah (Virginia), recibió 7 rayos entre 1942 y 1977 y sobrevivió a todos (récord Guinness): le quemaron el pelo, le arrancaron una uña del pie, le tiraron el sombrero.
+- Fuentes: 1) Wikipedia «Roy Sullivan»  2) Guinness World Records (apoyo: National Park Service). Su muerte (1983) no se cuenta.
+
+## #3 · VIDEO 3 · franja mañana (7-10, cerca de las 8:30) · El ladrón que se llevó 239 obras de museos
+- Tema: crimen. Stéphane Breitwieser, camarero de Alsacia, robó entre 1995 y 2001 unas 239 obras de unos 170 museos de Europa, a plena luz del día, sin vender ninguna: las tenía en su cuarto en la casa de su madre. Lo atrapan en Lucerna (2001) y la madre destruye muchas (pinturas cortadas, objetos tirados a un canal).
+- Fuentes: 1) Wikipedia «Stéphane Breitwieser»  2) The Guardian / NYT (reseñas de «The Art Thief», Michael Finkel, 2023). Solo lo que está en las fuentes; no inventar frases.
+
+## Reservas
+- inventos y ciencia · Percy Spencer, el chocolate que se derritió y el microondas (Raytheon, 1945) · Wikipedia + Smithsonian. No el mismo día que Sullivan (EE. UU.).
+- persona increíble · Jadav Payeng, el hombre que plantó un bosque solo (Assam, India, desde 1979) · Wikipedia + BBC / The Guardian.
+
+---
 # Hoy · 19/12/2026
 
 Las 3 historias del día, de 3 temas distintos (golpe/estafa · historia absurda · política). Tres lugares distintos (EE. UU. 1963, Tanganica/Tanzania 1962, Mar del Norte frente a Inglaterra 1967-1978).
