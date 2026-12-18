@@ -1,0 +1,14 @@
+# 076. Los trenes que no cabían en los túneles · Renfe y CAF, cercanías de vía estrecha de Cantabria y Asturias (España), 2019-2023
+# Fuentes: 1) Público, «Las claves del error de los trenes de Cercanías de Cantabria y Asturias» (07/02/2023): en 2020 Renfe encargó 31 trenes a CAF por 258 millones de euros; el pliego de 2019 no reflejó bien las alturas; los túneles de la red (del siglo XIX) son más bajos que los trenes; se detectó en fase de diseño; la empresa dice que avisó a Renfe; ceses de dos altos cargos (un gerente de Renfe Viajeros y un jefe de Adif); «dos o tres años» de retraso; los trenes actuales llevan «hasta cuatro décadas» en circulación.
+#           2) El Independiente, «El Gobierno admite que los nuevos trenes para Asturias y Cantabria no caben en los túneles…» (03/02/2023) y «El presidente de Renfe y Pardo de Vera dimiten por el fiasco de los trenes…» (20/02/2023): las medidas de la declaración sobre la red, el retraso de dos y tres años, la salida del presidente de Renfe (Isaías Táboas) y de la secretaria de Estado de Transportes (Isabel Pardo de Vera).
+#           Apoyo: Forbes España (CAF detectó el error en los gálibos al preparar el proyecto), elDiario.es (26/02/2024), RTVE Noticias (clips).
+# Nadie real habla: solo el narrador. Los dos altos cargos no se dibujan: salen como dos sillas con su placa.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cómo encargas trenes nuevos por doscientos cincuenta y ocho millones de euros... que no caben en tus propios *túneles*?
+NARRADOR [misterio]: España, dos mil veinte. Renfe le pide treinta y un trenes a la fábrica CAF, para Cantabria y Asturias.
+NARRADOR [confidencial]: Pero las medidas del pedido salían de una norma... que no tenía los túneles de esas vías, del siglo diecinueve.
+NARRADOR [alarma]: La fábrica empieza a dibujarlos... y descubre que en algunos túneles el tren *no entra*.
+NARRADOR [indignado]: En dos mil veintitrés sale en las noticias... y empiezan a caer cabezas.
+NARRADOR [burla]: Primero, dos altos cargos de Renfe y Adif. Después, el presidente de Renfe... y la secretaria de Estado de Transportes.
+NARRADOR [solemne]: Hay que volver a diseñar los trenes: dos o tres años más de espera.
+NARRADOR [cierre]: Y mientras tanto, por esos mismos túneles siguen pasando los trenes de siempre... algunos de cuarenta años. Esos sí *caben*.

@@ -1,0 +1,88 @@
+QUÉ SE HIZO · 076. Los trenes que no cabían en los túneles
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 076
+Título: Los trenes que no cabían en los túneles
+Nombre en el panel: 076. Los trenes que no cabían en los túneles
+Creado: 2026-12-18 (tarea programada «video 2», 4:15; con adelanto: el laboratorio le dio DIA 2026-12-20 VIDEO 1, así que esta sesión armó hoy.md del 20/12 y montó la #1)
+Hora programada: 2026-12-20 18:52 (Ecuador · domingo) · franja noche (18-20), sugerida 19:00 · en la cola del panel el 18/12 (programado con --probar y después de verdad)
+Duración (s): 49.9 (voz 48,6 + 1,3 s de cola; el render se cortó en 49,9 para quedar en 40-50)
+Tipo: error de millones
+Tema en una frase: En 2020 Renfe encargó a CAF 31 trenes de cercanías de vía estrecha para Cantabria y Asturias por 258 millones de euros; las medidas del pliego (2019) salían de una norma que no tenía las alturas de los túneles de esa red (del siglo XIX); al diseñarlos, la fábrica vio que en algunos túneles el tren no entraba; en febrero de 2023 salió en las noticias: cesaron a dos altos cargos (Renfe y Adif) y el 20/02/2023 salieron el presidente de Renfe (Isaías Táboas) y la secretaria de Estado de Transportes (Isabel Pardo de Vera); rediseñar costó dos o tres años de retraso; mientras tanto siguen pasando los trenes viejos, algunos de 40 años.
+Por qué debería enganchar: la contradicción se entiende en un segundo (comprar trenes que no caben en tus túneles), es España reciente y tiene clips reales de la tele. Error de millones no salía desde el 16/12.
+Fuentes: 1) Público, «Las claves del error de los trenes de Cercanías de Cantabria y Asturias» (07/02/2023): 31 trenes, 2020, CAF, 258 millones; pliego de 2019 sin las alturas correctas; túneles de la red del siglo XIX más bajos que los trenes; detectado en fase de diseño (las máquinas no estaban construidas); la empresa dice que avisó a Renfe; ceses de un gerente de Renfe Viajeros y un jefe de Adif; «dos o tres años» de retraso; trenes actuales con «hasta cuatro décadas»; la ministra dijo que no se desperdició «ni un euro».  2) El Independiente (03/02/2023: el Gobierno lo admite, medidas de la declaración sobre la red, retraso de dos y tres años; 20/02/2023: salen el presidente de Renfe y Pardo de Vera). Apoyo: Forbes España (CAF detectó el error de gálibos), elDiario.es (26/02/2024: pruebas en 2026, 38 trenes), 3Cat, RTVE (clips).
+Datos con cuidado: la cifra del contrato varía (Público 258 M; El Independiente 161 M de licitación; elDiario.es 300 M tras ampliar a 38 trenes): se usó la de Público, la más citada. No se perdió plata en trenes construidos (se vio en diseño): el guion nunca dice que se perdieron 258 millones, solo que se encargaron por ese monto. Pardo de Vera dijo en su carta que su salida no fue por los trenes: el guion solo dice que «salen» después, sin decir por qué; no se dibujan sus caras (son sillas con placa). No se dice si los trenes nuevos ya funcionan (no está confirmado).
+
+== TEXTO ==
+Primera palabra: ¿Cómo (pregunta, la base)
+Gancho (primera frase, literal): «¿Cómo encargas trenes nuevos por doscientos cincuenta y ocho millones de euros... que no caben en tus propios túneles?»
+Tipo de gancho: contradicción (la base)
+Estructura: gancho: primer plano de la cara del tren nuevo (×2,7) y la cámara se abre al monte: el tren es más alto y más ancho que la boca del túnel (1890); sello 258 MILLONES € en «millones»; susto y choque en «caben» (0-6,6 s) · iris → Renfe (calendario 2020) y la fábrica CAF: un empleado sube, el PEDIDO · 31 TRENES vuela a la fábrica en «pide»; la foto real de Liérganes se levanta en «Cantabria» (6,6-12,4 s) · iris → el atril con la NORMA DE MEDIDAS: se abre, túneles con ✓ y la página VÍA ESTRECHA vacía; «?» rojo en «tenía»; la cámara pasa a la tele con el clip del túnel en «túneles» y sello SIGLO XIX en «siglo» (12,4-19,8 s) · iris → la mesa de dibujo: el dibujante con casco dibuja el plano azul; en «descubre» aparece en rojo la medida del túnel que corta el techo; sello NO ENTRA en «no entra» (19,8-25,9 s) · iris → la tele con el clip del Congreso, sello 2023 (25,9-30,1 s) · iris → cuatro sillas con placa: se caen en «cargos», «Adif», «presidente» y «secretaria» (30,1-37,2 s) · iris → la mesa: VERSIÓN 2, el techo del tren baja, el calendario ESPERA corre 2023→2026 (37,2-40,4 s) · iris → el túnel: tele con el clip del tren de siempre en «siguen», el tren nuevo triste a un lado, sello 40 AÑOS en «cuarenta», y en «Esos sí caben» el tren 6807 entra al túnel y desaparece; sello SÍ CABEN (40,4-49,9 s)
+Desarrollo (cómo se cuenta): cronológico (la base)
+Giros (cuántos y cuáles): 4 · (1) la norma no tenía los túneles, (2) el tren no entra, (3) caen cabezas hasta la secretaria de Estado, (4) los trenes viejos sí caben
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador. Los títeres (trenes con cara, empleado, dibujante) no hablan.
+Cierre (estilo): dato que remata (con ironía)
+Frase de cierre (literal): «Y mientras tanto, por esos mismos túneles siguen pasando los trenes de siempre... algunos de cuarenta años. Esos sí caben.»
+Palabras totales: 124
+Emociones usadas en la voz: asombro, misterio, confidencial, alarma, indignado, burla, solemne, cierre
+Ritmo de la voz: rapido ★ PRUEBA
+Velocidad de la voz: 1.07
+
+== EDICIÓN ==
+Mundo (lugar de papel): uno solo, de izquierda a derecha, atravesado por una vía de tren de lado: el monte verde con el túnel de piedra «1890» (visto de frente) → el edificio RENFE (franja morada) y la fábrica CAF (techo de sierra, chimenea) → el atril con el libro NORMA DE MEDIDAS y una tele de patas → la mesa de dibujo con el plano azul y el dibujante → la tele de las noticias → cuatro sillas de oficina con placa. Montes de Cantabria lejos (parallax).
+Lugares y cómo se entra a cada uno: 7 iris (círculo de tinta con borde amarillo que se cierra en 0,16 s y se abre en 0,5 s) en «España», «Pero», «La fábrica», «En dos mil veintitrés», «Primero», «Hay que» y «Y mientras». Dentro de cada lugar la cámara se desliza sin parar (paneos lentos de punta a punta del tramo y empuje de zoom). Al final vuelve al túnel del principio.
+Personajes dibujados (y a quién se parecen): el tren nuevo (de frente, blanco con franja roja y morada, NUEVO, ojos en el parabrisas; susto en el gancho, triste al final); el tren de siempre (blanco con franja azul y amarilla como los FEVE de la foto, número 6807, sonríe); un empleado de Renfe (sin nombre, chaqueta morada); el dibujante de la fábrica (sin nombre, casco amarillo, lápiz). Las personas reales (los dos altos cargos, Táboas y Pardo de Vera) NO se dibujan: son sillas con placa.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · tren FEVE (Renfe Cercanías AM, unidad 6807) en Liérganes, Cantabria, 28/02/2021 (Emilio Gómez Fernández, Wikimedia Commons «FEVE train in Lierganes.jpg», CC BY-SA 4.0), se levanta del suelo junto a la fábrica en «Cantabria» (~10,7-12,4 s).
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 3, mudos, por «diario o pantalla» (teles de patas del mundo) · tren de cercanías saliendo de un túnel (YouTube pdd-0JtBonU, «CANTABRIA: Los nuevos trenes que debían llegar este año no caben en los túneles», RTVE Noticias, 20,6-24 s) en la tele del atril, 16,4-19,8 s · la ministra Raquel Sánchez en el Congreso (YouTube Us_8bNI8RMg, «Los trenes a Cantabria y Asturias que no entraban por los túneles se aplazan hasta 2026», RTVE Noticias, 61,3-64,5 s) en la tele de las noticias, 26,9-30,1 s · un tren de cercanías acercándose entre árboles (pdd-0JtBonU, 33,6-37 s) en la tele junto al túnel, 43,5-46,9 s. Se recortó el centro (sin la franja de rótulos de abajo). Total reales: 4.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...», «:», «*» ni punto final.
+Música (cuál y a qué volumen): epica.mp3 desde el segundo 0, al 20 % (baja), se aparta de la voz (sidechain) y cae en los 2 s finales. −14,5 LUFS integrados (loudnorm a −14).
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-corto en el primer iris («España»), papel-despliega cuando sube la foto («Cantabria»), golpe-seco en «no entra», carton-cae en «presidente» y en «secretaria» (las sillas), pop en «cuarenta».
+Audio original de los clips: no.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): ★ PRUEBA «tranquilo»: 8 lugares en 50 s (uno cada 4-7 s, media ~6 s) en vez de planos de 2-3 s; la cámara nunca se queda quieta (paneos lentos de 4-7 s, respiración de zoom), iris entre lugares.
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara del tren nuevo (×2,7: ojos enormes en el parabrisas), que en 1,7 s se abre al monte con el túnel.
+Letreros: sellos 258 MILLONES €, SIGLO XIX, NO ENTRA, 2023, 40 AÑOS, SÍ CABEN; calendario de la pared 2020 (Renfe) y ESPERA 2023→2026 (mesa); PEDIDO · 31 TRENES; placas de las sillas; «1890» en el túnel.
+Portada (escena y titular): el gancho (5,4 s): el tren nuevo asustado delante del túnel con el sello 258 MILLONES €, sin subtítulos (construir.py qwen sin-subs + hyperframes snapshot). Placas «TRENES DE 258 MILLONES» (amarilla) y «¿Y NO CABEN EN EL TÚNEL?» (tinta). portada_ms 5400.
+Texto de la publicación: «España encargó 31 trenes por 258 millones de euros... y no cabían en los túneles. / Cayeron 4 altos cargos.» (cifra, la base; ~105 caracteres; la primera línea, 81, es el título de YouTube) + fuentes + #Renfe #historiasreales #enserio #trenes #España
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: cortes, ritmo
+Historia: Tema: error de millones · Época: últimos 10 años · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: iris que se abre · ★ Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 40-50 s · ★ Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): la base entera del laboratorio (contradicción con pregunta, cronológico, 3 o más giros, solo narrador, dato que remata, sin llamado, iris, cámara siempre en movimiento, 4-5 reales por pantalla, calendario que corre, primer plano de la cara, épica baja, pocos efectos, 40-50 s, 1.07, portada del gancho con afirmación + pregunta, texto con cifra, noche). De 009 (Midgley, 0,96): un solo mundo que se recorre de punta a punta. De 004 (Lustig, 0,87): el poder que queda en ridículo. De 031 (los diarios de Hitler, 0,84): lo real dentro de un objeto del mundo (la tele).
+Lo nuevo que se probó en este video:
+- cortes · medio (2-3 s) → tranquilo (4-5 s) · la rival más cercana (0,51 contra 0,52): un lugar cada 4-7 s con la cámara siempre moviéndose dentro, para ver si dejar respirar cada imagen sube la retención.
+- ritmo (pausas de la voz) · medio → rapido · la rival más cercana (0,52 contra 0,52): pausas cortas en los «...», para ver si con planos más largos conviene una voz más ágil.
+Hipótesis (qué espero que pase): el gancho se entiende sin leer (un tren más alto que el túnel) y la voz rápida compensa los planos largos; si la retención baja frente a 073 y 075 (misma base con planos de 2-3 s), el ritmo de imagen importa más que el de la voz.
+
+== CÓMO SE ARMÓ ==
+1. Día y lugar: laboratorio.py --dia auto --reservar tarea2 → DIA 2026-12-20 VIDEO 1 (los tres del 19/12 ya estaban hechos con adelanto). Como K = 1, esta sesión buscó candidatas y dejó hoy.md del 20/12 (error de millones · persona increíble · crimen; España, EE. UU., Francia/Suiza). Mizuho/J-Com (020), Mona Lisa (049) y Mars Climate Orbiter (030) ya estaban hechas. Ganadores y laboratorio --guardar ya estaban hechos hoy (commit 4201159).
+2. Voz: qwen rapido 1.07, 48,9 s a la primera. Revisada con faster-whisper (small, CPU): están todas las palabras; «CAF» suena bien.
+3. Lo real: Commons con pausas (la búsqueda devuelve vacío si se pregunta seguido). Las fotos de Táboas y Pardo de Vera no están en Commons → no se dibujan (sillas). YouTube con --js-runtimes node; los cortes de plano de los clips se buscaron con diferencia de cuadros (numpy) para que cada clip sea un solo plano; crop=826:620:227:0 (sin la franja de rótulos de RTVE), 560×420, 30 fps.
+4. Película: plantilla nueva sobre la del 073 (sello, fotoPie, clipEn, cámara), mundo nuevo (túnel de frente, trenes con cara, fábrica, norma, mesa de dibujo, sillas), iris de la base 075.
+5. Revisión con snapshots (3 tandas): el letrero 2020 y RENFE salían cortados a la izquierda (cámara corrida), la tele de la norma tapaba el libro y la mesa asomaba (lugares separados: NORMA 3800, MESA 5400, TELE 6500, SILLAS 7400), «TÚNEL» del plano cortado, el calendario ESPERA cortado, 40 AÑOS y SÍ CABE cortados (movidos y SÍ CABEN en plural, como dice la voz).
+6. Render 1: el iris salía como una cuña negra (faltaba moveTo antes del arco) → arreglado. Render 2: 49,9 s, 0 cuadros vacíos, ffmpeg sin errores, −14,5 LUFS. Las 5 hojas revisadas, más una hoja de los 7 iris.
+7. Portada: snapshot a 5,4 s sin subtítulos; portada.py con escena.png como limpio.
+
+== GUION COMPLETO ==
+NARRADOR [asombro]: ¿Cómo encargas trenes nuevos por doscientos cincuenta y ocho millones de euros... que no caben en tus propios *túneles*?
+NARRADOR [misterio]: España, dos mil veinte. Renfe le pide treinta y un trenes a la fábrica CAF, para Cantabria y Asturias.
+NARRADOR [confidencial]: Pero las medidas del pedido salían de una norma... que no tenía los túneles de esas vías, del siglo diecinueve.
+NARRADOR [alarma]: La fábrica empieza a dibujarlos... y descubre que en algunos túneles el tren *no entra*.
+NARRADOR [indignado]: En dos mil veintitrés sale en las noticias... y empiezan a caer cabezas.
+NARRADOR [burla]: Primero, dos altos cargos de Renfe y Adif. Después, el presidente de Renfe... y la secretaria de Estado de Transportes.
+NARRADOR [solemne]: Hay que volver a diseñar los trenes: dos o tres años más de espera.
+NARRADOR [cierre]: Y mientras tanto, por esos mismos túneles siguen pasando los trenes de siempre... algunos de cuarenta años. Esos sí *caben*.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
