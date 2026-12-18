@@ -47,7 +47,13 @@ Letreros: calendario con el año y RAYO 1→7 (1942, 1969, 1970, 1972, 1973, 197
 Portada (escena y titular): el gancho (2,1 s, sin subtítulos): Roy asustado entre los rayos con el sello 7 RAYOS. Placas «SOBREVIVIÓ A TODOS» (amarilla) y «¿CÓMO LO HIZO?» (tinta). portada_ms 2100.
 Texto de la publicación: «A Roy Sullivan le cayeron 7 rayos en 35 años... y ninguno lo mató. / El último, con un oso mirando.» (cifra, la base) + fuentes + 5 hashtags
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: arranque
+Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: iris que se abre · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: contador o calendario que corre · ★ El primer segundo: cámara que cae al lugar · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
 
 == QUÉ SE PROBÓ ==
 Modo del laboratorio: ganador
