@@ -1,0 +1,9 @@
+# 079. El banco que compró un aeropuerto de mentira
+# Fuentes: 1) Wikipedia (inglés), «Emmanuel Nwude» (consultada 19/12/2026): 242 millones de dólares, Banco Noroeste, 1995-1998, se hizo pasar por Paul Ogwuma (gobernador del Banco Central de Nigeria), 10 millones de comisión para el director, Santander encuentra dos quintos del valor y la mitad del capital en las islas Caimán, 25 años (2005), sale en 2006.  2) The Register con Reuters, 21/11/2005: 25 años, contrato de aeropuerto inexistente en Abuja. Apoyo: TVC News, 13/03/2026 (un año de cárcel por falsificar documentos de una propiedad decomisada) y Peoples Gazette (2021).
+# Cuidado: 242 millones = 191 en efectivo + intereses. No se nombra al director del banco.
+NARRADOR [asombro]: ¿Qué banco paga doscientos cuarenta y dos millones... por un aeropuerto de *mentira*?
+NARRADOR [confidencial]: Emmanuel Nwude se hace pasar por el jefe del Banco Central de *Nigeria*.
+NARRADOR [burla]: Un director de un banco brasileño cae... por diez *millones* de comisión.
+NARRADOR [tension]: Hasta que otro banco revisa las cuentas... y falta la *mitad* del capital.
+NARRADOR [indignado]: Veinticinco años de cárcel. Sale al *siguiente*.
+NARRADOR [cierre]: Y en dos mil veintiséis lo condenan otra vez... por falsificar los papeles de la casa que le *quitaron*.

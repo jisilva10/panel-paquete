@@ -1,0 +1,86 @@
+QUÉ SE HIZO · 079. El banco que compró un aeropuerto de mentira
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 079
+Título: El banco que compró un aeropuerto de mentira
+Nombre en el panel: 079. El banco que compró un aeropuerto de mentira
+Creado: 2026-12-19 (tarea programada «video 2», 4:15; con adelanto: el laboratorio le dio DIA 2026-12-21 VIDEO 1)
+Hora programada: 2026-12-21 12:09 (Ecuador · lunes) · franja mediodía (11-13), sugerida 12:00
+Duración (s): 30.0 (voz 29,4)
+Tipo: golpe/estafa
+Tema en una frase: Emmanuel Nwude, exdirector de un banco de Nigeria, se hizo pasar por el gobernador del Banco Central y entre 1995 y 1998 le sacó 242 millones de dólares al Banco Noroeste de Brasil para un aeropuerto en Abuja que no existía; un director del banco aceptó por 10 millones de comisión; otro banco (Santander) vio el hueco al ir a comprarlo en 1997; en 2005 le dieron 25 años, salió en 2006 y en marzo de 2026 lo condenaron otra vez por falsificar papeles de una casa decomisada.
+Por qué debería enganchar: la contradicción entera cabe en la primera pregunta (242 millones por un aeropuerto de mentira), y la historia tiene un remate de este año que casi nadie contó en español.
+Fuentes: 1) Wikipedia en inglés, «Emmanuel Nwude»  2) The Register con Reuters (21/11/2005). Apoyo: TVC News (13/03/2026) y Peoples Gazette (2021).
+Datos con cuidado: los 242 millones son 191 en efectivo más intereses. La condena de 2005 fue de 25 años (cinco de cinco seguidos); una nota dice 35. La de 2026 fue de un año, él se declaró inocente y en 2021 dijo en el juicio que no sabía de dónde venía la plata. Los documentos falsos eran de una propiedad decomisada en Ikeja: TVC la llama «house». No se nombra al director del banco brasileño ni a Santander en la voz. Abuja sí tenía un aeropuerto real: el falso era uno nuevo. No se cuentan los cargos de 2016 (no hay condena).
+
+== TEXTO ==
+Primera palabra: ¿Qué (pregunta, la base)
+Gancho (primera frase, literal): «¿Qué banco paga doscientos cuarenta y dos millones... por un aeropuerto de mentira?»
+Tipo de gancho: contradicción (la base)
+Estructura: gancho y se cae el aeropuerto (0-5,2 s) · diario con su foto, disfraz de jefe, tele con Abuja (5,2-10,2 s) · comercial del banco y la comisión (10,2-14,9 s) · la bóveda a la mitad (14,9-19,3 s) · la cárcel y sale (19,3-22,6 s) · 2026: diario, escritura falsa y la casa se va (22,6-30 s)
+Desarrollo (cómo se cuenta): cronológico (la base)
+Giros (cuántos y cuáles): 3 · (1) falta la mitad del capital, (2) 25 años de cárcel y sale al siguiente, (3) en 2026 lo condenan otra vez por la casa que le quitaron
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador.
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Y en dos mil veintiséis lo condenan otra vez... por falsificar los papeles de la casa que le quitaron.»
+Palabras totales: 76
+Emociones usadas en la voz: asombro, confidencial, burla, tension, indignado, cierre
+Ritmo de la voz: medio (silencios recortados a 0,15 s para caber en 30 s)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de tierra: sabana naranja con peñones redondos (Nigeria) y tramo verde con edificios (São Paulo).
+Lugares y cómo se entra a cada uno: 5 iris (círculo de tinta con borde amarillo) en «Emmanuel», «Un director», «Hasta», «Veinticinco» e «Y en»; dentro, paneos (diario → banco → tele con Abuja; tele del comercial → director; diario → casa).
+Personajes dibujados (y a quién se parecen): Nwude como en sus dos fotos (calvo, cara ancha, sonrisa enorme, camisa dorada con cadena; traje para el disfraz; naranja en la cárcel; boina clara y camisa estampada en 2026). El director y el auditor son genéricos.
+Fotos reales (cuántas, de dónde, en qué segundo): 2, en diarios · Nwude sonriendo (Peoples Gazette) 5,3-6,6 s · Nwude con boina (TVC News, 2026) 22,7-26 s.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2, mudos, en teles de patas · carretera de Abuja en los años 90 (TFAvisuals, YouTube 9hv3p_eUKZA, desde 654,6 s) 9-10,3 s · comercial del Banco Noroeste de 1993 (Arquivo Marckezini, YouTube E5hpeFY-6J0, 0,3-4,3 s, recortado sin la marca de agua) 10,3-12 s. Total reales: 4.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), hasta 3 palabras, la que suena en amarillo; el grupo se corta donde hay punto o coma (antes salía «cárcel Sale al»).
+Música (cuál y a qué volumen): epica.mp3 al 20 % (baja), se aparta de la voz y cae en los 2 s finales.
+Efectos de sonido (cuántos y en qué palabras): 6 · golpe-seco en «mentira», papel-aletea en «hace», carton-cae en «diez», papel-swish en «falta», metal en «Sale», whoosh-corto en «quitaron».
+Audio original de los clips: no.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): iris; cámara siempre en movimiento; imagen nueva cada 2-3 s; sacudida corta en «mentira», «falta» y «quitaron».
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara de Nwude con su sonrisa, guiña un ojo (0,3-0,9 s) y la cámara se aleja hasta ver el aeropuerto.
+Letreros: $ 0→242 MILLONES, COMISIÓN $ 2→10 MILLONES, QUEDA 100→50 %, 0→25 AÑOS, calendario 1995 / 1997 / 2005→2006 / 2026, EL JEFE, DECOMISADA, FALSA.
+Portada (escena y titular): el gancho (3,9 s, sin subtítulo): él delante del AEROPUERTO con $ 242 MILLONES. Placas «UN BANCO LO PAGÓ» (amarilla) y «Y NO EXISTÍA» (tinta). portada_ms 3900.
+Texto de la publicación: «Un banco pagó 242 millones de dólares por un aeropuerto que nadie construyó. / Y la historia siguió hasta 2026.» (cifra, la base) + fuentes + 5 hashtags
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: duracion
+Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: África/Oceanía · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: iris que se abre · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 20-30 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): la base del laboratorio entera. De 004 (Lustig, 0,88): vender algo enorme que no es tuyo, contado con humor. De 031 (los diarios, 0,84): el estafador que sigue igual después de la cárcel como remate. De 009 (Midgley, 0,97): giros cortos que suben uno tras otro.
+Lo nuevo que se probó en este video:
+- duracion · 50-60 s → 20-30 s · solo 4 videos la usaron (0,48) y todos con otra base; aquí va la base ganadora entera en 30 s: 76 palabras, seis frases, un giro cada 4 s.
+Hipótesis (qué espero que pase): más gente llega al final y lo repite (sube la retención frente a 073 y 078); si las vistas no suben, la cuenta necesita los 50-60 s para contar.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 079. El banco que compró un aeropuerto de mentira
+# Fuentes: 1) Wikipedia (inglés), «Emmanuel Nwude» (consultada 19/12/2026): 242 millones de dólares, Banco Noroeste, 1995-1998, se hizo pasar por Paul Ogwuma (gobernador del Banco Central de Nigeria), 10 millones de comisión para el director, Santander encuentra dos quintos del valor y la mitad del capital en las islas Caimán, 25 años (2005), sale en 2006.  2) The Register con Reuters, 21/11/2005: 25 años, contrato de aeropuerto inexistente en Abuja. Apoyo: TVC News, 13/03/2026 (un año de cárcel por falsificar documentos de una propiedad decomisada) y Peoples Gazette (2021).
+# Cuidado: 242 millones = 191 en efectivo + intereses. No se nombra al director del banco.
+NARRADOR [asombro]: ¿Qué banco paga doscientos cuarenta y dos millones... por un aeropuerto de *mentira*?
+NARRADOR [confidencial]: Emmanuel Nwude se hace pasar por el jefe del Banco Central de *Nigeria*.
+NARRADOR [burla]: Un director de un banco brasileño cae... por diez *millones* de comisión.
+NARRADOR [tension]: Hasta que otro banco revisa las cuentas... y falta la *mitad* del capital.
+NARRADOR [indignado]: Veinticinco años de cárcel. Sale al *siguiente*.
+NARRADOR [cierre]: Y en dos mil veintiséis lo condenan otra vez... por falsificar los papeles de la casa que le *quitaron*.
+
+== CÓMO SE ARMÓ ==
+1. K = 1: se armó hoy.md del 21/12 (Nwude, Orélie-Antoine, Percy Spencer). La condena de marzo de 2026 salió buscando la segunda fuente: es el cierre.
+2. El título y el gancho decían «que nunca existió», muy parecido a 013 (Poyais): se cambió a «de mentira».
+3. Voz: la primera salió de 34 s; se quitaron «de dólares», «años noventa» y «le prometen» (van en pantalla) y se recortaron los silencios a 0,15 s corriendo los tiempos: 29,4 s. Revisada con faster-whisper: están todas las palabras.
+4. Fallas corregidas antes del render, mirando 73 cuadros: la cabeza tapaba la palabra AEROPUERTO (el letrero subió al techo), el banco tapaba el diario, la tele cortaba el nombre del banco, se veían las patas de la cabra debajo de la fachada, el aeropuerto caído duraba 0,25 s en pantalla (ahora 0,7 s) y los subtítulos juntaban dos frases.
+5. Render (-w 3, ~50 s), 2: en el primero el letrero 25 AÑOS y el calendario 1997 se salían por la izquierda. 0 cuadros vacíos, −14,4 LUFS, 30,0 s.

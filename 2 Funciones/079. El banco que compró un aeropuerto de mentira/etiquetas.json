@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "golpe/estafa",
+ "epoca": "siglo XX",
+ "region": "África/Oceanía",
+ "tono": "chistoso",
  "gancho": "contradicción",
  "primera_palabra": "pregunta",
  "desarrollo": "cronológico",
@@ -37,7 +37,8 @@
   "duracion"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "una franja de papel Nigeria-Brasil: aeropuerto de cartón que se cae de espaldas (detrás: una cabra y un árbol) → diario con su foto y banco con cartel EL JEFE pegado con cinta → teles con Abuja y con el comercial del banco → maletines → bóveda que pasa de 100 % a 50 % → cárcel con la reja que sube → casa decomisada que se va volando; 5 iris",
  "dia": "2026-12-21",
- "hora_sugerida": "12:00"
+ "hora_sugerida": "12:00",
+ "portada_ms": 3900
 }
