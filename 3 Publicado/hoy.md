@@ -1,3 +1,27 @@
+# Hoy · 21/12/2026
+
+Las 3 historias del día, de 3 temas distintos (golpe/estafa · latinoamérica · inventos y ciencia). Tres lugares distintos (Nigeria/Brasil 1995-2026, Chile/Argentina 1860-1878, EE. UU. 1945).
+La armó la tarea 2 el 19/12 a las 4:25 (el laboratorio le dio DIA 2026-12-21 VIDEO 1, en cola con adelanto). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 tarde (~15:30), video 3 noche tarde (~21:45).
+Candidatas miradas: Emmanuel Nwude (el aeropuerto que no existía), Orélie-Antoine (el francés que se nombró rey de la Patagonia), Percy Spencer (el chocolate y el microondas), Jadav Payeng (el bosque de un hombre), el panadero del Titanic (Titanic ya salió: 024), los récords raros de 2026 (UPI 17/12, sin historia), la colección de 12.209 patos de goma (corta). Noticias insólitas de esta semana: nada con historia confirmada por dos medios.
+
+## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · El aeropuerto que no existía
+- Tema: golpe/estafa (va ganando). Nigeria, 1995-1998: Emmanuel Nwude se hace pasar por el gobernador del Banco Central y le saca 242 millones de dólares a un banco de Brasil (Banco Noroeste) para un aeropuerto en Abuja que no existía. Lo destapa Santander al comprar el banco (1997); 25 años de cárcel en 2005, sale en 2006, y en marzo de 2026 lo condenan otra vez por falsificar papeles de una casa que le habían quitado.
+- Fuentes: 1) Wikipedia «Emmanuel Nwude»  2) The Register / Reuters (21/11/2005). Apoyo: TVC News (13/03/2026), Peoples Gazette.
+
+## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · El abogado que se nombró rey de la Patagonia
+- Tema: latinoamérica. 1860: el francés Orélie-Antoine de Tounens, tras leer «La Araucana», se va a Chile y se proclama rey de la Araucanía y la Patagonia, con constitución, bandera y moneda; Chile lo arresta en 1862, lo declara loco y lo manda a Francia; vuelve tres veces más y muere pobre en 1878. Hoy todavía hay franceses que se pelean por ese trono.
+- Ojo: no burlarse de los mapuche (varios caciques lo apoyaron de verdad). Distinto de 039 (Norton): contar los regresos.
+- Fuentes: 1) Wikipedia «Orélie-Antoine de Tounens»  2) Memoria Chilena (Biblioteca Nacional) o BBC. Verificar cuántas veces volvió.
+
+## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · El chocolate que inventó el microondas
+- Tema: inventos y ciencia. EE. UU., 1945: Percy Spencer, que no terminó la escuela, trabaja con radares en Raytheon y se le derrite el dulce del bolsillo; prueba con maíz y con un huevo (que explota) y patenta el horno. El primero pesaba unos 340 kilos. Raytheon le pagó 2 dólares.
+- Fuentes: 1) Wikipedia «Percy Spencer»  2) Smithsonian o IEEE. Verificar lo del huevo y los 2 dólares.
+
+## Reservas
+- persona increíble · Jadav Payeng, el hombre que plantó un bosque solo (Assam, India, desde 1979) · Wikipedia + BBC / The Guardian.
+- noticia/tendencia · es el tema que hace más que no sale (17/12): si aparece una noticia insólita con dos medios, va antes que la #3.
+
+---
 # Hoy · 20/12/2026
 
 Las 3 historias del día, de 3 temas distintos (error de millones · persona increíble · crimen). Tres lugares distintos (España 2019-2023, EE. UU. 1942-1977, Francia/Suiza 1995-2001).
