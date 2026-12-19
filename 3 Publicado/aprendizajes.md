@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-19 (día 26 · lo escribió la tarea 1, que hace el video 3 del 20/12)
+- 66 piezas con 48 h (entran 064 el lago, 065 la armada sin mar y 066 Acassuso). Arriba siguen 009 Midgley 0,97, 004 Lustig 0,88 y 031 los diarios de Hitler 0,84; abajo 060 (0,10), 042 (0,07) y 054 (0,02).
+- Las tres nuevas quedan en el medio (0,42-0,44) y ninguna tiene TikTok: 066 saca 1.373 vistas en IG con 31 % de retención; 064 hace lo contrario (672 vistas, 49 %). Las tres abren con «Tú»: esa primera palabra baja a 0,46 con 9 videos, la base ya usa «pregunta».
+- Siguen ganando golpe/estafa (0,72) y quedan arriba, con pocos datos, pocos efectos (0,71), lo real en diario o pantalla (0,79) y el primer plano de la cara (0,69). Cámara «siempre en movimiento» 0,59 con 5 ya no pasa el 20 % y vuelve a «explorando».
+- El video de hoy (el ladrón de los museos) prueba «pide compartir» (0,39 con 2): se ata a la historia, no va suelto.
+
 ## 2026-12-18 (día 25 · lo escribió la tarea 1, que hace el video 3 del 19/12)
 - 63 piezas con 48 h (entran 061 la silla de jardín y 062 el barco por el cerro). Arriba siguen 009 Midgley 0,96, 004 Lustig 0,87 y 031 los diarios de Hitler 0,84; abajo 060 el Vasa 0,11, 042 el balde 0,07 y 054 las palomas 0,02. Historia absurda sube un poco su mejor (061, 0,42) pero el tema sigue último (0,23).
 - La base de hoy suma dos opciones nuevas con solo 2 videos: gancho «contradicción» (0,61), primera palabra «pregunta» (0,62), transición «iris» (0,62) y letreros «contador que corre» (0,58). Son las que el laboratorio pone y se usan, pero con 2 datos: no fijar nada todavía (mejora 1 de la cola: base con 3+).
