@@ -1,0 +1,15 @@
+# 078. El ladrón que dormía con 239 obras robadas · Stéphane Breitwieser, mesero de Alsacia (Francia), 1995-2001
+# Fuentes: 1) Wikipedia «Stéphane Breitwieser» (inglés y francés): 239 obras, 172 museos, un robo cada 15 días, la novia que vigila, la corneta de 1584 del Museo Richard Wagner de Lucerna (solo quedan tres), las tijeras, unas 110 piezas recuperadas.
+#          2) The Guardian, reproducido por Mail & Guardian (07/01/2005): la madre, la lista de cargos, el Cranach (unos 4,5 millones de libras), las cartas desde la celda con consejos de seguridad.
+#          Apoyo: The Irish Times (21/05/2002: 172 robos de día, la madre dijo a la policía «estaba limpiando la casa», 107 piezas del canal), NBC News/Reuters (07/01/2005: volvió a borrar sus huellas, condenas), CBC (11/07/2023: la cama en el ático de la mamá; dice que robaba por amor al arte).
+# Con cuidado: que no vendía es lo que dijeron él y su abogado (la fiscalía lo dudó) → «según él». No se cuenta el intento en la cárcel. Nada de iglesias.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Quién se roba doscientas treinta y nueve obras de arte... para verlas desde su *cama*?
+NARRADOR [confidencial]: Francia, años noventa. Stéphane Breitwieser es mesero... y vive con su mamá.
+NARRADOR [misterio]: Entra a los museos de día. Su novia vigila. Él corta la pintura del marco... y sale con ella bajo el abrigo.
+NARRADOR [burla]: Un robo cada quince días. Según él, no vende nada: es por *amor* al arte.
+NARRADOR [tension]: Dos mil uno, Suiza. Se lleva una corneta... y a los dos días vuelve... a borrar sus huellas. Lo reconocen.
+NARRADOR [alarma]: Su mamá se entera... y agarra las *tijeras*. Corta las pinturas... y tira lo demás a un canal.
+NARRADOR [resignado]: La policía saca del agua más de cien piezas. Y ella explica: estaba limpiando la casa.
+NARRADOR [burla]: Van presos los dos. Y desde la celda, él les escribe a los museos que robó... con consejos de *seguridad*.
+NARRADOR [cierre]: Mándale esto a quien nunca cierra con llave.
