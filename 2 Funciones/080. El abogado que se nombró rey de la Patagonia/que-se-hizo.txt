@@ -1,0 +1,94 @@
+QUÉ SE HIZO · 080. El abogado que se nombró rey de la Patagonia
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 080
+Título: El abogado que se nombró rey de la Patagonia
+Nombre en el panel: 080. El abogado que se nombró rey de la Patagonia
+Creado: 2026-12-19 (tarea programada «video 3», 5:30; con adelanto: el laboratorio le dio DIA 2026-12-21 VIDEO 2)
+Hora programada: 2026-12-21 15:37 (Ecuador · lunes) · franja tarde (14-17), sugerida 15:30
+Duración (s): 59.5
+Tipo: latinoamérica
+Tema en una frase: Antoine de Tounens, abogado francés de 33 años, lee «La Araucana», se va a Chile en 1858, se acerca a los jefes mapuches con la promesa de ayuda de Francia y en noviembre de 1860 se nombra por decreto rey de la Araucanía y, tres días después, de la Patagonia; en 1862 su guía lo entrega, el tribunal de Santiago lo declara loco y lo expulsan; vuelve tres veces más, muere pobre y sin hijos en 1878 y otros franceses siguen heredando el título hasta hoy.
+Por qué debería enganchar: todos hemos leído un libro y ninguno terminó de rey; cada paso es más absurdo que el anterior y al final habla un «príncipe» de verdad.
+Fuentes: 1) Wikipedia (es/en), «Orélie Antoine de Tounens»  2) BBC News Mundo (en Prensa Libre), «Orélie Antoine de Tounens, el aventurero francés que se autoproclamó "rey de la Araucanía y la Patagonia"». Apoyo: Americas Quarterly, «A (Probably) Mad King's Lasting Legacy in Patagonia».
+Datos con cuidado: «abogado» = avoué (procurador) de Périgueux; la BBC dice abogado. Las fuentes no coinciden en si los jefes mapuches lo aceptaron como rey o solo como aliado: el video dice «se nombra rey» y «él les promete la ayuda de Francia», nada más. Los mapuches salen como un pueblo que defiende su tierra, nunca como burla. Volvió tres veces: 1869, 1874 y 1876 (las dos últimas no pasó de Argentina). Los herederos no son parientes suyos; es un título sin reconocimiento. Los números REY N.º 2, 3 y 4 son la fila de sucesores, no Philippe Boiry (él vino después). La lápida de papel es una versión corta; la real se ve en el clip. El peral: Americas Quarterly. La nariz falsa del segundo viaje es un guiño al pasaporte falso de 1874.
+
+== TEXTO ==
+Primera palabra: ¿Te (pregunta, la base)
+Gancho (primera frase, literal): «¿Te lees un libro... y te vas al fin del mundo a nombrarte rey?»
+Tipo de gancho: tú (segunda persona) ★
+Estructura: gancho y cae la corona (0-4,5 s) · retrato en diario y se embarca (4,5-10,8 s) · trato con los mapuches (10,8-15,6 s) · decreto y grabado (15,6-21,9 s) · mapa: suma la Patagonia (21,9-27,2 s) · constitución, bandera, himno (27,2-30,8 s) · lo entregan y lo declaran loco (30,8-36,9 s) · a Francia y vuelve tres veces (36,9-41,5 s) · muere pobre (41,5-44,2 s) · herederos (44,2-48,7 s) · voz real del heredero (48,9-53,6 s) · la tumba (53,6-59,5 s)
+Desarrollo (cómo se cuenta): cronológico (la base)
+Giros (cuántos y cuáles): 4 · (1) tres días después suma la Patagonia, (2) lo declaran loco, (3) vuelve tres veces, (4) el trono se sigue heredando y habla un heredero
+Narrador en: tercera persona (solo el gancho es en «tú»)
+Personajes que hablan: solo el narrador; la voz real de Philippe Boiry va como audio del clip.
+Cierre (estilo): dato que remata
+Frase de cierre (literal): «Y en su tumba todavía dice... rey de Araucanía y Patagonia.»
+Palabras totales: 118 (más 17 del subtítulo traducido del clip)
+Emociones usadas en la voz: asombro, confidencial, misterio, solemne, burla, tension, indignado, triste, cierre
+Ritmo de la voz: dramatico ★ (los silencios de más de 0,46 s se recortaron a 0,46 s para no pasar de 60 s: 1,75 s en total)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): de Francia a la Araucanía: casas de piedra con contraventanas azules, muelle y mar, volcanes nevados, araucarias y una ruca.
+Lugares y cómo se entra a cada uno: 10 lugares, 9 iris (círculo de tinta con borde amarillo); dentro, paneos (diario → barco, trato → decreto → grabado, herederos → tele, tele → lápida).
+Personajes dibujados (y a quién se parecen): Antoine como en su retrato (melena negra rizada hasta los hombros, barba grande, abrigo oscuro con solapas, camisa blanca). Mujer y hombre mapuches con trarilonko, platería y poncho con greca, el músico alemán con trompa, el guía con poncho y sombrero, soldados con quepis, juez de bigote blanco y tres herederos con la banda azul, blanca y verde: todos sin nombre.
+Fotos reales (cuántas, de dónde, en qué segundo): 3, en diarios · retrato (Wikimedia Commons) 4,7-9,9 s · grabado de la asamblea (Wikimedia Commons) 20,5-22 s · caricatura de P. Bernay con la corona (del video del Royaume d'Araucanie) 37-39 s.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2, en teles de patas, del video «Le roi d'Araucanie et de Patagonie» (Royaume d'Araucanie et de Patagonie, YouTube GddYvU0h9RI) · Philippe Boiry hablando (desde 108,1 s; 4,7 s) 48,9-53,6 s · la tumba de Tourtoirac (desde 22,6 s; 2,3 s enteros) 53,6-56 s. Total reales: 5.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), hasta 3 palabras, cortando en punto o coma; la que suena en amarillo. La traducción del heredero, igual pero en verde agua.
+Música (cuál y a qué volumen): epica.mp3 al 20 % (baja); se aparta de la voz y también de la voz real.
+Efectos de sonido (cuántos y en qué palabras): 6 · carton-cae en «rey», papel-despliega en «Patagonia», pop en «himno», golpe-seco en «loco», whoosh-corto en «vuelve», papel-aletea cuando se asoma detrás de la lápida.
+Audio original de los clips: protagonista (se oye claro) ★: Boiry en francés, 4,7 s sin narrador: «Pourquoi est-ce qu'un avoué de Périgueux ne deviendrait pas roi d'Araucanie ? Je vous pose la question.» → «¿Por qué un abogado de Périgueux no iba a ser rey de la Araucanía? Se lo pregunto.»
+Silencios: no (el narrador calla mientras habla el heredero, con la música de fondo).
+Transiciones y cámara (cómo cambia y cada cuánto): iris; cámara siempre en movimiento; algo nuevo cada 2-3 s; sacudida corta cuando cae la corona y en «loco».
+El primer segundo (qué se ve y qué se mueve): primer plano de su cara, abre los ojos y baja la mirada al libro mientras la cámara se aleja.
+Letreros: calendarios CHILE 1850→1858, NOVIEMBRE 1858→1860, ENERO 1860→1862, FRANCIA 1862→1878; +1→+3 DÍAS; VUELVE ×1 ×2 ×3; REY N.º 2→4; DECRETO «YO SOY EL REY», LOCO, TRIBUNAL, UNO DE LOS HEREDEROS.
+Portada (escena y titular): el gancho (4,4 s, sin subtítulo): él con el libro y la corona recién caída. Placas «LEYÓ UN LIBRO» (amarilla) y «Y SE HIZO REY» (tinta). portada_ms 4400.
+Texto de la publicación: «En 1860 un abogado francés se nombró rey de la Patagonia. Lo echaron... y volvió 3 veces más.» (cifra, la base) + fuentes + 5 hashtags
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: nuevo · Pruebas: audio_real, ritmo, gancho
+Historia: Tema: latinoamérica · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso
+Texto: ★ Tipo de gancho: tú (segunda persona) · Primera palabra: pregunta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+Edición y sonido: Transición: iris que se abre · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · ★ Audio original del clip: protagonista (se oye claro) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: nuevo
+Lo que se repitió de los ganadores (y de cuál): la base del laboratorio. De 009 (Midgley, 0,97): giros cortos que suben uno tras otro y remate con lo que quedó. De 004 (Lustig, 0,88): alguien que se adueña de algo enorme que no es suyo, con humor. De 031 (los diarios, 0,84): la historia que sigue viva después de que lo atrapan.
+Lo nuevo que se probó en este video:
+- audio_real · no → protagonista (se oye claro) · solo 2 usos; aquí la voz real es el cuarto giro, no un fondo.
+- ritmo · medio → dramatico · 4 usos (0,48), todos con la base vieja; aquí con frases cortas, para que cada pausa prepare un giro.
+- gancho · contradicción → tú (segunda persona) · 2 usos (0,50); aquí es solo la primera frase y en pregunta, después sigue en tercera persona.
+- Idea nunca hecha (novedad): el títere del protagonista mira en la tele a su heredero de verdad y reacciona a su voz original.
+Hipótesis (qué espero que pase): la voz real en el segundo 49 frena la salida del último tramo (sube la retención frente a 078, también de casi 60 s) y da ganas de comentar; si la retención cae antes del segundo 15, la culpa es del ritmo dramático.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 080. El abogado que se nombró rey de la Patagonia
+# Fuentes: 1) Wikipedia (es/en), «Orélie Antoine de Tounens»: lee La Araucana, llega a Chile en 1858, decretos del 17 y el 20 de noviembre de 1860, lo entrega Juan Bautista Rosales el 5/1/1862, el tribunal de Santiago lo declara loco el 2/9/1862, expulsado el 28/10/1862, tres intentos más de volver, muere en la miseria el 17/9/1878 en Tourtoirac, sin hijos; la lápida.  2) BBC News Mundo (en Prensa Libre), «Orélie Antoine de Tounens, el aventurero francés que se autoproclamó rey…»: abogado, 33 años, himno de un músico alemán, bandera azul, blanca y verde, constitución, volvió tres veces, el título lo siguieron heredando franceses sin relación con él. Apoyo: Americas Quarterly (el guía lo delata; aliado de los jefes mapuches).
+# Frase real (clip): Philippe Boiry, «príncipe de Araucanía y Patagonia», video del Royaume d'Araucanie et de Patagonie (YouTube GddYvU0h9RI, 108,3-112,8 s): «Pourquoi est-ce qu'un avoué de Périgueux ne deviendrait pas roi d'Araucanie ? Je vous pose la question.»
+NARRADOR [asombro]: ¿Te lees un libro... y te vas al fin del mundo a nombrarte *rey*?
+NARRADOR [confidencial]: Antoine, un abogado francés, lee un poema sobre los mapuches... y se embarca a Chile.
+NARRADOR [misterio]: Ellos defienden su tierra... y él les promete la ayuda de Francia.
+NARRADOR [solemne]: En 1860 firma un decreto... y se nombra rey de la *Araucanía*.
+NARRADOR [burla]: Tres días después... le suma la *Patagonia* entera.
+NARRADOR [asombro]: Tiene constitución, bandera... y hasta un *himno*.
+NARRADOR [tension]: Pero su propio guía lo entrega... y un tribunal lo declara *loco*.
+NARRADOR [indignado]: Lo mandan a Francia. Y él vuelve... *tres* veces más.
+NARRADOR [triste]: Muere pobre... y sin hijos.
+NARRADOR [confidencial]: Pero otros franceses siguieron heredando el trono. Este es uno de ellos.
+NARRADOR [cierre]: Y en su tumba todavía dice... rey de Araucanía y *Patagonia*.
+
+== CÓMO SE ARMÓ ==
+1. La #2 de hoy.md. Se comprobó con Wikipedia (dos idiomas), la BBC y Americas Quarterly: volvió tres veces.
+2. La voz real salió buscando clips: en un video de la propia «casa real», su príncipe Philippe Boiry hace la pregunta perfecta. La frase se confirmó con faster-whisper medium (el small la entendía mal).
+3. Voz Qwen en 4 min; todas las palabras comprobadas con whisper. El hueco del clip se abrió en la voz después de la línea 10 corriendo los tiempos, y la traducción entra como una línea más de los subtítulos.
+4. Cuatro tandas de capturas (hyperframes snapshot en 3 procesos: 54 cuadros en 17 s) antes del render. Fallas corregidas: el decreto le tapaba la cara, calendarios 1858 y 1862 cortados, la fuente del clip tapada por el títere, dos planos quietos (muelle y mapa), el paso del peral al tribunal saltaba (ahora es otro iris), el cartel de los días chocaba con el subtítulo.
+5. Render (-w 3, 1 min 35 s), 1 solo. 0 cuadros vacíos, −14,4 LUFS, archivo sano, 59,5 s.

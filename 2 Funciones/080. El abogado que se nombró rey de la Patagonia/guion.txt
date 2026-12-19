@@ -1,0 +1,14 @@
+# 080. El abogado que se nombró rey de la Patagonia
+# Fuentes: 1) Wikipedia (es/en), «Orélie Antoine de Tounens»: lee La Araucana, llega a Chile en 1858, decretos del 17 y el 20 de noviembre de 1860, lo entrega Juan Bautista Rosales el 5/1/1862, el tribunal de Santiago lo declara loco el 2/9/1862, expulsado el 28/10/1862, tres intentos más de volver, muere en la miseria el 17/9/1878 en Tourtoirac, sin hijos; la lápida.  2) BBC News Mundo (en Prensa Libre), «Orélie Antoine de Tounens, el aventurero francés que se autoproclamó rey…»: abogado, 33 años, himno de un músico alemán, bandera azul, blanca y verde, constitución, volvió tres veces, el título lo siguieron heredando franceses sin relación con él. Apoyo: Americas Quarterly (el guía lo delata; aliado de los jefes mapuches).
+# Frase real (clip): Philippe Boiry, «príncipe de Araucanía y Patagonia», video del Royaume d'Araucanie et de Patagonie (YouTube GddYvU0h9RI, 108,3-112,8 s): «Pourquoi est-ce qu'un avoué de Périgueux ne deviendrait pas roi d'Araucanie ? Je vous pose la question.»
+NARRADOR [asombro]: ¿Te lees un libro... y te vas al fin del mundo a nombrarte *rey*?
+NARRADOR [confidencial]: Antoine, un abogado francés, lee un poema sobre los mapuches... y se embarca a Chile.
+NARRADOR [misterio]: Ellos defienden su tierra... y él les promete la ayuda de Francia.
+NARRADOR [solemne]: En 1860 firma un decreto... y se nombra rey de la *Araucanía*.
+NARRADOR [burla]: Tres días después... le suma la *Patagonia* entera.
+NARRADOR [asombro]: Tiene constitución, bandera... y hasta un *himno*.
+NARRADOR [tension]: Pero su propio guía lo entrega... y un tribunal lo declara *loco*.
+NARRADOR [indignado]: Lo mandan a Francia. Y él vuelve... *tres* veces más.
+NARRADOR [triste]: Muere pobre... y sin hijos.
+NARRADOR [confidencial]: Pero otros franceses siguieron heredando el trono. Este es uno de ellos.
+NARRADOR [cierre]: Y en su tumba todavía dice... rey de Araucanía y *Patagonia*.

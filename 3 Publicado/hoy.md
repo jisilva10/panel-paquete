@@ -8,7 +8,7 @@ Candidatas miradas: Emmanuel Nwude (el aeropuerto que no existía), Orélie-Anto
 - Tema: golpe/estafa (va ganando). Nigeria, 1995-1998: Emmanuel Nwude se hace pasar por el gobernador del Banco Central y le saca 242 millones de dólares a un banco de Brasil (Banco Noroeste) para un aeropuerto en Abuja que no existía. Lo destapa Santander al comprar el banco (1997); 25 años de cárcel en 2005, sale en 2006, y en marzo de 2026 lo condenan otra vez por falsificar papeles de una casa que le habían quitado.
 - Fuentes: 1) Wikipedia «Emmanuel Nwude»  2) The Register / Reuters (21/11/2005). Apoyo: TVC News (13/03/2026), Peoples Gazette.
 
-## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · El abogado que se nombró rey de la Patagonia
+## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · El abogado que se nombró rey de la Patagonia · HECHO (080, 15:37)
 - Tema: latinoamérica. 1860: el francés Orélie-Antoine de Tounens, tras leer «La Araucana», se va a Chile y se proclama rey de la Araucanía y la Patagonia, con constitución, bandera y moneda; Chile lo arresta en 1862, lo declara loco y lo manda a Francia; vuelve tres veces más y muere pobre en 1878. Hoy todavía hay franceses que se pelean por ese trono.
 - Ojo: no burlarse de los mapuche (varios caciques lo apoyaron de verdad). Distinto de 039 (Norton): contar los regresos.
 - Fuentes: 1) Wikipedia «Orélie-Antoine de Tounens»  2) Memoria Chilena (Biblioteca Nacional) o BBC. Verificar cuántas veces volvió.
