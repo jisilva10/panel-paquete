@@ -4,7 +4,7 @@ Las 3 historias del día, de 3 temas distintos (noticia/tendencia · golpe/estaf
 La armó la tarea 2 el 20/12 a las 4:25 (el laboratorio le dio DIA 2026-12-22 VIDEO 1, en cola con adelanto). Franjas del laboratorio: video 1 noche (~19:00), video 2 mañana (~8:30), video 3 mediodía (~12:00).
 Candidatas miradas: la película de Los 4 Fantásticos que mandaron destruir (Avengers: Doomsday es tendencia en México, Colombia y Argentina), Bre-X (la mina de oro sin oro), Suiza invade Liechtenstein sin querer, Ken McElroy (el pueblo que no vio nada), Poon Lim (133 días en una balsa), el objeto que vieron los pilotos en Chicago (UPI 18/12, corta), los capibaras sueltos en Tailandia (UPI, corta), el árbol de cálculos de Taiwán (corta), la nevada de Isfahán (sin historia).
 
-## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · La película que Marvel mandó destruir
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · La película que Marvel mandó destruir · HECHO (082, 19:08)
 - Tema: noticia/tendencia (la más atrasada). 1992: el productor alemán Bernd Eichinger está por perder los derechos de Los 4 Fantásticos y filma una película de un millón de dólares con Roger Corman. Antes del estreno (19/01/1994), Avi Arad, de Marvel, la compra sin verla y manda destruir las copias. Quedó una pirata. Esta semana, su Doctor Doom (Joseph Culp) sale en Avengers: Doomsday, de asistente en el Congreso.
 - Fuentes: 1) Wikipedia «The Fantastic Four (unreleased film)»  2) Inverse (01/07/2025). Apoyo: Den of Geek y ComicBookMovie (cameo, diciembre 2026). Ojo: si se hizo para no estrenarla está en disputa (Stan Lee dice que sí; Corman y Eichinger, que no): no afirmarlo.
 

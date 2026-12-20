@@ -1,0 +1,11 @@
+# 082. La película que Marvel mandó destruir
+# Fuentes: 1) Wikipedia (inglés), «The Fantastic Four (unreleased film)» (consultada 20/12/2026): la opción de Eichinger vencía el 31/12/1992, rodaje desde el 28/12/1992 (21-25 días), presupuesto de un millón, el elenco pagó un publicista, estreno previsto el 19/01/1994, Avi Arad la compró sin haberla visto y mandó destruir las copias, hoy está entera en YouTube.  2) Inverse, «Fantastic, Forsaken» (01/07/2025): mismos hechos; Arad compró copias y negativos; sobrevivió al menos una, en VHS.
+# Apoyo: Den of Geek y ComicBookMovie (diciembre 2026): Joseph Culp, el Doctor Doom de 1994, sale en Avengers: Doomsday como político / asistente en el Congreso.
+# Cuidado: Stan Lee dijo que nunca se pensó estrenarla; Corman y Eichinger lo negaron. El video no afirma ninguna de las dos.
+NARRADOR [asombro]: ¿Por qué comprarías una película sin verla... solo para *destruirla*?
+NARRADOR [confidencial]: Un productor alemán está por perder los derechos de Los Cuatro Fantásticos... y los salva filmando a las *carreras*.
+NARRADOR [burla]: Los actores hasta pagan la *publicidad*.
+NARRADOR [tension]: Pero antes del estreno... un jefe de Marvel la compra y ordena destruir *todo*.
+NARRADOR [confidencial]: Se salvó una *copia*. Hoy está entera en YouTube.
+NARRADOR [cierre]: ¿Y aquel Doctor Doom? Acaba de salir en la nueva de Avengers... de asistente en el *Congreso*.
+NARRADOR [burla]: Síguenos.
