@@ -1,0 +1,13 @@
+# 081. El invento que pagaron con dos dólares
+# Fuentes: 1) Wikipedia (inglés), «Percy Spencer» y «Microwave oven» (consultadas 20/12/2026): no terminó la escuela primaria, jefe de tubos de radar en Raytheon, palomitas y huevo, primer Radarange de 1,8 m y 340 kg, sin regalías, 2 dólares como a todos los inventores de la empresa.  2) APS News, «1945: First Patent for the Microwave» (01/10/2015): dejó la escuela en quinto grado; 2 dólares.
+# Apoyo: IEEE Spectrum, «A Brief History of the Microwave Oven» (cita a Reader's Digest, 1958: la barra de maní, las palomitas, el huevo en la cara del ingeniero) y Popular Mechanics (su nieto Rod Spencer: era una barra de maní para las ardillas, no chocolate).
+# Cuidado: la historia del bolsillo es leyenda en parte (otros en Raytheon recordaban un proceso gradual): por eso «cuentan».
+NARRADOR [asombro]: Inventó el microondas sin terminar la primaria... y le pagaron *dos dólares*.
+NARRADOR [confidencial]: Percy Spencer fabrica tubos de radar en la Segunda Guerra. Cuentan que un día se para frente a uno... y siente que algo se le *cocina* en el bolsillo.
+NARRADOR [burla]: Todos dicen que era un chocolate. Su nieto dice que no... era una barra de maní, para las *ardillas*.
+NARRADOR [tension]: Percy manda a comprar maíz, lo acerca al tubo... y el laboratorio se llena de *palomitas*.
+NARRADOR [burla]: Al otro día prueba con un huevo. Un ingeniero que no le cree se asoma a mirar... y le explota en la *cara*.
+NARRADOR [solemne]: El primer horno mide un metro ochenta... y pesa trescientos cuarenta *kilos*.
+NARRADOR [indignado]: ¿Regalías? *Cero*. La empresa le da dos dólares, como a todos sus inventores.
+NARRADOR [cierre]: Y ochenta años después, muchos microondas todavía traen un botón... que dice *palomitas*.
+NARRADOR [confidencial]: Síguenos... antes de que suene el *timbre*.

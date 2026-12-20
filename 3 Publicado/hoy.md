@@ -13,7 +13,7 @@ Candidatas miradas: Emmanuel Nwude (el aeropuerto que no existía), Orélie-Anto
 - Ojo: no burlarse de los mapuche (varios caciques lo apoyaron de verdad). Distinto de 039 (Norton): contar los regresos.
 - Fuentes: 1) Wikipedia «Orélie-Antoine de Tounens»  2) Memoria Chilena (Biblioteca Nacional) o BBC. Verificar cuántas veces volvió.
 
-## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · El chocolate que inventó el microondas
+## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · El chocolate que inventó el microondas · HECHO (081, 21:52)
 - Tema: inventos y ciencia. EE. UU., 1945: Percy Spencer, que no terminó la escuela, trabaja con radares en Raytheon y se le derrite el dulce del bolsillo; prueba con maíz y con un huevo (que explota) y patenta el horno. El primero pesaba unos 340 kilos. Raytheon le pagó 2 dólares.
 - Fuentes: 1) Wikipedia «Percy Spencer»  2) Smithsonian o IEEE. Verificar lo del huevo y los 2 dólares.
 

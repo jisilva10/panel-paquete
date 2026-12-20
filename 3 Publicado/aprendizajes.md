@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-20 (día 27 · lo escribió la tarea 1, que hace el video 3 del 21/12)
+- 69 piezas con 48 h (entran 067 los billetes falsos 0,36, 068 el búho 0,11 y 069 el cocinero bajo el mar 0,50). Arriba siguen 009 Midgley 0,97, 004 Lustig 0,88 y 031 los diarios de Hitler 0,84; abajo 042 (0,07) y 054 (0,02).
+- **Instagram cayó**: las tres nuevas tienen 146, 152 y 298 vistas (la línea base del 14/12 era 911), y ninguna salió en TikTok. La retención no cayó en dos de ellas (46 %): parece reparto, no contenido. Si 070-072 siguen igual, mirarlo aparte antes de la revisión del 26/12 (mejora 1).
+- Las tres abrían con «Tú»: esa primera palabra baja a 0,43 con 12 videos. No volver a ella en la base.
+- Pasan el corte la ironía al cierre (0,65), los pocos efectos (0,64) y el primer plano de la cara (0,63), cada una con solo 3 videos: se usan, sin fijarlas. Golpe/estafa baja a 0,69 y vuelve a «explorando».
+
 ## 2026-12-19 (día 26 · lo escribió la tarea 1, que hace el video 3 del 20/12)
 - 66 piezas con 48 h (entran 064 el lago, 065 la armada sin mar y 066 Acassuso). Arriba siguen 009 Midgley 0,97, 004 Lustig 0,88 y 031 los diarios de Hitler 0,84; abajo 060 (0,10), 042 (0,07) y 054 (0,02).
 - Las tres nuevas quedan en el medio (0,42-0,44) y ninguna tiene TikTok: 066 saca 1.373 vistas en IG con 31 % de retención; 064 hace lo contrario (672 vistas, 49 %). Las tres abren con «Tú»: esa primera palabra baja a 0,46 con 9 videos, la base ya usa «pregunta».
