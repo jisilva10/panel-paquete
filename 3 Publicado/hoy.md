@@ -8,7 +8,7 @@ Candidatas miradas: la película de Los 4 Fantásticos que mandaron destruir (Av
 - Tema: noticia/tendencia (la más atrasada). 1992: el productor alemán Bernd Eichinger está por perder los derechos de Los 4 Fantásticos y filma una película de un millón de dólares con Roger Corman. Antes del estreno (19/01/1994), Avi Arad, de Marvel, la compra sin verla y manda destruir las copias. Quedó una pirata. Esta semana, su Doctor Doom (Joseph Culp) sale en Avengers: Doomsday, de asistente en el Congreso.
 - Fuentes: 1) Wikipedia «The Fantastic Four (unreleased film)»  2) Inverse (01/07/2025). Apoyo: Den of Geek y ComicBookMovie (cameo, diciembre 2026). Ojo: si se hizo para no estrenarla está en disputa (Stan Lee dice que sí; Corman y Eichinger, que no): no afirmarlo.
 
-## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · La mina de oro que no tenía oro
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · La mina de oro que no tenía oro · HECHO (083, 8:34)
 - Tema: golpe/estafa. Bre-X, Busang (Borneo, Indonesia), 1993-1997: una empresita canadiense dice tener una de las minas de oro más grandes del mundo; llega a valer 6.000 millones de dólares canadienses; las muestras tenían oro echado a mano (se cuenta que primero limado del anillo de bodas del geólogo). Freeport perfora al lado y casi no hay nada. Unos 40.000 inversionistas perdieron; nadie fue condenado.
 - Fuentes: 1) Wikipedia «Bre-X»  2) The Canadian Encyclopedia «Bre-X Collapses» / mining.com. La muerte del geólogo no se cuenta (versiones distintas). Nadie más fue condenado: no acusar a otros.
 

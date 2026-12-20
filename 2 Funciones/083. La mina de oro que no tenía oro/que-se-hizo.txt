@@ -1,0 +1,92 @@
+QUÉ SE HIZO · 083. La mina de oro que no tenía oro
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 083
+Título: La mina de oro que no tenía oro
+Nombre en el panel: 083. La mina de oro que no tenía oro
+Creado: 2026-12-20 (tarea programada «video 3», 5:30; con adelanto: el laboratorio le dio DIA 2026-12-22 VIDEO 2)
+Hora programada: 2026-12-22 08:34 (Ecuador · martes) · franja mañana (7-10), sugerida 08:30
+Duración (s): 59.4
+Tipo: golpe/estafa
+Tema en una frase: En 1993 el canadiense David Walsh, en bancarrota y con 15 tarjetas de crédito, se gastó sus últimos 10.000 dólares en ir a buscar oro a Indonesia; su geólogo, Michael de Guzman, dijo que había soñado el punto exacto y Bre-X anunció hasta 70 millones de onzas; la acción pasó de centavos a más de 280 dólares canadienses y la empresa a 6.000 millones; las muestras tenían polvo de oro echado a mano, otra minera (Freeport) perforó al lado y casi no encontró nada; perdieron unas 40.000 personas y nadie fue condenado.
+Por qué debería enganchar: la contradicción entera cabe en la primera pregunta (una mina de oro sin oro que vale 6.000 millones), hay video real del geólogo en la mina y el anillo de bodas limado se queda en la cabeza.
+Fuentes: 1) Wikipedia en inglés, «Bre-X»  2) Newsweek, «Fever in the Jungle» (1997). Apoyo: Visual Capitalist / mining.com (25/01/2015) y Portland State University (resumen del Wall Street Journal, octubre de 1997).
+Datos con cuidado: los 6.000 millones y los 280 dólares son canadienses (va en el letrero del gancho) y el precio está ajustado por división de acciones. El anillo se cuenta, no está probado: por eso «cuentan que». «Les echaban» va sin nombre: a de Guzman se lo considera el cerebro, pero nadie fue condenado. Su muerte (marzo de 1997) no se cuenta: hay versiones distintas. «También eran falsas»: los certificados enmarcados que se vendían en la calle eran reimpresiones (una sola fuente, el resumen del WSJ); los originales también se venden, más caros. No se nombra a Freeport en la voz ni a Felderhof (absuelto en 2007).
+
+== TEXTO ==
+Primera palabra: ¿Cuánto (pregunta, la base)
+Gancho (primera frase, literal): «¿Cuánto vale una mina de oro... que no tiene oro? Seis mil millones de dólares.»
+Tipo de gancho: contradicción (la base)
+Estructura: gancho en la mina, el carro se vuelca y solo hay piedras (0-5 s) · Walsh, las 15 tarjetas y el mapa (5-16,1 s) · perforan y nada, el geólogo y el sueño (16,1-22,2 s) · aparece el oro, 2 → 30 → 70 (22,2-25,9 s) · la bolsa, de centavos a 280 (25,9-30,4 s) · el truco y el anillo (30,4-39 s) · la otra minera (39-43,9 s) · 40.000 personas y 0 condenados (43,9-48,2 s) · las acciones en la calle (48,2-54,7 s) · síguenos (54,7-59,4 s)
+Desarrollo (cómo se cuenta): cronológico (la base)
+Giros (cuántos y cuáles): 3 o más · (1) sueña el punto y aparece oro, (2) el polvo de oro y el anillo de bodas, (3) otra minera perfora al lado y casi nada, (4) hasta los certificados de recuerdo eran copias
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador.
+Cierre (estilo): ironía
+Frase de cierre (literal): «¿Y las acciones? Las vendían en la calle, enmarcadas, de recuerdo... y también eran falsas.» + llamado «Síguenos... este oro sí es de verdad.»
+Palabras totales: 137
+Emociones usadas en la voz: asombro, confidencial, tension, asombro, tension, burla, indignado, resignado, cierre, burla
+Ritmo de la voz: medio (silencios recortados a 0,17 s: de 65,8 a 58,6 s)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): de la selva de Borneo (árboles redondos, tierra naranja) a Calgary y Toronto, todo en la misma franja de suelo.
+Lugares y cómo se entra a cada uno: 8 iris (círculo de tinta con borde amarillo) en «Mil novecientos», «Perforan», «Y ahí», «La acción», «Pero», «Entonces», «Cuarenta» y «¿Y las acciones?». Paneos dentro: casa → mapa («buscar»), muestras → anillo («Cuentan»), puesto → lingote («Síguenos»).
+Personajes dibujados (y a quién se parecen): Michael de Guzman como en el video de 1996 (pelo negro, lentes dorados ahumados, bigote, camisa blanca abierta y camiseta verde), David Walsh (pelo castaño, traje azul, corbata dorada), un obrero, un ingeniero de casco blanco, el público, un vendedor, una compradora, una lombriz y una araña.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · certificado real de acciones de Bre-X (programa Masterminds, RAE TV, 2004) enmarcado en el puesto, 48,5-55 s.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4, mudos, en el visor de una videocámara de papel que baja desde arriba · Walsh entrando a su oficina (CBC News, YouTube 17jo1dpijho, desde 16,2 s) 7,5-9,7 s · la mina de Busang (Masterminds, YouTube 5i5LvQ2jeXE, desde 107,2 s) 16,6-17,6 s · de Guzman en la bodega de muestras el 10/06/1996 (CBC, desde 46,6 s) 18,7-20,6 s · la pizarra de la bolsa con BXM a 2,70 (CBC, desde 81,7 s) 45-46,4 s. Total reales: 5.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), hasta 3 palabras, la que suena en amarillo; el grupo se corta donde hay punto o coma.
+Música (cuál y a qué volumen): historia.mp3 al 32 % (media), se aparta de la voz y cae en los 2 s finales. (PRUEBA)
+Efectos de sonido (cuántos y en qué palabras): 6 · papel-aletea en «quince», pop en «punto», metal en «aparece», whoosh-corto en «pasa», carton-cae en «nada» (la segunda), carton-pone en «falsas».
+Audio original de los clips: no.
+Silencios: no.
+Transiciones y cámara (cómo cambia y cada cuánto): iris; paneo suave; imagen nueva cada 2-3 s; sacudida corta en «tiene» y «nada».
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara de de Guzman; levanta las cejas, sonríe y un brillo dorado le cruza los lentes; después la cámara se aleja y aparece la mina.
+Letreros: $ 0→6.000 MILLONES, calendario 1989→1993, TARJETAS 0→15, SUS ÚLTIMOS $ 10.000, ORO 0, 2→30→70 MILLONES DE ONZAS, $ 0,30→280 con los años 1993-1996, SU ANILLO DE BODAS, ORO: CASI NADA, 0→40.000 PERSONAS, CONDENADOS 0, RECUERDO $ 18, COPIA.
+Portada (escena y titular): la cara del protagonista (0,55 s, sin subtítulo, con el brillo en los lentes). Placas «VALÍA 6.000 MILLONES» (amarilla) y «¿Y EL ORO?» (tinta). portada_ms 550. (PRUEBA)
+Texto de la publicación: «Una mina de oro llegó a valer 6.000 millones de dólares… y casi no tenía oro.» (cifra, la base) + fuentes + 5 hashtags
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: portada_escena, musica
+Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Asia · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: iris que se abre · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: visor de cámara · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · ★ Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · ★ Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: rival (2 palancas con la opción que viene segunda)
+Lo que se repitió de los ganadores (y de cuál): la base del laboratorio entera. De 009 (Midgley, 0,97): giros que suben y un personaje que hace algo absurdo a la vista (aquí, limar su anillo). De 004 (Lustig, 0,88): vender algo que no existe, contado con humor y con oficio. De 031 (0,84): la trampa casera mostrada paso a paso y el remate con más copias falsas.
+Lo nuevo que se probó en este video:
+- portada_escena · el objeto clave → la cara del protagonista · es la rival más cercana (0,53 contra 0,54) con solo 5 videos: cara entera en primer plano, con el brillo del oro en los lentes.
+- musica · épica → historia (la de siempre) · es la rival más cercana (0,54 con 46 videos contra 0,58 con 2): se mide si la épica gana de verdad o es que hay pocos videos.
+Hipótesis (qué espero que pase): golpe/estafa es el mejor tema (0,69) y la cara grande debería dar más toques en el perfil; si las vistas quedan igual que en 079, la música no es lo que decide.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 083. La mina de oro que no tenía oro · Bre-X, David Walsh y Michael de Guzman · Calgary (Canadá) → Busang (Borneo, Indonesia), 1993-1997
+# Fuentes: 1) Wikipedia (inglés), «Bre-X» (consultada 20/12/2026): compra el terreno en marzo de 1993; las primeras pruebas no dan oro; en diciembre de 1993 de Guzman dice que soñó el punto exacto; 2 → 30 → 60 → 70 millones de onzas; acción de centavos a 286,50 dólares canadienses (ajustada); más de 6.000 millones de dólares canadienses; Freeport no encuentra casi nada (marzo de 1997); Strathcona: muestras «saladas» con polvo de oro; unos 40.000 inversionistas; nadie condenado.  2) Newsweek, «Fever in the Jungle» (1997): Walsh en bancarrota con 15 tarjetas de crédito y sus últimos 10.000 dólares en el viaje a Yakarta.
+# Apoyo: Visual Capitalist / mining.com (25/01/2015): el anillo de bodas limado. Portland State University, resumen del Wall Street Journal (octubre de 1997): en las calles de Toronto vendían certificados enmarcados a 18 dólares, que eran reimpresiones.
+# Cuidado: 6.000 millones y 286,50 son dólares canadienses (va en el letrero). El anillo se cuenta, no está probado: «cuentan que». La muerte del geólogo (marzo de 1997) no se cuenta: hay versiones distintas. No se acusa a nadie más: nadie fue condenado.
+# Solo narrador. Nadie dice frases inventadas.
+NARRADOR [asombro]: ¿Cuánto vale una mina de oro... que no tiene *oro*? Seis mil millones de dólares.
+NARRADOR [confidencial]: Mil novecientos noventa y tres. El canadiense David Walsh debe quince tarjetas de crédito... y se gasta sus últimos diez mil dólares en buscar oro en *Indonesia*.
+NARRADOR [tension]: Perforan la selva... y nada. Hasta que su geólogo, Michael de Guzman, dice que *soñó* el punto exacto.
+NARRADOR [asombro]: Y ahí, aparece el oro. Dos millones de onzas... treinta... *setenta*.
+NARRADOR [tension]: La acción valía centavos... y pasa de doscientos ochenta *dólares*.
+NARRADOR [burla]: Pero las muestras tenían truco... les echaban polvo de oro. Cuentan que, al principio, de Guzman limaba su propio anillo de *bodas*.
+NARRADOR [indignado]: Entonces otra minera perfora justo al lado... y no encuentra casi *nada*.
+NARRADOR [resignado]: Cuarenta mil personas perdieron su plata. Y nadie fue *condenado*.
+NARRADOR [cierre]: ¿Y las acciones? Las vendían en la calle, enmarcadas, de recuerdo... y también eran *falsas*.
+NARRADOR [burla]: Síguenos... este oro sí es de verdad.
+
+== CÓMO SE ARMÓ ==
+1. K = 2: la #2 de hoy.md del 22/12. El cierre salió buscando la segunda fuente: en octubre de 1997 se vendían en las calles de Toronto certificados enmarcados a 18 dólares, que eran reimpresiones.
+2. Voz: 65,8 s a la primera; recortar los silencios a 0,17 s corriendo los tiempos la dejó en 58,6 s. Revisada con faster-whisper antes del recorte: están todas las palabras.
+3. Corregido antes del render, mirando 127 cuadros: el visor subía por encima de los subtítulos (ahora baja desde arriba), el clip de la mina tenía un fundido a blanco (se usó el tramo anterior), el puesto se quedaba 6 s igual (ahora empieza cerca del certificado, se aleja, entra una compradora y se acerca en «falsas»), el mapa dejaba el piso vacío (entraron Walsh y su maleta) y «CASI NADA» se leía pegado.
+4. Render (-w 3, 95 s), 1. 0 cuadros vacíos, −14,5 LUFS, 59,4 s, archivo sano de principio a fin.
