@@ -1,3 +1,26 @@
+# Hoy · 22/12/2026
+
+Las 3 historias del día, de 3 temas distintos (noticia/tendencia · golpe/estafa · política). Tres lugares distintos (EE. UU. 1992-2026, Indonesia 1993-1997, Liechtenstein/Suiza 2007).
+La armó la tarea 2 el 20/12 a las 4:25 (el laboratorio le dio DIA 2026-12-22 VIDEO 1, en cola con adelanto). Franjas del laboratorio: video 1 noche (~19:00), video 2 mañana (~8:30), video 3 mediodía (~12:00).
+Candidatas miradas: la película de Los 4 Fantásticos que mandaron destruir (Avengers: Doomsday es tendencia en México, Colombia y Argentina), Bre-X (la mina de oro sin oro), Suiza invade Liechtenstein sin querer, Ken McElroy (el pueblo que no vio nada), Poon Lim (133 días en una balsa), el objeto que vieron los pilotos en Chicago (UPI 18/12, corta), los capibaras sueltos en Tailandia (UPI, corta), el árbol de cálculos de Taiwán (corta), la nevada de Isfahán (sin historia).
+
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · La película que Marvel mandó destruir
+- Tema: noticia/tendencia (la más atrasada). 1992: el productor alemán Bernd Eichinger está por perder los derechos de Los 4 Fantásticos y filma una película de un millón de dólares con Roger Corman. Antes del estreno (19/01/1994), Avi Arad, de Marvel, la compra sin verla y manda destruir las copias. Quedó una pirata. Esta semana, su Doctor Doom (Joseph Culp) sale en Avengers: Doomsday, de asistente en el Congreso.
+- Fuentes: 1) Wikipedia «The Fantastic Four (unreleased film)»  2) Inverse (01/07/2025). Apoyo: Den of Geek y ComicBookMovie (cameo, diciembre 2026). Ojo: si se hizo para no estrenarla está en disputa (Stan Lee dice que sí; Corman y Eichinger, que no): no afirmarlo.
+
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · La mina de oro que no tenía oro
+- Tema: golpe/estafa. Bre-X, Busang (Borneo, Indonesia), 1993-1997: una empresita canadiense dice tener una de las minas de oro más grandes del mundo; llega a valer 6.000 millones de dólares canadienses; las muestras tenían oro echado a mano (se cuenta que primero limado del anillo de bodas del geólogo). Freeport perfora al lado y casi no hay nada. Unos 40.000 inversionistas perdieron; nadie fue condenado.
+- Fuentes: 1) Wikipedia «Bre-X»  2) The Canadian Encyclopedia «Bre-X Collapses» / mining.com. La muerte del geólogo no se cuenta (versiones distintas). Nadie más fue condenado: no acusar a otros.
+
+## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · El país que invadió a su vecino sin darse cuenta
+- Tema: política. Marzo de 2007: unos 170 soldados suizos se pierden de noche bajo la lluvia y entran casi dos kilómetros en Liechtenstein, que no tiene ejército y ni se enteró; Suiza llamó para avisar. No fue la única vez (1968, 1976…).
+- Fuentes: 1) ABC News / CBC / CBS (marzo 2007)  2) The Local (28/02/2020) y Wikipedia «Liechtenstein–Switzerland relations». Frase real de Markus Amman («helicópteros de ataque»): solo si aparece en un medio, no en un foro.
+
+## Reservas
+- crimen · El pueblo que no vio nada (Ken McElroy, Skidmore, Misuri, 1981) · Wikipedia + NYT. No con otra de EE. UU. el mismo día.
+- persona increíble · Poon Lim, 133 días solo en una balsa (Atlántico, 1942-43) · Wikipedia + BBC/Guinness.
+
+---
 # Hoy · 21/12/2026
 
 Las 3 historias del día, de 3 temas distintos (golpe/estafa · latinoamérica · inventos y ciencia). Tres lugares distintos (Nigeria/Brasil 1995-2026, Chile/Argentina 1860-1878, EE. UU. 1945).
