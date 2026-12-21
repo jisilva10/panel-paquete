@@ -5,45 +5,47 @@ QUÉ SE HIZO · 086. La madrugada que Suecia cambió de lado
 Número: 086
 Título: La madrugada que Suecia cambió de lado
 Nombre en el panel: 086. La madrugada que Suecia cambió de lado
-Creado: 2026-12-21
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-21 (tarea 3 de la PC; la PC despertó a las 9:34 y las 3 tareas arrancaron juntas; el laboratorio le dio DIA 2026-12-23, VIDEO 2 → la #2 de hoy.md del 23/12)
+Hora programada: 2026-12-23 21:38 (Ecuador · miércoles) · franja noche tarde (21-23), sugerida 21:45 (hoy.md decía mediodía, pero con --carpeta el laboratorio la cambió a noche tarde y se siguió el etiquetas.json)
+Duración (s): 60.0 (voz 58,7 + 1,2 s de cola con música)
+Tipo: política
+Tema en una frase: Dagen H. Suecia manejaba por la izquierda aunque sus vecinos (Noruega, Finlandia) iban por la derecha y casi todos sus autos tenían el volante a la izquierda. En el referéndum de 1955 el 83 % (82,9 %) votó que no al cambio; en 1963 el Parlamento lo aprobó igual. El domingo 3 de septiembre de 1967 a las 4:50 todos los autos se pararon, cruzaron al otro lado y a las 5:00 arrancaron por la derecha. Se cambiaron unos 350.000 letreros y las rayas nuevas se pintaron y se taparon con cinta negra. El lunes hubo 125 choques, menos que los lunes normales (130-198), ninguno mortal; a las seis semanas los accidentes volvieron a lo de siempre.
+Por qué debería enganchar: «votaron que no y lo hicieron igual» + «un país entero cambia de lado de la calle en una madrugada» se entiende en un segundo; el desastre que todos esperaban no pasó (giro) y el miedo fue lo que salvó (giro final). Política (hace 4 días que no sale), Europa.
+Fuentes: 1) Wikipedia «Dagen H» (y «1955 Swedish driving side referendum»)  2) Mental Floss, Nick Greene, «The Day Everyone in Sweden Had to Start Driving On the Other Side of the Road» (03/09/2015). Apoyo: 99% Invisible «H-Day» (2016: la bocina y el altavoz de las 4:50). Clip: AP Archive, «Preparations for the change to right-hand drive in Sweden» (01/09/1967), YouTube 1SEwO7Rle8Y.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: La (la gente)
+Gancho (primera frase, literal): «La gente votó que no... y aun así, en una sola madrugada, un país entero cambió de lado de la calle.»
+Tipo de gancho: contradicción
+Estructura: gancho de noche en la calle de Estocolmo: los autos van por la izquierda, sello NO 1955, y en «cambió» todos se pasan al otro carril y se destapa el letrero H (0-6,5 s) · iris → la frontera con Noruega en 1955: el auto rojo cruza la aduana y tiene que cambiar de carril; en «volante del lado equivocado» un auto amarillo sale a adelantar a un camión y casi choca con uno que viene: sello ¡UY! (6,5-16,8 s) · iris → el local de votación VALLOKAL: cartel HÖGERTRAFIK? JA/NEJ, cuatro votantes, vuelan los papeles NEJ, sello 83 % dijo NEJ (NO), los votantes se enojan en «no» (16,8-22,4 s) · paneo al RIKSDAGEN con cartel 1963: tres diputados levantan la mano y GIRO 1: sello APROBADO 1963 con sacudida (22,4-26,1 s) · iris → la calle de día en obras: dos obreros pintan la raya blanca y la tapan con cinta negra; la ventana del edificio se abre y se ve el clip real de AP; cifra 350.000 letreros y cae la pila de letreros tapados (26,1-33,4 s) · iris → la misma calle de noche: «DOMINGO...», la cámara sube al reloj, sello 4:50 ¡ALTO!, los autos se paran; cruzan al otro carril en diagonal, el reloj marca las 5, sello 5:00 ¡A LA DERECHA!, amanece y se vuela la bolsa del letrero H (33,4-48,0 s) · iris → la calle el lunes de día, raya blanca nueva: «Todos esperaban un desastre», SILENCIO 0,4 s, GIRO 2: sello 125 CHOQUES · menos que un lunes normal (48,0-52,5 s) · autos despacito con los conductores asustados; sello +6 SEMANAS; un auto rojo le pega por detrás al azul: ¡PUM! (52,5-60 s)
+Desarrollo (cómo se cuenta): cronológico (con el gancho adelantado)
+Giros (cuántos y cuáles): 2 · el Parlamento lo aprueba igual aunque el 83 % dijo que no · el día después hubo MENOS choques de lo normal (y un giro final: fue del puro miedo, y a las seis semanas ya chocaban como siempre)
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador. Nadie real habla.
+Cierre (estilo): giro final
+Frase de cierre (literal): «Del puro miedo, manejaban con cuidado... y a las seis semanas, ya chocaban como siempre.»
+Llamado al público: ninguno (PRUEBA)
+Palabras totales: 140
+Emociones usadas en la voz: asombro, misterio, burla, indignado, tension, tension, solemne, asombro, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): una sola franja de Suecia, de izquierda a derecha, con colinas de pinos detrás (a media velocidad): el RIKSDAGEN (fachada de columnas, cartel 1963), el local de votación VALLOKAL (rojo sueco con bordes blancos, cartel HÖGERTRAFIK? JA/NEJ, mesa con la urna 1955), la calle de Estocolmo (edificios de colores, la torre roja del reloj con su reloj que se mueve, faroles, el edificio de la ventana grande con persianas verdes, el letrero redondo azul con la flecha y la H, tapado con bolsa negra) y la calle que sigue hasta la frontera con Noruega (aduana TULL, banderas sueca y noruega, carteles SVERIGE 1955 / NORGE 1955, flechas pintadas en cada carril). La calle se ve de lado con dos carriles: el de atrás (autos más chicos) y el de adelante. De noche: cielo azul oscuro con estrellas y luna, ventanas encendidas, faros con haz de luz; amanece con «cinco».
+Lugares y cómo se entra a cada uno: 5 iris que se abren (círculo con borde de papel, 0,65 s) al llegar a la frontera, al local, a la calle en obras, a la calle de noche y al lunes; paneo del local al Parlamento; zoom a la ventana del clip (×2,3).
+Personajes dibujados (y a quién se parecen): nadie real con nombre: cuatro votantes de 1955 (sombreros, pañuelo), tres diputados de traje y corbata, dos obreros de overol naranja con gorra amarilla y chaleco, conductores (cabecitas en la ventana de cada auto, con ojos grandes de susto el lunes).
+Fotos reales (cuántas, de dónde, en qué segundo): ninguna.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · AP Archive (01/09/1967, YouTube 1SEwO7Rle8Y, del segundo 80,6 al 84,8): una avenida de Estocolmo con lluvia, los autos pasando y los letreros nuevos; entra por la VENTANA del edificio de la calle (las persianas se abren), 29,0-33,2 s; la fuente chiquita debajo: «Video: AP Archive · Estocolmo, 1/9/1967». Total reales: 1.
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...», «:» ni punto final.
+Música (cuál y a qué volumen): suspenso.mp3 desde el inicio, al 32 %, se aparta de la voz (sidechain), calla 0,4 s antes de «Pero el lunes» y cae en los 2 s finales.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega (0 s), carton-pone en «no» (sello NO), whoosh-corto en «Suecia» (iris), papel-swish en «Entonces» (iris), golpe-seco en «igual» (APROBADO), whoosh-corto en «Pintan» (iris), papel-despliega al abrir la ventana, whoosh-grave en «Domingo» (iris), metal en «cuatro» (4:50), papel-swish en «cruzan», metal en «cinco» (5:00), whoosh-corto en «Todos esperaban» (iris), carton-pone en «menos» (125 CHOQUES), golpe-grave en «chocaban» (¡PUM!).
+Audio original de los clips: el sonido del clip de AP al 35 %, con fundidos de 0,3-0,4 s.
+Silencios: sí: entre «desastre» y «Pero» (49,46-49,88 s) la música calla y la voz hace su pausa (no se recortó esa pausa).
+Transiciones y cámara (cómo cambia y cada cuánto): paneo suave: cada tramo se mueve despacio todo el tiempo (eIO entre puntos clave), planos de 4-5 s; respiración lenta; sacudida en APROBADO y en el choque.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la calle de noche con los autos andando por la izquierda y los faros, la cámara paneando.
+Letreros: PRUEBA «sello o cifra en cada giro» (en vez de contador o calendario que corre): NO 1955, ¡UY!, 83 % dijo NEJ (NO), APROBADO 1963, 350.000 letreros, 4:50 ¡ALTO!, 5:00 ¡A LA DERECHA!, 125 CHOQUES menos que un lunes normal, +6 SEMANAS, ¡PUM! (10 sellos). El reloj de la torre es parte del mundo, no un contador encima.
+Portada (escena y titular): el objeto clave (47,85 s): el reloj marcando las 5 y el letrero H recién destapado, con los autos ya por la derecha; sin subtítulos (index con SIN_SUBS + hyperframes snapshot). Placas «VOTARON QUE NO» (amarilla) y «¿Y CAMBIARON IGUAL?» (tinta). portada_ms 47850.
+Texto de la publicación: «Votaron que no… y aun así, en una sola madrugada, un país entero cambió de lado de la calle.» (afirmación que intriga, 91 caracteres; es el título de YouTube) + fuentes + #DagenH #Suecia #historia #historiasreales #enserio
 
 == PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
 Modo: rival · Pruebas: texto_pantalla, llamado
@@ -54,10 +56,12 @@ Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Veloci
 Publicación: Hora de subida: noche tarde (21-23)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): la base entera del laboratorio (gancho de contradicción, «el/la + cosa», cronológico, 2 giros, tercera persona, solo narrador, cierre con giro final, iris que se abre, cortes tranquilos, paneo suave, 0-1 real por ventana, arranque ya en movimiento, música de suspenso media, 7-14 efectos, audio real bajito, silencio de 0,5 s antes del giro, 50-60 s, medio a 1.00, portada del objeto clave con afirmación + pregunta). De 009 (Midgley, 0,96) y 071 (Guatavita, 0,93): un solo lugar que cambia con la historia (aquí la misma calle de noche, de día y el lunes) y lo real dentro del mundo por una ventana. De 004 (Lustig): cifras en cada vuelta.
+Lo nuevo que se probó en este video:
+- texto_pantalla · contador o calendario que corre → sello o cifra en cada giro · rival (0,48 contra 0,58 del contador, que solo tiene 2 videos con 48 h): 10 sellos que caen de golpe (NO, 83 %, APROBADO, 4:50, 5:00, 125 CHOQUES, +6 SEMANAS…); la hora la da el reloj de la torre, no un contador encima.
+- llamado · pide seguir → no · rival (0,52 contra 0,53): el video termina en el ¡PUM! y «como siempre», sin «síguenos».
+Hipótesis (qué espero que pase): sin llamado, el final queda más limpio y la gente lo vuelve a ver (más retención al final); los sellos ayudan a seguir los números (83 %, 4:50, 5:00, 125) sin leer.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -65,7 +69,26 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 086. La madrugada que Suecia cambió de lado · Suecia · referéndum de 1955 → Riksdag 1963 → Dagen H, domingo 3 de septiembre de 1967
+# Fuentes: 1) Wikipedia «Dagen H» (y «1955 Swedish driving side referendum»): 83 % votó por seguir por la izquierda (16/10/1955, no vinculante); el Riksdag aprobó el cambio el 10/05/1963 para 1967; los vecinos (Noruega, Finlandia) van por la derecha y más del 90 % de los suecos manejaba autos con el volante a la izquierda; unas 350.000 señales cambiadas; líneas nuevas pintadas y tapadas con cinta negra, semáforos envueltos en plástico negro; a las 4:50 todos se detienen, cambian de lado y a las 5:00 siguen; el lunes, 125 accidentes contra 130-198 de otros lunes, ninguno mortal; para 1969 los accidentes volvieron a lo de antes.
+#           2) Mental Floss, Nick Greene, «The Day Everyone in Sweden Had to Start Driving On the Other Side of the Road» (03/09/2015): 82,9 % rechazó el cambio en 1955; en 1963 el Riksdag lo decidió igual; el lunes, 125 accidentes, menos de lo normal; «los accidentes volvieron a lo normal a las seis semanas», por manejar con mucho cuidado. Apoyo: 99% Invisible, «H-Day» (2016): a las 4:50 sonó una bocina y un altavoz anunció el cambio.
+# Clip real: AP Archive, «Preparations for the change to right-hand drive in Sweden» (01/09/1967), YouTube 1SEwO7Rle8Y.
+# Nadie real habla: solo el narrador.
+NARRADOR [asombro]: La gente votó que *no*... y aun así, en una sola madrugada, un país entero cambió de lado de la calle.
+NARRADOR [misterio]: Suecia, mil novecientos cincuenta y cinco. Manejan por la izquierda... pero sus vecinos van por la derecha, y casi todos sus autos traen el volante del lado *equivocado*.
+NARRADOR [burla]: Entonces preguntan, ¿cambiamos? Y el ochenta y tres por ciento dice... *no*.
+NARRADOR [indignado]: Ocho años después, el Parlamento lo aprueba *igual*.
+NARRADOR [tension]: Pintan rayas nuevas y las tapan con cinta negra... y cambian unos trescientos cincuenta mil letreros.
+NARRADOR [tension]: Domingo, tres de septiembre de mil novecientos sesenta y siete. A las cuatro y cincuenta de la mañana, todos los autos se detienen...
+NARRADOR [solemne]: cruzan al otro lado... y a las cinco en punto, arrancan por la *derecha*.
+NARRADOR [asombro]: Todos esperaban un desastre. Pero el lunes hubo *menos* choques de lo normal.
+NARRADOR [cierre]: Del puro miedo, manejaban con cuidado... y a las seis semanas, ya chocaban como *siempre*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. K = 2 del 23/12 (tarea 3; las 3 tareas arrancaron juntas a las 9:34): se esperó a que la tarea 2 escribiera hoy.md del 23/12 y se tomó su #2 (Dagen H). ya_hecho: solo salió Suecia en 060 (el Vasa), otra historia. Datos revisados en Wikipedia y Mental Floss (82,9 %, 1963, 4:50/5:00, 125 choques, seis semanas); The Local, Smithsonian, BBC y Guardian no se pudieron leer.
+2. Clip: de AP Archive se bajó el noticiero del 1/9/1967 (89 s) y se usó la avenida con lluvia (80,6-84,8 s), recortada para sacar el logo de AP y las bandas negras.
+3. Voz: se esperó a que las otras dos sesiones terminaran con la tarjeta. Qwen medio 1.00 dio 61,3 s (todas las palabras, revisado con faster-whisper en CPU: el de CUDA no encuentra cublas64_12.dll). recortar.py (en la carpeta) bajó las pausas internas a 0,24 s (la de 1,4 s tras «cincuenta y cinco» y otras 6), salvo la de «desastre», que se dejó para el silencio: 59,9 s.
+4. Película escrita de cero sobre la plantilla (autos de papel de lado en dos carriles, reloj que se mueve, iris, sellos, ventana con persianas). Revisada con snapshots en 2 tandas: la frontera quedaba pegada a los edificios de la ciudad (se alejó: RIK 500, URNA 1600, CALLE 3300, FRONT 5900), el letrero H con su bolsa era enorme (a 0,72), un farol tapaba la ventana del clip (se movió), el auto amarillo del adelantamiento salía cortado (cámara más a la izquierda) y el lunes había demasiados autos encima del choque (los demás pasan más rápido).
+5. Render (-w 3, 2 min): 1.799 cuadros, 0 vacíos, −14,3 LUFS, 60,0 s, archivo sano de principio a fin. Las 5 hojas revisadas sin fallas.
+6. Portada: primero a los 42,9 s (la bolsa negra tapaba todo); se cambió a 47,85 s (el reloj a las 5 y el letrero H destapado).
+7. Programado con --probar y después de verdad: miércoles 23/12, 21:38.
