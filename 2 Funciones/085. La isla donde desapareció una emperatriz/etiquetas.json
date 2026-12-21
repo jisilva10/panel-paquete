@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "latinoamérica",
+ "epoca": "siglo XX",
+ "region": "latinoamérica",
+ "tono": "suspenso",
  "gancho": "contradicción",
  "primera_palabra": "el/la + cosa",
  "desarrollo": "cronológico",
@@ -37,7 +37,8 @@
   "texto_pub"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "un solo mundo: la isla Floreana de punta a punta (volcanes, tunas, palmas) y, cruzando el mar, Marchena → la playa del gancho con 4 títeres (2 se borran con «?», 2 caen) → iris a la cabaña FRIEDO (letrero FLOREANA, calendario 1929) → la ventana se abre con el médico real (British Pathé, 1934) → los dientes saltan y brilla la dentadura de acero → iris a la casa de piedra de los Wittmer (el calendario corre a 1932) → la baronesa con sus dos acompañantes, la Hacienda Paradise «hotel de lujo», la corona cae, la cámara de manivela y el sombrero pirata → iris a marzo de 1934: dos siluetas punteadas con «?» y la corona en una piedra → la bahía vacía con el letrero TAHITÍ y el «?» en el mar → iris: el bote cruza a Marchena, el títere tendido, pálido, bajo el sol (SIN AGUA DULCE) → silencio de 0,5 s e iris a la cabaña: zanahoria, pollo, el médico verde cae → iris a la hacienda vacía con la corona y la silueta punteada; 6 iris",
  "dia": "2026-12-23",
- "hora_sugerida": "15:30"
+ "hora_sugerida": "15:30",
+ "portada_ms": 57600
 }

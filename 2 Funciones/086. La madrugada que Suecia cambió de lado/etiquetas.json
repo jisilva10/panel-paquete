@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "política",
+ "epoca": "siglo XX",
+ "region": "Europa",
+ "tono": "suspenso",
  "gancho": "contradicción",
  "primera_palabra": "el/la + cosa",
  "desarrollo": "cronológico",
@@ -38,7 +38,8 @@
   "llamado"
  ],
  "novedad": "",
- "edicion": "",
+ "edicion": "una sola franja de Suecia de izquierda a derecha: el Riksdag (1963) → el local de votación rojo VALLOKAL con el cartel HÖGERTRAFIK? JA/NEJ (1955) → la calle de Estocolmo con la torre del reloj, la ventana del clip de AP y el letrero H tapado con bolsa negra → la frontera con Noruega (aduana TULL, banderas, SVERIGE/NORGE); 5 iris; la calle de noche (4:50 → 5:00, los autos se paran y cruzan de carril) y de día el lunes; 10 sellos/cifras",
  "dia": "2026-12-23",
- "hora_sugerida": "21:45"
+ "hora_sugerida": "21:45",
+ "portada_ms": 47850
 }

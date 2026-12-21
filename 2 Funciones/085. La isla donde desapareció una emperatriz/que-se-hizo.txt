@@ -5,53 +5,61 @@ QUÉ SE HIZO · 085. La isla donde desapareció una emperatriz
 Número: 085
 Título: La isla donde desapareció una emperatriz
 Nombre en el panel: 085. La isla donde desapareció una emperatriz
-Creado: 2026-12-21
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-21 (tarea «video 2» de la PC, programada a las 4:15 pero arrancó a las 9:34 junto con la tarea 1; el laboratorio le dio DIA 2026-12-23, VIDEO 1: armó hoy.md del 23/12 y montó la #1)
+Hora programada: 2026-12-23 15:41 (Ecuador · miércoles) · franja tarde (14-17), sugerida 15:30
+Duración (s): 59.9 (voz de 61,9 s recortada: 15 pausas internas a 0,3 s y 0,5 s de silencio antes del giro)
+Tipo: latinoamérica
+Tema en una frase: En 1929 un médico alemán, Friedrich Ritter (que se sacó todos los dientes antes del viaje y usaba unos de acero), y Dore Strauch se van a vivir solos a Floreana, en Galápagos. En 1932 llegan los Wittmer y una «baronesa» austríaca con dos acompañantes que anuncia un hotel de lujo (Hacienda Paradise) y se hace llamar emperatriz; un millonario (G. Allan Hancock) hasta le filma una película de piratas. En marzo de 1934 ella y Philippson desaparecen («se fueron a Tahití», contaron; nadie vio un barco), Lorenz aparece momificado en Marchena, una isla sin agua, y Ritter, vegetariano, muere por comer pollo en mal estado. Nunca la encontraron.
+Por qué debería enganchar: «el paraíso para vivir en paz terminó con dos desaparecidos y dos muertos» se entiende en un segundo; es Ecuador (latinoamérica va 0,64, segunda); un misterio sin resolver con detalles absurdos (dientes de acero, la emperatriz, el vegetariano que muere por pollo) y metraje real de 1934.
+Fuentes: 1) Wikipedia «Dore Strauch» y «The Empress of Floreana»  2) Literary Hub, «Murder in Paradise: The Tale of the Baroness and the Bohemians» (2024). Apoyo: Amusing Planet, Smithsonian Institution Archives (blog «The Empress of the Galapagos Islands», no se pudo leer: 403) y British Pathé «Galapagos Tragedy» (1934). Con cuidado: la fecha de la desaparición cambia según la fuente (19, 27 o 28 de marzo) → «en marzo»; no se acusa a nadie (Dore insinuó a Lorenz y a los Wittmer; Margret Wittmer dijo que Ritter culpó a Dore): el caso no se resolvió. «Dos acompañantes» en vez de amantes (nada sexual).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: El («El paraíso…»)
+Gancho (primera frase, literal): «El paraíso perfecto para vivir en paz... terminó con dos desaparecidos y dos muertos.»
+Tipo de gancho: contradicción (paraíso para vivir en paz ↔ desaparecidos y muertos)
+Estructura: gancho en la playa: 4 títeres, 2 se borran con «?» en «desaparecidos», 2 caen en «muertos» (0-6,7 s) · iris → FLOREANA · GALÁPAGOS · ECUADOR, la cabaña FRIEDO, el calendario 1929 (7-12 s) · la ventana se abre con el médico real (12,1-14,9 s) · el médico y su pareja; «todos» los dientes saltan, brilla la dentadura de acero (15-21,9 s) · iris → el calendario corre a 1932, los Wittmer, la baronesa con dos acompañantes, la Hacienda Paradise, la corona cae en «emperatriz» (21,9-30,8 s) · la cámara de manivela y el sombrero pirata (31-34,9 s) · iris → MARZO 1934: GIRO 1, se borran en «desaparecen», quedan dos siluetas punteadas y la corona en una piedra (35-41,3 s) · la bahía vacía: TAHITÍ y un «?» en el mar (41,5-45,7 s) · iris → el bote cruza a Marchena, el títere tendido y pálido bajo el sol, «SIN AGUA DULCE» (45,9-50,7 s) · SILENCIO 0,5 s → iris → GIRO FINAL: el médico con su zanahoria, aparece el pollo, se pone verde y cae (51,2-55,2 s) · iris → la hacienda vacía, la corona y la silueta con «?» + «Sígueme» (55,4-59,9 s)
+Desarrollo (cómo se cuenta): cronológico
+Giros (cuántos y cuáles): 2 · desaparecen y nadie vio el barco de Tahití; el médico vegetariano muere por comer pollo
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador. Los títeres no hablan.
+Cierre (estilo): giro final (el vegetariano que muere por pollo), rematado con la vuelta a la emperatriz que nunca apareció y el llamado
+Frase de cierre (literal): «Y el médico, que era vegetariano... murió por comer pollo en mal estado. A la emperatriz no la encontraron nunca.» + llamado «Sígueme para más historias así.»
+Palabras totales: 145
+Emociones usadas en la voz: misterio, asombro, burla, confidencial, tensión, misterio, alarma, asombro, cierre
+Ritmo de la voz: medio
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): uno solo: la isla Floreana de punta a punta, de izquierda a derecha la cabaña FRIEDO (madera y techo de zinc, con ventana), la casa de piedra de los Wittmer, la Hacienda Paradise (una choza con un letrero enorme «★ HOTEL DE LUJO ★»), la bahía vacía y, cruzando el mar, la islita seca de Marchena. Atrás, tres volcanes verdes y el mar; tunas (cactus de paleta) y palmas siempre detrás; arena y agua lisas delante (nada que estorbe).
+Lugares y cómo se entra a cada uno: 6 iris que se cierran y se abren (en «Floreana», después de «Tres años», en «marzo», en «otro», tras el silencio y en «emperatriz» al final); entre iris, paneo suave con deriva lenta; a la ventana se entra porque el marco nace en la ventana de la cabaña y crece hasta el centro.
+Personajes dibujados (y a quién se parecen): el médico Friedrich Ritter (rizos oscuros y bigote, como en el metraje de Pathé), Dore Strauch (melena corta), los Wittmer (él con sombrero de explorador, ella de vestido, el hijo), la baronesa (melena negra, labios rojos, sombrero morado con pluma → corona → sombrero pirata con parche), Philippson (azul) y Lorenz (camisa ocre). 4 títeres sin nombre en el gancho.
+Fotos reales (cuántas, de dónde, en qué segundo): 0.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · British Pathé «Galapagos Tragedy» (1934), YouTube fXWmkOG2c18, 67,15-69,35 s del original (el médico sonriendo, sin camisa) a 0,8× = 2,75 s, por la VENTANA de la cabaña con persianas que se abren (12,1-14,9 s). Fuente chiquita «Video: British Pathé (1934)» debajo del marco. (El video del Smithsonian pide edad: no se bajó.)
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), 3 palabras, la que suena en amarillo, sin «...», «:», «*» ni punto final.
+Música (cuál y a qué volumen): suspenso.mp3 desde su segundo 0, al 32 %, se aparta de la voz (sidechain), en 0 durante el silencio y cae en los 2 s finales.
+Efectos de sonido (cuántos y en qué palabras): 14 · papel-despliega al empezar, pop en «desaparecidos», carton-cae en «muertos», pop en «todos» (los dientes), metal en «acero», carton-pone en «hotel», papel-aletea en «emperatriz» (la corona), golpe-grave en «mal» (cae el médico) y whoosh-corto en los 6 iris (el del silencio más bajo).
+Audio original de los clips: bajito (35 %): el sonido del noticiero de Pathé debajo de la ventana.
+Silencios: sí, 0,5 s antes de «Y el médico, que era vegetariano...» (voz y música en 0).
+Transiciones y cámara (cómo cambia y cada cuánto): iris que se abre (6); paneo suave; planos de 4-6 s; sin sacudidas.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: la playa con el volcán, la casa de piedra y la tuna; los 4 títeres suben de a uno en sus palitos mientras la cámara se desliza.
+Letreros: el calendario que corre arriba a la izquierda (FLOREANA 1929 → 1932 → MARZO 1934 → NOVIEMBRE 1934), FLOREANA · GALÁPAGOS · ECUADOR, FRIEDO, HACIENDA PARADISE ★ HOTEL DE LUJO ★, TAHITÍ (flecha), MARCHENA · ISLA → SIN AGUA DULCE, y los «?».
+Portada (escena y titular): el objeto clave: la corona tirada en una piedra frente a la Hacienda Paradise vacía, con la silueta punteada y el «?» (57,6 s; snapshot con window.__SINSUBS y window.__PORTADA, que baja la cámara 300 px para dejar lugar a las placas y quita el calendario). Placas «SE CORONÓ EMPERATRIZ DE UNA ISLA» (amarilla) y «¿DÓNDE ESTÁ?» (tinta). portada_ms 57600.
+Texto de la publicación: «El médico, que era vegetariano… murió por comer pollo en mal estado.» Galápagos, 1934. (frase del video, 94 caracteres; es el título de YouTube) + fuentes + #galapagos #ecuador #misterio #historiasreales #enserio
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: texto_pub
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso
+Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · Cómo se desarrolla: cronológico · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: iris que se abre · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
+Publicación: Hora de subida: tarde (14-17)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): la base del laboratorio entera (contradicción con «El/La + cosa», cronológico, 2 giros, cierre con giro final, pide seguir, iris, planos tranquilos, paneo suave, 0-1 reales por ventana, calendario que corre, ya en movimiento, suspenso al 32 %, efectos normales, audio real bajito, silencio de 0,5 s, 50-60 s, medio a 1.00, portada del objeto clave con afirmación + pregunta). De 071 (Guatavita, 0,93): un solo lugar latinoamericano que cambia con la historia y lo real por la ventana de un edificio del mundo. De 009 (Midgley, 0,96): el giro irónico que remata con el protagonista. De 004 (Lustig): las cifras y fechas como letreros que corren.
+Lo nuevo que se probó en este video:
+- texto_pub · afirmación que intriga → frase del video · solo 5 videos con 48 h (0,42): el texto y el título de YouTube son la frase más absurda del video, entre comillas («El médico, que era vegetariano… murió por comer pollo en mal estado.»), con el lugar y el año.
+Hipótesis (qué espero que pase): una frase literal y absurda del video da más clics en YouTube (título) y más comentarios que una afirmación general; si las vistas de YouTube de este pasan la media de los últimos 10, la frase del video sirve como título.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +67,26 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 085. La isla donde desapareció una emperatriz · isla Floreana (Galápagos, Ecuador) · 1929-1934
+# Fuentes: 1) Wikipedia «Dore Strauch» (llegan el 15/09/1929; los Wittmer en agosto de 1932; la «baronesa» Eloise Wagner de Bosquet con Lorenz y Philippson, quiere hacer un hotel; en marzo de 1934 ella y Philippson desaparecen; Lorenz se va en bote y el bote se pierde; Ritter, vegetariano, muere de intoxicación por pollo mal cocido el 21/11/1934) y «The Empress of Floreana» (el capitán millonario G. Allan Hancock le escribe y filma una película en enero de 1934, ella hace de pirata).
+#           2) Literary Hub, «Murder in Paradise: The Tale of the Baroness and the Bohemians» (2024): Ritter se sacó los dientes antes del viaje y usaba unos de acero; ella anuncia un gran hotel («Hacienda Paradise»); Margret Wittmer contó que amigos millonarios se los llevaban a Tahití en su yate, pero nadie vio un yate en la bahía; Lorenz y el pescador aparecen momificados en la playa de Marchena, una isla sin agua dulce; Ritter muere en noviembre por pollo en mal estado.
+#           Apoyo: Amusing Planet (Ritter vegetariano; «la historia no se sostenía»), Smithsonian Institution Archives (blog «The Empress of the Galapagos Islands»: se hacía llamar emperatriz). La fecha exacta de la desaparición cambia según la fuente (19, 27 o 28 de marzo): se dice «marzo». No se acusa a nadie: el caso no se resolvió.
+# Nadie real habla: solo el narrador.
+NARRADOR [misterio]: El paraíso perfecto para vivir en paz... terminó con dos desaparecidos y dos muertos.
+NARRADOR [asombro]: Floreana, en Galápagos. Mil novecientos veintinueve. Un médico alemán llega con su pareja a vivir lejos de todos... y antes de viajar se sacó *todos* los dientes. Usaba unos de acero.
+NARRADOR [burla]: Tres años después llegan vecinos. Una familia... y una baronesa con dos acompañantes, que quiere hacer un hotel de lujo y se hace llamar *emperatriz*.
+NARRADOR [confidencial]: Un millonario hasta le filma una película de piratas.
+NARRADOR [tension]: En marzo de mil novecientos treinta y cuatro, la emperatriz y uno de sus acompañantes... desaparecen.
+NARRADOR [misterio]: Se fueron a Tahití, contaron. Nadie vio ningún barco.
+NARRADOR [alarma]: El otro acompañante escapó en un bote... y lo encontraron *momificado* en una isla sin agua.
+NARRADOR [asombro]: Y el médico, que era vegetariano... murió por comer *pollo* en mal estado.
+NARRADOR [cierre]: A la emperatriz no la encontraron nunca. Sígueme para más historias así.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #1 de hoy.md del 23/12 (la armó esta tarea). ya_hecho.py: Floreana, Galápagos, baronesa nuevos. Fuentes leídas: Wikipedia (API: «Dore Strauch», «The Empress of Floreana»), Literary Hub y Amusing Planet con curl. El Smithsonian da 403 y su video de YouTube pide edad.
+2. Clip: yt-dlp del noticiero de British Pathé; hoja de contacto cada 2 s; se tomó el plano del médico sonriendo (el plano cambia a los 69,4 s: se cortó antes) a 0,8×.
+3. Voz: voces.py qwen medio 1.00 esperó la tarjeta (la tarea 1 hacía la suya), ~8 min. Salió de 61,9 s: material/recortar.py acortó 15 pausas internas a 0,3 s, abrió el silencio antes del giro a 0,5 s (se agregaron 0,32 s) y rehízo los tiempos de palabras y de boca → 59,9 s.
+4. Plantilla nueva desde la base: isla de papel con capas (mar del horizonte y volcanes a media velocidad), casas, títeres con pelo, sombreros, corona, parche y dientes (sin, con o de acero), iris global en pintar(), calendario como letrero fijo, ventana con persianas que nace en la ventana de la cabaña.
+5. Revisiones (4 renders): 1.º letreros cortados por el borde (Hacienda, Tahití, Marchena), la corona y los caídos encima de los subtítulos, los dientes saltaban en el primer «todos» («lejos de todos») en vez de «todos los dientes», y la deriva de cámara (+2 px/s) corría todo a la derecha al final → arreglado. 2.º el iris de «Tres» se comía la dentadura de acero → el corte pasó a después de «años». 3.º el letrero de la Hacienda se cortaba en «emperatriz» → letrero más chico, la hacienda más a la izquierda y la cámara más abierta; el letrero de Marchena entra cuando la cámara ya llegó.
+6. Render final: 59,9 s, −14,1 LUFS, 0 cuadros vacíos (revisar_celeste), ffmpeg sin errores, hojas de 1 cuadro por segundo revisadas. -w 3, ~1 min 40 s cada render.
+7. Programado con programar.mjs (--probar y luego de verdad): miércoles 23/12 a las 15:41.

@@ -58,7 +58,7 @@
 
       // ================= el mundo: una sola franja de Suecia, de izquierda a derecha =================
       const GY = 1250;                                   // la vereda de atrás / donde se paran los edificios
-      const RIK = 700, URNA = 1750, CALLE = 3000, FRONT = 4500;
+      const RIK = 500, URNA = 1600, CALLE = 3300, FRONT = 5900;
       const LANE_B = GY + 105, LANE_F = GY + 228;        // carril de atrás y carril de adelante (base de las ruedas)
       const CLIP = [];
       for (let i = 1; i <= 126; i++) { const im = new Image(); im.src = `clips/calle/${String(i).padStart(3, "0")}.jpg`; CLIP.push(im); }
@@ -103,8 +103,8 @@
           [M.IRIS[0], FRONT - 640, 1010, 1.0],
           [M.vecinos - 0.2, FRONT - 420, 1010, 1.0],
           [M.derecha1 + 0.4, FRONT + 330, 1010, 1.0],
-          [M.volante - 0.1, FRONT - 430, 1040, 1.16],
-          [M.IRIS[1] - 0.01, FRONT - 460, 1040, 1.22],
+          [M.volante - 0.1, FRONT - 640, 1040, 1.12],
+          [M.IRIS[1] - 0.01, FRONT - 660, 1040, 1.16],
           [M.IRIS[1], URNA - 120, 990, 1.0],
           [M.ochenta - 0.1, URNA - 10, 1000, 1.08],
           [M.ocho - 0.06, URNA + 30, 1000, 1.12],
@@ -157,8 +157,8 @@
         const n = noche(t);
         g.fillStyle = n > 0.3 ? "#3e4a5e" : "#8fae7a"; g.strokeStyle = INK; g.lineWidth = 4;
         const h = (x) => GY - 170 - Math.sin(x * 0.004) * 50 - Math.sin(x * 0.011) * 16;
-        g.beginPath(); g.moveTo(-1500, h(-1500)); for (let x = -1500; x <= 4500; x += 60) g.lineTo(x, h(x)); g.lineTo(4500, GY + 900); g.lineTo(-1500, GY + 900); g.closePath(); g.fill(); g.stroke();
-        for (let i = 0; i < 70; i++) {
+        g.beginPath(); g.moveTo(-1500, h(-1500)); for (let x = -1500; x <= 7500; x += 60) g.lineTo(x, h(x)); g.lineTo(7500, GY + 900); g.lineTo(-1500, GY + 900); g.closePath(); g.fill(); g.stroke();
+        for (let i = 0; i < 105; i++) {
           const x = -1400 + i * 85 + rnd(i) * 40, y = h(x) + 6, s = 0.5 + rnd(i + 2) * 0.5;
           g.fillStyle = n > 0.3 ? "#2a3446" : "#3f6b4a";
           g.beginPath(); g.moveTo(x, y - 150 * s); g.lineTo(x + 45 * s, y); g.lineTo(x - 45 * s, y); g.closePath(); g.fill(); g.stroke();
@@ -168,10 +168,10 @@
       function suelo(g, t) {
         const n = noche(t);
         // plaza / pasto detrás
-        g.fillStyle = "#c9c2b0"; g.fillRect(-1500, GY - 10, 8000, 300);
-        g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(-1500, GY - 10); g.lineTo(6500, GY - 10); g.stroke();
+        g.fillStyle = "#c9c2b0"; g.fillRect(-1500, GY - 10, 11000, 300);
+        g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(-1500, GY - 10); g.lineTo(9500, GY - 10); g.stroke();
         // la calle (de la ciudad a la frontera)
-        const x0 = 2200, x1 = 6500;
+        const x0 = 2100, x1 = 9000;
         g.fillStyle = "#5d5a60"; g.fillRect(x0, GY + 20, x1 - x0, 240);
         g.beginPath(); g.moveTo(x0, GY + 20); g.lineTo(x1, GY + 20); g.stroke();
         // línea del medio: amarilla (la vieja); desde el lunes, la blanca nueva
@@ -189,9 +189,9 @@
       }
       function delante(g) {
         // vereda lisa delante (sin nada que estorbe): solo tapa los palitos
-        g.fillStyle = "#b8ae9a"; g.fillRect(-1500, GY + 262, 8000, 4000);
-        g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(-1500, GY + 262); g.lineTo(6500, GY + 262); g.stroke();
-        g.strokeStyle = "rgba(43,30,46,.25)"; g.lineWidth = 3; for (let x = -1500; x < 6500; x += 160) { g.beginPath(); g.moveTo(x, GY + 262); g.lineTo(x - 30, GY + 360); g.stroke(); }
+        g.fillStyle = "#b8ae9a"; g.fillRect(-1500, GY + 262, 11000, 4000);
+        g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(-1500, GY + 262); g.lineTo(9500, GY + 262); g.stroke();
+        g.strokeStyle = "rgba(43,30,46,.25)"; g.lineWidth = 3; for (let x = -1500; x < 9500; x += 160) { g.beginPath(); g.moveTo(x, GY + 262); g.lineTo(x - 30, GY + 360); g.stroke(); }
       }
 
       // ---------- personas de papel ----------
@@ -280,7 +280,7 @@
           g.fillRect(wx, wy, ww, 80); g.strokeRect(wx, wy, ww, 80);
         }
       }
-      const EDIF = [[CALLE - 980, 300, 640, "#d9b28a", "#7a4a3a", 3], [CALLE - 690, 260, 520, "#e6d3a8", "#5e6a7a", 3], [CALLE - 420, 300, 760, "#c98f6a", "#6b4232", 0], [CALLE + 330, 280, 600, "#dcc9a0", "#7a4a3a", 3], [CALLE + 620, 280, 700, "#b9c4b0", "#5e6a7a", 3], [CALLE + 910, 300, 560, "#e2b6a0", "#7a4a3a", 3], [CALLE + 1210, 280, 640, "#d8c79a", "#5e6a7a", 3]];
+      const EDIF = [[CALLE - 980, 300, 640, "#d9b28a", "#7a4a3a", 3], [CALLE - 760, 220, 520, "#e6d3a8", "#5e6a7a", 2], [CALLE - 420, 470, 780, "#c98f6a", "#6b4232", 0], [CALLE + 330, 280, 600, "#dcc9a0", "#7a4a3a", 3], [CALLE + 620, 280, 700, "#b9c4b0", "#5e6a7a", 3], [CALLE + 910, 300, 560, "#e2b6a0", "#7a4a3a", 3], [CALLE + 1210, 280, 640, "#d8c79a", "#5e6a7a", 3]];
       function ciudad(g, t) {
         for (const [x, w, h, col, te, n] of EDIF) {
           recorte(g, "ed" + x, w + 80, h + 120, w / 2 + 40, h + 90, (c) => edificio(c, w, h, col, te), x, GY, 0, 1);
@@ -297,7 +297,7 @@
         }, CALLE, GY, 0, 1);
         reloj(g, t, CALLE, GY - 690);
         // faroles
-        for (const x of [CALLE - 830, CALLE - 230, CALLE + 470, CALLE + 1060]) {
+        for (const x of [CALLE - 830, CALLE - 140, CALLE + 470, CALLE + 1060]) {
           recorte(g, "farol" + x, 120, 560, 60, 540, (c) => { forma(c, "#3a3440", (p) => p.rect(-8, -480, 16, 480), 4); forma(c, "#3a3440", (p) => p.roundRect(-34, -530, 68, 56, 10), 4); forma(c, "#fff2b8", (p) => p.roundRect(-22, -520, 44, 36, 6), 3); }, x, GY + 6, 0, 1);
         }
         letreroH(g, t);
@@ -355,17 +355,17 @@
         else if (e === "noche") destapa = prog(t, M.derecha2 - 0.1, M.derecha2 + 0.5);
         else if (e === "lunes") destapa = 1;
         const x = CALLE + 180, y = GY + 10;
-        recorte(g, "postH", 80, 520, 40, 500, (c) => forma(c, "#7d7a80", (p) => p.rect(-9, -470, 18, 470), 4), x, y, 0, 1);
+        recorte(g, "postH", 80, 420, 40, 400, (c) => forma(c, "#7d7a80", (p) => p.rect(-9, -370, 18, 370), 4), x, y, 0, 1);
         recorte(g, "senalH", 300, 300, 150, 150, (c) => {
           forma(c, "#2f5fa8", (p) => p.arc(0, 0, 110, 0, 7), 7);
           c.lineWidth = 22; c.strokeStyle = PAPEL; c.lineCap = "round"; c.beginPath(); c.moveTo(-50, 50); c.quadraticCurveTo(-50, -30, 40, -30); c.stroke();
           forma(c, PAPEL, (p) => { p.moveTo(30, -70); p.lineTo(80, -30); p.lineTo(30, 10); p.closePath(); }, 0);
           texto(c, "H", -8, 46, "64px Bagel", AMA, 8);
-        }, x, y - 520, 0, 1);
+        }, x, y - 400, 0, 0.72);
         if (destapa < 1) {
           const k = eOut(destapa);
           g.save(); g.globalAlpha = 1 - k;
-          recorte(g, "bolsa", 320, 340, 160, 170, (c) => forma(c, "#151215", (p) => { p.moveTo(-120, -110); p.quadraticCurveTo(0, -150, 120, -110); p.lineTo(130, 120); p.quadraticCurveTo(0, 140, -130, 120); p.closePath(); }), x + k * 160, y - 520 - k * 420, k * 1.2, 1);
+          recorte(g, "bolsa", 320, 340, 160, 170, (c) => forma(c, "#151215", (p) => { p.moveTo(-120, -110); p.quadraticCurveTo(0, -150, 120, -110); p.lineTo(130, 120); p.quadraticCurveTo(0, 140, -130, 120); p.closePath(); }), x + k * 160, y - 400 - k * 420, k * 1.2, 0.72);
           g.restore();
         }
       }
@@ -397,8 +397,8 @@
         } else if (e === "lunes") {
           const t0 = M.lunes0;
           // con cuidado: despacito, por la derecha
-          for (let i = 0; i < 2; i++) pedir("lR" + i, CALLE - 900 + i * 520 + 70 * (t - t0), 1, 1, COLS[i + 1], { miedo: 1 });
-          for (let i = 0; i < 2; i++) pedir("lL" + i, CALLE + 900 + i * 520 - 70 * (t - t0), 0, -1, COLS[5 + i], { miedo: 1 });
+          for (let i = 0; i < 2; i++) pedir("lR" + i, CALLE - 520 + i * 520 + 170 * (t - t0), 1, 1, COLS[i + 1], { miedo: 1 });
+          for (let i = 0; i < 2; i++) pedir("lL" + i, CALLE + 700 + i * 520 - 110 * (t - t0), 0, -1, COLS[5 + i], { miedo: 1 });
           // el choque de las seis semanas
           if (t > M.miedo + 1.0) {
             const xF = CALLE + 330 - 340 * (1 - eOut(prog(t, M.miedo + 1.0, M.seis))) + 26 * eOut(prog(t, M.chocaban, M.chocaban + 0.3));
@@ -413,19 +413,20 @@
         if (escena(t) !== "frontera") return;
         const t0 = M.suecia;
         // un auto que cruza la frontera y tiene que cambiar de carril
-        const xa = FRONT - 1000 + 230 * (t - t0);
+        const xa = FRONT - 900 + 200 * (t - t0);
         pedir("fA", xa, eIO(cl((xa - FRONT + 40) / 260)), 1, "#c94f4f", { miedo: 0 });
-        const xb = FRONT + 1050 - 210 * (t - t0);
-        pedir("fB", xb, 1 - eIO(cl((FRONT + 40 - xb) / 260)) * 0 + (xb > FRONT ? 0 : 1) * 0, -1, "#4fa3a5", { miedo: 0 });
+        const xb = FRONT + 1300 - 120 * (t - t0);
+        pedir("fB", xb, eIO(cl((FRONT + 40 - xb) / 260)), -1, "#4fa3a5", { miedo: 0 });
         // el adelantamiento con el volante del lado equivocado
         if (t > M.volante - 1.2) {
           const tv = M.volante;
           const xc = FRONT - 820 + 70 * (t - tv);                       // un camión lento
-          const sale = eIO(prog(t, tv + 0.1, tv + 0.7)) * (1 - eIO(prog(t, M.equivocado + 0.55, M.equivocado + 1.1)));
-          const xd = FRONT - 1140 + 230 * (t - (tv - 1.2)) - 160 * eOut(prog(t, M.equivocado, M.equivocado + 0.4));
-          pedir("fD", Math.min(xd, xc + 40), sale, 1, "#e9c46a", { miedo: eIO(prog(t, M.equivocado - 0.2, M.equivocado)) });
-          const xe = FRONT - 50 - 300 * (t - tv) + 220 * eOut(prog(t, M.equivocado, M.equivocado + 0.5)) * (t - M.equivocado);
-          pedir("fE", Math.max(xe, FRONT - 520), 1, -1, "#7aa36b", { miedo: eIO(prog(t, M.equivocado - 0.2, M.equivocado)) });
+          const eq = M.equivocado;
+          const sale = eIO(prog(t, tv + 0.1, tv + 0.6)) * (1 - eIO(prog(t, eq + 0.5, eq + 1.0)));
+          const xd = xc - 300 + 260 * eIO(prog(t, tv + 0.2, eq)) * (1 - eIO(prog(t, eq + 0.1, eq + 0.9)));
+          pedir("fD", xd, sale, 1, "#e9c46a", { miedo: eIO(prog(t, eq - 0.25, eq)) });
+          const xe = FRONT - 300 - 300 * (Math.min(t, eq) - tv) - (t > eq + 0.9 ? 260 * (t - eq - 0.9) : 0);
+          pedir("fE", xe, 1, -1, "#7aa36b", { miedo: eIO(prog(t, eq - 0.25, eq)) });
           AUTOS.push({ camion: true, x: xc, k: 0 });
         }
       }
@@ -482,7 +483,7 @@
         // la mesa y la urna
         recorte(g, "mesa", 520, 340, 260, 300, (c) => { forma(c, "#8a5a32", (p) => p.rect(-200, -150, 400, 26)); forma(c, "#8a5a32", (p) => p.rect(-180, -124, 22, 124)); forma(c, "#8a5a32", (p) => p.rect(158, -124, 22, 124)); forma(c, "#d9c9a0", (p) => p.rect(-90, -290, 180, 140)); c.fillStyle = INK; c.fillRect(-50, -296, 100, 12); texto(c, "1955", 0, -214, "44px Bagel", "#2f5fa8"); }, URNA + 40, GY + 250, 0, 0.9);
         // votantes que entran de a uno con «cambiamos» y echan su papel
-        const sale = escena(t) === "urna" || escena(t) === "frontera" ? 0 : 1;
+        const sale = escena(t) === "urna" || escena(t) === "riksdag" ? 0 : 1;
         if (sale >= 1) return;
         const gente = [[-330, "#5e7fb0", "sombrero", "#f1c49b"], [-170, "#9a7bb5", "pañuelo", "#e2b088"], [250, "#7aa36b", null, "#f1c49b"], [410, "#d98a3d", "sombrero", "#c98a68"]];
         gente.forEach(([dx, ropa, som, cara], i) => {
