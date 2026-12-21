@@ -1,3 +1,26 @@
+# Hoy · 23/12/2026
+
+Las 3 historias del día, de 3 temas distintos (latinoamérica · política · persona increíble). Tres lugares distintos (Galápagos/Ecuador 1929-1934, Suecia 1955-1967, Atlántico 1942-1943).
+La armó la tarea 2 el 21/12 a las 9:40 (la PC despertó tarde y las tareas arrancaron juntas; el laboratorio le dio DIA 2026-12-23 VIDEO 1, en cola con adelanto). Franjas del laboratorio: video 1 tarde (~15:30), video 2 mediodía (~12:00), video 3 noche tarde (~21:45).
+Candidatas miradas: Floreana (la baronesa que se declaró emperatriz de una isla de Galápagos), Dagen H (Suecia cambia de lado de la calle en una madrugada), Poon Lim (133 días solo en una balsa), Ken McElroy (el pueblo que no vio nada), el gran engaño de la Luna de 1835, la guerra de Toledo (Ohio contra Michigan), Mizuho (YA SE HIZO: 020), el destello violeta de Japón (6/12, sin historia), la estatua romana de Turquía (corta), Stonehenge con bodas en 2027 (corta).
+
+## #1 · VIDEO 1 · franja tarde (14-17, cerca de las 15:30) · La isla donde desapareció una emperatriz
+- Tema: latinoamérica (Ecuador; latinoamérica 0,64, segunda mejor). 1929: un médico alemán, Friedrich Ritter, y Dore Strauch se van a vivir solos a Floreana, en Galápagos; él se sacó todos los dientes antes de viajar y llevó una dentadura de acero. 1932 llegan los Wittmer y después una «baronesa» austríaca con dos acompañantes, que anuncia un hotel de lujo («Hacienda Paradise») y se hace llamar emperatriz; hasta protagoniza una película de piratas de un millonario (The Empress of Floreana, 1934). En marzo de 1934 ella y Philippson desaparecen: «se fueron a Tahití», dijeron; nadie vio un barco. Lorenz aparece momificado en Marchena; Ritter, vegetariano, muere por pollo en mal estado. Nunca se resolvió.
+- Fuentes: 1) Wikipedia «Dore Strauch» y «The Empress of Floreana»  2) Literary Hub «Murder in Paradise» (2024). Apoyo: Amusing Planet y Smithsonian Institution Archives (blog «The Empress of the Galapagos Islands»). Ojo: la fecha exacta cambia (19, 27 o 28 de marzo): decir «marzo de 1934». No acusar a nadie: es un misterio sin resolver.
+
+## #2 · VIDEO 2 · franja mediodía (11-13, cerca de las 12:00) · El país que cambió de lado de la calle en una noche
+- Tema: política. Suecia, 1955: en un referéndum, el 83 % vota NO a manejar por la derecha. En 1963 el Parlamento lo aprueba igual. El 3 de septiembre de 1967 (Dagen H), a las 4:50 se para todo el tráfico, los autos cruzan al otro lado y a las 5:00 arrancan por la derecha. Al otro día hubo menos accidentes de lo normal.
+- Fuentes: 1) Wikipedia «Dagen H»  2) BBC / Smithsonian Magazine. Hay fotos y noticiero de la época.
+
+## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · El marinero que estuvo 133 días en una balsa
+- Tema: persona increíble. Poon Lim, chino, mozo del SS Benlomond, torpedeado en el Atlántico en noviembre de 1942: 133 días solo en una balsa de madera, pescando con un clavo, hasta llegar a Brasil (abril de 1943). La frase que se le atribuye, solo si está en un medio.
+- Fuentes: 1) Wikipedia «Poon Lim»  2) BBC / Guinness World Records.
+
+## Reservas
+- crimen · El pueblo que no vio nada (Ken McElroy, Skidmore, Misuri, 1981) · Wikipedia + NYT.
+- historia absurda · El diario que encontró vida en la Luna (The Sun de Nueva York, 1835) · Wikipedia «Great Moon Hoax» + Smithsonian / History.
+
+---
 # Hoy · 22/12/2026
 
 Las 3 historias del día, de 3 temas distintos (noticia/tendencia · golpe/estafa · política). Tres lugares distintos (EE. UU. 1992-2026, Indonesia 1993-1997, Liechtenstein/Suiza 2007).
