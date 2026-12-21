@@ -62,8 +62,8 @@ Lo nuevo que se probó en este video:
 Hipótesis (qué espero que pase): con el nombre + la cara en el primer segundo, la retención de IG a los 3 s no baja de la de los ganadores que arrancan con «Este/Esta» (~0,49); si sube, el nombre propio pasa a rival.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
-48 h · TikTok: ___  Instagram: ___  YouTube: ___
-Retención IG: ___
+48 h · TikTok: —  Instagram: 124  YouTube: 253
+Retención IG: 15 %  · puntaje 0.027 (puesto 73 de 73)
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==

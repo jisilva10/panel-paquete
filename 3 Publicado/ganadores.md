@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-20 03:11
+# Ganadores · 2026-12-21 09:35
 
-69 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
+73 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.968
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.963
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,28 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.875
+### 071. La laguna que vaciaron para sacar El Dorado · puntaje 0.928
+- Palancas:
+  Modo: ganador · Pruebas: clip_entra
+  Historia: Tema: latinoamérica · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso
+  Texto: Tipo de gancho: dato imposible · Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 1 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: no
+  Edición y sonido: Transición: destello · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · ★ Cómo entra lo real: ventana · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: alta (≈45 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+  Publicación: Hora de subida: noche tarde (21-23)
+- Tipo: latinoamérica
+- Tema en una frase: La laguna de Guatavita (Sesquilé, Cundinamarca), donde el nuevo cacique muisca se cubría de polvo de oro y en una balsa le echaban oro y esmeraldas al agua (el origen de El Dorado). Antonio de Sepúlveda, con licencia del rey Felipe II, le abrió un corte al borde (se ve todavía), bajó el agua y sacó oro de las orillas hasta que los lados se derrumbaron y el agua volvió. En 1910 una empresa inglesa (Contractors Ltd.) la dejó seca con un túnel de 400 m y una docena de peones buscando en el lodo; sacaron unas 500 libras esterlinas de oro y, al final, ganaron menos de lo que invirtieron. Hoy la laguna está llena otra vez.
+- Duración (s): 44.8 (voz 43,3 + 1,5 s de cola con música para que el último clip se vea entero)
+- Primera palabra: Tú
+- Tipo de gancho: dato imposible
+- Estructura: gancho en 1910: primer plano de la cara del inglés en el borde, la cámara se abre y la laguna se vacía, brilla el oro del fondo, se le cae la plata de la bolsa y sello «−£££» (0-5,6 s) · destello → bohío muisca, la ventana se abre con el dron de la laguna real (5,6-8,4 s) · el cacique en la balsa se vuelve dorado con «polvo de oro», sube la foto de la balsa muisca, el oro y las esmeraldas caen al fondo (8,4-14,6 s) · destello → los españoles con ojos de oro (14,6-17 s) · Sepúlveda con el pico en el borde; la ventana de la casa colonial muestra el corte real (18,3-20,9 s) · baja el agua, saca oro de la orilla (20,9-22,8 s) · GIRO pequeño: «¡DERRUMBE!», piedras al corte, el agua vuelve (22,9-25 s) · destello → 1910: cartel GUATAVITA 1910 y la casa CONTRACTORS LTD.; el túnel se abre por debajo y la laguna queda seca (25-28,4 s) · «400 m», doce peones en el barro con su «12» (28,4-32,1 s) · GIRO: el cofre se abre con tres monedas, «£500», cartel SACARON/GASTARON y sello PÉRDIDA (32,2-37,5 s) · «+300 AÑOS», la laguna se llena sola (37,6-41,8 s) · la ventana de la casa inglesa muestra la laguna hoy desde arriba, con el corte abajo (41,7-44,8 s)
+- Narrador en: tercera persona (el gancho en «tú»)
+- Ritmo de la voz: rapido
+- Cierre (estilo): ironía
+- Frase de cierre (literal): «Más de trescientos años cavando... y la laguna se volvió a llenar sola.»
+- Mundo (lugar de papel): uno solo: la laguna en CORTE, como una maqueta (cráter con la tierra cortada a la vista, vetas, pasto de páramo arriba, frailejones a los lados, la pared del fondo del cráter más oscura). Izquierda: el bohío muisca; centro: el cráter; derecha: la casa (colonial de tejas rojas en el siglo XVI, la de madera «CONTRACTORS LTD.» en 1910). El agua sube y baja según la época; el corte de Sepúlveda se abre en el borde derecho y queda; el túnel de 1910 cruza la tierra por debajo.
+- Portada (escena y titular): el gancho (1,2 s): el inglés en el borde con la laguna y el oro del fondo, sin subtítulos (index sin subs + hyperframes snapshot). Placas «VACIARON LA LAGUNA DE EL DORADO» (amarilla) y «Y PERDIERON PLATA» (tinta). portada_ms 1200.
+
+### 004. El hombre que vendió la Torre Eiffel · puntaje 0.872
 - Palancas:
   Modo: explorar · Pruebas: cierre
   Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -46,51 +67,9 @@
 - Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
 - Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
 
-### 031. Los diarios de Hitler que escribió un vendedor · puntaje 0.84
-- Palancas:
-  Modo: explorar · Pruebas: portada_titular, giros, arranque
-  Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
-  Texto: Tipo de gancho: dato imposible · Primera palabra: este/esta · Cómo se desarrolla: cronológico · ★ Giros: 1 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: foto que se levanta · Letreros en pantalla: sello o cifra en cada giro · ★ El primer segundo: cámara que cae al lugar · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · ★ Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: noche (18-20)
-- Tipo: golpe/estafa
-- Tema en una frase: En 1983 la revista alemana Stern pagó 9,3 millones de marcos por 60 cuadernos «escritos por Hitler»; los había escrito Konrad Kujau, un vendedor de recuerdos de la guerra de Stuttgart, con cuadernos baratos, té para envejecerlos y golpes contra la mesa; el periodista Gerd Heidemann se los compró; el historiador Hugh Trevor-Roper dijo que eran verdaderos («¿quién falsificaría sesenta, si con seis bastaba?»); el laboratorio del Archivo Federal encontró que el papel brillaba con luz ultravioleta como papel moderno y que las tapas tenían un hilo de poliéster que no se fabricaba antes de 1953; en la tapa, las iniciales decían «FH» en vez de «AH» (letras de plástico mal elegidas); los dos fueron presos más de cuatro años y Kujau, al salir, abrió una galería para vender cuadros falsos de Dalí y Miró firmados con su propio nombre.
-- Duración (s): 58.3
-- Primera palabra: Esta
-- Tipo de gancho: dato imposible
-- Estructura: gancho en Hamburgo (0-7,6 s) · Kujau en su tienda de Stuttgart: cuadernos, la letra, el té y los golpes (7,8-19,1 s) · el periodista compra hasta 60 (19,2-24,5 s) · la cámara entra por un cuaderno al estudio del historiador: «verdaderos» y 60 contra 6 (24,6-30,5 s) · GIRO: el laboratorio con luz ultravioleta y el hilo de 1953, sello FALSOS (30,7-38,4 s) · la tapa gigante: AH fantasma → FH con círculo rojo (38,5-44,5 s) · cárcel, +4 AÑOS (44,6-48,6 s) · cierre en la galería (49,0-56,8 s) · final quieto hasta 58,3 s
-- Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): dato que remata (ironía real)
-- Frase de cierre (literal): «Y al salir, Kujau abrió una galería... para vender cuadros falsos de Dalí y Miró, firmados con su propio nombre.»
-- Mundo (lugar de papel): una sola calle de papel que va de Hamburgo a Stuttgart y sigue: edificio de la revista Stern (cortado, se ve la oficina; letrero rojo con estrella) → tienda «RECUERDOS · KUJAU» (estante con casco viejo, radio y medallas, sin símbolos; escritorio) → estudio del historiador (biblioteca de colores) → laboratorio «ARCHIVO FEDERAL» → la tapa gigante del cuaderno → la cárcel → «GALERÍA KUJAU».
-- Portada (escena y titular): el clímax: la tapa gigante con «FH» y el círculo rojo en la F (43,45 s, index sin subtítulos y hyperframes snapshot). No hay caras en esa escena: las placas van debajo de la tapa. PRUEBA titular «dos afirmaciones»: «PAGARON 9 MILLONES» (amarilla) y «Y LOS ESCRIBIÓ UN VENDEDOR» (tinta). portada_ms 43450.
-
 ## Los que menos (evitar)
 
-### 068. El búho que atacó a 42 vecinos · puntaje 0.105
-- Palancas:
-  Modo: ganador · Pruebas: audio_real
-  Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: EE. UU. · Tono: chistoso
-  Texto: Tipo de gancho: dato imposible · Primera palabra: tú · Cómo se desarrolla: cronológico · Giros: 1 · Narrador: segunda persona «tú» · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: algo cae o aparece de golpe · Subtítulos: Lilita 84 px abajo · Música: chistosa · Volumen de música: alta (≈45 %) · Efectos de sonido: muchos (15 o más) · ★ Audio original del clip: protagonista (se oye claro) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.17 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
-  Publicación: Hora de subida: mañana (7-10)
-- Tipo: noticia/tendencia
-- Tema en una frase: En Brookline (al lado de Boston, EE. UU.), desde Halloween de 2026 un búho barrado se tira a la cabeza de la gente que pasa (unas 42 personas, según Brookline News; varios fueron a urgencias por precaución); el 8 de diciembre lo atrapan cerca de Griggs Park, 45 minutos después un chico reporta otro ataque (perdió una pantufla), al día siguiente el búho detenido muere por veneno para ratas y la autopsia dice que era muy joven para tener pareja; el oficial de control animal dice que hay un segundo búho suelto.
-- Duración (s): 47.4
-- Primera palabra: Tú
-- Tipo de gancho: dato imposible
-- Estructura: gancho en la calle: tú caminas, el búho en la rama, se tira a la cabeza (¡ZAS!, la gorra vuela) (0-4.1 s) · 42: diario BROOKLINE NEWS con el búho real en el árbol y sello «42 PERSONAS», detrás 42 vecinos rasguñados en fila (4.4-6.6) · letrero BROOKLINE AL LADO DE BOSTON (6.4-8.5) · la periodista con disfraz de lámpara frente a su casa con calabazas, el búho le rasguña la lámpara (8.6-10.9) · la cámara entra por la ventana a un televisor: Milena Fernsler con su voz (11.2-15.3) · corredores, vecinos, gente con su perro, cada uno con su ¡ZAS!; urgencias (15.7-20.2) · 8 DIC GRIGGS PARK, dos guardas con la red y el búho adentro; diario con el clip real de la red y sello CASO CERRADO (20.3-24.4) · giro: «+45 MIN», el chico, ¡ZAS! en la cara, la pantufla vuela (24.5-30.2) · clínica de fauna: el búho en la jaula se duerme, caja VENENO PARA RATAS, corazón tachado (30.3-35.9) · camioneta ANIMAL CONTROL, la cámara entra por el parabrisas a un televisor: Brian Bridges con su voz (36.0-41.3) · cierre de noche: el búho detenido con aureola y «¿INOCENTE?», cartel SE BUSCA BÚHO #2 y dos ojos amarillos que se abren en el árbol (41.7-47.4)
-- Narrador en: segunda persona «tú» (solo en el gancho; después narra)
-- Ritmo de la voz: rapido
-- Cierre (estilo): dato que remata
-- Frase de cierre (literal): «O sea... el que atraparon quizás nunca atacó a nadie. Y el verdadero sigue suelto.»
-- Mundo (lugar de papel): un solo barrio de Brookline en otoño-invierno (árboles sin hojas con copas naranjas, hojas secas en la vereda, calle de asfalto), de izquierda a derecha y de día hasta que al final se hace de noche: la calle del gancho → letrero BROOKLINE → la casa de la periodista con calabazas → calle con corredores y el hospital URGENCIAS → Griggs Park → la calle de la pantufla → CLÍNICA DE FAUNA → camioneta ANIMAL CONTROL → el árbol final con SE BUSCA. Al fondo, en parallax, edificios de Boston y lomas.
-- Portada (escena y titular): el gancho (3.75 s): el búho sobre la cabeza de «tú», ¡ZAS! y la gorra volando; placas «ATRAPARON AL BÚHO» (amarilla) y «Y LOS ATAQUES SIGUIERON» (tinta). portada_ms 3750.
-
-### 042. La guerra que se ganó un balde · puntaje 0.074
+### 042. La guerra que se ganó un balde · puntaje 0.085
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -111,7 +90,7 @@
 - Mundo (lugar de papel): una sola llanura verde de papel (Emilia) con un camino de tierra: de izquierda a derecha, el poeta en Módena (x 0) → la torre Ghirlandina con casitas (600) → la loma con el castillo de Monteveglio (1450) → el campo de Zappolino (1900) → el pozo (2050) → la muralla de Bolonia con su puerta y las dos torres (2900). Colinas lejanas con parallax, nubes y sol de papel.
 - Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
 
-### 054. Las palomas que iban a guiar bombas · puntaje 0.018
+### 054. Las palomas que iban a guiar bombas · puntaje 0.031
 - Palancas:
   Modo: explorar · Pruebas: narrador, subtitulos, portada_titular
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
@@ -132,25 +111,45 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1943 a 2024, de izquierda a derecha: el HANGAR gris de tablas (ventana, letrero colgado, escritorio con el papel ARMA SECRETA, la bomba Pelican de papel en su carrito) → el PARQUE con la ciudad de los 40 detrás (árbol, banco, cielo con nubes) → el LABORATORIO crema (estantes con frascos, mesa larga, dos cajas de madera con pantallita, el plano azul en la pared) → la sala de PLANOS azul cuadriculada con la punta de la bomba en corte (tres compartimentos, pantallitas, lente, puerta SALIDA) → la OFICINA verde (bandera, escritorio, teléfono negro) → el ESCENARIO bordó con telones azules y la pantalla grande.
 - Portada (escena y titular): el clímax (32.7 s, sin subtítulos): la punta de la bomba en corte con las tres palomas en sus compartimentos, la tercera triste y su pantallita roja, la puerta SALIDA; placas «¿UNA BOMBA MANEJADA» (amarilla) y «POR PALOMAS?» (tinta): PRUEBA «solo pregunta». portada_ms 32700.
 
+### 072. La guerra que empezó por una oreja · puntaje 0.027
+- Palancas:
+  Modo: ganador · Pruebas: primera_palabra
+  Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
+  Texto: Tipo de gancho: dato imposible · ★ Primera palabra: nombre propio · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: destello · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: dos afirmaciones · Texto de la publicación: cifra
+  Publicación: Hora de subida: noche (18-20)
+- Tipo: historia absurda
+- Tema en una frase: En abril de 1731, frente a La Habana, un guardacostas español (Juan de León Fandiño) aborda el Rebecca del capitán galés Robert Jenkins buscando contrabando, le corta la oreja izquierda y se la devuelve; en Londres casi nadie le hace caso. En 1738 la oposición a Robert Walpole (el primer ministro, que no quería guerra) saca el caso otra vez (se cuenta, sin prueba, que Jenkins mostró la oreja en un frasco ante los Comunes). En octubre de 1739 Gran Bretaña le declara la guerra a España; en 1741 una flota de 186 barcos ataca un puerto español del Caribe (Cartagena de Indias), en Londres se acuñan medallas de la victoria antes de tiempo, y pierden. La guerra termina tumbando a Walpole (renuncia en 1742).
+- Duración (s): 48.7
+- Primera palabra: Robert (nombre propio)
+- Tipo de gancho: dato imposible
+- Estructura: gancho: primer plano de la cara de Jenkins en el Rebecca, la cámara se abre (0-5,5 s) · destello + «¡GUERRA!» (5,5 s) · cartel LA HABANA 1731 (6,2-8,6 s) · diario «EL CARIBE» con el mapa de 1741 (8,6-11 s) · llega el guardacostas español, dos guardacostas suben al Rebecca (9,5-12,5 s) · tajo con la espada, «¡ZAS!», la oreja vuela (13,4-15 s) · GIRO 1: se la devuelven, sello «¿SE LA DEVUELVEN?» (15,7 s) · destello y el Rebecca cruza el océano de lado hasta Londres (16,7-18,5 s) · Jenkins se queja en la ventanilla QUEJAS, el empleado bosteza «zzz», sello «A NADIE LE IMPORTA» (18,7-20,6 s) · GIRO 2: «+7 AÑOS · 1738», el Parlamento; Walpole en su sillón y dos rivales que lo señalan (20,7-24,6 s) · diario «LONDRES · 1738» con la caricatura de 1738 (24,5-26,5 s) · Jenkins entra con la oreja en un frasco, rayos amarillos (26,1-30,5 s) · destello + «1739 · ¡GUERRA!» (30,9-34,5 s) · plano general del mapa: 186 barquitos cruzan de Londres al Caribe, sello «186 BARCOS» (34,7-38,5 s) · GIRO 3: diario «¡VICTORIA!» con la medalla de 1741 (39,5-41 s) · «y pierden»: sello «¡PERDIERON!», la flota se retira del fuerte (41-42 s) · GIRO 4: diario «EL PRIMER MINISTRO» con el retrato de Walpole (42,5-46,2 s) · le quitan el sillón en «puesto», Walpole cae, sello «1742 · RENUNCIA» (46,3-48,7 s)
+- Narrador en: tercera persona
+- Ritmo de la voz: rapido
+- Cierre (estilo): dato que remata
+- Frase de cierre (literal): «Y el primer ministro, que nunca quiso esa guerra, terminó perdiendo el puesto por ella.»
+- Mundo (lugar de papel): uno solo: el Atlántico de papel visto de lado, con el mar en tiras que se mueven. Izquierda: el fuerte español del Caribe (bandera blanca con la cruz roja de Borgoña) y palmeras; La Habana (casitas de colores y faro); el océano; a la derecha Londres: muelle de piedra, cartel LONDRES, la oficina QUEJAS y el PARLAMENTO de columnas. Lejos (parallax): Cuba verde con palmeras a la izquierda, colinas inglesas a la derecha.
+- Portada (escena y titular): el gancho (2,0 s): Jenkins en el Rebecca con las velas, sin subtítulos (index con SIN_SUBS + hyperframes snapshot). Placas «LE CORTARON UNA OREJA» (amarilla) y «Y EMPEZÓ UNA GUERRA» (tinta). portada_ms 2000.
+
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 6 piezas · mejor «047. La presa que salió vestida de su hija» (0.801) · peor «068. El búho que atacó a 42 vecinos» (0.105)
-- historia absurda: 6 piezas · mejor «061. El hombre que voló en una silla de jardín» (0.411) · peor «042. La guerra que se ganó un balde» (0.074)
-- persona increíble: 9 piezas · mejor «033. Los cinco misiles que no existían» (0.795) · peor «059. El oso que fue soldado» (0.134)
-- error de millones: 8 piezas · mejor «020. El dedo que costó millones» (0.739) · peor «060. El buque que se hundió en su estreno» (0.116)
-- golpe/estafa: 10 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.875) · peor «067. Los billetes falsos que eran de verdad» (0.362)
-- política: 8 piezas · mejor «008. El primer ministro que se fue a nadar» (0.761) · peor «017. El hombre que fue presidente 45 minutos» (0.352)
-- crimen: 8 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.723) · peor «041. Los abuelos que vaciaron una bóveda» (0.254)
-- inventos y ciencia: 7 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.968) · peor «054. Las palomas que iban a guiar bombas» (0.018)
-- latinoamérica: 7 piezas · mejor «012. El astronauta que bajó a una cueva de Ecuador» (0.79) · peor «036. El partido que acabó en guerra» (0.334)
+- noticia/tendencia: 6 piezas · mejor «047. La presa que salió vestida de su hija» (0.811) · peor «068. El búho que atacó a 42 vecinos» (0.12)
+- historia absurda: 8 piezas · mejor «061. El hombre que voló en una silla de jardín» (0.419) · peor «072. La guerra que empezó por una oreja» (0.027)
+- persona increíble: 9 piezas · mejor «033. Los cinco misiles que no existían» (0.797) · peor «059. El oso que fue soldado» (0.154)
+- error de millones: 8 piezas · mejor «020. El dedo que costó millones» (0.736) · peor «060. El buque que se hundió en su estreno» (0.13)
+- golpe/estafa: 10 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.872) · peor «067. Los billetes falsos que eran de verdad» (0.37)
+- política: 8 piezas · mejor «008. El primer ministro que se fue a nadar» (0.761) · peor «017. El hombre que fue presidente 45 minutos» (0.361)
+- crimen: 8 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.725) · peor «041. Los abuelos que vaciaron una bóveda» (0.271)
+- inventos y ciencia: 8 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.963) · peor «054. Las palomas que iban a guiar bombas» (0.031)
+- latinoamérica: 8 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.928) · peor «036. El partido que acabó en guerra» (0.347)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 077. El guardabosques de los siete rayos
+- 076. Los trenes que no cabían en los túneles
+- 078. El ladrón que dormía con 239 obras robadas
 - 075. El país que cabe en una plataforma
 - 073. Los tanques de aceite que eran de agua
-- 074. La escuela que cerró por un ataque de risa
-- 071. La laguna que vaciaron para sacar El Dorado
-- 072. La guerra que empezó por una oreja
-- 070. La actriz que inventó el abuelo del wifi

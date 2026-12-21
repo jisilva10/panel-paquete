@@ -62,8 +62,8 @@ Lo nuevo que se probó en este video:
 Hipótesis (qué espero que pase): la ventana se siente parte del mundo y no corta el ritmo; si la retención de IG pasa de ~45 % en el tramo de la ventana del bohío (5-8 s), la ventana sirve tanto como el diario.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
-48 h · TikTok: ___  Instagram: ___  YouTube: ___
-Retención IG: ___
+48 h · TikTok: —  Instagram: 1.762  YouTube: 1.204
+Retención IG: 59 %  · puntaje 0.928 (puesto 2 de 73)
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==

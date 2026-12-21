@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-21 (día 28 · lo escribió la tarea 1, que hace el video 3 del 22/12)
+- 73 piezas con 48 h (entran 070 Hedy Lamarr 0,16, 071 Guatavita 0,93 y 072 la oreja de Jenkins 0,03). Arriba: 009 Midgley 0,96, **071 Guatavita 0,93 (segunda)** y 004 Lustig 0,87; abajo quedan 072 (0,03, último) y 054 las palomas.
+- 071 es la primera de diciembre que vuelve arriba: IG 1.762 y 59 % de retención, con lo real entrando por **ventana** (0,75 con 2), primer plano de la cara, pocos efectos, cierre en ironía y 44,8 s. Hace lo contrario que 072 (IG 124, retención 15 %), que fue la misma semana y la misma franja: el reparto de IG no explica solo la caída; la historia y su primer segundo sí pesan.
+- 070 (inventos, 275 vistas y 13 % de retención) se fue rápido: retención por debajo del 20 % casi siempre va con un gancho que necesita contexto (Hedy Lamarr «actriz» antes de «wifi»).
+- Sigue sin TikTok en todo diciembre: los puntajes se apoyan en IG. La mejora 1 se revisa el 26/12.
+- El video de hoy (Suiza en Liechtenstein) prueba **desarrollo «misterio que se revela al final»** con ventana para lo real y cierre en giro final.
+
 ## 2026-12-20 (día 27 · lo escribió la tarea 1, que hace el video 3 del 21/12)
 - 69 piezas con 48 h (entran 067 los billetes falsos 0,36, 068 el búho 0,11 y 069 el cocinero bajo el mar 0,50). Arriba siguen 009 Midgley 0,97, 004 Lustig 0,88 y 031 los diarios de Hitler 0,84; abajo 042 (0,07) y 054 (0,02).
 - **Instagram cayó**: las tres nuevas tienen 146, 152 y 298 vistas (la línea base del 14/12 era 911), y ninguna salió en TikTok. La retención no cayó en dos de ellas (46 %): parece reparto, no contenido. Si 070-072 siguen igual, mirarlo aparte antes de la revisión del 26/12 (mejora 1).
