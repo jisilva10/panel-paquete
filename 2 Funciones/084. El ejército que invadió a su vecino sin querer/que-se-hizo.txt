@@ -1,0 +1,94 @@
+QUÉ SE HIZO · 084. El ejército que invadió a su vecino sin querer
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 084
+Título: El ejército que invadió a su vecino sin querer
+Nombre en el panel: 084. El ejército que invadió a su vecino sin querer
+Creado: 2026-12-21 (tarea programada «video 1», 3:00, arrancó a las 9:34; con adelanto: el laboratorio le dio DIA 2026-12-22 VIDEO 3)
+Hora programada: 2026-12-22 12:13 (Ecuador · martes) · franja mediodía (11-13), sugerida 12:00
+Duración (s): 59.9 (voz 58,8 + 1,1 s de cola)
+Tipo: política
+Tema en una frase: La noche del 1 de marzo de 2007, unos 170 soldados suizos en un entrenamiento, con fusiles sin balas, se perdieron con la tormenta y entraron casi 2 km en Liechtenstein; nadie allá lo notó, Suiza tuvo que avisar, y el vocero del Interior dijo que tampoco habían llegado con helicópteros de ataque. La razón: Liechtenstein no tiene ejército desde 1868 (la última vez mandó 80 soldados a la guerra de 1866 y, según la leyenda, volvieron 81).
+Por qué debería enganchar: la contradicción cabe entera en la primera frase (una invasión que el invadido no nota) y deja una pregunta abierta que el video recién responde al final (prueba «misterio»); el remate del 80 → 81 es un segundo giro que nadie espera.
+Fuentes: 1) ABC News / AP, «Whoops! Swiss Accidentally Invade Liechtenstein» (02/03/2007) y CBC News (02/03/2007)  2) Wikipedia (inglés), «Military history of Liechtenstein» y «Liechtenstein–Switzerland relations». Apoyo: The Herald (Everett, AP) con la frase del vocero.
+Datos con cuidado: 170 (ABC) o 171 (policía de Liechtenstein): se dice «ciento setenta». «Casi dos kilómetros»: ABC dice una milla, Wikipedia más de 2 km. El vocero (Markus Amman) no se nombra ni se dibuja: su frase va en estilo indirecto, como la dijo. El 81 es leyenda: va con «cuentan que».
+
+== TEXTO ==
+Primera palabra: La (el/la + cosa, la base)
+Gancho (primera frase, literal): «La invasión más tranquila de la historia... un ejército entra a otro país, y ese país no se entera.»
+Tipo de gancho: contradicción (la base)
+Estructura: gancho en la frontera de noche: los soldados cruzan la línea amarilla bajo el letrero del principado (0-7,4 s) · iris → el cuartel suizo, contador AÑO 1990→2007 y SOLDADOS SUIZOS 0→170 (7,4-13,9 s) · se quedan quietos: fusiles, la caja BALAS y el «0», cae ENTRENAMIENTO (14-18 s) · iris → el cruce: relámpago en «tormenta», el poste gira y la flecha queda al revés, cruzan el hito CH/FL (18,1-22,6 s) · «Liechtenstein»: se abren las dos hojas de la ventana de una casa y adentro está la frontera de verdad (foto, 22,6-26 s) · caminan por el pueblo dormido (las «Z»), contador KILÓMETROS ADENTRO 0→2,0, una vaca los mira en «nadie los para» (23,6-28,5 s) · iris → «se dan cuenta»: caras de susto, el mapa con «?», dan media vuelta; el oficial llama y el vecino en pijama contesta; sello ¡INVADIDOS! (28,6-35,5 s) · iris → el GOBIERNO con un atril de micrófonos; llegan dos helicópteros de papel y un tachón rojo en «ataque» (35,6-39,7 s) · la cámara se aleja sobre el pueblo y aparece un «?» gigante (39,8-43,4 s) · silencio de 0,5 s · iris → AMANECE: el castillo en la loma y el cuartel cerrado EJÉRCITO con tablas y telaraña, el «0», contador SIN EJÉRCITO DESDE 2007→1868 (43,7-49,2 s) · iris → 1866: seis soldados de chacó rojo marchan A LA GUERRA, contador SOLDADOS 80; vuelven y entre ellos uno de gorra y bigote: el contador pasa a 81 en rojo (49,3-56,1 s) · iris → la frontera de día, los suizos de vuelta en su lado (56,1-59,9 s)
+Desarrollo (cómo se cuenta): misterio que se revela al final (PRUEBA): la pregunta «¿cómo no se entera?» se planta en el gancho, se repite en voz alta a los 40 s y se responde a los 44 s.
+Giros (cuántos y cuáles): 2 · (1) Liechtenstein no tiene ejército desde 1868 (la respuesta), (2) la última vez fueron 80 y volvieron 81
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador.
+Cierre (estilo): giro final (la base)
+Frase de cierre (literal): «Y cuentan que la última vez que lo usó, mandó ochenta soldados a una guerra... y volvieron ochenta y uno.» + llamado «Síguenos... aquí nadie se pierde.»
+Palabras totales: 150
+Emociones usadas en la voz: misterio, confidencial, tension, asombro, tension, burla, confidencial, misterio, asombro, cierre, burla
+Ritmo de la voz: medio (silencios recortados a 0,17 s, salvo 0,36 s antes de «Porque»: de 65,7 a 58,9 s)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): una sola franja de los Alpes de noche y con lluvia, de izquierda a derecha: cuartel suizo con bandera y letrero SUIZA → cruce con poste de flechas → hito CH/FL, línea amarilla punteada y el letrero redondo FÜRSTENTUM LIECHTENSTEIN → la casa de la ventana grande y el pueblo dormido → el lugar del teléfono → el GOBIERNO de columnas → la loma con el castillo y el cuartel EJÉRCITO cerrado → el camino de 1866. Montañas con nieve en parallax. Amanece (cielo de noche a día, luna → sol, montañas y pasto se aclaran) en «Porque».
+Lugares y cómo se entra a cada uno: 7 iris (círculo de tinta con borde amarillo) en «Dos mil», «Con la», «Se dan», «Allá», «Porque», «Y cuentan» y medio segundo después de «Síguenos». Dentro de cada lugar, paneo suave; la imagen cambia cada 4-6 s (tranquilo).
+Personajes dibujados (y a quién se parecen): siete soldados suizos sin nombre (casco verde, camuflaje, fusil al hombro, brazalete con la cruz), un oficial suizo con teléfono de campaña, un vecino en pijama con gorro de dormir, una vaca, dos helicópteros de papel, seis soldados de Liechtenstein de 1866 (chacó rojo, casaca azul con correaje blanco) y el «de más» de gorra y bigote. Ninguna persona real se dibuja: el vocero solo es un atril con micrófonos.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · el puente de la frontera con el letrero FÜRSTENTUM LIECHTENSTEIN (Balzers), de Wikimedia Commons (usuario St9191, CC BY-SA 3.0), adentro de la ventana de la casa: se abren las hojas en «Liechtenstein» (22,6 s) y se cierran a los 26 s. Fuente chiquita abajo.
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0 (no hay video del hecho: en YouTube solo hay explicadores).
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo (y=1580), hasta 3 palabras, la que suena en amarillo; el grupo se corta donde hay punto o coma.
+Música (cuál y a qué volumen): suspenso.mp3 al 32 % (media), se aparta de la voz; calla entera de 43,18 a 43,78 s (antes de «Porque») y cae en los 2 s finales.
+Efectos de sonido (cuántos y en qué palabras): 12 · papel-despliega al empezar, whoosh-corto en el primer iris, metal en «fusiles», carton-pone en «balas», golpe-grave en «tormenta» (relámpago), papel-swish en «camino», papel-despliega en «Liechtenstein» (la ventana), pop en «nadie» (la vaca), golpe-seco en «invadido» (sello), papel-aletea en «helicópteros», carton-cae en «ataque» (tachón), pop en «uno» (81).
+Audio original de los clips: no (no hay clip; la base pedía «bajito»).
+Silencios: sí, 0,5 s antes del giro («Porque»): la música calla y la voz hace pausa.
+Transiciones y cámara (cómo cambia y cada cuánto): iris; paneo suave; acercamientos lentos (la ventana, el teléfono, el cuartel); en la pregunta la cámara se aleja sobre todo el pueblo.
+El primer segundo (qué se ve y qué se mueve): ya en movimiento: de noche y con lluvia, la columna de soldados marcha hacia la línea de la frontera, con el letrero del principado al lado.
+Letreros (contadores que corren): AÑO 1990→2007, SOLDADOS SUIZOS 0→170, KILÓMETROS ADENTRO 0→2,0, SIN EJÉRCITO DESDE 2007→1868, SOLDADOS 80→81; más el «0» de balas, ENTRENAMIENTO, ¡INVADIDOS!, el «0» del ejército y el «?» gigante.
+Portada (escena y titular): el objeto clave: el letrero FÜRSTENTUM LIECHTENSTEIN con los soldados cruzando bajo la lluvia (3,6 s, sin subtítulo). Placas «SUIZA INVADIÓ A SU VECINO» (amarilla) y «¿Y NADIE SE ENTERÓ?» (tinta). portada_ms 3600.
+Texto de la publicación: «Un ejército entró a otro país de noche… y ese país ni se enteró.» (afirmación que intriga) + fuentes + 5 hashtags
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: desarrollo
+Historia: Tema: política · Época: 2000-2015 · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · ★ Cómo se desarrolla: misterio que se revela al final · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: iris que se abre · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: normales (7-14) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: afirmación que intriga
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador (la base + 1 prueba)
+Lo que se repitió de los ganadores (y de cuál): la base del laboratorio entera (contradicción, el/la + cosa, iris, contadores, suspenso, silencio antes del giro, 50-60 s, medio 1.00, objeto clave). De 071 (Guatavita, 0,93): lo real entrando por una VENTANA y un solo lugar que cambia (aquí, de noche a día). De 009 (Midgley, 0,96): el último giro que deja todo más absurdo. De 004 (Lustig, 0,87): contarlo con humor y sin villanos.
+Lo nuevo que se probó en este video:
+- desarrollo · cronológico → misterio que se revela al final · la menos probada del grupo texto (2 videos, 0,45): la pregunta se planta en el gancho («y ese país no se entera»), se repite en voz alta («¿cómo no se da cuenta un país de que lo invaden?»), un silencio de 0,5 s y la respuesta llega con el amanecer.
+- (cambio forzado, no prueba) audio_real · bajito → no: no hay clip real del hecho; la única cosa real es una foto.
+Hipótesis (qué espero que pase): si el misterio funciona, la retención de IG del segundo 40 al 50 se mantiene (la gente espera la respuesta) y la retención total pasa de 45 %; si cae antes de los 40 s, la pregunta del gancho no alcanza a enganchar sola.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 084. El ejército que invadió a su vecino sin querer · Suiza → Liechtenstein, noche del 1 de marzo de 2007
+# Fuentes: 1) ABC News / AP, «Whoops! Swiss Accidentally Invade Liechtenstein» (02/03/2007) y CBC News (02/03/2007): unos 170 soldados suizos (una compañía de 171 según la policía de Liechtenstein) en un entrenamiento nocturno, con mal tiempo, se desvían y entran cerca de dos kilómetros en Liechtenstein; llevan fusiles sin balas; nadie en Liechtenstein lo nota; Suiza avisa y pide disculpas. El vocero del Interior, Markus Amman: «It's not like they stormed over here with attack helicopters» (AP, citado en The Herald de Everett).
+# 2) Wikipedia (inglés), «Military history of Liechtenstein» y «Liechtenstein–Switzerland relations»: Liechtenstein disuelve su ejército (80 hombres) en 1868; en 1866 los 80 fueron a cuidar el paso del Brenner; la leyenda dice que volvieron 81 (no está probado: por eso «cuentan que»).
+# Cuidado: la frase del vocero va en estilo indirecto, como la dijo. No se inventa nada de los soldados (sin nombres).
+# Solo narrador. Desarrollo «misterio que se revela al final»: la pregunta (¿cómo no se entera?) se plantea en el gancho y se responde al final.
+NARRADOR [misterio]: La invasión más tranquila de la historia... un ejército entra a otro país, y ese país *no se entera*.
+NARRADOR [confidencial]: Dos mil siete. De noche, bajo la lluvia, ciento setenta soldados suizos marchan por las montañas.
+NARRADOR [tension]: Llevan fusiles, pero sin balas. Es solo un entrenamiento.
+NARRADOR [asombro]: Con la tormenta, toman el camino equivocado... y cruzan a otro país. *Liechtenstein*.
+NARRADOR [tension]: Caminan casi dos kilómetros adentro. Nadie los para. Nadie los ve.
+NARRADOR [burla]: Se dan cuenta, dan media vuelta... y Suiza tiene que llamar a sus vecinos para contarles que los había *invadido*.
+NARRADOR [confidencial]: Allá, un vocero dijo que tampoco habían llegado con helicópteros de ataque.
+NARRADOR [misterio]: Pero... ¿cómo no se da cuenta un país de que lo invaden?
+NARRADOR [asombro]: Porque Liechtenstein... no tiene *ejército*. Lo eliminó en mil ochocientos sesenta y ocho.
+NARRADOR [cierre]: Y cuentan que la última vez que lo usó, mandó ochenta soldados a una guerra... y volvieron ochenta y *uno*.
+NARRADOR [burla]: Síguenos... aquí nadie se pierde.
+
+== CÓMO SE ARMÓ ==
+1. K = 3: la #3 de hoy.md del 22/12 (Suiza en Liechtenstein, política). Corrida de la tarea «video 1», que además hizo ganadores.py, laboratorio --guardar, aprendizajes y estilo.md del 21/12. Al abrir la sesión, el aviso «Cannot rebase onto multiple branches» no se repitió: el segundo git pull --rebase dijo «Already up to date».
+2. El 81 se buscó en dos fuentes y es leyenda (Wikipedia lo dice así): se contó con «cuentan que». No había video del hecho: 1 foto (la frontera de Balzers) por la ventana.
+3. Voz: 65,7 s a la primera (Qwen, medio, 1.00). Whisper la oyó entera (dijo «helicóptero se ataque», pero suena bien). Se recortaron los silencios a 0,17 s corriendo los tiempos y la boca (script recorta.py en la carpeta temporal), dejando la pausa antes de «Porque»: 58,9 s.
+4. Primer render: el iris salía como una cuña negra (faltaba un moveTo antes del arco), el «81» no se alcanzaba a ver (el iris final llegaba 0,5 s después de «uno»: ahora llega 0,6 s después de «Síguenos»), la cámara de «Llevan fusiles» miraba montañas vacías (ahora la columna se queda quieta delante), la caja de BALAS y ENTRENAMIENTO salían cortadas, un letrero LIECHTENSTEIN tapaba el atril (se sacó), el poste mostraba la palabra al revés (ahora la flecha cambia de lado con el texto derecho) y un cable de teléfono se veía como una raya suelta (se sacó).
+5. 3 renders (-w 3, unos 2 min cada uno). Último: 0 cuadros vacíos, −14,2 LUFS, 59,9 s, archivo sano de principio a fin. Portada con «hyperframes snapshot» a los 3,6 s y los subtítulos apagados.

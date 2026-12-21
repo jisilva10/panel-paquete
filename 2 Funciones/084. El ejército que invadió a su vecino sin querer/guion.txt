@@ -1,0 +1,16 @@
+# 084. El ejército que invadió a su vecino sin querer · Suiza → Liechtenstein, noche del 1 de marzo de 2007
+# Fuentes: 1) ABC News / AP, «Whoops! Swiss Accidentally Invade Liechtenstein» (02/03/2007) y CBC News (02/03/2007): unos 170 soldados suizos (una compañía de 171 según la policía de Liechtenstein) en un entrenamiento nocturno, con mal tiempo, se desvían y entran cerca de dos kilómetros en Liechtenstein; llevan fusiles sin balas; nadie en Liechtenstein lo nota; Suiza avisa y pide disculpas. El vocero del Interior, Markus Amman: «It's not like they stormed over here with attack helicopters» (AP, citado en The Herald de Everett).
+# 2) Wikipedia (inglés), «Military history of Liechtenstein» y «Liechtenstein–Switzerland relations»: Liechtenstein disuelve su ejército (80 hombres) en 1868; en 1866 los 80 fueron a cuidar el paso del Brenner; la leyenda dice que volvieron 81 (no está probado: por eso «cuentan que»).
+# Cuidado: la frase del vocero va en estilo indirecto, como la dijo. No se inventa nada de los soldados (sin nombres).
+# Solo narrador. Desarrollo «misterio que se revela al final»: la pregunta (¿cómo no se entera?) se plantea en el gancho y se responde al final.
+NARRADOR [misterio]: La invasión más tranquila de la historia... un ejército entra a otro país, y ese país *no se entera*.
+NARRADOR [confidencial]: Dos mil siete. De noche, bajo la lluvia, ciento setenta soldados suizos marchan por las montañas.
+NARRADOR [tension]: Llevan fusiles, pero sin balas. Es solo un entrenamiento.
+NARRADOR [asombro]: Con la tormenta, toman el camino equivocado... y cruzan a otro país. *Liechtenstein*.
+NARRADOR [tension]: Caminan casi dos kilómetros adentro. Nadie los para. Nadie los ve.
+NARRADOR [burla]: Se dan cuenta, dan media vuelta... y Suiza tiene que llamar a sus vecinos para contarles que los había *invadido*.
+NARRADOR [confidencial]: Allá, un vocero dijo que tampoco habían llegado con helicópteros de ataque.
+NARRADOR [misterio]: Pero... ¿cómo no se da cuenta un país de que lo invaden?
+NARRADOR [asombro]: Porque Liechtenstein... no tiene *ejército*. Lo eliminó en mil ochocientos sesenta y ocho.
+NARRADOR [cierre]: Y cuentan que la última vez que lo usó, mandó ochenta soldados a una guerra... y volvieron ochenta y *uno*.
+NARRADOR [burla]: Síguenos... aquí nadie se pierde.

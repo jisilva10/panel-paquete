@@ -35,7 +35,7 @@ Candidatas miradas: la película de Los 4 Fantásticos que mandaron destruir (Av
 - Tema: golpe/estafa. Bre-X, Busang (Borneo, Indonesia), 1993-1997: una empresita canadiense dice tener una de las minas de oro más grandes del mundo; llega a valer 6.000 millones de dólares canadienses; las muestras tenían oro echado a mano (se cuenta que primero limado del anillo de bodas del geólogo). Freeport perfora al lado y casi no hay nada. Unos 40.000 inversionistas perdieron; nadie fue condenado.
 - Fuentes: 1) Wikipedia «Bre-X»  2) The Canadian Encyclopedia «Bre-X Collapses» / mining.com. La muerte del geólogo no se cuenta (versiones distintas). Nadie más fue condenado: no acusar a otros.
 
-## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · El país que invadió a su vecino sin darse cuenta
+## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · El país que invadió a su vecino sin darse cuenta · HECHO (084. El ejército que invadió a su vecino sin querer, 12:13)
 - Tema: política. Marzo de 2007: unos 170 soldados suizos se pierden de noche bajo la lluvia y entran casi dos kilómetros en Liechtenstein, que no tiene ejército y ni se enteró; Suiza llamó para avisar. No fue la única vez (1968, 1976…).
 - Fuentes: 1) ABC News / CBC / CBS (marzo 2007)  2) The Local (28/02/2020) y Wikipedia «Liechtenstein–Switzerland relations». Frase real de Markus Amman («helicópteros de ataque»): solo si aparece en un medio, no en un foro.
 
