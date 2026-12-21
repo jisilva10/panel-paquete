@@ -1,0 +1,14 @@
+# 085. La isla donde desapareció una emperatriz · isla Floreana (Galápagos, Ecuador) · 1929-1934
+# Fuentes: 1) Wikipedia «Dore Strauch» (llegan el 15/09/1929; los Wittmer en agosto de 1932; la «baronesa» Eloise Wagner de Bosquet con Lorenz y Philippson, quiere hacer un hotel; en marzo de 1934 ella y Philippson desaparecen; Lorenz se va en bote y el bote se pierde; Ritter, vegetariano, muere de intoxicación por pollo mal cocido el 21/11/1934) y «The Empress of Floreana» (el capitán millonario G. Allan Hancock le escribe y filma una película en enero de 1934, ella hace de pirata).
+#           2) Literary Hub, «Murder in Paradise: The Tale of the Baroness and the Bohemians» (2024): Ritter se sacó los dientes antes del viaje y usaba unos de acero; ella anuncia un gran hotel («Hacienda Paradise»); Margret Wittmer contó que amigos millonarios se los llevaban a Tahití en su yate, pero nadie vio un yate en la bahía; Lorenz y el pescador aparecen momificados en la playa de Marchena, una isla sin agua dulce; Ritter muere en noviembre por pollo en mal estado.
+#           Apoyo: Amusing Planet (Ritter vegetariano; «la historia no se sostenía»), Smithsonian Institution Archives (blog «The Empress of the Galapagos Islands»: se hacía llamar emperatriz). La fecha exacta de la desaparición cambia según la fuente (19, 27 o 28 de marzo): se dice «marzo». No se acusa a nadie: el caso no se resolvió.
+# Nadie real habla: solo el narrador.
+NARRADOR [misterio]: El paraíso perfecto para vivir en paz... terminó con dos desaparecidos y dos muertos.
+NARRADOR [asombro]: Floreana, en Galápagos. Mil novecientos veintinueve. Un médico alemán llega con su pareja a vivir lejos de todos... y antes de viajar se sacó *todos* los dientes. Usaba unos de acero.
+NARRADOR [burla]: Tres años después llegan vecinos. Una familia... y una baronesa con dos acompañantes, que quiere hacer un hotel de lujo y se hace llamar *emperatriz*.
+NARRADOR [confidencial]: Un millonario hasta le filma una película de piratas.
+NARRADOR [tension]: En marzo de mil novecientos treinta y cuatro, la emperatriz y uno de sus acompañantes... desaparecen.
+NARRADOR [misterio]: Se fueron a Tahití, contaron. Nadie vio ningún barco.
+NARRADOR [alarma]: El otro acompañante escapó en un bote... y lo encontraron *momificado* en una isla sin agua.
+NARRADOR [asombro]: Y el médico, que era vegetariano... murió por comer *pollo* en mal estado.
+NARRADOR [cierre]: A la emperatriz no la encontraron nunca. Sígueme para más historias así.

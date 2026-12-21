@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Lilita"; src: url("fuentes/LilitaOne-Regular.ttf"); }
+      @font-face { font-family: "Rye"; src: url("fuentes/Rye-Regular.ttf"); }
+      @font-face { font-family: "Bagel"; src: url("fuentes/BagelFatOne-Regular.ttf"); }
+      html, body { margin: 0; background: #9fd6e8; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #9fd6e8; }
+      canvas { position: absolute; inset: 0; }
+      .pre { position: absolute; left: -999px; font-size: 10px; }
+    </style>
+  </head>
+  <body>
+    <div class="pre" style="font-family: Lilita">a</div><div class="pre" style="font-family: Rye">a</div><div class="pre" style="font-family: Bagel">a</div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DURA__" data-width="1080" data-height="1920">
+      <canvas id="lienzo" class="clip" width="1080" height="1920" data-start="0" data-duration="__DURA__" data-track-index="1"></canvas>
+      <audio id="mezcla" src="mezcla.wav" data-start="0" data-duration="__DURA__" data-track-index="30" data-volume="1"></audio>
+    </div>
+    <script>
+      const T = __TIEMPOS__;
+      const SINSUBS = typeof window.__SINSUBS !== "undefined" ? window.__SINSUBS : false;
+      // ================= utilidades =================
+      const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+      const prog = (t, a, b) => cl((t - a) / (b - a));
+      const eOut = (x) => 1 - Math.pow(1 - x, 3);
+      const eIO = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+      const eBack = (x) => { const c = 1.9; return x <= 0 ? 0 : 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+      const lerp = (a, b, k) => a + (b - a) * k;
+      const INK = "#1f1622", PAPEL = "#f5efe2", AMA = "#ffd23f";
+      function rnd(s) { s = Math.sin(s * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); }
+      const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
+      const PAL = T.lineas.flatMap((l) => l.palabras.map((w) => ({ ...w, n: norm(w.p) })));
+      function W(p, k = 1) { const n = norm(p); let c = 0; for (const w of PAL) if (w.n === n && ++c === k) return w.a; throw new Error("falta la palabra " + p + " #" + k); }
+      function WF(p, k = 1) { const n = norm(p); let c = 0; for (const w of PAL) if (w.n === n && ++c === k) return w.f; throw new Error("falta la palabra " + p + " #" + k); }
+      const LINEA = (q, k = 1) => T.lineas.filter((l) => l.quien === q)[k - 1];
+
+      // recorte de papel: dibuja aparte, borde blanco y sombra
+      const capas = {};
+      function recorte(ctx, id, w, h, ox, oy, dibujar, x, y, rot = 0, esc = 1, fx = 1) {
+        if (esc <= 0.001) return;
+        let c = capas[id];
+        if (!c) { c = capas[id] = { a: document.createElement("canvas"), b: document.createElement("canvas") }; c.a.width = c.b.width = w; c.a.height = c.b.height = h; }
+        const a = c.a.getContext("2d"), b = c.b.getContext("2d");
+        a.clearRect(0, 0, w, h); a.save(); a.translate(ox, oy); a.lineJoin = a.lineCap = "round"; dibujar(a); a.restore();
+        b.globalCompositeOperation = "source-over"; b.clearRect(0, 0, w, h); b.drawImage(c.a, 0, 0);
+        b.globalCompositeOperation = "source-in"; b.fillStyle = PAPEL; b.fillRect(0, 0, w, h);
+        ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(esc * fx, esc); ctx.translate(-ox, -oy);
+        ctx.shadowColor = "rgba(40,20,10,.35)"; ctx.shadowBlur = 20; ctx.shadowOffsetX = 8; ctx.shadowOffsetY = 14;
+        ctx.drawImage(c.b, 0, 0); ctx.shadowColor = "transparent";
+        for (let k = 0; k < 12; k++) { const an = (k / 12) * Math.PI * 2; ctx.drawImage(c.b, Math.cos(an) * 8, Math.sin(an) * 8); }
+        ctx.drawImage(c.a, 0, 0); ctx.restore();
+      }
+      function forma(g, fill, path, lw = 5) { g.beginPath(); path(g); g.fillStyle = fill; g.fill(); g.lineWidth = lw; g.strokeStyle = INK; g.stroke(); }
+      function palito(g, x, y, rot = 0, largo = 520) { g.save(); g.translate(x, y); g.rotate(rot); forma(g, "#8a5a32", (p) => p.roundRect(-10, 0, 20, largo, 8), 4); g.restore(); }
+
+      // ================= el mundo: la isla Floreana de punta a punta, y al fondo Marchena =================
+      const GY = 1250;
+      const RITTER = 600, WITT = 1900, HACIENDA = 3150, BAHIA = 4250, MARCHENA = 5500, ISLA_FIN = 3850;
+      const CLIP = [];
+      for (let i = 1; i <= 83; i++) { const im = new Image(); im.src = `clips/medico/${String(i).padStart(3, "0")}.jpg`; CLIP.push(im); }
+
+      const M = {};
+      function momentos() {
+        M.paraiso = W("paraiso"); M.desap0 = W("desaparecidos"); M.muertos = W("muertos");
+        M.floreana = W("floreana"); M.anio29 = W("veintinueve"); M.medico = W("medico", 1); M.pareja = W("pareja");
+        M.viajar = W("viajar"); M.todos = W("todos", 2); M.dientes = W("dientes"); M.acero = W("acero");
+        M.tres = W("tres"); M.vecinos = W("vecinos"); M.familia = W("familia"); M.baronesa = W("baronesa");
+        M.acomp = W("acompanantes", 1); M.hotel = W("hotel"); M.emperatriz = W("emperatriz", 1);
+        M.millonario = W("millonario"); M.pelicula = W("pelicula"); M.piratas = W("piratas");
+        M.marzo = W("marzo"); M.desaparecen = W("desaparecen"); M.tahiti = W("tahiti"); M.nadie = W("nadie"); M.barco = W("barco");
+        M.otro = W("otro"); M.bote = W("bote"); M.momificado = W("momificado"); M.agua = W("agua");
+        M.medico2 = W("medico", 2); M.vegetariano = W("vegetariano"); M.pollo = W("pollo"); M.mal = W("mal");
+        M.emp3 = W("emperatriz", 3); M.nunca = W("nunca"); M.sigueme = W("sigueme"); M.fin = T.dura;
+        M.silencio = LINEA("NARRADOR", 8).ini;  // «Y el médico, que era vegetariano...»: antes, todo calla 0,5 s
+        // la ventana de la cabaña: el clip real del médico (British Pathé, 1934)
+        M.vIn = M.medico - 0.1; M.vOut = M.vIn + 2.75;
+        // cortes con iris (la cámara salta con el iris cerrado)
+        M.iris = [M.floreana - 0.05, W("anos") + 0.15, M.marzo - 0.25, M.otro - 0.1, M.silencio + 0.05, M.emp3 - 0.15];
+      }
+
+      // ---------- la cámara: paneo suave, planos de 4-5 s ----------
+      function camara(t) {
+        const I = M.iris, e = 0.002;
+        const K = [
+          [0, 1950, 720, 0.66],                          // la isla entera desde arriba, ya en movimiento
+          [M.desap0 - 0.4, 2150, 820, 0.72],
+          [I[0] - e, 2200, 840, 0.74],
+          [I[0], RITTER - 120, 930, 1.0],                // 1929: la cabaña del médico
+          [M.medico + 0.2, RITTER - 40, 900, 1.08],
+          [M.todos - 0.3, RITTER + 40, 840, 1.35],       // la cara del médico (los dientes)
+          [M.acero + 0.4, RITTER + 40, 830, 1.42],
+          [I[1] - e, RITTER + 60, 840, 1.4],
+          [I[1], WITT - 80, 920, 0.98],                  // 1932: los vecinos
+          [M.familia + 0.6, WITT - 40, 920, 0.98],
+          [M.baronesa - 0.1, HACIENDA - 120, 920, 0.95],   // la baronesa y la Hacienda Paradise
+          [M.hotel + 0.4, HACIENDA - 80, 900, 0.95],
+          [M.emperatriz + 0.3, HACIENDA - 100, 880, 0.95],
+          [M.millonario - 0.2, HACIENDA - 20, 900, 0.95],
+          [M.piratas + 0.4, HACIENDA - 20, 880, 0.97],
+          [I[2] - e, HACIENDA - 20, 880, 0.97],
+          [I[2], HACIENDA - 60, 900, 1.05],              // marzo de 1934: desaparecen
+          [M.tahiti - 0.3, BAHIA + 60, 900, 0.95],       // la bahía vacía
+          [M.barco + 0.3, BAHIA + 90, 890, 0.95],
+          [I[3] - e, BAHIA + 90, 890, 0.95],
+          [I[3], BAHIA + 450, 900, 0.85],                // el bote cruza
+          [M.bote + 0.6, MARCHENA - 250, 920, 0.95],
+          [M.momificado + 0.2, MARCHENA + 10, 930, 1.04],
+          [I[4] - e, MARCHENA + 10, 930, 1.04],
+          [I[4], RITTER + 20, 900, 1.12],                // vuelta a la cabaña: el pollo
+          [M.pollo + 0.3, RITTER + 40, 900, 1.2],
+          [I[5] - e, RITTER + 40, 900, 1.2],
+          [I[5], HACIENDA + 50, 900, 0.98],               // la hacienda vacía y la corona en el suelo
+          [M.fin, HACIENDA + 30, 900, 1.02],
+        ];
+        let i = 0; while (i < K.length - 1 && t > K[i + 1][0]) i++;
+        const a = K[i], b = K[Math.min(i + 1, K.length - 1)];
+        const dur = Math.min(1.6, Math.max(0.001, b[0] - a[0]));
+        const k = b === a ? 0 : eIO(prog(t, b[0] - dur, b[0]));
+        let x = lerp(a[1], b[1], k), y = lerp(a[2], b[2], k), z = Math.exp(lerp(Math.log(a[3]), Math.log(b[3]), k));
+        z *= 1.2;
+        // paneo suave: deriva lenta continua
+        x += Math.sin(t * 0.35) * 18; y += Math.cos(t * 0.3) * 6;
+        return { x, y, z };
+      }
+      // el iris: se cierra en el lugar que se va y se abre en el que llega
+      function iris(t) {
+        let r = 2000;
+        for (const c of M.iris) {
+          if (t > c - 0.38 && t <= c) r = Math.min(r, lerp(1300, 0, eIO(prog(t, c - 0.38, c))));
+          else if (t > c && t < c + 0.5) r = Math.min(r, lerp(0, 1300, eOut(prog(t, c, c + 0.5))));
+        }
+        return r;
+      }
+
+      // ---------- fondo: cielo, mar, volcanes ----------
+      function cielo(g, cam) {
+        const gr = g.createLinearGradient(0, 0, 0, 1920); gr.addColorStop(0, "#6fbfe0"); gr.addColorStop(0.5, "#c8ecf0"); gr.addColorStop(1, "#f6e6b8");
+        g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+        g.save(); g.translate(-cam.x * 0.06, 0);
+        recorte(g, "sol", 240, 240, 120, 120, (c) => forma(c, "#ffcf4a", (p) => p.arc(0, 0, 78, 0, 7)), 880, 280);
+        for (const [x, y, s] of [[160, 420, 1], [1000, 230, 0.8], [1500, 380, 1.1], [2100, 260, 0.9]])
+          recorte(g, "nube" + x, 420, 200, 210, 100, (c) => forma(c, "#fffdf6", (p) => { p.ellipse(-70, 10, 90, 50, 0, 0, 7); p.ellipse(30, -10, 110, 62, 0, 0, 7); p.ellipse(120, 18, 70, 42, 0, 0, 7); }, 3), x, y, 0, s);
+        g.restore();
+      }
+      function lejos(g, t, cam) {
+        // capa lejana: el mar del horizonte y los volcanes de la isla, a media velocidad
+        g.save(); g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * 0.55 * cam.z, 960 - cam.y * cam.z);
+        g.fillStyle = "#3f9fc4"; g.fillRect(-3000, GY - 330, 12000, 3000);
+        g.strokeStyle = "#e9f7fb"; g.lineWidth = 4;
+        for (let i = 0; i < 40; i++) { const x = -2000 + i * 220 + Math.sin(t * 0.8 + i) * 20, y = GY - 300 + (i % 4) * 30; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 30, y - 10, x + 60, y); g.stroke(); }
+        // volcanes (solo sobre la isla)
+        for (const [x, w, h, col] of [[300, 700, 420, "#7d6a52"], [1300, 900, 520, "#6c5b46"], [2500, 800, 460, "#7d6a52"]]) {
+          forma(g, col, (p) => { p.moveTo(x - w / 2, GY - 280); p.quadraticCurveTo(x - w / 5, GY - 280 - h, x - 60, GY - 280 - h); p.lineTo(x + 60, GY - 280 - h); p.quadraticCurveTo(x + w / 5, GY - 280 - h, x + w / 2, GY - 280); p.closePath(); }, 4);
+          forma(g, "#6f9a4a", (p) => { p.moveTo(x - w / 2 + 40, GY - 280); p.quadraticCurveTo(x - w / 4, GY - 280 - h * 0.45, x, GY - 280 - h * 0.4); p.quadraticCurveTo(x + w / 4, GY - 280 - h * 0.45, x + w / 2 - 40, GY - 280); p.closePath(); }, 4);
+        }
+        g.restore();
+      }
+      function suelo(g, t) {
+        // mar cercano (todo el ancho) y la isla de arena y lava encima
+        g.fillStyle = "#4bb0d2"; g.fillRect(-3000, GY - 60, 12000, 4000);
+        g.strokeStyle = "#eaf8fc"; g.lineWidth = 5;
+        for (let i = 0; i < 70; i++) { const x = -2000 + i * 150 + Math.sin(t * 1.1 + i) * 25, y = GY - 30 + (i % 5) * 50; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + 35, y - 14, x + 70, y); g.stroke(); }
+        // Floreana
+        forma(g, "#d9b77a", (p) => { p.moveTo(-1200, GY + 600); p.lineTo(-1200, GY - 60); p.lineTo(-300, GY - 60); p.quadraticCurveTo(-150, GY - 90, -100, GY - 50); p.lineTo(ISLA_FIN - 200, GY - 50); p.quadraticCurveTo(ISLA_FIN, GY - 40, ISLA_FIN + 150, GY + 60); p.lineTo(ISLA_FIN + 150, GY + 600); p.closePath(); }, 5);
+        g.fillStyle = "#c79f63"; for (let i = 0; i < 90; i++) { const x = -1100 + i * 55 + rnd(i) * 30, y = GY - 20 + rnd(i + 4) * 200; if (x < ISLA_FIN - 150) { g.beginPath(); g.ellipse(x, y, 10, 5, 0, 0, 7); g.fill(); } }
+        // Marchena: islita seca, sin árboles
+        forma(g, "#e4c88e", (p) => { p.moveTo(MARCHENA - 650, GY + 120); p.quadraticCurveTo(MARCHENA - 500, GY - 70, MARCHENA, GY - 70); p.quadraticCurveTo(MARCHENA + 500, GY - 70, MARCHENA + 650, GY + 120); p.closePath(); }, 5);
+        forma(g, "#8a7558", (p) => { p.moveTo(MARCHENA + 80, GY - 66); p.quadraticCurveTo(MARCHENA + 220, GY - 300, MARCHENA + 330, GY - 66); p.closePath(); }, 4);
+      }
+      function delante(g) {
+        // agua y arena lisas delante, solo para tapar los palitos (nada que estorbe)
+        g.fillStyle = "#c99a5c"; g.fillRect(-1200, GY + 175, ISLA_FIN + 1350, 3000);
+        g.fillStyle = "#3a98bd"; g.fillRect(ISLA_FIN + 150, GY + 175, 9000, 3000);
+        g.strokeStyle = INK; g.lineWidth = 5; g.beginPath(); g.moveTo(-1200, GY + 175); g.lineTo(9000, GY + 175); g.stroke();
+      }
+      // plantas de Galápagos: tunas (cactus de paleta) y palmas, siempre detrás
+      function plantas(g, t) {
+        for (const [x, s, tipo] of [[-80, 1, "tuna"], [1250, 0.9, "palma"], [2500, 1.05, "tuna"], [3650, 0.8, "palma"], [MARCHENA - 420, 0.6, "tuna"]]) {
+          recorte(g, "pl" + x, 520, 760, 260, 720, (c) => {
+            if (tipo === "tuna") {
+              forma(c, "#8a6a45", (p) => p.roundRect(-22, -260, 44, 260, 10));
+              for (const [px, py, r] of [[0, -330, 0], [-90, -420, -0.5], [90, -430, 0.5], [-40, -540, -0.2], [60, -580, 0.3]]) { c.save(); c.translate(px, py); c.rotate(r); forma(c, "#6fa04d", (p) => p.ellipse(0, 0, 58, 88, 0, 0, 7)); c.fillStyle = INK; for (let k = 0; k < 5; k++) { c.beginPath(); c.arc(-20 + (k % 3) * 20, -40 + k * 18, 3, 0, 7); c.fill(); } c.restore(); }
+            } else {
+              forma(c, "#9a7448", (p) => { p.moveTo(-18, 0); p.quadraticCurveTo(-10, -350, 20, -600); p.lineTo(40, -596); p.quadraticCurveTo(12, -340, 18, 0); p.closePath(); });
+              c.save(); c.translate(30, -600); c.rotate(Math.sin(t * 1.2 + x) * 0.05);
+              for (let k = 0; k < 6; k++) { const an = -Math.PI + k * (Math.PI / 5); forma(c, "#5f9a40", (p) => { p.moveTo(0, 0); p.quadraticCurveTo(Math.cos(an) * 130, Math.sin(an) * 90 - 60, Math.cos(an) * 230, Math.sin(an) * 130 + 40); p.quadraticCurveTo(Math.cos(an) * 110, Math.sin(an) * 70 - 10, 0, 0); }, 4); }
+              c.restore();
+            }
+          }, x, GY - 20, 0, s);
+        }
+      }
+
+      // ---------- personas de papel ----------
+      function persona(c, o) {
+        forma(c, o.ropa, (p) => { p.moveTo(-120, 0); p.lineTo(-96, -265); p.quadraticCurveTo(0, -300, 96, -265); p.lineTo(120, 0); p.closePath(); });
+        if (o.vestido) forma(c, o.ropa, (p) => { p.moveTo(-96, -150); p.lineTo(-150, 0); p.lineTo(150, 0); p.lineTo(96, -150); p.closePath(); });
+        if (o.pelo === "largo") forma(c, o.pcol, (p) => { p.ellipse(0, -420, 140, 140, 0, Math.PI, 0); p.lineTo(140, -260); p.lineTo(-140, -260); p.closePath(); });
+        forma(c, o.cara, (p) => p.ellipse(0, -400, 120, 130, 0, 0, 7));
+        if (o.pelo === "rizos") for (let k = 0; k < 9; k++) { const an = Math.PI + 0.15 + k * 0.35; forma(c, o.pcol, (p) => p.arc(Math.cos(an) * 112, -420 + Math.sin(an) * 118, 34, 0, 7), 4); }
+        if (o.pelo === "corto") forma(c, o.pcol, (p) => { p.ellipse(0, -470, 124, 72, 0, Math.PI, 0); p.quadraticCurveTo(60, -470, 0, -455); p.quadraticCurveTo(-60, -470, -124, -470); p.closePath(); });
+        if (o.pelo === "melena") forma(c, o.pcol, (p) => { p.moveTo(-128, -330); p.quadraticCurveTo(-150, -540, 0, -540); p.quadraticCurveTo(150, -540, 128, -330); p.lineTo(100, -330); p.quadraticCurveTo(110, -470, 0, -470); p.quadraticCurveTo(-110, -470, -100, -330); p.closePath(); });
+        if (o.pelo === "largo") forma(c, o.pcol, (p) => { p.moveTo(-126, -360); p.quadraticCurveTo(-140, -545, 0, -545); p.quadraticCurveTo(140, -545, 126, -360); p.quadraticCurveTo(60, -470, -20, -460); p.quadraticCurveTo(-90, -450, -126, -360); p.closePath(); });
+        if (o.sombrero === "explorador") { forma(c, "#d8c49a", (p) => p.ellipse(0, -500, 175, 34, 0, 0, 7)); forma(c, "#d8c49a", (p) => { p.moveTo(-100, -500); p.quadraticCurveTo(-90, -610, 0, -610); p.quadraticCurveTo(90, -610, 100, -500); p.closePath(); }); forma(c, "#6b4a2b", (p) => p.rect(-102, -530, 204, 20), 3); }
+        if (o.sombrero === "dama") { forma(c, "#7a2f4f", (p) => p.ellipse(0, -505, 200, 40, -0.08, 0, 7)); forma(c, "#7a2f4f", (p) => { p.moveTo(-95, -505); p.quadraticCurveTo(-85, -600, 0, -600); p.quadraticCurveTo(85, -600, 95, -505); p.closePath(); }); forma(c, "#f0e6d2", (p) => { p.moveTo(60, -590); p.quadraticCurveTo(170, -700, 230, -640); p.quadraticCurveTo(160, -640, 80, -570); p.closePath(); }, 4); }
+        if (o.sombrero === "pirata") { forma(c, "#2a2226", (p) => { p.moveTo(-190, -480); p.quadraticCurveTo(0, -700, 190, -480); p.quadraticCurveTo(0, -540, -190, -480); p.closePath(); }); c.fillStyle = PAPEL; c.font = "60px Bagel"; c.textAlign = "center"; c.fillText("☠", 0, -530); }
+        const sor = o.sorpresa || 0;
+        for (const s of [-1, 1]) {
+          if (o.muerto) { c.lineWidth = 9; c.strokeStyle = INK; c.beginPath(); c.moveTo(s * 44 - 18, -438); c.lineTo(s * 44 + 18, -402); c.moveTo(s * 44 + 18, -438); c.lineTo(s * 44 - 18, -402); c.stroke(); continue; }
+          if (o.parche && s === 1) { forma(c, "#2a2226", (p) => p.ellipse(44, -420, 32, 30, 0, 0, 7)); c.lineWidth = 6; c.beginPath(); c.moveTo(-110, -470); c.lineTo(110, -430); c.stroke(); continue; }
+          forma(c, "#fff", (p) => p.ellipse(s * 44, -420, 27 + sor * 9, 29 + sor * 12, 0, 0, 7), 4);
+          c.fillStyle = INK; c.beginPath(); c.arc(s * 44 + (o.mira || 0) * 8, -418, 12 - sor * 3, 0, 7); c.fill();
+          if (o.pestanas) { c.lineWidth = 5; for (const d of [-14, 0, 14]) { c.beginPath(); c.moveTo(s * 44 + d, -450); c.lineTo(s * 44 + d * 1.4, -466); c.stroke(); } }
+        }
+        if (o.lentes) { c.lineWidth = 6; c.strokeStyle = INK; for (const s of [-1, 1]) { c.beginPath(); c.arc(s * 44, -420, 40, 0, 7); c.stroke(); } c.beginPath(); c.moveTo(-4, -420); c.lineTo(4, -420); c.stroke(); }
+        forma(c, o.nariz || "#e49a72", (p) => p.ellipse(0, -362, 30, 25, 0, 0, 7));
+        // la boca: «sonrisa» deja ver los dientes (o la falta de dientes, o los de acero)
+        if (o.sonrisa) {
+          forma(c, "#5a1a22", (p) => { p.moveTo(-70, -318); p.quadraticCurveTo(0, -250, 70, -318); p.closePath(); });
+          if (o.dientes === "acero") { const gr = c.createLinearGradient(-60, -318, 60, -290); gr.addColorStop(0, "#9aa6b2"); gr.addColorStop(0.5, "#f4f8fb"); gr.addColorStop(1, "#8793a0"); forma(c, gr, (p) => { p.moveTo(-62, -316); p.quadraticCurveTo(0, -292, 62, -316); p.lineTo(62, -306); p.quadraticCurveTo(0, -282, -62, -306); p.closePath(); }, 3); c.lineWidth = 3; for (let k = -2; k <= 2; k++) { c.beginPath(); c.moveTo(k * 22, -312); c.lineTo(k * 22, -296); c.stroke(); } }
+          else if (o.dientes === "si") forma(c, "#fffdf6", (p) => { p.moveTo(-62, -316); p.quadraticCurveTo(0, -298, 62, -316); p.lineTo(60, -306); p.quadraticCurveTo(0, -290, -60, -306); p.closePath(); }, 3);
+        } else {
+          const ab = 8 + sor * 34; forma(c, o.labios || "#5a1a22", (p) => p.ellipse(0, -300 + ab * 0.25, 40, ab * 0.5, 0, 0, 7));
+        }
+        if (o.bigote) forma(c, o.bigote, (p) => { p.moveTo(0, -336); p.bezierCurveTo(-60, -360, -110, -330, -100, -306); p.bezierCurveTo(-70, -326, -36, -322, 0, -326); p.bezierCurveTo(36, -322, 70, -326, 100, -306); p.bezierCurveTo(110, -330, 60, -360, 0, -336); });
+        if (o.corona) { const k = o.corona; c.save(); c.translate(0, -540 - (1 - k) * 500); forma(c, "#ffcf3a", (p) => { p.moveTo(-110, 40); p.lineTo(-120, -60); p.lineTo(-60, -10); p.lineTo(0, -90); p.lineTo(60, -10); p.lineTo(120, -60); p.lineTo(110, 40); p.closePath(); }); for (const x of [-60, 0, 60]) forma(c, "#d43c4f", (p) => p.arc(x, 14, 13, 0, 7), 3); c.restore(); }
+      }
+      // un títere en su palito que sube del suelo
+      function titere(g, id, t, entra, x, o, esc = 1, sale = 1e9, fx = 1) {
+        const k = eBack(prog(t, entra, entra + 0.45)); if (k <= 0) return;
+        const s = eOut(prog(t, sale, sale + 0.4)); if (s >= 1) return;
+        const y = GY + 160 + (1 - Math.min(1, k)) * 820 + s * 820 - Math.abs(Math.sin(t * 3 + x)) * 6;
+        palito(g, x, y - 40);
+        recorte(g, id, 600, 900, 300, 820, (c) => persona(c, o), x, y, Math.sin(t * 1.3 + x) * 0.03, esc, fx);
+      }
+
+      // ---------- casas ----------
+      function cabana(g, t) {
+        recorte(g, "friedo", 640, 560, 320, 520, (c) => {
+          forma(c, "#9aa3a8", (p) => { p.moveTo(-270, -300); p.lineTo(0, -420); p.lineTo(270, -300); p.closePath(); });
+          c.strokeStyle = "#6f777c"; c.lineWidth = 4; for (let k = -5; k <= 5; k++) { c.beginPath(); c.moveTo(k * 45, -300 - (5 - Math.abs(k)) * 0); c.lineTo(k * 22, -410 + Math.abs(k) * 20); c.stroke(); }
+          forma(c, "#b88a55", (p) => p.rect(-230, -302, 460, 302));
+          c.strokeStyle = "#8f6538"; c.lineWidth = 4; for (let k = 1; k < 6; k++) { c.beginPath(); c.moveTo(-230, -302 + k * 50); c.lineTo(230, -302 + k * 50); c.stroke(); }
+          forma(c, "#6b4a2b", (p) => p.rect(70, -190, 100, 190));
+          forma(c, "#2c3a44", (p) => p.rect(-170, -230, 150, 110));     // la ventana
+          forma(c, "#8f6538", (p) => p.rect(-178, -126, 166, 14), 3);
+          c.font = "40px Rye"; c.fillStyle = INK; c.textAlign = "center"; c.fillText("FRIEDO", 0, -330);
+        }, RITTER - 330, GY - 20, 0, 0.95);
+      }
+      const VENT = { x: RITTER - 330 - 95 * 0.95, y: GY - 20 - 175 * 0.95 }; // centro de la ventana en el mundo
+      function casaWittmer(g) {
+        recorte(g, "witt", 560, 460, 280, 420, (c) => {
+          forma(c, "#8c8176", (p) => { p.moveTo(-240, 0); p.lineTo(-240, -200); p.quadraticCurveTo(-200, -330, 0, -340); p.quadraticCurveTo(200, -330, 240, -200); p.lineTo(240, 0); p.closePath(); });
+          c.fillStyle = "#6f655b"; for (let k = 0; k < 14; k++) { c.beginPath(); c.ellipse(-190 + (k % 5) * 95, -60 - Math.floor(k / 5) * 90, 34, 22, 0, 0, 7); c.fill(); }
+          forma(c, "#3a2c22", (p) => { p.moveTo(-60, 0); p.lineTo(-60, -130); p.quadraticCurveTo(0, -190, 60, -130); p.lineTo(60, 0); p.closePath(); });
+        }, WITT + 330, GY - 20, 0, 0.9);
+      }
+      function hacienda(g, t) {
+        const k = eBack(prog(t, M.hotel - 0.25, M.hotel + 0.25)); if (k <= 0) return;
+        // una choza pobre con un letrero enorme de hotel de lujo
+        recorte(g, "hac", 760, 760, 380, 720, (c) => {
+          forma(c, "#c9a66b", (p) => { p.moveTo(-230, -260); p.lineTo(0, -360); p.lineTo(230, -260); p.closePath(); });
+          forma(c, "#d8be8a", (p) => p.rect(-200, -262, 400, 262));
+          c.strokeStyle = "#a88a55"; c.lineWidth = 4; for (let i = -3; i <= 3; i++) { c.beginPath(); c.moveTo(i * 55, -262); c.lineTo(i * 55, 0); c.stroke(); }
+          forma(c, "#5e4430", (p) => p.rect(-50, -160, 100, 160));
+          forma(c, "#8a5a32", (p) => p.rect(-250, -560, 18, 300), 3); forma(c, "#8a5a32", (p) => p.rect(232, -560, 18, 300), 3);
+          forma(c, "#fff3d6", (p) => p.roundRect(-262, -650, 524, 176, 20));
+          c.textAlign = "center"; c.font = "50px Rye"; c.fillStyle = "#a3243b"; c.fillText("HACIENDA", 0, -588); c.fillText("PARADISE", 0, -526);
+          c.font = "34px Lilita"; c.fillStyle = "#e0a400"; c.fillText("★ HOTEL DE LUJO ★", 0, -488);
+        }, HACIENDA + 120, GY - 20, 0, Math.min(0.95, k * 0.95));
+      }
+
+      // ---------- el calendario que corre (arriba a la izquierda, siempre) ----------
+      function calendario(g, t) {
+        if (t < M.anio29 - 0.25) return;
+        const k = eBack(prog(t, M.anio29 - 0.25, M.anio29 + 0.15));
+        // el año corre: 1929 → 1932 con «tres años», → 1934 con «marzo»
+        let anio = 1929; const r1 = prog(t, M.tres - 0.1, M.vecinos + 0.1), r2 = prog(t, M.marzo - 0.3, M.marzo + 0.3);
+        anio = Math.floor(1929 + 3 * r1 + 2 * r2 + 1e-6);
+        const mes = t > M.silencio ? "NOVIEMBRE" : t > M.marzo - 0.2 ? "MARZO" : "";
+        const vuelta = (r1 > 0 && r1 < 1) || (r2 > 0 && r2 < 1) ? Math.sin(t * 40) * 0.06 : 0;
+        recorte(g, "cal" + anio + mes, 420, 340, 210, 170, (c) => {
+          forma(c, "#fff8ea", (p) => p.roundRect(-170, -130, 340, 260, 22));
+          forma(c, "#b3262f", (p) => p.roundRect(-170, -130, 340, 74, { upperLeft: 22, upperRight: 22, lowerLeft: 0, lowerRight: 0 }));
+          for (const x of [-90, 90]) forma(c, "#9aa3a8", (p) => p.roundRect(x - 9, -150, 18, 44, 8), 3);
+          c.textAlign = "center"; c.textBaseline = "middle"; c.font = "40px Lilita"; c.fillStyle = PAPEL; c.fillText(mes || "FLOREANA", 0, -92);
+          c.font = "108px Bagel"; c.fillStyle = INK; c.fillText(String(anio), 0, 30);
+        }, 230, 300, -0.05 + vuelta, 0.92 * k);
+      }
+
+      // ---------- las escenas ----------
+      function gancho(g, t) {
+        if (t > M.iris[0]) return;
+        // cuatro títeres en la playa: dos se borran («desaparecidos»), dos caen («muertos»)
+        const xs = [1880, 2080, 2280, 2480];
+        xs.forEach((x, i) => {
+          const entra = 0.05 + i * 0.12;
+          const k = eBack(prog(t, entra, entra + 0.45)); if (k <= 0) return;
+          const borra = i < 2 ? prog(t, M.desap0 - 0.1 + i * 0.12, M.desap0 + 0.4 + i * 0.12) : 0;
+          const cae = i >= 2 ? eOut(prog(t, M.muertos - 0.1 + (i - 2) * 0.15, M.muertos + 0.35 + (i - 2) * 0.15)) : 0;
+          const y = GY + 160 + (1 - Math.min(1, k)) * 820;
+          g.save(); g.globalAlpha = 1 - borra * 0.85;
+          palito(g, x, y - 40);
+          recorte(g, "g" + i, 600, 900, 300, 820, (c) => persona(c, [
+            { cara: "#f1c49b", ropa: "#7a2f4f", pelo: "melena", pcol: "#2b1d1a", labios: "#c0304a", pestanas: true },
+            { cara: "#f3cfa8", ropa: "#3f6e9a", pelo: "corto", pcol: "#6b4a2b" },
+            { cara: "#f1c49b", ropa: "#b8864a", pelo: "corto", pcol: "#c9a06a" },
+            { cara: "#eec29a", ropa: "#5c7c4a", pelo: "rizos", pcol: "#3b2a22", bigote: "#3b2a22" },
+          ][i]), x, y - cae * 150, cae * (i === 2 ? -1.35 : 1.35), 0.62);
+          g.restore();
+          if (borra > 0.5) { g.save(); g.globalAlpha = prog(borra, 0.5, 1); g.font = "150px Bagel"; g.textAlign = "center"; g.lineWidth = 14; g.strokeStyle = INK; g.strokeText("?", x, GY - 220); g.fillStyle = AMA; g.fillText("?", x, GY - 220); g.restore(); }
+        });
+      }
+      function medico(g, t) {
+        // el médico (Friedrich Ritter, rizos y bigote) y su pareja (Dore Strauch, melena corta)
+        if (t < M.iris[0] || (t > M.iris[1] && t < M.iris[4]) || t > M.iris[5]) return;
+        const vuelta = t > M.iris[4];
+        if (!vuelta) {
+          // llegan en un botecito desde el mar
+          titere(g, "dore", t, M.pareja - 0.3, RITTER + 260, { cara: "#f3cfa8", ropa: "#d9d2b6", pelo: "melena", pcol: "#4a3326", pestanas: true }, 0.9);
+          const sinDientes = t > M.todos - 0.05;
+          const acero = t > M.acero - 0.1;
+          const sonrie = t > M.todos - 0.3;
+          titere(g, "ritter" + (acero ? "A" : sinDientes ? "S" : "D") + (sonrie ? 1 : 0), t, M.medico - 0.35, RITTER + 30, { cara: "#eec29a", ropa: "#c7b27e", pelo: "rizos", pcol: "#3b2a22", bigote: "#3b2a22", sonrisa: sonrie, dientes: acero ? "acero" : sinDientes ? "no" : "si" }, 1.0);
+          // los dientes saltan con «todos»
+          if (t > M.todos - 0.05 && t < M.todos + 1.4) for (let i = 0; i < 8; i++) {
+            const tt = t - (M.todos - 0.05) - i * 0.03; if (tt < 0) continue;
+            const x = RITTER + 30 + (i - 3.5) * 16 + (i - 3.5) * 120 * tt, y = GY + 160 - 300 * 1.0 - 420 * tt + 900 * tt * tt;
+            recorte(g, "diente" + i, 80, 90, 40, 45, (c) => forma(c, "#fffdf6", (p) => p.roundRect(-18, -24, 36, 48, 10), 4), x, y, tt * 9 * (i % 2 ? 1 : -1), 1);
+          }
+          // brillo de acero
+          if (t > M.acero - 0.1 && t < M.iris[1]) { const b = 0.5 + 0.5 * Math.sin((t - M.acero) * 9); g.save(); g.globalAlpha = 0.9 * b; g.translate(RITTER + 110, GY + 160 - 330); g.fillStyle = "#fffdf6"; g.beginPath(); for (let a = 0; a < 8; a++) { const r = a % 2 ? 14 : 60, an = (a / 8) * Math.PI * 2 + t; a ? g.lineTo(Math.cos(an) * r, Math.sin(an) * r) : g.moveTo(Math.cos(an) * r, Math.sin(an) * r); } g.closePath(); g.fill(); g.restore(); }
+        } else {
+          // la vuelta: el médico vegetariano, la zanahoria... y el pollo
+          const pollo = t > M.pollo - 0.1, cae = eOut(prog(t, M.mal - 0.1, M.mal + 0.5));
+          if (!pollo || cae < 1) titere(g, "ritterV" + (pollo ? 1 : 0), t, M.iris[4] + 0.15, RITTER + 30, { cara: pollo ? "#d9d28a" : "#eec29a", ropa: "#c7b27e", pelo: "rizos", pcol: "#3b2a22", bigote: "#3b2a22", sorpresa: pollo ? 1 : 0 }, 1.0, M.mal - 0.1);
+          if (cae > 0) { const y = GY + 10; recorte(g, "ritterM", 600, 900, 300, 820, (c) => persona(c, { cara: "#d9d28a", ropa: "#c7b27e", pelo: "rizos", pcol: "#3b2a22", bigote: "#3b2a22", muerto: true }), RITTER + 60, y - (1 - cae) * 200, -1.45 * cae, 0.9 * Math.min(1, cae * 3)); }
+          // la zanahoria (vegetariano) y el pollo de papel
+          const kz = eBack(prog(t, M.vegetariano - 0.2, M.vegetariano + 0.2));
+          if (kz > 0 && !pollo) recorte(g, "zana", 200, 360, 100, 180, (c) => { forma(c, "#f08a2b", (p) => { p.moveTo(-40, -100); p.lineTo(40, -100); p.lineTo(0, 140); p.closePath(); }); forma(c, "#5f9a40", (p) => { p.moveTo(0, -100); p.lineTo(-40, -170); p.lineTo(0, -130); p.lineTo(40, -170); p.closePath(); }, 4); }, RITTER + 200, GY - 170, 0.3, kz);
+          const kp = eBack(prog(t, M.pollo - 0.15, M.pollo + 0.25));
+          if (kp > 0) recorte(g, "pollo", 360, 300, 180, 150, (c) => {
+            forma(c, "#d89a4a", (p) => p.ellipse(0, 20, 130, 80, 0, 0, 7));
+            forma(c, "#d89a4a", (p) => { p.moveTo(90, 10); p.lineTo(150, -40); p.lineTo(170, -20); p.lineTo(120, 40); p.closePath(); });
+            forma(c, "#d89a4a", (p) => { p.moveTo(-90, 10); p.lineTo(-150, -40); p.lineTo(-170, -20); p.lineTo(-120, 40); p.closePath(); });
+            for (const s of [-1, 1]) forma(c, "#fffdf6", (p) => p.arc(s * 165, -35, 14, 0, 7), 3);
+            c.strokeStyle = "#5f9a40"; c.lineWidth = 7; for (let k = 0; k < 3; k++) { c.beginPath(); c.moveTo(-40 + k * 40, -70); c.quadraticCurveTo(-30 + k * 40, -110 - Math.sin(t * 5 + k) * 10, -40 + k * 40, -140); c.stroke(); }
+          }, RITTER + 260, GY - 80 - Math.abs(Math.sin(t * 4)) * 10, 0, kp);
+        }
+      }
+      function vecinos(g, t) {
+        if (t < M.iris[1] || t > M.iris[3]) return;
+        const desap = t > M.iris[2];
+        // los Wittmer (padre, madre y el hijo)
+        if (!desap) {
+          titere(g, "heinz", t, M.familia - 0.35, WITT - 220, { cara: "#f1c49b", ropa: "#6d7f52", pelo: "corto", pcol: "#a07a45", sombrero: "explorador" }, 0.95);
+          titere(g, "margret", t, M.familia - 0.2, WITT - 40, { cara: "#f3cfa8", ropa: "#c9876a", vestido: true, pelo: "largo", pcol: "#8a5a32", pestanas: true }, 0.9);
+          titere(g, "harry", t, M.familia - 0.05, WITT + 130, { cara: "#f3cfa8", ropa: "#5e88b8", pelo: "corto", pcol: "#c9a06a" }, 0.6);
+        }
+        // la baronesa y sus dos acompañantes
+        const corona = eBack(prog(t, M.emperatriz - 0.25, M.emperatriz + 0.2));
+        const pirata = t > M.piratas - 0.15 && t < M.iris[2];
+        const se = desap ? prog(t, M.desaparecen - 0.1, M.desaparecen + 0.6) : 0;
+        const xb = HACIENDA - 300;
+        if (se < 1) {
+          g.save(); g.globalAlpha = 1 - se;
+          titere(g, "baro" + (pirata ? "P" : corona > 0 ? "C" : "N"), t, M.baronesa - 0.35, xb, { cara: "#f1c49b", ropa: "#7a2f4f", pelo: "melena", pcol: "#2b1d1a", labios: "#c0304a", pestanas: true, sombrero: pirata ? "pirata" : corona > 0 ? null : "dama", parche: pirata, corona: !pirata && corona > 0 ? Math.min(1, corona) : 0 }, 1.02);
+          titere(g, "philippson", t, M.acomp - 0.25, xb + 200, { cara: "#f3cfa8", ropa: "#3f6e9a", pelo: "corto", pcol: "#6b4a2b" }, 0.85);
+          g.restore();
+        }
+        if (se > 0.4) { for (const x of [xb, xb + 200]) { g.save(); g.globalAlpha = prog(se, 0.4, 1); g.setLineDash([22, 18]); g.lineWidth = 8; g.strokeStyle = PAPEL; g.beginPath(); g.ellipse(x, GY + 160 - 400 * 0.95, 130 * 0.95, 140 * 0.95, 0, 0, 7); g.stroke(); g.setLineDash([]); g.font = "140px Bagel"; g.textAlign = "center"; g.lineWidth = 14; g.strokeStyle = INK; g.strokeText("?", x, GY + 160 - 340 * 0.95); g.fillStyle = AMA; g.fillText("?", x, GY + 160 - 340 * 0.95); g.restore(); } }
+        if (!desap || t < M.desaparecen + 0.6) titere(g, "lorenz", t, M.acomp - 0.1, (desap ? HACIENDA + 160 : HACIENDA - 480), { cara: "#f1c49b", ropa: "#b8864a", pelo: "corto", pcol: "#c9a06a", sorpresa: desap ? 1 : 0 }, 0.85);
+        // la corona queda en el suelo
+        if (desap && se > 0.5) recorte(g, "piedraS", 300, 160, 150, 80, (c) => forma(c, "#8c8176", (p) => p.ellipse(0, 0, 110, 50, 0, 0, 7)), xb + 30, GY + 60, 0, 0.9);
+        if (desap && se > 0.5) recorte(g, "coronaS", 300, 200, 150, 100, (c) => forma(c, "#ffcf3a", (p) => { p.moveTo(-110, 40); p.lineTo(-120, -60); p.lineTo(-60, -10); p.lineTo(0, -90); p.lineTo(60, -10); p.lineTo(120, -60); p.lineTo(110, 40); p.closePath(); }), xb + 30, GY - 10, 0.25, 0.6);
+        // la película del millonario: cámara de manivela y claqueta
+        const kc = eBack(prog(t, M.pelicula - 0.3, M.pelicula + 0.2));
+        if (kc > 0 && !desap) recorte(g, "cam34", 520, 820, 260, 760, (c) => {
+          c.lineWidth = 12; c.strokeStyle = "#6b4a2b"; for (const a of [-0.25, 0, 0.25]) { c.beginPath(); c.moveTo(0, -360); c.lineTo(Math.sin(a) * 600, 0); c.stroke(); }
+          forma(c, "#3a3230", (p) => p.roundRect(-150, -540, 260, 190, 14));
+          for (const [x, y] of [[-80, -620], [50, -620]]) { forma(c, "#3a3230", (p) => p.arc(x, y, 62, 0, 7)); c.strokeStyle = "#8d8580"; c.lineWidth = 4; for (let r = 0; r < 3; r++) { c.beginPath(); c.arc(x, y, 16 + r * 15, 0, 7); c.stroke(); } }
+          forma(c, "#2a2422", (p) => p.rect(110, -480, 70, 80)); forma(c, "#9fd3f0", (p) => p.arc(182, -440, 28, 0, 7));
+          c.save(); c.translate(-150, -440); c.rotate(t * 6); c.lineWidth = 8; c.strokeStyle = "#8d8580"; c.beginPath(); c.moveTo(0, 0); c.lineTo(-50, 0); c.stroke(); c.restore();
+        }, HACIENDA + 220, GY + 150 + (1 - Math.min(1, kc)) * 700, 0, 0.8, -1);
+      }
+      function bahia(g, t) {
+        // el letrero «TAHITÍ →» en la bahía vacía
+        const k = eBack(prog(t, M.tahiti - 0.25, M.tahiti + 0.2)); if (k <= 0 || t > M.iris[3]) return;
+        recorte(g, "tahiti", 600, 520, 300, 480, (c) => {
+          forma(c, "#8a5a32", (p) => p.rect(-14, -330, 28, 330));
+          forma(c, "#fff3d6", (p) => { p.moveTo(-230, -440); p.lineTo(170, -440); p.lineTo(250, -380); p.lineTo(170, -320); p.lineTo(-230, -320); p.closePath(); });
+          c.font = "70px Rye"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillStyle = "#a3243b"; c.fillText("TAHITÍ", -10, -378);
+        }, BAHIA - 130, GY + 150, 0, k * 0.9);
+        // «nadie vio ningún barco»: el horizonte vacío con un catalejo
+        const kb = eBack(prog(t, M.nadie - 0.2, M.nadie + 0.25));
+        if (kb > 0) { g.save(); g.globalAlpha = Math.min(1, kb); g.setLineDash([24, 18]); g.lineWidth = 9; g.strokeStyle = PAPEL; g.beginPath(); g.arc(BAHIA + 280, GY - 220, 150, 0, 7); g.stroke(); g.setLineDash([]); g.font = "130px Bagel"; g.textAlign = "center"; g.textBaseline = "middle"; g.lineWidth = 14; g.strokeStyle = INK; g.strokeText("?", BAHIA + 280, GY - 210); g.fillStyle = AMA; g.fillText("?", BAHIA + 280, GY - 210); g.restore(); }
+      }
+      function bote(g, t) {
+        if (t < M.iris[3] || t > M.iris[4]) return;
+        // el bote cruza de Floreana a Marchena
+        const v = eIO(prog(t, M.iris[3] + 0.1, M.bote + 1.2));
+        const x = lerp(BAHIA + 200, MARCHENA - 380, v), y = GY + 90 + Math.sin(t * 3) * 10 - v * 40;
+        const llego = v >= 1;
+        recorte(g, "bote", 560, 300, 280, 200, (c) => {
+          forma(c, "#9a6b3e", (p) => { p.moveTo(-220, -60); p.lineTo(220, -60); p.quadraticCurveTo(190, 40, 120, 60); p.lineTo(-120, 60); p.quadraticCurveTo(-190, 40, -220, -60); p.closePath(); });
+          forma(c, "#7a5230", (p) => p.rect(-220, -70, 440, 18), 3);
+        }, x, y, llego ? 0.18 : Math.sin(t * 2.5) * 0.06, 0.9);
+        if (!llego) titere(g, "lorenzB", t, M.iris[3], x, { cara: "#f1c49b", ropa: "#b8864a", pelo: "corto", pcol: "#c9a06a" }, 0.55);
+        // «momificado»: el títere queda pálido, tendido junto al bote, con el sol encima
+        const km = eOut(prog(t, M.momificado - 0.2, M.momificado + 0.4));
+        if (km > 0) {
+          recorte(g, "lorenzM", 600, 900, 300, 820, (c) => persona(c, { cara: "#e6dcc4", ropa: "#d7ccb2", pelo: "corto", pcol: "#cfc4a8", muerto: true, nariz: "#d9cdb2" }), MARCHENA - 120, GY - 40, -1.5, 0.55 * km);
+          g.save(); g.globalAlpha = km; recorte(g, "solM", 300, 300, 150, 150, (c) => { forma(c, "#ffb02e", (p) => p.arc(0, 0, 70, 0, 7)); c.lineWidth = 10; c.strokeStyle = "#ffb02e"; for (let a = 0; a < 10; a++) { const an = a * 0.628 + t * 0.6; c.beginPath(); c.moveTo(Math.cos(an) * 88, Math.sin(an) * 88); c.lineTo(Math.cos(an) * 128, Math.sin(an) * 128); c.stroke(); } }, MARCHENA + 260, GY - 400, 0, 0.9); g.restore();
+        }
+        // letrero MARCHENA y «SIN AGUA»
+        const kl = eBack(prog(t, M.bote + 0.4, M.bote + 0.8));
+        if (kl > 0) recorte(g, "marchena", 600, 420, 300, 400, (c) => {
+          forma(c, "#8a5a32", (p) => p.rect(-12, -200, 24, 200));
+          forma(c, "#fff3d6", (p) => p.roundRect(-230, -360, 460, 170, 18));
+          c.textAlign = "center"; c.textBaseline = "middle"; c.font = "68px Rye"; c.fillStyle = INK; c.fillText("MARCHENA", 0, -300);
+          c.font = "40px Lilita"; c.fillStyle = "#a3243b"; c.fillText(t > M.agua - 0.2 ? "SIN AGUA DULCE" : "ISLA", 0, -235);
+        }, MARCHENA + 160, GY + 150, 0, kl * 0.8);
+      }
+      function finHacienda(g, t) {
+        if (t < M.iris[5]) return;
+        // la hacienda vacía: la corona tirada y dos siluetas punteadas
+        recorte(g, "piedraF", 300, 160, 150, 80, (c) => forma(c, "#8c8176", (p) => p.ellipse(0, 0, 110, 50, 0, 0, 7)), HACIENDA - 30, GY + 60, 0, 0.9);
+        recorte(g, "coronaF", 300, 200, 150, 100, (c) => forma(c, "#ffcf3a", (p) => { p.moveTo(-110, 40); p.lineTo(-120, -60); p.lineTo(-60, -10); p.lineTo(0, -90); p.lineTo(60, -10); p.lineTo(120, -60); p.lineTo(110, 40); p.closePath(); }), HACIENDA - 30, GY - 10, 0.25, 0.7);
+        const kn = prog(t, M.nunca - 0.2, M.nunca + 0.4);
+        g.save(); g.globalAlpha = 0.85; g.setLineDash([22, 18]); g.lineWidth = 8; g.strokeStyle = PAPEL;
+        g.beginPath(); g.ellipse(HACIENDA - 220, GY - 220, 120, 130, 0, 0, 7); g.moveTo(HACIENDA - 340, GY + 160); g.lineTo(HACIENDA - 316, GY - 95); g.quadraticCurveTo(HACIENDA - 220, GY - 125, HACIENDA - 124, GY - 95); g.lineTo(HACIENDA - 100, GY + 160); g.stroke(); g.setLineDash([]); g.restore();
+        if (kn > 0) { g.save(); g.globalAlpha = kn; g.font = "150px Bagel"; g.textAlign = "center"; g.textBaseline = "middle"; g.lineWidth = 14; g.strokeStyle = INK; g.strokeText("?", HACIENDA - 220, GY - 220); g.fillStyle = AMA; g.fillText("?", HACIENDA - 220, GY - 220); g.restore(); }
+      }
+
+      // ---------- la ventana de la cabaña: el médico de verdad (British Pathé, 1934) ----------
+      function ventana(g, t, cam) {
+        const entra = eOut(prog(t, M.vIn, M.vIn + 0.5)), sale = eIO(prog(t, M.vOut - 0.35, M.vOut));
+        if (entra <= 0 || sale >= 1) return;
+        const im = CLIP[Math.min(CLIP.length - 1, Math.max(0, Math.floor((t - M.vIn) * 30)))];
+        // nace en la ventana de la cabaña (posición en pantalla) y crece hasta el centro
+        const sx = 540 + (VENT.x - cam.x) * cam.z, sy = 960 + (VENT.y - cam.y) * cam.z;
+        const k = entra * (1 - sale);
+        const cx = lerp(sx, 540, k), cy = lerp(sy, 860, k), s = lerp(0.16, 1, k);
+        g.save(); g.translate(cx, cy); g.scale(s, s);
+        const w = 860, h = 645;
+        // marco de madera con las persianas abiertas
+        forma(g, "#8f6538", (p) => p.rect(-w / 2 - 40, -h / 2 - 40, w + 80, h + 80), 6);
+        const ap = eOut(prog(t, M.vIn + 0.1, M.vIn + 0.6));
+        for (const sd of [-1, 1]) { g.save(); g.translate(sd * (w / 2 + 40), 0); g.scale(lerp(1, 0.25, ap) * -sd * -1, 1); forma(g, "#b88a55", (p) => p.rect(sd > 0 ? 0 : -w / 2 - 40, -h / 2 - 40, w / 2 + 40, h + 80), 5); g.restore(); }
+        g.save(); g.beginPath(); g.rect(-w / 2, -h / 2, w, h); g.clip();
+        if (im && im.complete && im.naturalWidth) g.drawImage(im, -w / 2, -h / 2, w, h);
+        g.fillStyle = `rgba(255,240,210,${0.05 + 0.04 * rnd(Math.floor(t * 24))})`; g.fillRect(-w / 2, -h / 2, w, h);
+        g.restore();
+        g.lineWidth = 6; g.strokeStyle = INK; g.strokeRect(-w / 2, -h / 2, w, h);
+        forma(g, "#8f6538", (p) => p.rect(-w / 2 - 60, h / 2 + 40, w + 120, 30), 5);
+        g.font = "30px Lilita"; g.fillStyle = "rgba(255,248,234,.9)"; g.textAlign = "center"; g.lineWidth = 6; g.strokeStyle = INK; g.strokeText("Video: British Pathé (1934)", 0, h / 2 + 120); g.fillText("Video: British Pathé (1934)", 0, h / 2 + 120);
+        g.restore();
+      }
+
+      // ---------- letrero de lugar del principio ----------
+      function letreroLugar(g, t) {
+        const k = eBack(prog(t, M.floreana - 0.1, M.floreana + 0.3)); if (k <= 0 || t > M.iris[1]) return;
+        const s = 1 - prog(t, M.medico - 0.2, M.medico + 0.2);
+        if (s <= 0) return;
+        recorte(g, "lugar", 820, 300, 410, 150, (c) => {
+          forma(c, "#fff3d6", (p) => p.roundRect(-370, -110, 740, 220, 24));
+          c.textAlign = "center"; c.textBaseline = "middle"; c.font = "80px Rye"; c.fillStyle = INK; c.fillText("FLOREANA", 0, -30);
+          c.font = "46px Lilita"; c.fillStyle = "#a3243b"; c.fillText("GALÁPAGOS · ECUADOR", 0, 50);
+        }, 600, 620, 0.02, k * s);
+      }
+
+      // ---------- subtítulos: tres palabras, la que suena en amarillo ----------
+      const GRUPOS = [];
+      for (const l of T.lineas) { const ws = l.palabras; for (let i = 0; i < ws.length; i += 3) { const gr = ws.slice(i, i + 3); GRUPOS.push({ ws: gr, a: Math.max(0, gr[0].a), b: i + 3 < ws.length ? ws[i + 3].a : l.fin + 0.2 }); } }
+      function subs(g, t) {
+        if (SINSUBS) return;
+        const gr = GRUPOS.find((x) => t >= x.a && t < x.b); if (!gr) return;
+        g.font = "84px Lilita"; g.textBaseline = "middle"; g.textAlign = "left"; g.lineJoin = "round";
+        const txt = gr.ws.map((w) => w.p.replace(/\.\.\.|…|:|\*/g, "").replace(/[,.]+$/, ""));
+        const an = txt.map((s) => g.measureText(s + " ").width); const total = an.reduce((a, b) => a + b, 0);
+        const fit = Math.min(1, 940 / total); let x = 540 - total / 2; const y = 1580;
+        const pop = eBack(prog(t, gr.a, gr.a + 0.16));
+        g.save(); g.translate(540, y); g.scale(fit * (0.86 + 0.14 * pop), fit * (0.86 + 0.14 * pop)); g.translate(-540, -y);
+        gr.ws.forEach((w, i) => { if (t >= w.a - 0.03) { const on = t >= w.a && t < w.f + 0.06; g.lineWidth = 16; g.strokeStyle = INK; g.strokeText(txt[i], x, y); g.fillStyle = on ? AMA : PAPEL; g.fillText(txt[i], x, y); } x += an[i]; });
+        g.restore();
+      }
+
+      // ================= pintar un fotograma =================
+      function pintar(t) {
+        const g = document.getElementById("lienzo").getContext("2d");
+        g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 1080, 1920);
+        const cam = camara(t);
+        g.save();
+        const r = iris(t);
+        if (r < 1300) { g.fillStyle = INK; g.fillRect(0, 0, 1080, 1920); g.beginPath(); g.arc(540, 900, Math.max(0, r), 0, 7); g.clip(); }
+        cielo(g, cam);
+        lejos(g, t, cam);
+        g.setTransform(cam.z, 0, 0, cam.z, 540 - cam.x * cam.z, 960 - cam.y * cam.z);
+        suelo(g, t);
+        plantas(g, t);
+        cabana(g, t); casaWittmer(g); hacienda(g, t);
+        gancho(g, t); medico(g, t); vecinos(g, t); bahia(g, t); bote(g, t); finHacienda(g, t);
+        delante(g);
+        g.setTransform(1, 0, 0, 1, 0, 0);
+        letreroLugar(g, t);
+        ventana(g, t, cam);
+        const v = g.createRadialGradient(540, 900, 520, 540, 960, 1250); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(60,30,10,.25)"); g.fillStyle = v; g.fillRect(0, 0, 1080, 1920);
+        g.restore();
+        calendario(g, t);
+        subs(g, t);
+      }
+
+      momentos();
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true }); const rel = { t: 0 }; window.__ultimoT = 0;
+      tl.to(rel, { t: T.dura, duration: T.dura, ease: "none", onUpdate: () => { window.__ultimoT = rel.t; pintar(rel.t); } }, 0);
+      window.__timelines["main"] = tl; window.__hfTimelinesBuilding = true; window.pintar = pintar; window.M = M;
+      const cargar = (im) => new Promise((r) => (im.complete ? r() : ((im.onload = r), (im.onerror = r))));
+      Promise.all(CLIP.map(cargar))
+        .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel"].map((f) => document.fonts.load(f))))
+        .then(() => { window.__listo = true; pintar(window.__ultimoT || 0); window.__hfTimelinesBuilding = false; window.dispatchEvent(new Event("hf-timelines-built")); });
+    </script>
+  </body>
+</html>
