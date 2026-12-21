@@ -16,7 +16,7 @@ Todo lo que usa la rutina (paso a paso en `RECETA.md`). Python: `.motor\venv\Scr
 | `palancas.py` | Copia las palancas de `etiquetas.json` al `que-se-hizo.txt` y avisa si un valor no cuadra. |
 | `limpiar.py` | Al final: copia las palancas y deja solo textos + `video.mp4` + `portada.jpg`. |
 | `revisar.py` · `revisar_celeste.py` | Que esté todo instalado · que el video no tenga cuadros vacíos. |
-| `base/` | La película de ejemplo (la guerra de los emús): mundo de papel, títeres, cámara, foto y clip reales, mezcla. |
+| `base/` | La plantilla «corte» (desde el 21/12/2026) con su ejemplo, el lago Peigneur: un solo mundo en corte, una parada de cámara por frase, títeres, foto y clip reales dentro del mundo, notas a mano, mezcla. `python construir.py ejemplo` la arma sin voz para probarla. |
 | `plantillas/` | `guion.txt` y `que-se-hizo.txt` vacíos. |
 | `sonidos/` · `musica/` · `fuentes/` | Efectos y música de Pixabay (ver `sonidos/CREDITOS.txt`) y tipografías. El «braam» se borró (JIS: suena durísimo). |
 | `viejo/` | Pruebas del principio. No va a GitHub ni se usa. |

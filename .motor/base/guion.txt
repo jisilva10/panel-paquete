@@ -1,15 +1,17 @@
-# La guerra de los emús (v2) · Australia, 1932
-# Fuentes: en.wikipedia.org/wiki/Emu_War · noticiero «Western Australia Makes War On Emus», British Movietone (AP Archive)
-# Frase de Meredith: entrevista de 1953 (citada en Wikipedia), resumida.
-# Formato: QUIEN [emoción]: texto  ·  «...» = pausa larga  ·  *palabra* = con fuerza
-NARRADOR [misterio]: En 1932... Australia le declaró la guerra... a veinte mil *emús*.
-NARRADOR [indignado]: Se estaban comiendo todo el trigo de los granjeros.
-NARRADOR [solemne]: Así que el ejército mandó a un mayor, dos soldados... y dos *ametralladoras*.
-NARRADOR [confidencial]: Y esto es real: hasta llevaron una cámara para filmar la victoria.
-NARRADOR [burla]: Pero los emús se separaron en grupitos... y salieron corriendo.
-NARRADOR [tensión]: Días después, mil emús venían directo hacia ellos. Apuntaron... y la ametralladora... se *trabó*.
-NARRADOR [asombro]: Cada grupo tenía un vigía: un emú enorme que avisaba a los demás.
-EMU [alarma]: ¡Ahí vienen otra vez!
-NARRADOR [resignado]: Al mes, el ejército se rindió. Y el mayor dijo esto:
-MAYOR [admiración]: Si tuviera soldados que aguanten balas como estos pájaros... le gano a cualquier ejército del mundo.
-NARRADOR [cierre]: Hoy se calcula que en Australia viven más de seiscientos mil emús. El ejército... nunca volvió.
+# EJEMPLO DE LA PLANTILLA (estilo «corte», 21/12/2026) · Lago Peigneur, Luisiana (EE. UU.), 20 de noviembre de 1980
+# Ya se contó en el 064: este guion es SOLO el ejemplo de la plantilla. Nunca se vuelve a publicar.
+# Fuentes: 1) Wikipedia, «Lake Peigneur» (lago de unos 3 m; Texaco perforaba desde el lago y rompió la mina de sal de Diamond Crystal a unos 400 m; el remolino se tragó la plataforma, 11 barcazas, un remolcador y parte de la isla Jefferson; el canal se dio vuelta y hubo una cascada de unos 50 m; los 55 mineros salieron vivos; días después volvieron a flotar 9 barcazas)  2) UPI, «Salt company sues over drained lake, ruined saltmine» (21/11/1980), con la frase de Susan White (radio KANA): «They just look like toys.»
+# Una frase = una parada de la cámara: cada frase arranca donde llega la cámara («Arriba…», «Pero abajo…», «Abajo…»).
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: Este lago de Luisiana tenía tres metros de agua... y en unas horas se fue entero por un *hueco*.
+NARRADOR [confidencial]: Noviembre de mil novecientos ochenta. Arriba, una plataforma de Texaco busca petróleo.
+NARRADOR [tension]: El taladro baja... y baja... y baja.
+NARRADOR [misterio]: Pero abajo, a cuatrocientos metros, había una mina de sal. Con mineros adentro.
+NARRADOR [alarma]: Y el taladro le rompe el *techo*.
+NARRADOR [tension]: El agua entra, derrite la sal... y arriba se abre un remolino.
+NARRADOR [asombro]: Se traga la plataforma, once barcazas, un remolcador y un pedazo de isla.
+NARRADOR [alivio]: Abajo, los mineros corren al ascensor. Salen todos vivos.
+NARRADOR [asombro]: El canal que iba al mar se da vuelta... y cae en una cascada de cincuenta metros.
+NARRADOR [confidencial]: Una periodista lo sobrevuela, y dice:
+SUSAN [cierre]: Parecen de *juguete*.
+NARRADOR [cierre]: Días después, nueve de esas barcazas salieron solas a flote.

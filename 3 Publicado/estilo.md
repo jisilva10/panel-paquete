@@ -28,9 +28,10 @@ Es la BASE que usa el laboratorio (`3 Publicado/laboratorio.md` tiene el detalle
 | Voz, duración, portada | (12/12: 30-40 s 0,70 con 2 · 20-30 s 0,53 con 3 pero retención 50 % · titular «dos afirmaciones» 0,62 · rápido 0,55 contra medio 0,46) (10/12: **descartados** música triste 0,18 y ritmo dramático 0,38) Ritmo medio (06/12, 0,60 contra 0,52 de rápido) · velocidad 1.07 · 50-60 s (fijo 06/12) · portada con el objeto clave (06/12) y «afirmación + pregunta» | (27/11: velocidad 1.17, ritmo medio) · (28/11 video 1: 20-30 s) · velocidad 1.00 / 1.12 · 30-40 y 40-50 s · portada con la cara o el objeto clave · titular en pregunta sola o cifra |
 | Hora | Rota por franjas (3 distintas por día) · sin ganadora (04/12: mañana 0,60 · mediodía 0,57 · tarde y noche 0,54 · noche tarde 0,45) | tarde (14-17, 0,46) y noche tarde (21-23, 0,48) quedan abajo; el 03/12 se mide otra vez la tarde |
 
-La raíz no se prueba: mundo de papel, títeres de papel con borde blanco en palito, boca con la voz, lo real dentro del mundo con la fuente chiquita, tipografías y colores.
+La raíz no se prueba: un solo mundo en corte con la cámara que nunca corta (desde el 21/12/2026), mundo de papel, títeres de papel con borde blanco en palito, boca con la voz, lo real dentro del mundo con la fuente chiquita, tipografías y colores.
 
 ## Lo que JIS dijo al ver los videos
+- 21/12: vio el 064 rehecho como «corte» (un solo dibujo de cielo, lago, tierra, sal y mina; la cámara viaja y se acerca a cada parte; una frase por parada) y dijo «se ve súper, hagamos desde ahora de esa manera» → pasa a la **raíz**: plantilla nueva en `.motor/base`, transiciones «iris», «hoja de papel que pasa» y «destello» retiradas, y «notas a mano» como opción nueva de letreros. Se mide: los videos desde el 082 sin esto contra los nuevos (retención y puntaje).
 - 25/11 · video 1: «la voz se siente lenta: pausas dramáticas sí, pero no tan largas» → ritmo rápido por defecto.
 - 25/11 · video 1: «el letrero de Cartagena no se ve» → se revisan **todos** los fotogramas (uno por segundo) y además **cada cuadro** con `revisar_celeste.py`.
 - 25/11 · video 1: «hay un flick celeste» → eran cuadros vacíos del render; arreglado en la plantilla base.

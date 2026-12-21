@@ -123,6 +123,12 @@ def estadistica(fs):
             dos = sorted([f for f in filas if f['nm'] >= 2], key=lambda f: -f['prom'])
             usadas = sorted([f for f in filas if f['n']], key=lambda f: -f['n'])
             base = (dos or usadas or filas)[0]['op']
+        # opciones retiradas (variables.json → "retiradas"): siguen contando, pero nunca son base ni prueba
+        ret = v.get('retiradas', [])
+        if base in ret:
+            vivas = [f for f in sorted([f for f in filas if f['nm'] >= 2], key=lambda f: -f['prom']) + sorted([f for f in filas if f['n']], key=lambda f: -f['n']) + filas if f['op'] not in ret]
+            base = vivas[0]['op']
+        if rival in ret: rival = None
         est[k] = dict(filas=filas, estado=estado, lider=lider, rival=rival, base=base,
                       cerca=bool(len(con) >= 2 and con[1]['prom'] >= 0.7 * con[0]['prom']))
     return est
@@ -145,7 +151,7 @@ def plan(fs, est, maduras, k_video):
         for k, v in VARS.items():
             if v['grupo'] != grupo or k in ya_hoy: continue
             for f in est[k]['filas']:
-                if f['op'] == est[k]['base']: continue
+                if f['op'] == est[k]['base'] or f['op'] in v.get('retiradas', []): continue
                 # lo nunca probado primero, luego lo poco probado; las palancas sin decidir antes que las decididas
                 c.append(((f['n'], est[k]['estado'] != 'explorando', azar(k, f['op'])), k, f['op'], 'nunca probado' if not f['n'] else f"probado {f['n']} vez/veces"))
         return sorted(c)

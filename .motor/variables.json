@@ -1,5 +1,5 @@
 {
- "_leeme": "Todas las palancas que se prueban en cada video (JIS, 26/11/2026: «que cada video pruebe cosas nuevas»). Cada video anota en etiquetas.json UNA opción por clave, escrita EXACTAMENTE como aquí (si no, no se puede comparar). Se puede agregar una opción nueva al final de una lista cuando se inventa algo; nunca cambiar el nombre de una que ya se usó. 'grupo' decide qué se prueba junto: en cada video hay como mucho una prueba por grupo. 'raiz' = no se toca (la marca): mundo de papel, títeres con borde blanco en palito, boca con la voz, fotos y clips reales dentro del mundo, fuente chiquita, tipografías y colores.",
+ "_leeme": "Todas las palancas que se prueban en cada video (JIS, 26/11/2026: «que cada video pruebe cosas nuevas»). Cada video anota en etiquetas.json UNA opción por clave, escrita EXACTAMENTE como aquí (si no, no se puede comparar). Se puede agregar una opción nueva al final de una lista cuando se inventa algo; nunca cambiar el nombre de una que ya se usó. Si una opción ya no se puede usar, va en 'retiradas' (sigue contando para los videos viejos, pero el laboratorio no la propone ni la pone de base). 'grupo' decide qué se prueba junto: en cada video hay como mucho una prueba por grupo. 'raiz' = no se toca (la marca): un solo mundo en corte con la cámara que nunca corta (21/12/2026), mundo de papel, títeres con borde blanco en palito, boca con la voz, fotos y clips reales dentro del mundo, fuente chiquita, tipografías y colores.",
  "grupos": {
   "H": "la historia (no se «prueba»: sale de la historia elegida; el laboratorio dice qué falta para elegir mejor)",
   "A": "texto (cómo se escribe)",
@@ -20,12 +20,12 @@
   "cierre":          {"grupo": "A", "nombre": "Frase final", "opciones": ["dato que remata", "ironía", "bucle al gancho", "frase del protagonista", "pregunta", "cómo está hoy", "giro final"]},
   "llamado":         {"grupo": "A", "nombre": "Llamado al público", "nota": "nunca para pedir el próximo tema: es para que comenten SOBRE este video o para que sigan / den like", "opciones": ["no", "pregunta para comentar el video", "pide seguir", "pide like", "pide compartir"]},
 
-  "transicion":      {"grupo": "B", "nombre": "Transición", "opciones": ["cámara entra por un objeto", "viaje de lado", "iris que se abre", "hoja de papel que pasa", "zoom rápido", "destello"]},
+  "transicion":      {"grupo": "B", "nombre": "Transición", "opciones": ["cámara entra por un objeto", "viaje de lado", "iris que se abre", "hoja de papel que pasa", "zoom rápido", "destello"], "retiradas": ["iris que se abre", "hoja de papel que pasa", "destello"], "nota_retiradas": "21/12/2026: con el mundo en corte la cámara nunca corta; estas quedan solo para contar los videos viejos"},
   "cortes":          {"grupo": "B", "nombre": "Cada cuánto cambia la imagen", "opciones": ["tranquilo (4-5 s)", "medio (2-3 s)", "rápido (1-2 s)"]},
   "camara":          {"grupo": "B", "nombre": "Cámara", "opciones": ["paneo suave", "zooms y sacudidas", "parallax profundo", "siempre en movimiento"]},
   "reales":          {"grupo": "B", "nombre": "Fotos + clips reales", "opciones": ["0-1", "2-3", "4-5", "6 o más"]},
   "clip_entra":      {"grupo": "B", "nombre": "Cómo entra lo real", "opciones": ["visor de cámara", "televisor", "ventana", "diario o pantalla", "foto que se levanta", "mezcla"]},
-  "texto_pantalla":  {"grupo": "B", "nombre": "Letreros en pantalla", "opciones": ["pocos", "sello o cifra en cada giro", "contador o calendario que corre"]},
+  "texto_pantalla":  {"grupo": "B", "nombre": "Letreros en pantalla", "opciones": ["pocos", "sello o cifra en cada giro", "contador o calendario que corre", "notas a mano"]},
   "arranque":        {"grupo": "B", "nombre": "El primer segundo", "opciones": ["ya en movimiento", "algo cae o aparece de golpe", "cámara que cae al lugar", "primer plano de la cara"]},
   "subtitulos":      {"grupo": "B", "nombre": "Subtítulos", "opciones": ["Lilita 84 px abajo", "más grandes al centro", "palabra por palabra", "en caja de papel", "color por personaje"]},
   "musica":          {"grupo": "B", "nombre": "Música", "opciones": ["historia (la de siempre)", "suspenso", "épica", "chistosa", "triste", "sin música"]},
