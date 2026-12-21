@@ -45,3 +45,9 @@ __pycache__/
 AUDIOS/
 *.m4a
 *.opus
+
+# Archivos para borrar a mano
+_to_delete/
+
+# Referencia de estilo (copia del artifact Living Cutaways): solo en la Mac
+living-cutaways/
