@@ -1,0 +1,17 @@
+# 088. El incendio que se apagaba con 175 dólares · Centralia, Pensilvania (EE. UU.), 1962 → hoy
+# Fuentes: 1) Wikipedia (inglés), «Centralia mine fire» (consultada 22/12/2026): el 27/5/1962 queman el basurero del pueblo para limpiarlo antes del Memorial Day; lo mojan y vuelve a prender (29/5, 4/6); aparece un hueco de hasta 4,6 m en la pared del pozo, que lleva a las minas viejas; un ingeniero del estado (Gordon Smith) dice que puede sacar lo que arde por 175 dólares; la primera excavación (unos 20.000 dólares) deja entrar aire y empeora el fuego; en 1979 el alcalde Coddington mide la gasolina de su tanque: 77,8 °C; en 1981 un chico de 12 años cae en un hueco y su primo de 14 lo saca (se agarró de una raíz); más de 42 millones para mudar a la gente; en 2002 le quitan el código postal; puede arder más de 250 años.
+# 2) Damn Interesting, «The Smoldering Ruins of Centralia»: tanque caliente (180 °F = 82 °C), el chico de 12 años y su primo (1981), 42 millones para mudar a casi todos. Apoyo: centraliapa.com (los 175 dólares, del libro de David DeKok) y cronología del DEP de Pensilvania.
+# Ojo: el origen exacto del incendio todavía se discute (lo del basurero es lo más aceptado). Nadie real habla. No se nombra al chico ni al alcalde.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El incendio que borró un pueblo entero... lo ofrecieron apagar por ciento setenta y cinco *dólares*.
+NARRADOR [confidencial]: Pensilvania, mil novecientos sesenta y dos. Centralia quema su basurero para verse limpia.
+NARRADOR [misterio]: Creían que con agua se apagó. Pero en el fondo había un *hueco*.
+NARRADOR [tension]: Y más abajo, minas de *carbón*.
+NARRADOR [indignado]: Un ingeniero ofrece sacarlo por ciento setenta y cinco dólares. No se hace.
+NARRADOR [burla]: Después pagan miles por cavar... y al fuego le entra *aire*.
+NARRADOR [misterio]: Años más tarde, la gasolina del alcalde, bajo tierra... está a casi ochenta *grados*.
+NARRADOR [alarma]: Y en un patio, la tierra se abre bajo un chico de doce años.
+NARRADOR [confidencial]: Se agarra de una raíz... y su primo lo saca.
+NARRADOR [indignado]: Mudar al pueblo costó cuarenta y dos *millones*.
+NARRADOR [cierre]: Ya no tiene ni código postal... y abajo queda fuego para doscientos cincuenta años.
+NARRADOR [burla]: Síguenos... y no quemes la basura.

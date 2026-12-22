@@ -4,7 +4,7 @@ Las 3 historias del día, de 3 temas distintos (error de millones · crimen · h
 La armó la tarea 1 el 22/12 a las 3:30 (el laboratorio le dio DIA 2026-12-24 VIDEO 1, en cola con adelanto). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 mañana (~8:30), video 3 tarde (~15:30). Las tres se prestan al formato «corte».
 Candidatas miradas: Centralia (el pueblo que arde por debajo), el robo de Norrmalmstorg (el origen del «síndrome de Estocolmo»), la tregua de Navidad de 1914, Derinkuyu (la ciudad debajo de una casa), el teléfono de Papá Noel del ejército (NORAD), Ken McElroy, el engaño de la Luna de 1835, el Chapo (YA SE HIZO: 032), tendencias de México, Colombia y Argentina del 22/12 (deportes y farándula, sin historia detrás; los colombianos varados en Foz de Iguazú: fresca y corta).
 
-## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · El pueblo que arde por debajo
+## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · El pueblo que arde por debajo · HECHO (088. El incendio que se apagaba con 175 dólares, 12:07)
 - Tema: error de millones. Centralia, Pensilvania, 1962: queman el basurero para limpiar el pueblo, el fuego pasa por un hueco a las minas de carbón; un ingeniero ofrece sacarlo por 175 dólares y no se hace; 42 millones para mudar al pueblo; puede arder 250 años más.
 - Fuentes: 1) Wikipedia «Centralia mine fire»  2) Damn Interesting «The Smoldering Ruins of Centralia». Apoyo: centraliapa.com (los 175 dólares), cronología del DEP de Pensilvania.
 

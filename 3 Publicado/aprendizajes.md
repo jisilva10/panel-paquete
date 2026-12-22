@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-22 (día 30 · lo escribió la tarea 1, que hace el video 1 del 24/12)
+- 75 piezas con 48 h (entran 073 los tanques de aceite 0,43, 074 la escuela de la risa 0,24 y 075 Sealand 0,89). Arriba: 009 Midgley 0,96, 071 Guatavita 0,93 y **075 Sealand 0,89 (tercera)**; abajo siguen 072 y 054 (0,03).
+- 075 y 071 son las dos únicas de diciembre arriba (IG 1.593 con 52 % de retención, IG 1.762 con 59 %) y se parecen: un **lugar** raro que se entiende de un vistazo. 074 (IG 166, 34 %) y 073 (IG 237, 30 %) piden contexto antes de sorprender. No prueba causa (son dos), pero apunta a elegir historias con un lugar que se pueda dibujar entero, y el formato «corte» ayuda justo en eso.
+- El gancho «contradicción» ya va ganando (0,72 con 3), igual que el contador que corre (0,68 con 3). La transición «iris» también (0,72 con 3), pero quedó retirada por el formato corte: no se usa aunque el laboratorio la marque.
+- Todavía no hay ningún «corte» con 48 h (el 087 sale el 23/12): su primera lectura es del 25/12.
+- El video de hoy (Centralia, el pueblo que arde por debajo) prueba el **ritmo dramático** con el formato corte.
+
 ## 2026-12-21 (día 28 · lo escribió la tarea 1, que hace el video 3 del 22/12)
 - 73 piezas con 48 h (entran 070 Hedy Lamarr 0,16, 071 Guatavita 0,93 y 072 la oreja de Jenkins 0,03). Arriba: 009 Midgley 0,96, **071 Guatavita 0,93 (segunda)** y 004 Lustig 0,87; abajo quedan 072 (0,03, último) y 054 las palomas.
 - 071 es la primera de diciembre que vuelve arriba: IG 1.762 y 59 % de retención, con lo real entrando por **ventana** (0,75 con 2), primer plano de la cara, pocos efectos, cierre en ironía y 44,8 s. Hace lo contrario que 072 (IG 124, retención 15 %), que fue la misma semana y la misma franja: el reparto de IG no explica solo la caída; la historia y su primer segundo sí pesan.

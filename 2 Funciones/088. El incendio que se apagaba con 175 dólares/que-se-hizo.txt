@@ -1,0 +1,89 @@
+QUÉ SE HIZO · 088. El incendio que se apagaba con 175 dólares
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 088
+Título: El incendio que se apagaba con 175 dólares
+Nombre en el panel: 088. El incendio que se apagaba con 175 dólares
+Creado: 2026-12-22
+Hora programada: 2026-12-24 12:07 (jueves) · Instagram, TikTok y YouTube
+Duración (s): 59.1
+Tipo: error de millones
+Tema en una frase: Centralia (Pensilvania) quema su basurero en 1962 para limpiar el pueblo; el fuego pasa por un hueco a las minas de carbón; un ingeniero del estado ofrece sacarlo por 175 dólares y no se hace; mudar al pueblo costó 42 millones y puede arder 250 años más.
+Por qué debería enganchar: la desproporción entre 175 dólares y 42 millones, y el infierno que se ve debajo de un pueblo tranquilo desde el segundo 2.
+Fuentes: 1) Wikipedia «Centralia mine fire»  2) Damn Interesting «The Smoldering Ruins of Centralia». Apoyo: centraliapa.com (los 175 dólares) y cronología del DEP de Pensilvania. Ojo: el origen exacto del fuego se discute; la gasolina marcó 77,8 °C (Wikipedia) u 82 °C (Damn Interesting): por eso «casi ochenta».
+
+== TEXTO ==
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El incendio que borró un pueblo entero... lo ofrecieron apagar por ciento setenta y cinco dólares.»
+Tipo de gancho: contradicción
+Estructura: gancho: cara del bombero → el basurero → el pueblo con todo el carbón ardiendo debajo → vuelve al basurero (0-6) · 1962, queman la basura (6,3-12,3) · el agua lo apaga, pero hay un hueco (12,5-17) · baja a las minas (17,4-20) · los 175 dólares y el «no» (20,1-25,3) · la zanja y el aire (25,5-29,8) · el alcalde y su tanque, 1979 (30-37,7) · el hueco del patio, 1981 (38,1-41,7) · la raíz y el primo (41,9-46) · se van las casas, 42 millones (46,1-50) · la ventana con la foto real, el código postal cae y se ve todo el corte hasta 2276 (50,2-55,9) · llamado, la cara del bombero otra vez (56,3-59)
+Desarrollo (cómo se cuenta): dos versiones (creían que con agua se apagó / el fuego se fue por el hueco)
+Giros (cuántos y cuáles): 2 · el hueco debajo de la basura · al cavar para apagarlo le entra aire
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): giro final + «Síguenos»
+Frase de cierre (literal): «Ya no tiene ni código postal... y abajo queda fuego para doscientos cincuenta años.» + «Síguenos... y no quemes la basura.»
+Palabras totales: 138
+Emociones usadas en la voz: asombro, confidencial, misterio, tension, indignado, burla, misterio, alarma, confidencial, indignado, cierre, burla
+Ritmo de la voz: dramatico (PRUEBA)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): Centralia en CORTE: arriba, de izquierda a derecha, cartel del pueblo, basurero, casas, gasolinera con su tanque enterrado, patio con cerca y última casa; abajo, capas de tierra y tres vetas de carbón con galerías de madera que se van encendiendo desde el hueco.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar; sale 0,75 s antes de cada frase y llega 0,5 s después de que empieza
+Personajes dibujados (y a quién se parecen): dos bomberos, un ingeniero del estado (casco blanco), un señor del consejo (sombrero), el alcalde gasolinero (gorra), el chico y su primo. Ninguno se nombra ni habla.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · la vieja Ruta 61 partida y humeando, James St. John, CC BY 2.0 (Wikimedia), por la ventana de la última casa (50-53 s)
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso.mp3 al 32 %, se aparta de la voz
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-grave (baja a la mina), carton-pone (hace), whoosh-cine (aire), golpe-seco (abre), papel-despliega (la ventana), papel-aletea (doscientos)
+Audio original de los clips: no hay clip
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): 12 paradas, una por frase, siempre en movimiento, ningún corte (la base pedía «cámara entra por un objeto» y «paneo suave»: el formato corte manda)
+El primer segundo (qué se ve y qué se mueve): la cara del bombero junto al cartel de Centralia; la cámara se aleja y aparece la basura en llamas
+Portada (escena y titular): el objeto clave (4,9 s): el fuego del basurero bajando por el hueco al carbón · «APAGARLO: 175 DÓLARES» / «¿Y NO APAGARLO?»
+Texto de la publicación: cifra (ver texto.txt)
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: ritmo
+Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
+Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: siempre en movimiento · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): corte de tierra con agujero (071), contador que corre y desarrollo en dos versiones (075), daño que crece sin querer (009)
+Lo nuevo que se probó en este video: 
+- Pausas de la voz: medio → dramatico · lo pidió el laboratorio (5 usos antes, 0,49): ver si con el formato corte la pausa deja mirar el dibujo.
+- Además (no es palanca): un calendario colgado que corre de 1962 a 2276.
+Hipótesis (qué espero que pase): más retención en la primera mitad por ver el infierno debajo del pueblo desde el segundo 2, y compartidos por la cuenta 175 contra 42 millones
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 088. El incendio que se apagaba con 175 dólares · Centralia, Pensilvania (EE. UU.), 1962 → hoy
+# Fuentes: 1) Wikipedia (inglés), «Centralia mine fire» (consultada 22/12/2026): el 27/5/1962 queman el basurero del pueblo para limpiarlo antes del Memorial Day; lo mojan y vuelve a prender (29/5, 4/6); aparece un hueco de hasta 4,6 m en la pared del pozo, que lleva a las minas viejas; un ingeniero del estado (Gordon Smith) dice que puede sacar lo que arde por 175 dólares; la primera excavación (unos 20.000 dólares) deja entrar aire y empeora el fuego; en 1979 el alcalde Coddington mide la gasolina de su tanque: 77,8 °C; en 1981 un chico de 12 años cae en un hueco y su primo de 14 lo saca (se agarró de una raíz); más de 42 millones para mudar a la gente; en 2002 le quitan el código postal; puede arder más de 250 años.
+# 2) Damn Interesting, «The Smoldering Ruins of Centralia»: tanque caliente (180 °F = 82 °C), el chico de 12 años y su primo (1981), 42 millones para mudar a casi todos. Apoyo: centraliapa.com (los 175 dólares, del libro de David DeKok) y cronología del DEP de Pensilvania.
+# Ojo: el origen exacto del incendio todavía se discute (lo del basurero es lo más aceptado). Nadie real habla. No se nombra al chico ni al alcalde.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El incendio que borró un pueblo entero... lo ofrecieron apagar por ciento setenta y cinco *dólares*.
+NARRADOR [confidencial]: Pensilvania, mil novecientos sesenta y dos. Centralia quema su basurero para verse limpia.
+NARRADOR [misterio]: Creían que con agua se apagó. Pero en el fondo había un *hueco*.
+NARRADOR [tension]: Y más abajo, minas de *carbón*.
+NARRADOR [indignado]: Un ingeniero ofrece sacarlo por ciento setenta y cinco dólares. No se hace.
+NARRADOR [burla]: Después pagan miles por cavar... y al fuego le entra *aire*.
+NARRADOR [misterio]: Años más tarde, la gasolina del alcalde, bajo tierra... está a casi ochenta *grados*.
+NARRADOR [alarma]: Y en un patio, la tierra se abre bajo un chico de doce años.
+NARRADOR [confidencial]: Se agarra de una raíz... y su primo lo saca.
+NARRADOR [indignado]: Mudar al pueblo costó cuarenta y dos *millones*.
+NARRADOR [cierre]: Ya no tiene ni código postal... y abajo queda fuego para doscientos cincuenta años.
+NARRADOR [burla]: Síguenos... y no quemes la basura.
+
+== CÓMO SE ARMÓ ==
+1. Historia: laboratorio --dia auto --reservar tarea1 → DIA 2026-12-24 VIDEO 1; se armó hoy.md y se hizo la #1. 2. Voz a ritmo dramático y 1.00: 61,5 s; se recortaron tres pausas raras a media frase («había… un hueco», «lo… saca», «y… no quemes») y la cola: 59,1 s. 3. Mundo nuevo sobre la plantilla «corte»: el frente del fuego es un recorte que crece por cada veta. En el gancho ya arde todo; en 1962 se apaga y vuelve a empezar. 4. Cuatro tandas de cuadros sueltos antes del render (3 procesos a la vez, 13 s). 5. Corregido: nota cortada por el borde, túnel que se veía antes de contarlo, humo de círculos planos (ahora difuminado), hueco que se veía antes de abrirse, primo que no llegaba al chico, ingeniero cortado, cartel de Centralia cortado al abrir. 2 renders (el primero tenía el letrero GASOLINA cortado y el calendario corría años mientras cavaban en 1962).
