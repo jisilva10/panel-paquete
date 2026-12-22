@@ -12,7 +12,7 @@ Candidatas miradas: Floreana (la baronesa que se declaró emperatriz de una isla
 - Tema: política. Suecia, 1955: en un referéndum, el 83 % vota NO a manejar por la derecha. En 1963 el Parlamento lo aprueba igual. El 3 de septiembre de 1967 (Dagen H), a las 4:50 se para todo el tráfico, los autos cruzan al otro lado y a las 5:00 arrancan por la derecha. Al otro día hubo menos accidentes de lo normal.
 - Fuentes: 1) Wikipedia «Dagen H»  2) BBC / Smithsonian Magazine. Hay fotos y noticiero de la época.
 
-## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · El marinero que estuvo 133 días en una balsa
+## #3 · VIDEO 3 · franja noche (18-20, cerca de las 19:00) · El marinero que estuvo 133 días en una balsa · MONTADO, SIN PROGRAMAR (087, video de prueba del estilo «corte»: espera el sí de JIS; no hacer otra vez)
 - Tema: persona increíble. Poon Lim, chino, mozo del SS Benlomond, torpedeado en el Atlántico en noviembre de 1942: 133 días solo en una balsa de madera, pescando con un clavo, hasta llegar a Brasil (abril de 1943). La frase que se le atribuye, solo si está en un medio.
 - Fuentes: 1) Wikipedia «Poon Lim»  2) BBC / Guinness World Records.
 

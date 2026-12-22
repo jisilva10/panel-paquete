@@ -7,6 +7,7 @@ Cada video va en su propia sesión (decisión de JIS, 25/11/2026), así que son 
 | es_enserio: rutina de las 3 — video 2 | 4:15 (`15 4 * * *`) | laboratorio + la #2 de `hoy.md` |
 | es_enserio: rutina de las 3 — video 3 | 5:30 (`30 5 * * *`) | laboratorio + la #3 de `hoy.md` |
 
+Modelo de las 3 tareas: `claude-opus-5-6` (JIS, 21/12/2026; antes `claude-opus-5-5`). Se cambia con `update_scheduled_task`, no en el SKILL.md.
 La hora de subida de cada video ya no es fija: la reparte `laboratorio.py` (3 franjas distintas por día, rotando).
 Las 3 viven en la app de Claude de la PC (barra lateral → Programadas; archivos en `C:\Users\Joaquin\.claude\scheduled-tasks\es-enserio-video-N\SKILL.md`).
 **Se actualizan solas**: el paso 0 de la RECETA hace que cada corrida compare su texto con este archivo y, si no coincide, lo reescriba con `update_scheduled_task`. Cambia este archivo en GitHub y las tareas lo copian en su próxima corrida.
