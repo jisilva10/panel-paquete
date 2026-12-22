@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-21 09:35
+# Ganadores · 2026-12-22 03:11
 
-73 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
+75 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.963
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.962
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 071. La laguna que vaciaron para sacar El Dorado · puntaje 0.928
+### 071. La laguna que vaciaron para sacar El Dorado · puntaje 0.927
 - Palancas:
   Modo: ganador · Pruebas: clip_entra
   Historia: Tema: latinoamérica · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso
@@ -46,30 +46,30 @@
 - Mundo (lugar de papel): uno solo: la laguna en CORTE, como una maqueta (cráter con la tierra cortada a la vista, vetas, pasto de páramo arriba, frailejones a los lados, la pared del fondo del cráter más oscura). Izquierda: el bohío muisca; centro: el cráter; derecha: la casa (colonial de tejas rojas en el siglo XVI, la de madera «CONTRACTORS LTD.» en 1910). El agua sube y baja según la época; el corte de Sepúlveda se abre en el borde derecho y queda; el túnel de 1910 cruza la tierra por debajo.
 - Portada (escena y titular): el gancho (1,2 s): el inglés en el borde con la laguna y el oro del fondo, sin subtítulos (index sin subs + hyperframes snapshot). Placas «VACIARON LA LAGUNA DE EL DORADO» (amarilla) y «Y PERDIERON PLATA» (tinta). portada_ms 1200.
 
-### 004. El hombre que vendió la Torre Eiffel · puntaje 0.872
+### 075. El país que cabe en una plataforma · puntaje 0.893
 - Palancas:
-  Modo: explorar · Pruebas: cierre
-  Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
-  Texto: Tipo de gancho: dato imposible · Primera palabra: año o número · Cómo se desarrolla: cronológico · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · ★ Frase final: dato que remata · Llamado al público: no
-  Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: mezcla · Letreros en pantalla: sello o cifra en cada giro · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: historia (la de siempre) · Volumen de música: media (≈32 %) · Efectos de sonido: muchos (15 o más) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
-  Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: rapido · Velocidad de la voz: 1.07 · Escena de portada: el clímax · Titular de portada: dos afirmaciones · Texto de la publicación: afirmación que intriga
-  Publicación: Hora de subida: noche (18-20)
-- Tipo: golpe/estafa
-- Tema en una frase: En 1925 el estafador Victor Lustig leyó que arreglar la Torre Eiffel costaba una fortuna, se hizo pasar por subdirector del Ministerio de Correos y Telégrafos con papeles falsos, citó a cinco chatarreros en un hotel de lujo y les «vendió» en secreto las 7.000 toneladas de hierro de la torre; André Poisson pagó y encima le dio un soborno; Lustig huyó a Austria y Poisson no lo denunció por vergüenza; Lustig volvió a intentarlo y esta vez avisaron a la policía; huyó a EE. UU., engañó a Al Capone y terminó en Alcatraz. Su acta de defunción (1947) dice de oficio «Apprentice Salesman» (aprendiz de vendedor).
-- Duración (s): 58.3
-- Primera palabra: En
-- Tipo de gancho: dato imposible
-- Estructura: gancho con la torre, sello VENDIDA y un tornillo que se cae (0-6.2 s) · el café: Lustig y el diario con la torre real (6.3-13.4 s) · el ministerio de Correos y los papeles falsos, cartas que vuelan al hotel (13.7-20.6 s) · el Gran Hotel: la cámara entra, cinco chatarreros, la pantalla con el hierro real, «7.000 TONELADAS», Lustig hace «shh» (20.8-26.6 s) · Poisson se adelanta, la bolsa de francos y el sobre del soborno (26.7-34.0 s) · huida a Austria y Poisson rojo de vergüenza (34.1-40.6 s) · vuelta a la torre: SE VENDE, ¡PRIII!, la policía (40.7-46.4 s) · barco a EE. UU., Al Capone, Alcatraz con la ficha real (46.5-52.0 s) · cierre: el acta de defunción real y zoom con resaltador a «Apprentice Salesman» (52.2-56.8 s) · final quieto (hasta 58.3 s)
+  Modo: ganador · Pruebas: desarrollo
+  Historia: Tema: política · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+  Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · ★ Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: dato que remata · Llamado al público: no
+  Edición y sonido: Transición: iris que se abre · Cada cuánto cambia la imagen: medio (2-3 s) · Cámara: siempre en movimiento · Fotos + clips reales: 4-5 · Cómo entra lo real: diario o pantalla · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+  Voz, duración, portada: Duración: 40-50 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: el gancho · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+  Publicación: Hora de subida: tarde (14-17)
+- Tipo: política
+- Tema en una frase: En 1967 Paddy Roy Bates, veterano de la II Guerra, ocupó HM Fort Roughs (Roughs Tower), un fuerte abandonado de la guerra en el mar del Norte frente a Inglaterra, fuera de las 3 millas de aguas británicas de entonces, y lo declaró el Principado de Sealand; en 1968 un tribunal inglés dijo que el fuerte estaba fuera de su jurisdicción; en 1975 Sealand sacó constitución, bandera, himno, moneda y pasaportes; en 1978 empresarios alemanes y holandeses llegaron en helicóptero, amarraron al hijo (Michael) y tomaron el fuerte; padre e hijo volvieron en helicóptero, el hijo bajó por una cuerda con una escopeta; a uno de los invasores, que tenía pasaporte de Sealand, lo juzgaron por traición y lo pusieron a hacer café; Alemania mandó a un diplomático de su embajada en Londres a negociar su liberación.
+- Duración (s): 51.0 (voz 49,8 + 1,2 s de cola para el plano final)
+- Primera palabra: ¿Un (pregunta, la base)
+- Tipo de gancho: contradicción (la base)
+- Estructura: gancho: primer plano de la cara de Roy Bates en la cubierta (zoom ×3,4); en «tamaño» la cámara se abre al fuerte; en «canchas» suben dos canchas de tenis del ancho exacto de la cubierta, con rayas de medida; en «golpe» se van volando y cruza un helicóptero naranja (0-5,1 s) · iris → la costa inglesa: calendario 1943→1967, la casa con la tele; la cámara entra a la tele y el clip de la BBC de 1970 (el fuerte en la niebla) en «fuerte» (5,3-11,2 s) · sale volando sobre el mar (boya de las 3 millas) hasta el fuerte oxidado; tarjeta LO QUE CREÍAN · CHATARRA en «creían» (11,2-12,4 s) · VERSIÓN 1: en «Pero» la tarjeta da la vuelta → LO QUE PASÓ · UN PAÍS; Roy sube por la escalera desde su bote; EL DIARIO con su foto real se levanta del mar en «Roy»; levanta el brazo en «declara» y en «país» aparece SEALAND en el borde de la cubierta (12,4-15,9 s) · iris → TRIBUNAL, calendario 1968; LO QUE CREÍAN · UN JUEZ LO SACA; el juez de peluca sube en «juez» (16,1-18,5 s) · VERSIÓN 2: en «pero» → LO QUE PASÓ · FUERA DE SUS AGUAS; se levanta el diario LAS AGUAS con el mapa real (límite de 3 millas) en «fuera»; mazazo en «aguas» (18,5-21,1 s) · iris → el fuerte, calendario 1975: Roy y su hijo felices, sube la bandera de Sealand en «bandera»; la cámara entra a la tele de la caseta: clip de Thames TV con sellos y la moneda de Sealand en «moneda... y pasaportes» (21,3-26,2 s) · iris → la costa de enfrente, calendario 1978: dos empresarios (sin nombre) con banderitas de Alemania y Holanda se frotan las manos; LO QUE CREÍAN · SERÁ FÁCIL (26,3-29,9 s) · GIRO: el helicóptero naranja despega y la cámara lo sigue al fuerte; los invasores bajan y el hijo queda amarrado en «amarran»; la bandera baja en «quedan» (30,1-33,5 s) · VERSIÓN 3: en «Pero» → LO QUE PASÓ · LO RECUPERAN; EL DIARIO con el clip de un helicóptero aterrizando en Sealand (Thames 1983); llega el helicóptero amarillo por la izquierda, el hijo baja por la cuerda con la escopeta en «baja... cuerda», los invasores levantan las manos y Roy aterriza en «escopeta» (33,7-39,0 s) · GIRO: uno de los invasores se va; al otro le aparece el pasaporte en la mano, sello TRAICIÓN en «traición», y en «café» tiene delantal y cafetera con vapor (39,1-44,6 s) · GIRO FINAL: llega un bote con la bandera de Alemania y el diplomático de bombín y maletín; sube y le da la mano a Roy en «negociar»; en «existe» la cámara se aleja hasta ver el fuerte chiquito entre las dos costas (44,8-51 s)
 - Narrador en: tercera persona
-- Ritmo de la voz: rapido
-- Cierre (estilo): dato que remata
-- Frase de cierre (literal): «Y en su acta de defunción, donde dice oficio, pusieron... aprendiz de vendedor.»
-- Mundo (lugar de papel): una sola calle de papel de París que sigue hasta el mar y América: Torre Eiffel (con tejados lilas detrás) → café con toldo rojo → Ministerio de Correos (bandera francesa) → Gran Hotel (fachada que se levanta y deja ver el salón con lámpara y pantalla) → camino a Austria (montañas) → el mar con el barco → Capone con la bandera de EE. UU. → Alcatraz (isla, prisión) → el acta en su poste.
-- Portada (escena y titular): la torre con SE VENDE, dos compradores y Lustig con chistera (segundo 44.6, escena subida 250 px para que las placas queden bajo las caras); placas «LA VENDIÓ COMO CHATARRA» (amarilla) y «¡Y NO ERA SUYA!» (tinta). portada_ms 44600.
+- Ritmo de la voz: medio
+- Cierre (estilo): dato que remata (con ironía)
+- Frase de cierre (literal): «Y Alemania tuvo que mandar un diplomático... a negociar con un país que no existe.»
+- Mundo (lugar de papel): uno solo, de izquierda a derecha y de día: la costa inglesa (acantilado de tiza con pasto, el TRIBUNAL de columnas, la casa con la tele en la ventana) → el mar (boya roja de las 3 millas) → el fuerte Roughs Tower (dos patas de concreto con manchas de óxido, escalera, cubierta gris con baranda, caseta con tele, mástil; letrero SEALAND en el borde desde «país») → la costa de enfrente (oficina de vidrio, escritorio con banderitas, helipuerto H).
+- Portada (escena y titular): el gancho (3,6 s): el fuerte con Roy en la cubierta y las dos canchas de tenis encima con las rayas de medida, sin subtítulos (index con SIN_SUBS = true + hyperframes snapshot). Placas «UN PAÍS DE DOS CANCHAS DE TENIS» (amarilla) y «¿Y SUFRIÓ UN GOLPE DE ESTADO?» (tinta). portada_ms 3600.
 
 ## Los que menos (evitar)
 
-### 042. La guerra que se ganó un balde · puntaje 0.085
+### 042. La guerra que se ganó un balde · puntaje 0.083
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -90,7 +90,7 @@
 - Mundo (lugar de papel): una sola llanura verde de papel (Emilia) con un camino de tierra: de izquierda a derecha, el poeta en Módena (x 0) → la torre Ghirlandina con casitas (600) → la loma con el castillo de Monteveglio (1450) → el campo de Zappolino (1900) → el pozo (2050) → la muralla de Bolonia con su puerta y las dos torres (2900). Colinas lejanas con parallax, nubes y sol de papel.
 - Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
 
-### 054. Las palomas que iban a guiar bombas · puntaje 0.031
+### 054. Las palomas que iban a guiar bombas · puntaje 0.03
 - Palancas:
   Modo: explorar · Pruebas: narrador, subtitulos, portada_titular
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
@@ -133,23 +133,24 @@
 - Portada (escena y titular): el gancho (2,0 s): Jenkins en el Rebecca con las velas, sin subtítulos (index con SIN_SUBS + hyperframes snapshot). Placas «LE CORTARON UNA OREJA» (amarilla) y «Y EMPEZÓ UNA GUERRA» (tinta). portada_ms 2000.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 6 piezas · mejor «047. La presa que salió vestida de su hija» (0.811) · peor «068. El búho que atacó a 42 vecinos» (0.12)
+- noticia/tendencia: 6 piezas · mejor «047. La presa que salió vestida de su hija» (0.81) · peor «068. El búho que atacó a 42 vecinos» (0.117)
 - historia absurda: 8 piezas · mejor «061. El hombre que voló en una silla de jardín» (0.419) · peor «072. La guerra que empezó por una oreja» (0.027)
-- persona increíble: 9 piezas · mejor «033. Los cinco misiles que no existían» (0.797) · peor «059. El oso que fue soldado» (0.154)
-- error de millones: 8 piezas · mejor «020. El dedo que costó millones» (0.736) · peor «060. El buque que se hundió en su estreno» (0.13)
-- golpe/estafa: 10 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.872) · peor «067. Los billetes falsos que eran de verdad» (0.37)
-- política: 8 piezas · mejor «008. El primer ministro que se fue a nadar» (0.761) · peor «017. El hombre que fue presidente 45 minutos» (0.361)
-- crimen: 8 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.725) · peor «041. Los abuelos que vaciaron una bóveda» (0.271)
-- inventos y ciencia: 8 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.963) · peor «054. Las palomas que iban a guiar bombas» (0.031)
-- latinoamérica: 8 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.928) · peor «036. El partido que acabó en guerra» (0.347)
+- persona increíble: 9 piezas · mejor «033. Los cinco misiles que no existían» (0.793) · peor «059. El oso que fue soldado» (0.15)
+- error de millones: 8 piezas · mejor «020. El dedo que costó millones» (0.727) · peor «060. El buque que se hundió en su estreno» (0.127)
+- golpe/estafa: 11 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.871) · peor «067. Los billetes falsos que eran de verdad» (0.367)
+- política: 9 piezas · mejor «075. El país que cabe en una plataforma» (0.893) · peor «017. El hombre que fue presidente 45 minutos» (0.361)
+- crimen: 8 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.72) · peor «041. Los abuelos que vaciaron una bóveda» (0.27)
+- inventos y ciencia: 8 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.962) · peor «054. Las palomas que iban a guiar bombas» (0.03)
+- latinoamérica: 8 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.927) · peor «036. El partido que acabó en guerra» (0.343)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 081. El invento que pagaron con dos dólares
+- 080. El abogado que se nombró rey de la Patagonia
+- 079. El banco que compró un aeropuerto de mentira
 - 077. El guardabosques de los siete rayos
 - 076. Los trenes que no cabían en los túneles
 - 078. El ladrón que dormía con 239 obras robadas
-- 075. El país que cabe en una plataforma
-- 073. Los tanques de aceite que eran de agua

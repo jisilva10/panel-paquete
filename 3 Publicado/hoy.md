@@ -1,3 +1,26 @@
+# Hoy · 24/12/2026
+
+Las 3 historias del día, de 3 temas distintos (error de millones · crimen · historia absurda). Tres lugares distintos (EE. UU. 1962-hoy, Suecia 1973, frente occidental 1914).
+La armó la tarea 1 el 22/12 a las 3:30 (el laboratorio le dio DIA 2026-12-24 VIDEO 1, en cola con adelanto). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 mañana (~8:30), video 3 tarde (~15:30). Las tres se prestan al formato «corte».
+Candidatas miradas: Centralia (el pueblo que arde por debajo), el robo de Norrmalmstorg (el origen del «síndrome de Estocolmo»), la tregua de Navidad de 1914, Derinkuyu (la ciudad debajo de una casa), el teléfono de Papá Noel del ejército (NORAD), Ken McElroy, el engaño de la Luna de 1835, el Chapo (YA SE HIZO: 032), tendencias de México, Colombia y Argentina del 22/12 (deportes y farándula, sin historia detrás; los colombianos varados en Foz de Iguazú: fresca y corta).
+
+## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · El pueblo que arde por debajo
+- Tema: error de millones. Centralia, Pensilvania, 1962: queman el basurero para limpiar el pueblo, el fuego pasa por un hueco a las minas de carbón; un ingeniero ofrece sacarlo por 175 dólares y no se hace; 42 millones para mudar al pueblo; puede arder 250 años más.
+- Fuentes: 1) Wikipedia «Centralia mine fire»  2) Damn Interesting «The Smoldering Ruins of Centralia». Apoyo: centraliapa.com (los 175 dólares), cronología del DEP de Pensilvania.
+
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · Los rehenes que defendieron a su ladrón
+- Tema: crimen. Estocolmo, agosto de 1973: un ladrón toma un banco en Norrmalmstorg, pide que le traigan a un preso amigo y se encierran seis días en la bóveda con cuatro empleados; la policía perfora el techo; los rehenes terminan desconfiando más de la policía. De ahí sale «síndrome de Estocolmo».
+- Fuentes: 1) Wikipedia «Norrmalmstorg robbery»  2) History.com «Stockholm syndrome» / TIME. Ojo: la condena de Olofsson cambia según la fuente (terminó absuelto en apelación: verificar); muchos discuten el «síndrome». Nada de lo sexual. En corte: calle, banco, bóveda y el piso de arriba con el taladro.
+
+## #3 · VIDEO 3 · franja tarde (14-17, cerca de las 15:30) · La noche que la guerra paró por Navidad
+- Tema: historia absurda (la que más hace que no sale; sale el 24/12, llega justo a tiempo). Diciembre de 1914: en partes del frente los soldados cantan, salen de las trincheras y cambian comida, botones y tabaco con el enemigo; después los mandos lo prohíben.
+- Fuentes: 1) Wikipedia «Christmas truce»  2) National Geographic / TIME. Ojo: no fue en todo el frente; lo del partido de fútbol está discutido (decir «cuentan»). Nada religioso: cantos y trueque. En corte: trinchera, tierra de nadie, trinchera.
+
+## Reservas
+- latinoamérica o inventos no: historia absurda · El hombre que halló una ciudad detrás de su pared (Derinkuyu, Turquía, 1963) · Wikipedia + BBC Travel. No si ya va la #3.
+- golpe/estafa · El diario que encontró vida en la Luna (The Sun, Nueva York, 1835) · Wikipedia «Great Moon Hoax» + Smithsonian / History. No con otra de EE. UU. el mismo día.
+
+---
 # Hoy · 23/12/2026
 
 Las 3 historias del día, de 3 temas distintos (latinoamérica · política · persona increíble). Tres lugares distintos (Galápagos/Ecuador 1929-1934, Suecia 1955-1967, Atlántico 1942-1943).
