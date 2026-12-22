@@ -12,7 +12,7 @@ Candidatas miradas: Centralia (el pueblo que arde por debajo), el robo de Norrma
 - Tema: crimen. Estocolmo, agosto de 1973: un ladrón toma un banco en Norrmalmstorg, pide que le traigan a un preso amigo y se encierran seis días en la bóveda con cuatro empleados; la policía perfora el techo; los rehenes terminan desconfiando más de la policía. De ahí sale «síndrome de Estocolmo».
 - Fuentes: 1) Wikipedia «Norrmalmstorg robbery»  2) History.com «Stockholm syndrome» / TIME. Ojo: la condena de Olofsson cambia según la fuente (terminó absuelto en apelación: verificar); muchos discuten el «síndrome». Nada de lo sexual. En corte: calle, banco, bóveda y el piso de arriba con el taladro.
 
-## #3 · VIDEO 3 · franja tarde (14-17, cerca de las 15:30) · La noche que la guerra paró por Navidad
+## #3 · VIDEO 3 · franja tarde (14-17, cerca de las 15:30) · La noche que la guerra paró por Navidad · HECHO (090. La Navidad en que el enemigo te cortaba el pelo, 15:22)
 - Tema: historia absurda (la que más hace que no sale; sale el 24/12, llega justo a tiempo). Diciembre de 1914: en partes del frente los soldados cantan, salen de las trincheras y cambian comida, botones y tabaco con el enemigo; después los mandos lo prohíben.
 - Fuentes: 1) Wikipedia «Christmas truce»  2) National Geographic / TIME. Ojo: no fue en todo el frente; lo del partido de fútbol está discutido (decir «cuentan»). Nada religioso: cantos y trueque. En corte: trinchera, tierra de nadie, trinchera.
 

@@ -1,0 +1,18 @@
+# 090. La Navidad en que el enemigo te cortaba el pelo · frente occidental (cerca de Ypres, Bélgica), 24 y 25 de diciembre de 1914
+# Fuentes: 1) TIME, «Christmas Truce 1914» (time.com/3643889): unas 100.000 personas, a veces solo 100 pies (30 m) entre trincheras, cantos la noche del 24, trueque de cigarrillos, comida, botones y gorras, un soldado británico al que le corta el pelo su barbero alemán de antes de la guerra, «patadas» a pelotas improvisadas, y la frase que se le atribuye a Hitler.
+# 2) Wikipedia (inglés), «Christmas truce»: velas en las trincheras, los británicos contestan cantando, unos 100.000 soldados, partidos (discutidos) y una lata de carne como pelota, el general Smith-Dorrien prohíbe el trato con el enemigo, orden alemana del 29/12/1914 («se castigará como traición»), Hitler contrario a la tregua.
+# Apoyo: Mental Floss (un compañero mensajero contó lo que dijo Hitler: «algo así no debería ni discutirse en tiempo de guerra»); Universidad de Aberdeen (Thomas Weber); Smithsonian (partidos, cigarros).
+# Ojo: no fue en todo el frente. Lo del fútbol se discute: «cuentan». La frase de Hitler viene de un compañero: «según un compañero» y va contada, no actuada. Nada religioso: canciones y trueque.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El barbero que le corta el pelo a este soldado... es el *enemigo*.
+NARRADOR [confidencial]: Diciembre de mil novecientos catorce. Ingleses y alemanes... a treinta metros.
+NARRADOR [tension]: Y en Navidad, tres cosas cruzan la tierra de nadie... y ninguna es una *bala*.
+NARRADOR [tierno]: La primera, una canción. Los alemanes ponen velas y cantan... y los ingleses *contestan*.
+NARRADOR [burla]: La segunda, los regalos. Cigarros, latas de carne... y hasta los botones del uniforme.
+NARRADOR [asombro]: Ahí, un inglés se encuentra con su barbero de antes de la guerra... era *alemán*.
+NARRADOR [burla]: La tercera, una pelota. Cuentan que hubo partido... y donde no había pelota, con una lata.
+NARRADOR [asombro]: Pararon unos cien mil soldados... y hasta se tomaron *fotos*.
+NARRADOR [indignado]: Los generales se enteran... y lo *prohíben*.
+NARRADOR [misterio]: Pero a un cabo alemán ya le parecía mal. Según un compañero, dijo que eso no se hace en la guerra.
+NARRADOR [cierre]: Se llamaba... Adolf *Hitler*.
+NARRADOR [burla]: Síguenos... y cuida mucho a tu barbero.

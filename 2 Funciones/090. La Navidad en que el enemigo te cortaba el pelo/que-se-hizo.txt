@@ -1,0 +1,92 @@
+QUÉ SE HIZO · 090. La Navidad en que el enemigo te cortaba el pelo
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 090
+Título: La Navidad en que el enemigo te cortaba el pelo
+Nombre en el panel: 090. La Navidad en que el enemigo te cortaba el pelo
+Creado: 2026-12-22
+Hora programada: 2026-12-24 15:22 (Ecuador · jueves) · Instagram, TikTok y YouTube
+Duración (s): 58.4
+Tipo: historia absurda
+Tema en una frase: En la Navidad de 1914 unos cien mil soldados ingleses y alemanes dejaron de dispararse por su cuenta: cantaron, cambiaron cigarros y botones, a un inglés le cortó el pelo su barbero alemán de antes de la guerra, cuentan que hubo fútbol; los generales lo prohibieron y a un cabo alemán, Adolf Hitler, ya le parecía mal.
+Por qué debería enganchar: el enemigo con unas tijeras en tu cabeza se entiende en un segundo, sale justo el 24/12 y el cabo del final nadie lo espera.
+Fuentes: 1) TIME «Christmas Truce 1914» (time.com/3643889)  2) Wikipedia (inglés) «Christmas truce». Apoyo: Mental Floss, Universidad de Aberdeen (Thomas Weber), Smithsonian. Ojo: no fue en todo el frente; el fútbol se discute («cuentan»); la frase de Hitler viene de un compañero («según un compañero», contada, no actuada).
+
+== TEXTO ==
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El barbero que le corta el pelo a este soldado... es el enemigo.»
+Tipo de gancho: contradicción
+Estructura: gancho en la barbería (0-3,7) · diciembre de 1914, 30 metros (3,9-8,8) · tres cosas cruzan y ninguna es una bala (8,9-13,7) · 1 la canción (13,9-19,9) · 2 los regalos (19,9-26,5) · el barbero era alemán (26,7-32,2) · 3 la pelota y la lata (32,3-39,2) · cien mil y la foto en el televisor (39,3-42,8) · los generales lo prohíben (43,0-45,6) · el cabo (45,8-51,4) · Hitler (51,5-53,8) · llamado y el mundo entero (53,9-58,4)
+Desarrollo (cómo se cuenta): lista de 3 (la canción, los regalos, la pelota)
+Giros (cuántos y cuáles): 2 · el barbero era alemán y se conocían de antes · el cabo que se quejaba era Hitler
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador
+Cierre (estilo): giro final + «Síguenos»
+Frase de cierre (literal): «Se llamaba... Adolf Hitler.» + «Síguenos... y cuida mucho a tu barbero.»
+Palabras totales: 147
+Emociones usadas en la voz: asombro, confidencial, tension, tierno, burla, asombro, burla, asombro, indignado, misterio, cierre, burla
+Ritmo de la voz: medio (con 4,4 s recortados del medio de los silencios largos)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): el frente en CORTE, de izquierda a derecha: el palacete de los generales con su bodega · una casa de hoy con televisor · la trinchera inglesa · la tierra de nadie nevada (molino, árboles rotos, globo de observación) · la trinchera alemana con velas y pino · una abadía en ruinas con su sótano. Debajo: refugios, dos ratas que comparten un queso, un obús, capas de tierra, amonitas y un esqueleto antiguo. Pasa de la noche del 24 al día 25 sin cortar.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar; en los viajes largos se aleja y se ve pasar el mundo
+Personajes dibujados (y a quién se parecen): el barbero alemán (bigote, gorra con franja roja), el inglés pelirrojo con sábana, tres soldados en cada trinchera, la pareja de los regalos, los dos de la pelota, dos generales, el compañero y el cabo Hitler como en 1914 (25 años, bigote ancho, sin ningún símbolo). Parejas de fondo.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · ingleses y alemanes juntos en la tregua, Imperial War Museums Q 50719 (Wikimedia, dominio público), en el televisor, 41,4-43,5 s, con acercamiento lento y líneas de pantalla
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0 (no existe película de la tregua)
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso.mp3 al 32 %, se aparta de la voz
+Efectos de sonido (cuántos y en qué palabras): 6 · metal (corta), carton-cae (bala), whoosh-cine (cantan), golpe-seco (partido, la patada), metal (lata), golpe-seco (prohíben)
+Audio original de los clips: no (es una foto; la base pedía «bajito»)
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): 12 paradas, una por frase, ningún corte (la base pedía «cámara entra por un objeto»: aquí es viaje de lado); persigue las notas de la canción de una trinchera a la otra y la pelota sobre el campo
+El primer segundo (qué se ve y qué se mueve): de cerca, la tijera se abre y se cierra sobre el pelo naranja, caen mechones, gira el poste de barbería y la cámara se aleja
+Portada (escena y titular): el objeto clave (0,3 s): la tijera del alemán en la cabeza del inglés · «¿TE CORTÓ EL PELO» / «EL ENEMIGO?»
+Texto de la publicación: cifra (ver texto.txt)
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: nuevo · Pruebas: desarrollo, clip_entra, portada_titular, camara
+Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · ★ Cómo se desarrolla: lista de 3 · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · ★ Cámara: persigue lo que cruza · Fotos + clips reales: 0-1 · ★ Cómo entra lo real: televisor · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · ★ Titular de portada: solo pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: nuevo
+Lo que se repitió de los ganadores (y de cuál): lista de 3 con números a la vista y remate con un nombre (009), corte con capas (071), política contada con humor (075), contador y calendario que corren
+Lo nuevo que se probó en este video:
+- Cómo se desarrolla: dos versiones → lista de 3 · solo 2 usos y uno es el 009, el mejor de la cuenta.
+- Cómo entra lo real: ventana → televisor · solo 2 usos: la foto de 1914 se ve en el televisor de una casa de hoy, en el mismo dibujo.
+- Titular de portada: afirmación + pregunta → solo pregunta (una pregunta repartida en las dos placas).
+- Idea nunca hecha · Cámara: paneo suave → persigue lo que cruza (opción nueva en variables.json): sigue a la canción y a la pelota de un lado al otro.
+Hipótesis (qué espero que pase): la lista de 3 hace quedarse a ver la tercera y el nombre del cabo trae comentarios y compartidos; el tema del día (24/12) ayuda.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 090. La Navidad en que el enemigo te cortaba el pelo · frente occidental (cerca de Ypres, Bélgica), 24 y 25 de diciembre de 1914
+# Fuentes: 1) TIME, «Christmas Truce 1914» (time.com/3643889): unas 100.000 personas, a veces solo 100 pies (30 m) entre trincheras, cantos la noche del 24, trueque de cigarrillos, comida, botones y gorras, un soldado británico al que le corta el pelo su barbero alemán de antes de la guerra, «patadas» a pelotas improvisadas, y la frase que se le atribuye a Hitler.
+# 2) Wikipedia (inglés), «Christmas truce»: velas en las trincheras, los británicos contestan cantando, unos 100.000 soldados, partidos (discutidos) y una lata de carne como pelota, el general Smith-Dorrien prohíbe el trato con el enemigo, orden alemana del 29/12/1914 («se castigará como traición»), Hitler contrario a la tregua.
+# Apoyo: Mental Floss (un compañero mensajero contó lo que dijo Hitler: «algo así no debería ni discutirse en tiempo de guerra»); Universidad de Aberdeen (Thomas Weber); Smithsonian (partidos, cigarros).
+# Ojo: no fue en todo el frente. Lo del fútbol se discute: «cuentan». La frase de Hitler viene de un compañero: «según un compañero» y va contada, no actuada. Nada religioso: canciones y trueque.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El barbero que le corta el pelo a este soldado... es el *enemigo*.
+NARRADOR [confidencial]: Diciembre de mil novecientos catorce. Ingleses y alemanes... a treinta metros.
+NARRADOR [tension]: Y en Navidad, tres cosas cruzan la tierra de nadie... y ninguna es una *bala*.
+NARRADOR [tierno]: La primera, una canción. Los alemanes ponen velas y cantan... y los ingleses *contestan*.
+NARRADOR [burla]: La segunda, los regalos. Cigarros, latas de carne... y hasta los botones del uniforme.
+NARRADOR [asombro]: Ahí, un inglés se encuentra con su barbero de antes de la guerra... era *alemán*.
+NARRADOR [burla]: La tercera, una pelota. Cuentan que hubo partido... y donde no había pelota, con una lata.
+NARRADOR [asombro]: Pararon unos cien mil soldados... y hasta se tomaron *fotos*.
+NARRADOR [indignado]: Los generales se enteran... y lo *prohíben*.
+NARRADOR [misterio]: Pero a un cabo alemán ya le parecía mal. Según un compañero, dijo que eso no se hace en la guerra.
+NARRADOR [cierre]: Se llamaba... Adolf *Hitler*.
+NARRADOR [burla]: Síguenos... y cuida mucho a tu barbero.
+
+== CÓMO SE ARMÓ ==
+1. Historia: #3 de hoy.md del 24/12 (DIA 2026-12-24 VIDEO 3); el gancho pasó de «la noche que paró la guerra» al barbero enemigo, que está en TIME. 2. Voz a medio y 1.00 con 146 palabras: 62,9 s; se recortaron los silencios largos midiendo el audio (voz, tiempos y boca juntos) y quedó en 58,4 s. 3. Mundo nuevo sobre la plantilla «corte» con soldado propio (dos ojos, brazos que apuntan, uniformes). El barbero abre el video, se guarda en la noche del 24 y vuelve el 25. 4. Falló y se arregló en las muestras: el plano general cortaba las dos trincheras; la foto Q 50720 era casi todo cielo y se cambió por la Q 50719; la tijera tapaba la cara; el pino quedaba detrás de un casco; cosas enterradas detrás del subtítulo; la cámara se iba antes de que se oyera «prohíben» y «Hitler». 5. Render con --crf 23 y 4 trabajadores.

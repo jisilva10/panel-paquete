@@ -22,7 +22,7 @@
 
   "transicion":      {"grupo": "B", "nombre": "Transición", "opciones": ["cámara entra por un objeto", "viaje de lado", "iris que se abre", "hoja de papel que pasa", "zoom rápido", "destello"], "retiradas": ["iris que se abre", "hoja de papel que pasa", "destello"], "nota_retiradas": "21/12/2026: con el mundo en corte la cámara nunca corta; estas quedan solo para contar los videos viejos"},
   "cortes":          {"grupo": "B", "nombre": "Cada cuánto cambia la imagen", "opciones": ["tranquilo (4-5 s)", "medio (2-3 s)", "rápido (1-2 s)"]},
-  "camara":          {"grupo": "B", "nombre": "Cámara", "opciones": ["paneo suave", "zooms y sacudidas", "parallax profundo", "siempre en movimiento"]},
+  "camara":          {"grupo": "B", "nombre": "Cámara", "opciones": ["paneo suave", "zooms y sacudidas", "parallax profundo", "siempre en movimiento", "persigue lo que cruza"]},
   "reales":          {"grupo": "B", "nombre": "Fotos + clips reales", "opciones": ["0-1", "2-3", "4-5", "6 o más"]},
   "clip_entra":      {"grupo": "B", "nombre": "Cómo entra lo real", "opciones": ["visor de cámara", "televisor", "ventana", "diario o pantalla", "foto que se levanta", "mezcla"]},
   "texto_pantalla":  {"grupo": "B", "nombre": "Letreros en pantalla", "opciones": ["pocos", "sello o cifra en cada giro", "contador o calendario que corre", "notas a mano"]},
