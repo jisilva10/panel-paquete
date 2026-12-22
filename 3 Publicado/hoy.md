@@ -8,7 +8,7 @@ Candidatas miradas: Centralia (el pueblo que arde por debajo), el robo de Norrma
 - Tema: error de millones. Centralia, Pensilvania, 1962: queman el basurero para limpiar el pueblo, el fuego pasa por un hueco a las minas de carbón; un ingeniero ofrece sacarlo por 175 dólares y no se hace; 42 millones para mudar al pueblo; puede arder 250 años más.
 - Fuentes: 1) Wikipedia «Centralia mine fire»  2) Damn Interesting «The Smoldering Ruins of Centralia». Apoyo: centraliapa.com (los 175 dólares), cronología del DEP de Pensilvania.
 
-## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · Los rehenes que defendieron a su ladrón
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · Los rehenes que defendieron a su ladrón · HECHO (089. Los rehenes que defendieron al ladrón, 8:41)
 - Tema: crimen. Estocolmo, agosto de 1973: un ladrón toma un banco en Norrmalmstorg, pide que le traigan a un preso amigo y se encierran seis días en la bóveda con cuatro empleados; la policía perfora el techo; los rehenes terminan desconfiando más de la policía. De ahí sale «síndrome de Estocolmo».
 - Fuentes: 1) Wikipedia «Norrmalmstorg robbery»  2) History.com «Stockholm syndrome» / TIME. Ojo: la condena de Olofsson cambia según la fuente (terminó absuelto en apelación: verificar); muchos discuten el «síndrome». Nada de lo sexual. En corte: calle, banco, bóveda y el piso de arriba con el taladro.
 

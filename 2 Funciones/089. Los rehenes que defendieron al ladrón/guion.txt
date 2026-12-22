@@ -1,0 +1,18 @@
+# 089. Los rehenes que defendieron al ladrón · banco Kreditbanken, plaza Norrmalmstorg, Estocolmo (Suecia), 23-28 de agosto de 1973
+# Fuentes: 1) AFP en The Local, «Where does the term Stockholm Syndrome really come from» (21/8/2023; mismo texto en eNCA): 3 millones de coronas, el amigo preso llevado al banco, la rehén Kristin Enmark por teléfono con el primer ministro Olof Palme («confío en ellos por completo», «no les tengo miedo a Clark ni al otro, le tengo miedo a la policía»), el gas, los rehenes no quisieron declarar.
+# 2) Wikipedia (inglés), «Norrmalmstorg robbery» y «Stockholm syndrome» (consultadas 22/12/2026): 4 rehenes, la bóveda, el hueco hecho desde el piso de arriba, el gas del 28/8; el psiquiatra Nils Bejerot nunca se reunió ni habló con los rehenes.
+# Apoyo: TIME (David King, 2020: peluca de mujer, maquillaje y lentes); The New World / The New European (2023: no quisieron salir primero para que no mataran a los ladrones; abrazos al salir); All That's Interesting (la chaqueta, la bala de recuerdo, «qué amable» por lo de la pierna; visitas a la cárcel); Fox News (la chaqueta de lana, «Jan y Clark salen primero»).
+# Ojo: el «síndrome» se discute y no es un diagnóstico oficial. No se nombra a nadie. A nadie le dispararon en la pierna. El amigo preso fue absuelto en la apelación: no se le acusa.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La rehén llama al primer ministro... para defender a los *ladrones*.
+NARRADOR [tension]: Estocolmo, mil novecientos setenta y tres. Un hombre con peluca asalta un banco.
+NARRADOR [confidencial]: Pide tres millones... y que le traigan a un amigo preso. Y se lo *traen*.
+NARRADOR [misterio]: Se encierran en la bóveda con cuatro rehenes. Afuera imaginan lo *peor*.
+NARRADOR [confidencial]: Pero adentro, a ella le da frío... y el ladrón le presta una *chaqueta*.
+NARRADOR [burla]: A otro le avisa que le va a disparar, solo en la pierna... y él piensa, qué *amable*.
+NARRADOR [indignado]: Y ella, por teléfono, dice que confía en ellos... que le da miedo la *policía*.
+NARRADOR [tension]: Arriba, la policía taladra el techo... y al sexto día mete *gas*.
+NARRADOR [alarma]: Que salgan primero los rehenes. Dicen que *no*... para que no maten a los ladrones.
+NARRADOR [tierno]: Y se despiden con un *abrazo*.
+NARRADOR [cierre]: Lo llamaron síndrome de Estocolmo... y el experto que lo inventó nunca habló con *ella*.
+NARRADOR [burla]: Síguenos... y cuidado con las chaquetas prestadas.

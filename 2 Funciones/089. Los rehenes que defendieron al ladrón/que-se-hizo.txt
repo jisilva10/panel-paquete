@@ -1,0 +1,89 @@
+QUÉ SE HIZO · 089. Los rehenes que defendieron al ladrón
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 089
+Título: Los rehenes que defendieron al ladrón
+Nombre en el panel: 089. Los rehenes que defendieron al ladrón
+Creado: 2026-12-22
+Hora programada: 2026-12-24 08:41 (jueves) · Instagram, TikTok y YouTube
+Duración (s): 59.3
+Tipo: crimen
+Tema en una frase: Estocolmo, agosto de 1973: un hombre con peluca toma un banco, pide tres millones de coronas y a un amigo preso, y pasa seis días en la bóveda con cuatro rehenes que terminan temiendo más a la policía que a él; de ahí sale «síndrome de Estocolmo», inventado por un experto que nunca habló con ellos.
+Por qué debería enganchar: la rehén llama al primer ministro para defender a quien la encerró, y casi todos conocen el nombre del síndrome pero no la historia.
+Fuentes: 1) AFP en The Local (21/8/2023; mismo texto en eNCA)  2) Wikipedia «Norrmalmstorg robbery» y «Stockholm syndrome». Apoyo: TIME, The New World, All That's Interesting, Fox News. Ojo: el síndrome se discute y no es diagnóstico oficial; el amigo preso fue absuelto en la apelación; nadie se nombra.
+
+== TEXTO ==
+Primera palabra: La (el/la + cosa)
+Gancho (primera frase, literal): «La rehén llama al primer ministro... para defender a los ladrones.»
+Tipo de gancho: contradicción
+Estructura: gancho: ella al teléfono → el cable → el primer ministro → ella y el ladrón (0-3,9) · el banco y el de la peluca (4,1-10,2) · tres millones y el amigo preso (10,3-14,5) · la bóveda y la calle (14,7-20,5) · la chaqueta (20,6-25,3) · solo la pierna (25,5-31,4) · «confío en ellos» (31,5-36,7) · el taladro y el gas (36,9-42,2) · «¡no!» (42,3-46,6) · el abrazo (46,8-49,6) · el experto y el clip real (49,7-54,8) · llamado y mundo entero (54,9-59,3)
+Desarrollo (cómo se cuenta): dos versiones (afuera imaginan lo peor / adentro el ladrón presta la chaqueta; el síndrome / el experto que no habló con ella)
+Giros (cuántos y cuáles): 2 · le teme a la policía y no a los ladrones · los rehenes no quieren salir primero
+Narrador en: tercera persona
+Personajes que hablan: solo narrador (lo que ella y él dijeron va contado, no actuado)
+Cierre (estilo): giro final + «Síguenos»
+Frase de cierre (literal): «Lo llamaron síndrome de Estocolmo... y el experto que lo inventó nunca habló con ella.» + «Síguenos... y cuidado con las chaquetas prestadas.»
+Palabras totales: 153
+Emociones usadas en la voz: asombro, tension, confidencial, misterio, confidencial, burla, indignado, tension, alarma, tierno, cierre, burla
+Ritmo de la voz: medio (con 20 pausas recortadas 0,18 s cada una)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): el Kreditbanken de Estocolmo en CORTE: a la izquierda la plaza (bus, árboles, faroles, patrulleros); abajo el salón y la bóveda con cajas de seguridad; arriba la oficina del experto y el piso desde donde taladran; a la derecha el despacho del primer ministro, unido a la bóveda por un cable rojo bajo tierra; más abajo, el metro.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar (sale 0,75 s antes de cada frase, llega 0,5 s después)
+Personajes dibujados (y a quién se parecen): la rehén (pelo largo castaño), otras dos empleadas y un empleado de corbata; el ladrón con su disfraz (peluca, lentes oscuros, bigote); el amigo de pelo largo y barba; el primer ministro (Olof Palme, nariz grande y pelo peinado); el experto de lentes; policías, dos con máscara de gas como en el video real. Nadie se nombra.
+Fotos reales (cuántas, de dónde, en qué segundo): 0
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · la noche del arresto, AP Archive (SYND 29-8-73, YouTube), por la ventana de la oficina del experto, 49,3-52,9 s, y queda quieto después
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso.mp3 al 32 %, se aparta de la voz
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-corto (0,35 s), carton-pone (tres), metal (cuatro, se cierra la bóveda), papel-aletea (presta), golpe-grave (techo), whoosh-grave (gas)
+Audio original de los clips: bajito (el original viene muy bajo, −38 dB: se subió para que quede de fondo)
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): 12 paradas, una por frase, siempre en movimiento, ningún corte (la base pedía «cámara entra por un objeto» y «paneo suave»: el formato corte manda)
+El primer segundo (qué se ve y qué se mueve): la rehén al teléfono junto al ladrón; la cámara sigue el cable hasta el primer ministro
+Portada (escena y titular): el objeto clave (0,1 s): el teléfono rojo, ella y el ladrón · «LA REHÉN LO DEFENDIÓ» / «¿AL LADRÓN?»
+Texto de la publicación: cifra (ver texto.txt)
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: texto_pantalla
+Historia: Tema: crimen · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 2 · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: siempre en movimiento · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · ★ Letreros en pantalla: notas a mano · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: media (≈32 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: bajito (≈35 %) · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): dos versiones y rehenes con humor (075), corte con capas (071), remate con un dato del «experto» (009)
+Lo nuevo que se probó en este video:
+- Letreros en pantalla: contador o calendario que corre → notas a mano · nunca probado: 12 notas con flecha más cuatro «¡no!», casi una por parada (el primer ministro, agosto de 1973, ¡peluca!, 3 millones de coronas, el amigo preso, 6 días encerrados aquí, ¿seguirán vivos?, al final no le disparó, taladran desde el piso de arriba, día 6, el experto, ella).
+Hipótesis (qué espero que pase): las notas dan algo que leer en cada parada y suben la retención; el nombre famoso del síndrome trae compartidos y comentarios.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 089. Los rehenes que defendieron al ladrón · banco Kreditbanken, plaza Norrmalmstorg, Estocolmo (Suecia), 23-28 de agosto de 1973
+# Fuentes: 1) AFP en The Local, «Where does the term Stockholm Syndrome really come from» (21/8/2023; mismo texto en eNCA): 3 millones de coronas, el amigo preso llevado al banco, la rehén Kristin Enmark por teléfono con el primer ministro Olof Palme («confío en ellos por completo», «no les tengo miedo a Clark ni al otro, le tengo miedo a la policía»), el gas, los rehenes no quisieron declarar.
+# 2) Wikipedia (inglés), «Norrmalmstorg robbery» y «Stockholm syndrome» (consultadas 22/12/2026): 4 rehenes, la bóveda, el hueco hecho desde el piso de arriba, el gas del 28/8; el psiquiatra Nils Bejerot nunca se reunió ni habló con los rehenes.
+# Apoyo: TIME (David King, 2020: peluca de mujer, maquillaje y lentes); The New World / The New European (2023: no quisieron salir primero para que no mataran a los ladrones; abrazos al salir); All That's Interesting (la chaqueta, la bala de recuerdo, «qué amable» por lo de la pierna; visitas a la cárcel); Fox News (la chaqueta de lana, «Jan y Clark salen primero»).
+# Ojo: el «síndrome» se discute y no es un diagnóstico oficial. No se nombra a nadie. A nadie le dispararon en la pierna. El amigo preso fue absuelto en la apelación: no se le acusa.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La rehén llama al primer ministro... para defender a los *ladrones*.
+NARRADOR [tension]: Estocolmo, mil novecientos setenta y tres. Un hombre con peluca asalta un banco.
+NARRADOR [confidencial]: Pide tres millones... y que le traigan a un amigo preso. Y se lo *traen*.
+NARRADOR [misterio]: Se encierran en la bóveda con cuatro rehenes. Afuera imaginan lo *peor*.
+NARRADOR [confidencial]: Pero adentro, a ella le da frío... y el ladrón le presta una *chaqueta*.
+NARRADOR [burla]: A otro le avisa que le va a disparar, solo en la pierna... y él piensa, qué *amable*.
+NARRADOR [indignado]: Y ella, por teléfono, dice que confía en ellos... que le da miedo la *policía*.
+NARRADOR [tension]: Arriba, la policía taladra el techo... y al sexto día mete *gas*.
+NARRADOR [alarma]: Que salgan primero los rehenes. Dicen que *no*... para que no maten a los ladrones.
+NARRADOR [tierno]: Y se despiden con un *abrazo*.
+NARRADOR [cierre]: Lo llamaron síndrome de Estocolmo... y el experto que lo inventó nunca habló con *ella*.
+NARRADOR [burla]: Síguenos... y cuidado con las chaquetas prestadas.
+
+== CÓMO SE ARMÓ ==
+1. Historia: #2 de hoy.md del 24/12 (DIA 2026-12-24 VIDEO 2). 2. Voz a medio y 1.00: 63,2 s; se quitaron 0,18 s del medio de 20 pausas (voz, tiempos y boca juntos) y quedó en 59,3 s. 3. Mundo nuevo sobre la plantilla «corte»; el gancho es un pedazo del día 2 y se vuelve al comienzo cuando la bóveda no se ve (S[1] + 0,45). 4. Falló y se arregló: los tiempos leídos en otra codificación rompían las palabras con tilde; la boca de la plantilla parecía bigote en las mujeres (ahora sonrisa roja); la chaqueta se ponía de canto en el aire; notas sobre caras o cortadas; el reloj detrás del subtítulo; policías sin cabeza arriba; un rehén cortado por el borde. 5. 3 renders (~2 min cada uno, --crf 23, ~44 MB).
