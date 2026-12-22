@@ -27,6 +27,13 @@ if (args.carpeta) {
   args.portada ??= si('portada.jpg');
   args.etiquetas ??= si('etiquetas.json');
   args['texto-archivo'] ??= si('texto.txt');
+  // Desde el 21/12/2026 todo sale en el formato «corte» (JIS: «desde ahora que todos salgan así»): un solo mundo y la cámara que no corta.
+  // Se mira la plantilla de la película (antes de limpiar.py, que la borra). Si es de otro estilo, no se programa.
+  const pel = si('plantilla.html');
+  if (pel) {
+    const s = fs.readFileSync(pel, 'utf8');
+    if (!/const CAMS\s*=/.test(s) || !/function camara\(/.test(s)) { console.error('✗ Este video no está en el formato «corte» (.motor/base/plantilla.html): rehazlo con esa plantilla antes de programar'); process.exit(1); }
+  }
 }
 const enEcuador = (iso) => new Intl.DateTimeFormat('es-EC', { timeZone: 'America/Guayaquil', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(iso));
 

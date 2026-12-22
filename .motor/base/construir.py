@@ -24,13 +24,13 @@ ini = [l['ini'] for l in T['lineas']]   # cuándo empieza cada frase = cuándo l
 
 # (archivo, segundo, volumen) · un whoosh suave en cada viaje de la cámara, y los golpes en sus palabras
 FX = [('papel-despliega', 0.0, .6), ('whoosh-grave', W('hueco') + .2, .45),
-      ('whoosh-corto', ini[1] - .35, .4), ('papel-despliega', ini[1] + .6, .65),
+      ('whoosh-corto', ini[1] - .7, .4), ('papel-despliega', ini[1] + .6, .65),
       ('whoosh-cine', W('baja', 1) - .2, .45), ('metal', W('baja', 2), .35), ('metal', W('baja', 3), .35),
       ('riser', W('rompe') - 1.4, .4), ('golpe-seco', W('rompe'), .8), ('subdrop', W('rompe') + .1, .6),
-      ('whoosh-cine', ini[5] - .3, .5), ('papel-despliega', W('remolino') + .2, .6),
+      ('whoosh-cine', ini[5] - .7, .5), ('papel-despliega', W('remolino') + .2, .6),
       ('carton-cae', W('plataforma', 2), .55), ('pop.wav', W('barcazas'), .4), ('pop.wav', W('barcazas') + .3, .35),
-      ('carton-cae', W('pedazo'), .6), ('whoosh-corto', ini[7] - .35, .45), ('pop.wav', W('vivos'), .5),
-      ('whoosh-corto', ini[8] - .35, .4), ('whoosh-corto', ini[9] - .35, .45), ('papel-aletea', ini[10] - .3, .45),
+      ('carton-cae', W('pedazo'), .6), ('whoosh-corto', ini[7] - .7, .45), ('pop.wav', W('vivos'), .5),
+      ('whoosh-corto', ini[8] - .7, .4), ('whoosh-corto', ini[9] - .7, .45), ('papel-aletea', ini[10] - .7, .45),
       ('whoosh-grave', ini[11] - .1, .4), ('pop.wav', W('nueve') + .1, .4), ('pop.wav', W('nueve') + .4, .35), ('pop.wav', W('nueve') + .7, .35)]
 dura = T['dura']
 clips = {d: len([f for f in os.listdir(os.path.join('clips', d)) if f.endswith('.jpg')])

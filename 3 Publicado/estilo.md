@@ -31,6 +31,7 @@ Es la BASE que usa el laboratorio (`3 Publicado/laboratorio.md` tiene el detalle
 La raíz no se prueba: un solo mundo en corte con la cámara que nunca corta (desde el 21/12/2026), mundo de papel, títeres de papel con borde blanco en palito, boca con la voz, lo real dentro del mundo con la fuente chiquita, tipografías y colores.
 
 ## Lo que JIS dijo al ver los videos
+- 21/12 · video 087 (Poon Lim, primera historia nueva en «corte»): «está súper, me gustó; desde ahora que todos salgan así» → formato obligatorio. Se corrigió la plantilla: caras más cerca, arranque en movimiento, cámara que llega con la frase, notas más grandes, `--crf 21`.
 - 21/12: vio el 064 rehecho como «corte» (un solo dibujo de cielo, lago, tierra, sal y mina; la cámara viaja y se acerca a cada parte; una frase por parada) y dijo «se ve súper, hagamos desde ahora de esa manera» → pasa a la **raíz**: plantilla nueva en `.motor/base`, transiciones «iris», «hoja de papel que pasa» y «destello» retiradas, y «notas a mano» como opción nueva de letreros. Se mide: los videos desde el 082 sin esto contra los nuevos (retención y puntaje).
 - 25/11 · video 1: «la voz se siente lenta: pausas dramáticas sí, pero no tan largas» → ritmo rápido por defecto.
 - 25/11 · video 1: «el letrero de Cartagena no se ve» → se revisan **todos** los fotogramas (uno por segundo) y además **cada cuadro** con `revisar_celeste.py`.

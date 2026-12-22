@@ -45,7 +45,7 @@ def main():
     # Una clave por cada palanca de variables.json (se llenan con laboratorio.py --carpeta y se ajustan a la historia)
     vs = json.load(open(os.path.join(RAIZ, '.motor', 'variables.json'), encoding='utf8'))['variables']
     etiq = {k: '' for k in vs}
-    etiq.update(voz='qwen', modo='', pruebas=[], novedad='', edicion='')
+    etiq.update(voz='qwen', modo='', pruebas=[], novedad='', edicion='corte')
     json.dump(etiq, open(os.path.join(dest, 'etiquetas.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(dest)
 

@@ -58,6 +58,12 @@
      3. LAS PARADAS (CAMS): una por frase. [x, y, ancho visible] en coordenadas del mundo.
      4. LO QUE SE MUEVE (pintar): el estado de cada cosa en el segundo t.
      5. LO REAL (REALES): fotos en fotos/ y clips (fotogramas) en clips/<nombre>/, dentro del mundo.
+   REGLAS DE LAS PARADAS (21/12/2026, tras el 087):
+     - CARAS GRANDES: al menos 3 paradas de cerca a un títere, con ancho visible ≈ 190-260 × su escala (la cara ocupa 1/8 del cuadro o más).
+     - Los 3 primeros segundos se mueven: abre cerca de alguien o de algo que pasa, y de ahí se aleja. Nunca un plano quieto.
+     - La cámara sale 0,75 s ANTES de la frase y llega 0,5 s después (ANTES / DESPUES): cuando la voz dice «Abajo…», ya se ve abajo.
+     - Ninguna zona grande vacía: cada parada tiene algo que mirar arriba y abajo. Detrás de los subtítulos (y≈1600 de 1920), dibujo tranquilo.
+     - Notas ≈ 5 % del ancho visible. Si la voz dice un número (11 barcazas), se dibuja ese número.
    No se toca: utilidades, títeres, subtítulos, grano, reloj de Hyperframes.
    ===================================================================================== */
 const T = __TIEMPOS__;
@@ -107,7 +113,7 @@ const titere = (o, x, y, sc, flip, id) => { const b = cuerpo(o); return `<g ${id
 const BOCAS = {};
 function bocas(t, quien, id) { const v = boca(t, quien); (BOCAS[id] ||= [...document.querySelectorAll(".mo-" + id)]).forEach((m) => m.setAttribute("ry", f1(0.9 + 4.6 * v))); }
 
-// nota escrita a mano con su flecha (como en los libros de cortes); fs ≈ 4 % del ancho visible de la parada
+// nota escrita a mano con su flecha (como en los libros de cortes); fs ≈ 5 % del ancho visible de la parada
 function nota(id, x, y, ax, ay, txt, fs) { const mx = (x + ax) / 2 + (ay - y) * 0.15, my = (y + ay) / 2; return `<g id="${id}" opacity="0"><path d="M${x + fs * 0.2} ${y + fs * 0.25}Q${f1(mx)} ${f1(my)} ${ax} ${ay}" fill="none" stroke="${INK}" stroke-width="${f1(fs * 0.06)}" stroke-linecap="round"/><circle cx="${ax}" cy="${ay}" r="${f1(fs * 0.12)}" fill="${INK}"/><text x="${x}" y="${y}" font-family="Caveat" font-size="${fs}" fill="${INK}" stroke="#f6eedb" stroke-width="${f1(fs * 0.22)}" paint-order="stroke" stroke-linejoin="round">${txt}</text></g>`; }
 
 // ================= LO REAL: fotos y clips dentro del mundo, con la fuente chiquita =================
@@ -117,10 +123,10 @@ const IMG = {}; Object.entries(FOTOS).forEach(([k, src]) => { const im = new Ima
 const CUADROS = {}; Object.entries(CLIPS).forEach(([k, n]) => { CUADROS[k] = []; for (let i = 1; i <= n; i++) { const im = new Image(); im.src = `clips/${k}/${String(i).padStart(3, "0")}.jpg`; CUADROS[k].push(im); } });
 // una hoja de papel con lo real adentro; w×h del hueco; la fuente va abajo, chiquita
 function hojaReal(id, w, h, pie, fuente) {
-  return `<g id="${id}" opacity="0"><g transform="rotate(-3)"><rect x="${-w / 2 - 9}" y="${-h - 40}" width="${w + 18}" height="${h + 40}" fill="#fbf7ee" stroke="${INK}" stroke-width="1.4"/>` +
+  return `<g id="${id}" opacity="0"><g transform="rotate(-3) translate(0 ${f1(-h * 0.3)})"><rect x="${-w / 2 - 9}" y="${-h - 40}" width="${w + 18}" height="${f1(h * 1.3 + 40)}" fill="#fbf7ee" stroke="${INK}" stroke-width="1.4"/>` +
     `<rect x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#sep)"/><rect id="${id}-vacio" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#hatch)"/>` +
     `<image id="${id}-img" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>` +
-    `<text x="${-w / 2}" y="-15" font-family="Caveat" font-size="${f1(h * 0.13)}" fill="${INK}">${pie}</text><text x="${w / 2}" y="-15" text-anchor="end" font-family="Lilita" font-size="${f1(h * 0.075)}" fill="${INK}" opacity=".7">${fuente}</text>` +
+    `<text x="${-w / 2}" y="${f1(h * 0.13 - 24)}" font-family="Caveat" font-size="${f1(h * 0.16)}" fill="${INK}">${pie}</text><text x="${-w / 2}" y="${f1(h * 0.25 - 22)}" font-family="Lilita" font-size="${f1(h * 0.085)}" fill="${INK}" opacity=".7">${fuente}</text>` +
     `<rect x="-22" y="${-h - 48}" width="44" height="14" fill="#dccb9e" opacity=".9" transform="rotate(3)"/></g></g>`;
 }
 function ponerFoto(id, k) { const im = IMG[k]; const ok = im && im.complete && im.naturalWidth > 0; const el = $(id + "-img"); if (ok && !el.getAttribute("href")) el.setAttribute("href", im.src); $(id + "-vacio").setAttribute("opacity", ok ? 0 : 1); }
@@ -157,9 +163,12 @@ function avioneta() {
   return `<path d="M-120 -6 L-130 -50 L-110 -48 L-86 -16Z" fill="#efe8d8" stroke="${INK}" stroke-width="1.6"/><path d="M-128 -42 L-112 -40 L-108 -30 L-124 -32Z" fill="#b8452e"/>` +
     `<path d="M-122 -6 Q-118 -17 -95 -18 L40 -27 Q86 -29 106 -14 Q119 -6 113 4 Q80 15 20 15 L-95 6 Q-120 4 -122 -6Z" fill="#f4efe2" stroke="${INK}" stroke-width="1.8"/>` +
     `<path d="M-110 -1 L104 -5 L108 1 L-108 4Z" fill="#b8452e"/><path d="M-95 6 L20 15 Q80 15 113 4 L110 8 Q80 19 20 19 L-95 9Z" fill="#cfc6b2"/>` +
-    `<rect x="12" y="-22" width="52" height="25" rx="6" fill="#cfe0e2"/><clipPath id="win"><rect x="12" y="-22" width="52" height="25" rx="6"/></clipPath><g clip-path="url(#win)">${titere({ id: "susan", shirt: "#5d86b8", skin: "#efc19c", hair: MELENA, stick: 0 }, 38, 30, 0.56, false)}</g><rect x="12" y="-22" width="52" height="25" rx="6" fill="none" stroke="${INK}" stroke-width="2"/>` +
+    `<rect x="12" y="-22" width="52" height="25" rx="6" fill="#cfe0e2"/><clipPath id="win"><rect x="12" y="-22" width="52" height="25" rx="6"/></clipPath><g clip-path="url(#win)">${titere({ id: "susan", shirt: "#5d86b8", skin: "#efc19c", hair: MELENA, stick: 0 }, 38, 39, 0.56, false)}</g><rect x="12" y="-22" width="52" height="25" rx="6" fill="none" stroke="${INK}" stroke-width="2"/>` +
     `<path d="M-30 -31 L72 -31 L74 -25 L-32 -25Z" fill="#ddd4bf" stroke="${INK}" stroke-width="1.5"/><path d="M-18 -25 L0 12" stroke="${INK}" stroke-width="2"/><circle cx="2" cy="22" r="7" fill="#3a3a3a"/><circle cx="-62" cy="14" r="5" fill="#3a3a3a"/><rect x="113" y="-22" width="4" height="40" rx="2" fill="#555" opacity=".7"/>`;
 }
+
+// 11 barcazas, como dice la voz; vuelven a flotar 9
+const BX = [706, 750, 794, 838, 882, 1120, 1166, 1212, 1258, 1304, 1350], BX2 = [720, 775, 830, 885, 940, 1080, 1135, 1190, 1245], BE = 0.45;
 
 function build() {
   let h = "";
@@ -170,7 +179,7 @@ function build() {
   { const p = [[-700, 1000]]; for (let x = -700; x <= 2700; x += 60) p.push([x, 975 - Math.abs(Math.sin(x * 0.013)) * 26 - Math.abs(Math.sin(x * 0.031)) * 12]); p.push([2700, 1000]); h += `<path d="${rough(p, true, 3, 40)}" fill="#b8bfa2"/>`; }
   // orilla, letrero, casa de la isla y castillete del pozo
   h += roble(40, 1002, 1.15) + roble(200, 1002, 0.95) + roble(330, 1002, 1.05) + roble(2100, 932, 1.1) + roble(2260, 932, 0.9);
-  h += `<g transform="translate(468 1000)"><rect x="-5" y="-110" width="10" height="110" fill="#6a4a30" stroke="${INK}" stroke-width="1.5"/><path d="${rough([[-95, -160], [95, -160], [95, -96], [-95, -96]], true, 1.6, 24)}" fill="#efe3c4" stroke="${INK}" stroke-width="2.2"/><text x="0" y="-130" text-anchor="middle" font-family="Rye" font-size="30" fill="${INK}">LUISIANA</text><text x="0" y="-104" text-anchor="middle" font-family="Rye" font-size="20" fill="#b23a2a">1980</text></g>`;
+  h += `<g transform="translate(400 1000)"><rect x="-5" y="-110" width="10" height="110" fill="#6a4a30" stroke="${INK}" stroke-width="1.5"/><path d="${rough([[-95, -160], [95, -160], [95, -96], [-95, -96]], true, 1.6, 24)}" fill="#efe3c4" stroke="${INK}" stroke-width="2.2"/><text x="0" y="-130" text-anchor="middle" font-family="Rye" font-size="30" fill="${INK}">LUISIANA</text><text x="0" y="-104" text-anchor="middle" font-family="Rye" font-size="20" fill="#b23a2a">1980</text></g>`;
   h += `<g transform="translate(1950 930)">` + P([[-112, 0], [-112, -82], [112, -82], [112, 0]], "#efe6d2", 2, 1.5, 30) + `<path d="M45 -80 H110 V-2 H45Z" fill="#cbbd9f" opacity=".55"/>` + P([[-128, -82], [0, -130], [128, -82]], "#7b5a44", 2, 1.5, 30) + [-92, -62, -32, -2, 28, 58, 88].map((x) => `<rect x="${x}" y="-78" width="7" height="76" fill="#fbf6ea" stroke="${INK}" stroke-width="1"/>`).join("") + [-78, -48, 14, 44, 74].map((x) => `<rect x="${x}" y="-60" width="13" height="20" fill="#5b6e74"/>`).join("") + `<path d="M-112 -42 H112" stroke="${INK}" stroke-width="1.6"/></g>`;
   h += `<path d="M1680 932 L1706 795 M1752 932 L1726 795 M1685 905 L1745 865 M1692 865 L1740 830 M1745 905 L1688 865" stroke="${INK}" stroke-width="4" fill="none"/><circle cx="1716" cy="795" r="17" fill="#efe3c4" stroke="${INK}" stroke-width="3"/><circle cx="1716" cy="795" r="4" fill="${INK}"/>`;
   // la tierra en corte: capas, puntos, pasto, la sal con vetas
@@ -209,7 +218,7 @@ function build() {
   h += `<path id="lake" d="" fill="url(#wat)"/><path id="lakeT" d="" stroke="#e3eeea" stroke-width="3" fill="none"/>`;
   h += `<g id="fall" opacity="0"><path id="fallF" d="" fill="none" stroke="#6f9aa3" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path id="fallL" d="" fill="none" stroke="#eef5f2" stroke-width="3" stroke-dasharray="18 22" stroke-linecap="round"/></g>`;
   h += `<g id="vort" opacity="0">${[150, 108, 68, 34].map((r, i) => `<ellipse cx="0" cy="${i * 4}" rx="${r}" ry="${r * 0.2}" fill="none" stroke="#eef5f2" stroke-width="${3.4 - i * 0.5}" stroke-dasharray="${r * 0.7} ${r * 0.35}"/>`).join("")}</g>`;
-  h += `<g id="rig">${plataforma()}</g>` + [0, 1, 2, 3, 4].map((i) => `<g id="bg${i}">${barcaza()}</g>`).join("") + `<g id="tug">${remolcador()}</g>`;
+  h += `<g id="rig">${plataforma()}</g>` + BX.map((_, i) => `<g id="bg${i}">${barcaza()}</g>`).join("") + `<g id="tug">${remolcador()}</g>`;
   h += `<g id="boat">${titere({ id: "fi", shirt: "#b8452e", pants: "#4b5a6a", hat: GORRA, stick: 0 }, -6, 2, 0.55, false)}<path d="M6 -26 L70 -84" stroke="#5a4030" stroke-width="2.4"/><path d="M70 -84 Q74 -40 78 4" stroke="#3a2a20" stroke-width=".9" fill="none"/>` + P([[-46, -8], [46, -8], [38, 10], [-40, 10]], "#aab6ba", 1.8, 1, 20) + `<path d="M0 -8 H46 L38 10 H0Z" fill="#7f8c91" opacity=".5"/></g>`;
   h += `<path id="lakeF" d="" fill="#6f969e" opacity=".42"/>`;                                                  // agua delante: lo hundido se ve bajo el agua
   h += `<g id="chunk"><path d="M1482 1001 L1600 ${f1(surf(1600))} L1560 1110 L1490 1090Z" fill="#b99558" stroke="${INK}" stroke-width="2"/><path d="M1482 1003 L1600 ${f1(surf(1600) + 2)}" stroke="#7f8a55" stroke-width="7"/>${roble(1530, surf(1530), 0.7)}</g>`;
@@ -219,9 +228,9 @@ function build() {
   h += `<g id="out" opacity="0">${[0, 1, 2].map((i) => titere(minero(i), 0, 0, 0.82, false, "ot" + i)).join("")}</g>`;
   h += `<g id="plane">${avioneta()}</g>`;
   // notas a mano (pocas: una cifra que ayuda a entender)
-  h += nota("c0", 560, 1260, 820, 1070, "3 metros de agua", 72) + nota("c1", 280, 2260, 890, 2390, "una mina de sal", 72);
-  h += nota("c2", 1040, 2200, 1003, 2336, "400 metros bajo el lago", 36) + nota("c3", 1300, 2555, 1480, 2440, "mineros trabajando", 34);
-  h += nota("c4", 900, 860, 1180, 985, "11 barcazas y un remolcador", 46) + nota("c5", 560, 1330, 968, 1250, "cascada de 50 metros", 40) + nota("c6", 1040, 820, 1120, 980, "9 volvieron a flotar", 74);
+  h += nota("c0", 560, 1260, 820, 1070, "3 metros de agua", 100) + nota("c1", 180, 2240, 880, 2390, "una mina de sal", 100);
+  h += nota("c2", 1040, 2200, 1003, 2336, "400 metros bajo el lago", 44) + nota("c3", 1395, 2300, 1490, 2372, "mineros trabajando", 24);
+  h += nota("c4", 740, 850, 1180, 985, "11 barcazas y un remolcador", 62) + nota("c5", 560, 1330, 968, 1250, "cascada de 50 metros", 46) + nota("c6", 700, 800, 1120, 980, "9 volvieron a flotar", 100);
   return h;
 }
 
@@ -232,7 +241,7 @@ function momentos() {
   M.plataforma = W("plataforma", 2); M.barcazas = W("barcazas"); M.remolcador = W("remolcador"); M.pedazo = W("pedazo");
   M.corren = W("corren"); M.cascada = W("cascada"); M.nueve = W("nueve"); M.mineros = W("mineros", 1); M.once = W("once");
   M.b1 = W("baja", 1); M.b2 = W("baja", 2); M.b3 = W("baja", 3);
-  M.notas = [[M.hueco + 0.3, S[1] + 0.3], [M.hueco + 0.5, S[1] + 0.3], [S[3] + 0.4, S[4] - 0.1], [M.mineros + 0.2, S[4] - 0.1], [M.barcazas, S[7] - 0.2], [M.cascada - 0.2, S[9] + 0.2], [M.nueve + 0.6, FIN]];
+  M.notas = [[M.hueco + 0.3, S[1] + 0.3], [M.hueco + 0.5, S[1] + 0.3], [S[3] + 0.4, M.mineros - 0.4], [M.mineros + 0.2, S[4] - 0.1], [M.barcazas, S[7] - 0.2], [M.cascada - 0.2, S[9] + 0.2], [M.nueve + 0.6, FIN]];
 }
 const level = (t) => { const dr = eIO(pr(t, S[5] + 0.4, S[8] + 1.2)), re = eIO(pr(t, S[11] - 0.8, S[11] + 2.4)); return lerp(lerp(1000, 1114, dr), 1000, re); };
 const dip = (t) => 130 * eOut(pr(t, M.rompe + 0.6, S[6]));
@@ -243,13 +252,13 @@ const px = (t) => -260 + Math.max(0, t - (S[8] + 0.3)) * 60;
 const py = (t) => 380 + Math.sin(t * 1.3) * 5;
 
 // ================= 3. LAS PARADAS: una por frase =================
-// [x, y, ancho visible]. Entre una y otra la cámara viaja 1,5 s (sin cortes); dentro de una parada se acerca un 5 %.
+// [x, y, ancho visible]. Entre una y otra la cámara viaja 1,25 s (sin cortes); dentro de una parada se acerca un 5 %.
 const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp(Math.log(A[2]), Math.log(B[2]), k))];
 const CAMS = [
-  (t) => L3([740, 1010, 720], [1060, 1720, 2250], eIO(pr(t, M.entero - 0.2, M.hueco + 1))),        // el lago → se abre al corte entero
+  (t) => L3(L3([612, 968, 165], [700, 1010, 800], eIO(pr(t, 0.3, 2.6))), [1060, 1720, 2250], eIO(pr(t, M.entero - 0.2, M.hueco + 1))), // cerca del pescador → el lago → el corte entero
   (t) => [1070, 900, 660],                                                                         // la plataforma y la foto
   (t) => [1000, tip(t) - 110, 600],                                                                // baja con la punta del taladro
-  (t) => [1330, 2380, 900],                                                                        // la mina
+  (t) => L3([1330, 2380, 900], [1525, 2415, 300], eIO(pr(t, M.mineros - 0.6, M.mineros + 0.5))),   // la mina → las caras de los mineros
   (t) => [1000, 2330, 520],                                                                        // el techo: el golpe
   (t) => L3([1000, 2240, 860], [1000, 1110, 1100], eIO(pr(t, S[5] + 0.5, M.remolino + 0.2))),      // sube con el agua al remolino
   (t) => [1070, 1050, 1320],                                                                       // el lago se lo traga todo
@@ -259,11 +268,13 @@ const CAMS = [
   (t) => [px(t) + 40, py(t) - 8, 138],                                                             // entra por la ventana
   (t) => L3([px(t) + 40, py(t), 620], [1060, 1720, 2250], eIO(pr(t, S[11] - 0.1, S[11] + 2.4))),   // se aleja: el mundo entero
 ];
+const ANTES = 0.75, DESPUES = 0.5;   // sale antes de la frase y llega con ella
 function camara(t) {
-  let i = 0; for (let j = 0; j < S.length; j++) if (t >= S[j] - 0.35) i = j;
+  let i = 0; for (let j = 0; j < S.length; j++) if (t >= S[j] - ANTES) i = j;
   const nx = i + 1 < S.length ? S[i + 1] : FIN; const cur = CAMS[i](t); cur[2] *= 1 - 0.05 * pr(t, S[i], nx);
   if (i === 0) return cur;
-  const k = eIO(pr(t, S[i] - 0.35, S[i] + 1.15)); return k >= 1 ? cur : L3(CAMS[i - 1](t), cur, k);
+  const k = eIO(pr(t, S[i] - ANTES, S[i] + DESPUES)); if (k >= 1) return cur;
+  const pv = CAMS[i - 1](t); pv[2] *= 1 - 0.05 * pr(t, S[i - 1], S[i]); return L3(pv, cur, k);
 }
 
 // ================= subtítulos: hasta 3 palabras, la que suena en amarillo (no tocar) =================
@@ -286,7 +297,6 @@ function subs(t) {
 // ================= 4. LO QUE SE MUEVE: pintar un fotograma =================
 const tr = (el, x, y, r = 0, s = 1, sy) => el.setAttribute("transform", `translate(${f1(x)} ${f1(y)}) rotate(${f1(r)}) scale(${s} ${sy ?? s})`);
 const op = (el, v) => el.setAttribute("opacity", f1(cl(v) * 100) / 100);
-const BX = [725, 835, 1175, 1295, 1395], BX2 = [700, 840, 1150, 1290, 1380];
 let E = {};
 function pintar(t) {
   const [cx, cy, vw] = camara(t); const s = 1080 / vw; let ox = 0, oy = 0;
@@ -308,7 +318,7 @@ function pintar(t) {
     op(E.hw, pr(t, M.rompe + 0.2, M.rompe + 0.8));
   } else { E.hole.setAttribute("d", ""); op(E.hw, 0); }
   // la mina se llena (lo lejos del hueco, más tarde: los mineros alcanzan a salir)
-  ROOMS_A.forEach(([x, y, w, hh], i) => { const dl = Math.abs(x + w / 2 - 1000) * 0.012, f = eIO(pr(t, M.rompe + 0.5 + dl, M.rompe + 10 + dl)); E.wa[i].setAttribute("y", f1(y + hh - hh * f)); E.wa[i].setAttribute("height", f1(hh * f)); });
+  ROOMS_A.forEach(([x, y, w, hh], i) => { const dl = Math.abs(x + w / 2 - 1000) * 0.021, f = eIO(pr(t, M.rompe + 0.5 + dl, M.rompe + 10 + dl)); E.wa[i].setAttribute("y", f1(y + hh - hh * f)); E.wa[i].setAttribute("height", f1(hh * f)); });
   ROOMS_B.forEach(([x, y, w, hh], i) => { const dl = 4 + Math.abs(x + w / 2 - 1000) * 0.01, f = eIO(pr(t, M.rompe + 0.5 + dl, M.rompe + 11 + dl)); E.wb[i].setAttribute("y", f1(y + hh - hh * f)); E.wb[i].setAttribute("height", f1(hh * f)); });
   // el remolino
   tr(E.vort, 1000, L + 2, 0, 0.6 + 0.4 * eOut(pr(t, M.remolino - 0.3, M.remolino + 0.6))); op(E.vort, pr(t, M.remolino - 0.4, M.remolino + 0.3) * (1 - pr(t, S[8] + 1, S[8] + 2)));
@@ -316,8 +326,9 @@ function pintar(t) {
   // la plataforma, las barcazas y el remolcador se van por el hueco; después nueve barcazas vuelven a flotar
   const kr = eIO(pr(t, M.plataforma - 0.2, M.plataforma + 1.6)); tr(E.rig, 1000, L + kr * 70, -kr * 30, 1 - kr * 0.85); op(E.rig, 1 - pr(t, M.plataforma + 1.1, M.plataforma + 1.7));
   E.bg.forEach((g, i) => {
-    if (t < M.nueve - 0.3) { const k = eIO(pr(t, M.barcazas + i * 0.16, M.barcazas + 1.6 + i * 0.16)), pull = eIO(pr(t, S[5] + 0.6, M.barcazas)) * 0.25; const x = lerp(lerp(BX[i], 1000, pull), 1000, k); tr(g, x, Math.min(L, bedT(x, t) - 8) + k * 60 + Math.sin(t * 2 + i) * 1.5, (i < 2 ? 1 : -1) * k * 35, 1 - k * 0.85); op(g, 1 - pr(k, 0.75, 1)); }
-    else { const k = eBack(pr(t, M.nueve + i * 0.22, M.nueve + 0.9 + i * 0.22)); tr(g, BX2[i], L + (1 - k) * 60 + Math.sin(t * 2 + i) * 2, (1 - k) * 20, 1); op(g, pr(t, M.nueve + i * 0.22, M.nueve + 0.3 + i * 0.22)); }
+    if (t < M.nueve - 0.3) { const k = eIO(pr(t, M.barcazas + i * 0.07, M.barcazas + 1.6 + i * 0.07)), pull = eIO(pr(t, S[5] + 0.6, M.barcazas)) * 0.25; const x = lerp(lerp(BX[i], 1000, pull), 1000, k); tr(g, x, Math.min(L, bedT(x, t) - 8) + k * 60 + Math.sin(t * 2 + i) * 1.5, (i < 5 ? 1 : -1) * k * 35, BE * (1 - k * 0.85)); op(g, 1 - pr(k, 0.75, 1)); }
+    else if (i >= BX2.length) op(g, 0);
+    else { const k = eBack(pr(t, M.nueve + i * 0.12, M.nueve + 0.9 + i * 0.12)); tr(g, BX2[i], L + (1 - k) * 60 + Math.sin(t * 2 + i) * 2, (1 - k) * 20, BE); op(g, pr(t, M.nueve + i * 0.12, M.nueve + 0.3 + i * 0.12)); }
   });
   const kt = eIO(pr(t, M.remolcador, M.remolcador + 1.4)); tr(E.tug, lerp(1430, 1000, kt), Math.min(L, bedT(lerp(1430, 1000, kt), t) - 6) + kt * 60, kt * 30, 1 - kt * 0.85); op(E.tug, (1 - pr(kt, 0.75, 1)) * (t < M.nueve ? 1 : 0));
   const bb = bed0(605), by = Math.min(L, bb - 6); tr(E.boat, 605, by + Math.sin(t * 2.2) * 1.6, 7 * pr(L, bb - 14, bb - 4) + Math.sin(t * 1.7) * 1.5);
@@ -347,7 +358,7 @@ function pintar(t) {
 $("world").innerHTML = build();
 momentos();
 ["cam", "hole", "hw", "hwf", "hwl", "drill", "bit", "lake", "lakeT", "lakeF", "fall", "fallF", "fallL", "vort", "rig", "tug", "boat", "chunk", "foto1", "clip1", "out", "plane", "cage", "cageH", "cab"].forEach((k) => (E[k] = $(k)));
-E.bg = [0, 1, 2, 3, 4].map((i) => $("bg" + i)); E.mn = [0, 1, 2].map((i) => $("mn" + i)); E.ot = [0, 1, 2].map((i) => $("ot" + i));
+E.bg = BX.map((_, i) => $("bg" + i)); E.mn = [0, 1, 2].map((i) => $("mn" + i)); E.ot = [0, 1, 2].map((i) => $("ot" + i));
 E.wa = ROOMS_A.map((_, i) => $("wa" + i)); E.wb = ROOMS_B.map((_, i) => $("wb" + i)); E.vortE = [...E.vort.children]; E.notas = M.notas.map((_, i) => $("c" + i));
 window.__timelines = window.__timelines || {};
 const tl = gsap.timeline({ paused: true }); const rel = { t: 0 }; window.__ultimoT = 0;
