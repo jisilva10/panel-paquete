@@ -12,7 +12,7 @@ Candidatas miradas: Clint Eastwood (murió el 22/12), el robo de Baker Street, P
 - Tema: golpe/estafa. Londres, septiembre de 1971: una banda cava un túnel desde una tienda de cuero hasta la bóveda de Lloyds en Baker Street; un vecino los oye por la radio, los graba, y la policía no le cree. Se presta perfecto al corte (radio arriba, tienda, túnel, bóveda).
 - Fuentes: 1) Wikipedia «Baker Street robbery»  2) History.co.uk «The Baker Street Robbery». Apoyo: Camden New Journal. Ojo: el botín varía mucho según la fuente; nada de la teoría de las fotos de la realeza.
 
-## #3 · VIDEO 3 · franja mañana (7-10, cerca de las 8:30) · La tapita que hizo millonarias a cientos de miles de personas por error
+## #3 · VIDEO 3 · franja mañana (7-10, cerca de las 8:30) · La tapita que hizo millonarias a cientos de miles de personas por error · HECHO (093. La tapita que hizo millonario a medio país, 08:27)
 - Tema: error de millones. Filipinas, 25/5/1992: Pepsi anuncia el 349 como número ganador de un millón de pesos, y había cientos de miles de tapas con ese número. Protestas, camiones quemados y al menos cinco muertos; en 2006 el Supremo dejó libre a Pepsi.
 - Fuentes: 1) Wikipedia «Pepsi Number Fever»  2) Bloomberg «Number Fever» (2020). Apoyo: Philstar 2006, TIME, Christian Science Monitor. Con respeto por los muertos.
 
