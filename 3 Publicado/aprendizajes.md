@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-23 (día 31 · lo escribió la tarea 1, que hace el video 1 del 25/12)
+- 80 piezas con 48 h (entran 076 a 080: 0,78 · 0,44 · 0,57 · 0,78 · 0,73). Arriba siguen 009 Midgley 0,96, 071 Guatavita 0,94 y 075 Sealand 0,88; abajo 054 y 072 (0,03).
+- Tres de las cinco nuevas quedan entre las 17 primeras y las cinco tienen más de 700 vistas en IG: la caída de reparto de 067-070 no siguió. 079 (el aeropuerto de mentira) tiene la mejor retención de las nuevas: 55 %.
+- El gancho «contradicción» se sostiene en 0,67 ya con 7 videos y golpe/estafa en 0,67 con 12. Primera palabra «pregunta» 0,61 con 10.
+- Todavía no hay ningún «corte» con 48 h: el 087 sale hoy a las 19:00.
+- El video de hoy (Clint Eastwood, que murió el 22/12) prueba el **texto de la publicación en pregunta** (0,30 con 5: va abajo; si vuelve a caer, se descarta).
+
 ## 2026-12-22 (día 30 · lo escribió la tarea 1, que hace el video 1 del 24/12)
 - 75 piezas con 48 h (entran 073 los tanques de aceite 0,43, 074 la escuela de la risa 0,24 y 075 Sealand 0,89). Arriba: 009 Midgley 0,96, 071 Guatavita 0,93 y **075 Sealand 0,89 (tercera)**; abajo siguen 072 y 054 (0,03).
 - 075 y 071 son las dos únicas de diciembre arriba (IG 1.593 con 52 % de retención, IG 1.762 con 59 %) y se parecen: un **lugar** raro que se entiende de un vistazo. 074 (IG 166, 34 %) y 073 (IG 237, 30 %) piden contexto antes de sorprender. No prueba causa (son dos), pero apunta a elegir historias con un lugar que se pueda dibujar entero, y el formato «corte» ayuda justo en eso.

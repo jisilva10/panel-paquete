@@ -63,8 +63,8 @@ Lo nuevo que se probó en este video:
 Hipótesis (qué espero que pase): si los compartidos suben frente a 075-077 sin bajar la retención, el problema de los dos anteriores era que el llamado iba pegado y no la idea de compartir.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
-48 h · TikTok: ___  Instagram: ___  YouTube: ___
-Retención IG: ___
+48 h · TikTok: —  Instagram: 1.365  YouTube: 916
+Retención IG: 35 %  · puntaje 0.571 (puesto 34 de 80)
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==

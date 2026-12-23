@@ -1,0 +1,17 @@
+# 091. El soldado que cayó al mar antes de ser leyenda · Clint Eastwood, Point Reyes (California), 30 de septiembre de 1951
+# Fuentes: 1) Independent Journal (Marin), 1/10/1951, y nota de 2018 sobre la búsqueda del avión, reproducidas en The Clint Eastwood Archive (22/4/2018): 21 años, volvía de ver a sus padres en Seattle, vuelo gratis con uniforme, avión de la Marina, dos balsas, las olas lo tiraron y lo devolvían mar adentro, llegó gateando a la estación de radio RCA, el operador Earl Foster: «casi no podía hablar».
+# 2) Aviation Wings (9/7/2025, con The Mercury News): mismo relato y lo que Eastwood contó en 2015: «se fue la radio, se acabó el oxígeno y al final nos quedamos sin gasolina», y que años después supo que era zona de cría de tiburones blancos.
+# Apoyo: Wikipedia «Clint Eastwood» (Point Reyes; «Sully», 2016, la dirigió él). Muerte: Variety, NPR, Deadline y ABC7, 22/12/2026 (martes), 96 años, en Carmel.
+# Ojo: otros cuentan que nadó 2 millas; aquí, lo que dijo el diario del día siguiente. No se inventa ninguna frase suya.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Quién diría que este soldado que se hunde... iba a ser una *leyenda* del cine?
+NARRADOR [confidencial]: Es mil novecientos cincuenta y uno. Se llama Clint Eastwood... y no lo conoce *nadie*.
+NARRADOR [burla]: Vuelve gratis en un avión de la Marina... y cree que es un *paseo*.
+NARRADOR [tension]: Pero falla la radio, se acaba el oxígeno... y frente a California, se acaba la *gasolina*.
+NARRADOR [asombro]: El piloto posa el avión sobre el mar... y se les *hunde*.
+NARRADOR [tension]: Cada uno rema en su balsa... hasta que las olas tiran a Clint al agua.
+NARRADOR [indignado]: Cree que ya llega a la playa... pero cada vez, el mar se lo vuelve a *llevar*.
+NARRADOR [misterio]: Y lo peor lo supo años después. Ahí abajo se crían tiburones *blancos*.
+NARRADOR [conmovido]: Sale gateando hasta una estación de radio... y el operador contó que casi no podía *hablar*.
+NARRADOR [triste]: Aquel soldado vivió noventa y seis años... y murió este martes.
+NARRADOR [cierre]: Y una de sus últimas películas como director... fue sobre un piloto que aterriza en el *agua*.

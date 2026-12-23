@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-22 03:11
+# Ganadores · 2026-12-23 17:01
 
-75 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
+80 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.962
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.963
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -25,7 +25,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1921-1944, de izquierda a derecha y de día: el LABORATORIO en corte (techo con letrero Rye, estante de frascos, mesa) → la calle (calzada gris, auto negro de los años 20, surtidor rojo con vidrio y globo GAS) → la FÁBRICA de ladrillo con dos chimeneas → el escenario de la conferencia (cartel azul «CONFERENCIA DE PRENSA 1924», mesa con mantel) → la casa de dos pisos (fachada de tablas con dos ventanas; adentro, cocina verde abajo y cuarto morado arriba) → el cielo, que sube hasta la CAPA DE OZONO (franja celeste de papel). Colinas y ciudad lejana en parallax.
 - Portada (escena y titular): el clímax (22.55 s): Midgley sonriendo con los brazos cruzados mientras se echa plomo de la botella en las manos, los dos periodistas con sus cámaras de flash y el cartel CONFERENCIA DE PRENSA 1924; escena subida 60 px; placas «SE ECHÓ PLOMO EN LAS MANOS» (amarilla) y «¿PARA DECIR QUE ERA SEGURO?» (tinta). portada_ms 22550.
 
-### 071. La laguna que vaciaron para sacar El Dorado · puntaje 0.927
+### 071. La laguna que vaciaron para sacar El Dorado · puntaje 0.938
 - Palancas:
   Modo: ganador · Pruebas: clip_entra
   Historia: Tema: latinoamérica · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): uno solo: la laguna en CORTE, como una maqueta (cráter con la tierra cortada a la vista, vetas, pasto de páramo arriba, frailejones a los lados, la pared del fondo del cráter más oscura). Izquierda: el bohío muisca; centro: el cráter; derecha: la casa (colonial de tejas rojas en el siglo XVI, la de madera «CONTRACTORS LTD.» en 1910). El agua sube y baja según la época; el corte de Sepúlveda se abre en el borde derecho y queda; el túnel de 1910 cruza la tierra por debajo.
 - Portada (escena y titular): el gancho (1,2 s): el inglés en el borde con la laguna y el oro del fondo, sin subtítulos (index sin subs + hyperframes snapshot). Placas «VACIARON LA LAGUNA DE EL DORADO» (amarilla) y «Y PERDIERON PLATA» (tinta). portada_ms 1200.
 
-### 075. El país que cabe en una plataforma · puntaje 0.893
+### 075. El país que cabe en una plataforma · puntaje 0.884
 - Palancas:
   Modo: ganador · Pruebas: desarrollo
   Historia: Tema: política · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -69,7 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 042. La guerra que se ganó un balde · puntaje 0.083
+### 042. La guerra que se ganó un balde · puntaje 0.076
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -90,7 +90,7 @@
 - Mundo (lugar de papel): una sola llanura verde de papel (Emilia) con un camino de tierra: de izquierda a derecha, el poeta en Módena (x 0) → la torre Ghirlandina con casitas (600) → la loma con el castillo de Monteveglio (1450) → el campo de Zappolino (1900) → el pozo (2050) → la muralla de Bolonia con su puerta y las dos torres (2900). Colinas lejanas con parallax, nubes y sol de papel.
 - Portada (escena y titular): el objeto clave: el soldado de Módena con el balde en alto junto al pozo (35.4 s, snapshot sin subtítulos); placas «GANARON UNA GUERRA» (amarilla) y «¿Y SE LLEVARON UN BALDE?» (tinta). portada_ms 35400.
 
-### 054. Las palomas que iban a guiar bombas · puntaje 0.03
+### 054. Las palomas que iban a guiar bombas · puntaje 0.028
 - Palancas:
   Modo: explorar · Pruebas: narrador, subtitulos, portada_titular
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: chistoso
@@ -111,7 +111,7 @@
 - Mundo (lugar de papel): una sola franja de Estados Unidos de 1943 a 2024, de izquierda a derecha: el HANGAR gris de tablas (ventana, letrero colgado, escritorio con el papel ARMA SECRETA, la bomba Pelican de papel en su carrito) → el PARQUE con la ciudad de los 40 detrás (árbol, banco, cielo con nubes) → el LABORATORIO crema (estantes con frascos, mesa larga, dos cajas de madera con pantallita, el plano azul en la pared) → la sala de PLANOS azul cuadriculada con la punta de la bomba en corte (tres compartimentos, pantallitas, lente, puerta SALIDA) → la OFICINA verde (bandera, escritorio, teléfono negro) → el ESCENARIO bordó con telones azules y la pantalla grande.
 - Portada (escena y titular): el clímax (32.7 s, sin subtítulos): la punta de la bomba en corte con las tres palomas en sus compartimentos, la tercera triste y su pantallita roja, la puerta SALIDA; placas «¿UNA BOMBA MANEJADA» (amarilla) y «POR PALOMAS?» (tinta): PRUEBA «solo pregunta». portada_ms 32700.
 
-### 072. La guerra que empezó por una oreja · puntaje 0.027
+### 072. La guerra que empezó por una oreja · puntaje 0.025
 - Palancas:
   Modo: ganador · Pruebas: primera_palabra
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -133,24 +133,23 @@
 - Portada (escena y titular): el gancho (2,0 s): Jenkins en el Rebecca con las velas, sin subtítulos (index con SIN_SUBS + hyperframes snapshot). Placas «LE CORTARON UNA OREJA» (amarilla) y «Y EMPEZÓ UNA GUERRA» (tinta). portada_ms 2000.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 6 piezas · mejor «047. La presa que salió vestida de su hija» (0.81) · peor «068. El búho que atacó a 42 vecinos» (0.117)
-- historia absurda: 8 piezas · mejor «061. El hombre que voló en una silla de jardín» (0.419) · peor «072. La guerra que empezó por una oreja» (0.027)
-- persona increíble: 9 piezas · mejor «033. Los cinco misiles que no existían» (0.793) · peor «059. El oso que fue soldado» (0.15)
-- error de millones: 8 piezas · mejor «020. El dedo que costó millones» (0.727) · peor «060. El buque que se hundió en su estreno» (0.127)
-- golpe/estafa: 11 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.871) · peor «067. Los billetes falsos que eran de verdad» (0.367)
-- política: 9 piezas · mejor «075. El país que cabe en una plataforma» (0.893) · peor «017. El hombre que fue presidente 45 minutos» (0.361)
-- crimen: 8 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.72) · peor «041. Los abuelos que vaciaron una bóveda» (0.27)
-- inventos y ciencia: 8 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.962) · peor «054. Las palomas que iban a guiar bombas» (0.03)
-- latinoamérica: 8 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.927) · peor «036. El partido que acabó en guerra» (0.343)
+- noticia/tendencia: 6 piezas · mejor «047. La presa que salió vestida de su hija» (0.798) · peor «068. El búho que atacó a 42 vecinos» (0.109)
+- historia absurda: 8 piezas · mejor «061. El hombre que voló en una silla de jardín» (0.411) · peor «072. La guerra que empezó por una oreja» (0.025)
+- persona increíble: 10 piezas · mejor «033. Los cinco misiles que no existían» (0.789) · peor «059. El oso que fue soldado» (0.141)
+- error de millones: 9 piezas · mejor «076. Los trenes que no cabían en los túneles» (0.781) · peor «060. El buque que se hundió en su estreno» (0.125)
+- golpe/estafa: 12 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.876) · peor «067. Los billetes falsos que eran de verdad» (0.362)
+- política: 9 piezas · mejor «075. El país que cabe en una plataforma» (0.884) · peor «017. El hombre que fue presidente 45 minutos» (0.35)
+- crimen: 9 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.714) · peor «041. Los abuelos que vaciaron una bóveda» (0.253)
+- inventos y ciencia: 8 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.963) · peor «054. Las palomas que iban a guiar bombas» (0.028)
+- latinoamérica: 9 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.938) · peor «036. El partido que acabó en guerra» (0.334)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 085. La isla donde desapareció una emperatriz
+- 082. La película que Marvel mandó destruir
+- 084. El ejército que invadió a su vecino sin querer
+- 083. La mina de oro que no tenía oro
 - 081. El invento que pagaron con dos dólares
-- 080. El abogado que se nombró rey de la Patagonia
-- 079. El banco que compró un aeropuerto de mentira
-- 077. El guardabosques de los siete rayos
-- 076. Los trenes que no cabían en los túneles
-- 078. El ladrón que dormía con 239 obras robadas

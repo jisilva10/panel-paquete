@@ -1,3 +1,26 @@
+# Hoy · 25/12/2026
+
+Las 3 historias del día, de 3 temas distintos (noticia/tendencia · golpe/estafa · error de millones). Tres lugares distintos (California 1951, Londres 1971, Filipinas 1992).
+La armó la tarea 1 el 23/12 a las 17:30 (la PC despertó tarde; el laboratorio le dio DIA 2026-12-25 VIDEO 1). Franjas del laboratorio: video 1 noche (~19:00), video 2 noche tarde (~21:45), video 3 mañana (~8:30).
+Candidatas miradas: Clint Eastwood (murió el 22/12), el robo de Baker Street, Pepsi 349, el ciclón Tracy (Navidad de 1974), el engaño de la Luna de 1835, Harrison Okene (YA SE HIZO: 069), Larry Walters (YA SE HIZO: 061), Hatton Garden (YA SE HIZO: 041), Cybercab y la recuperación de las dos etapas de SpaceX (noticias sin historia detrás).
+
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El soldado que cayó al mar antes de ser leyenda (091)
+- Tema: noticia/tendencia. Clint Eastwood murió el martes 22/12 a los 96. En 1951, con 21 años y soldado raso, el avión de la Marina en que iba gratis cayó al mar frente a Point Reyes; llegó gateando a una estación de radio. 65 años después dirigió «Sully».
+- Fuentes: 1) The Clint Eastwood Archive (reproduce el Independent Journal del 1/10/1951)  2) Aviation Wings (con The Mercury News). Muerte: Variety, NPR, ABC7.
+
+## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · El radioaficionado que oyó un robo en vivo
+- Tema: golpe/estafa. Londres, septiembre de 1971: una banda cava un túnel desde una tienda de cuero hasta la bóveda de Lloyds en Baker Street; un vecino los oye por la radio, los graba, y la policía no le cree. Se presta perfecto al corte (radio arriba, tienda, túnel, bóveda).
+- Fuentes: 1) Wikipedia «Baker Street robbery»  2) History.co.uk «The Baker Street Robbery». Apoyo: Camden New Journal. Ojo: el botín varía mucho según la fuente; nada de la teoría de las fotos de la realeza.
+
+## #3 · VIDEO 3 · franja mañana (7-10, cerca de las 8:30) · La tapita que hizo millonarias a cientos de miles de personas por error
+- Tema: error de millones. Filipinas, 25/5/1992: Pepsi anuncia el 349 como número ganador de un millón de pesos, y había cientos de miles de tapas con ese número. Protestas, camiones quemados y al menos cinco muertos; en 2006 el Supremo dejó libre a Pepsi.
+- Fuentes: 1) Wikipedia «Pepsi Number Fever»  2) Bloomberg «Number Fever» (2020). Apoyo: Philstar 2006, TIME, Christian Science Monitor. Con respeto por los muertos.
+
+## Reservas
+- inventos y ciencia · El diario que encontró vida en la Luna (The Sun, Nueva York, 1835) · Wikipedia «Great Moon Hoax» + Smithsonian / History.
+- historia absurda · El hombre que halló una ciudad detrás de su pared (Derinkuyu, Turquía, 1963) · Wikipedia + BBC Travel.
+
+---
 # Hoy · 24/12/2026
 
 Las 3 historias del día, de 3 temas distintos (error de millones · crimen · historia absurda). Tres lugares distintos (EE. UU. 1962-hoy, Suecia 1973, frente occidental 1914).
