@@ -24,7 +24,7 @@ Narrador en: tercera persona
 Personajes que hablan: solo el narrador
 Cierre (estilo): giro final, sin llamado
 Frase de cierre (literal): «¿Y el vecino? Pensaron en acusarlo a él... por escuchar radio sin permiso.»
-Palabras totales: 146
+Palabras totales: 150
 Emociones usadas en la voz: asombro, misterio, confidencial, tension, burla, burla, tension, misterio, confidencial, asombro, burla, cierre
 Ritmo de la voz: medio (con 4,0 s recortados de los silencios largos)
 Velocidad de la voz: 1.00
@@ -86,4 +86,4 @@ NARRADOR [burla]: Cayeron porque uno alquiló la tienda del túnel... con su nom
 NARRADOR [cierre]: ¿Y el vecino? Pensaron en acusarlo a *él*... por escuchar radio sin permiso.
 
 == CÓMO SE ARMÓ ==
-1. Historia: #2 de hoy.md del 25/12 (DIA 2026-12-25 VIDEO 2). Al pedir el plan, el laboratorio daba gancho «en medio del lío»; al crear la carpeta esa prueba ya la tenía el 091 y tocó «cámara persigue lo que cruza». 2. El guion pasó de 165 a 146 palabras. 3. Mientras la tarjeta estaba ocupada, el mundo se probó con tiempos inventados (tiempos-prueba.json) y muestras. 4. Voz a medio y 1.00: 60,8 s; se recortaron los silencios de más de 0,23 s (voz, tiempos y boca juntos) y quedó en 58,0 con el final. 5. Falló y se arregló en las muestras: la sombra de la noche se veía como una franja en el cielo (ahora solo tiñe los edificios), el humo salía en dos bolas, las notas «12 metros» y «268 cajas» se cortaban.
+1. Historia: #2 de hoy.md del 25/12 (DIA 2026-12-25 VIDEO 2). Al pedir el plan, el laboratorio daba gancho «en medio del lío»; al crear la carpeta esa prueba ya la tenía el 091 y tocó «cámara persigue lo que cruza». 2. El guion pasó de 165 a 150 palabras. 3. Mientras la tarjeta estaba ocupada, el mundo se probó con tiempos inventados (tiempos-prueba.json) y muestras. 4. Voz a medio y 1.00: 60,8 s; se recortaron los silencios de más de 0,23 s (voz, tiempos y boca juntos) y quedó en 58,0 con el final. 5. Falló y se arregló en las muestras: la sombra de la noche se veía como una franja en el cielo (ahora solo tiñe los edificios), el humo salía en dos bolas, las notas «12 metros» y «268 cajas» se cortaban.
