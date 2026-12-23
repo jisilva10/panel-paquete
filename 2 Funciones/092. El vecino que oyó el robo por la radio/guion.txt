@@ -1,0 +1,18 @@
+# 092. El vecino que oyó el robo por la radio · Baker Street y Wimpole Street, Londres, 10-13 de septiembre de 1971
+# Fuentes: 1) Wikipedia (inglés), «Baker Street robbery» (consultada 23/12/2026): el túnel de 40 pies (12 m) desde Le Sac por debajo del Chicken Inn, gelignita, 268 cajas, el vigía en la azotea, la policía local cree que es una broma y le dice que grabe, a las 2:00 llama a Scotland Yard, 750 bancos, la visita al banco a las 15:30 del domingo con la bóveda cerrada, el contrato a nombre de Wolfe, pensaron en procesar a Rowlands por la ley de telegrafía de 1967, 231.000 libras recuperadas de un botín de entre 1,25 y 3 millones.
+# 2) History.co.uk (Sky History), «The Baker Street Robbery»: mismo relato (la tienda, los walkie-talkies, «grabe», Scotland Yard a las 2, los policías frente a la puerta de la bóveda, el nombre del contrato).
+# Apoyo: Flashbak (Rowlands en la cama buscando Radio Luxemburgo; la amenaza de procesarlo; fotos de 1971); documental «Britain's Biggest Heists» (Rowlands y dos detectives cuentan todo de viva voz; «probablemente seguían adentro»); Crime Magazine; Camden New Journal.
+# Ojo: el botín varía mucho según la fuente (no se da cifra). Que los ladrones seguían adentro es lo que CREE la policía. A él no lo acusaron: solo lo pensaron, y el banco le dio 2.500 libras. Nada de los rumores (fotos de la realeza): nadie los probó.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cómo te robas un banco... con la policía *escuchándote* en vivo?
+NARRADOR [misterio]: Londres, mil novecientos setenta y uno. Un vecino prende la radio... y oye a unos *ladrones*.
+NARRADOR [confidencial]: Uno vigila desde una azotea. Los otros... están bajo *tierra*.
+NARRADOR [tension]: Cavaron doce metros por debajo de un restaurante... y volaron el piso de la *bóveda*.
+NARRADOR [burla]: El vecino llama a la policía. Creen que es broma... y le dicen que lo *grabe*.
+NARRADOR [burla]: Lo graba. El de la azotea ya se quiere ir... y no lo *dejan*.
+NARRADOR [tension]: A las dos de la mañana por fin le creen... y revisan setecientos cincuenta *bancos*.
+NARRADOR [misterio]: Llegan al correcto. La bóveda está cerrada... y se *van*.
+NARRADOR [confidencial]: La policía cree que los ladrones seguían *adentro*.
+NARRADOR [asombro]: Vaciaron doscientas sesenta y ocho cajas... y casi todo *desapareció*.
+NARRADOR [burla]: Cayeron porque uno alquiló la tienda del túnel... con su nombre *real*.
+NARRADOR [cierre]: ¿Y el vecino? Pensaron en acusarlo a *él*... por escuchar radio sin permiso.

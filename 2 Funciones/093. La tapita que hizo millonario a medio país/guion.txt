@@ -1,0 +1,18 @@
+# 093. La tapita que hizo millonario a medio país · Filipinas, 25 de mayo de 1992 (el caso «Pepsi 349»)
+# Fuentes: 1) Wikipedia (inglés), «Pepsi Number Fever»: premio de un millón de pesos (unos US$40.000), 349 anunciado el 25/5/1992, solo 2 tapas con código y 800.000 sin código, el 134 en los diarios del día siguiente, 500 pesos «de buena voluntad», al menos cinco muertos, Corte Suprema 2006, y en Chile, en abril de 1992, un fax ilegible hizo anunciar un número equivocado.
+# 2) Bloomberg Businessweek (Jeff Maysh, agosto de 2020; en español en El Financiero): Marily So, 23 años, cuatro hijos, choza de madera; su esposo Isagani, pintor de casas, gastó sus últimos centavos en gaseosas y encontró el 349; la maestra y la niña que murieron por una bomba contra un camión y los tres empleados de Dávao.
+# Apoyo: The Christian Science Monitor (18/8/1993): más de 30 camiones quemados, 500 pesos por tapa. Mental Floss (2018): 800.000 tapas, solo dos premios, reunión a las 3 a. m.
+# Ojo: Bloomberg habla de 600.000 tapas; Wikipedia y Mental Floss, de 800.000 (es la que se dice). Los autores de los ataques se discuten: no se culpa a nadie. Sin burla con los muertos. Nadie dice frases inventadas.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cómo te haces millonario con una tapita... y sigues igual de *pobre*?
+NARRADOR [confidencial]: Filipinas, mil novecientos noventa y dos. Pepsi esconde en sus tapas un premio de un *millón* de pesos.
+NARRADOR [tierno]: Esta familia gasta sus últimos centavos en gaseosas.
+NARRADOR [tension]: La tele da el número ganador. *Trescientos cuarenta y nueve*.
+NARRADOR [asombro]: Y ahí está... en su tapa. ¡Son *ricos*!
+NARRADOR [burla]: Pero el vecino también. Y el otro. Y el barrio *entero*.
+NARRADOR [misterio]: Solo dos tapas valían el millón... pero la fábrica imprimió *ochocientas mil* con ese número.
+NARRADOR [burla]: Al otro día, el periódico da otro ganador... el ciento treinta y cuatro.
+NARRADOR [indignado]: Y Pepsi ofrece quinientos pesos por tapa.
+NARRADOR [triste]: Arden más de treinta camiones... y en los ataques mueren cinco personas.
+NARRADOR [resignado]: Catorce años después, la Corte decide... Pepsi no debe *nada*.
+NARRADOR [cierre]: Y un mes antes, en Chile, ya se habían equivocado de número... por un fax *borroso*.

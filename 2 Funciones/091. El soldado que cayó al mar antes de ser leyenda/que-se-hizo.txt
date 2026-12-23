@@ -6,52 +6,59 @@ Número: 091
 Título: El soldado que cayó al mar antes de ser leyenda
 Nombre en el panel: 091. El soldado que cayó al mar antes de ser leyenda
 Creado: 2026-12-23
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: 2026-12-25 18:48 (Ecuador · viernes) · Instagram, TikTok y YouTube
+Duración (s): 59.3
+Tipo: noticia/tendencia
+Tema en una frase: Clint Eastwood, que murió el martes 22/12/2026 a los 96 años, casi se ahoga en 1951, cuando era un soldado de 21 años que nadie conocía: el avión de la Marina en que viajaba gratis se quedó sin gasolina y se posó en el mar frente a Point Reyes (California); las olas lo tiraron de la balsa, llegó gateando a una estación de radio y, 65 años después, dirigió «Sully», la película del piloto que aterriza en el río Hudson.
+Por qué debería enganchar: es de lo que se habla esta semana, pero contado por el lado que casi nadie conoce, y el final cierra el círculo.
+Fuentes: 1) The Clint Eastwood Archive (22/4/2018), que reproduce el Independent Journal del 1/10/1951  2) Aviation Wings (9/7/2025, con The Mercury News). Apoyo: Wikipedia; muerte: Variety, NPR, Deadline y ABC7 (22/12/2026). Ojo: unas fuentes dicen que nadó 2 millas; aquí se cuenta lo que publicó el diario al día siguiente. Ninguna frase inventada: lo del operador va contado («contó que casi no podía hablar»).
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Quién (pregunta)
+Gancho (primera frase, literal): «¿Quién diría que este soldado que se hunde... iba a ser una leyenda del cine?»
+Tipo de gancho: contradicción
+Estructura: gancho, se hunde (0-4,4) · 1951, Clint, no lo conoce nadie (4,6-10,7) · vuelo gratis, un paseo (10,9-14,6) · sin radio, sin oxígeno, sin gasolina (14,8-20,9) · se posa en el mar y se hunde (21,1-24,7) · las balsas y la ola (24,9-29,2) · la playa que no llega (29,3-35,1) · los tiburones (35,3-40,8) · gatea hasta la estación de radio (41,0-47,4) · 96 años, murió este martes (47,6-51,6) · la película del piloto en el agua (51,7-59,3)
+Desarrollo (cómo se cuenta): dos versiones («cree que es un paseo» / se acaba todo · «cree que ya llega» / el mar se lo lleva · lo que supo después)
+Giros (cuántos y cuáles): 4 · el paseo se vuelve caída · el mar lo devuelve cada vez · abajo había tiburones blancos · dirigió la película de un piloto que aterriza en el agua
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador
+Cierre (estilo): giro final
+Frase de cierre (literal): «Y una de sus últimas películas como director... fue sobre un piloto que aterriza en el agua.»
+Palabras totales: 161
+Emociones usadas en la voz: asombro, confidencial, burla, tension, asombro, tension, indignado, misterio, conmovido, triste, cierre
+Ritmo de la voz: medio (con 2 s recortados del medio de los silencios largos)
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): la costa del Pacífico en CORTE, de izquierda a derecha: la pista de Seattle con su torre · el mar abierto con su fondo (algas, piedras, peces, tiburones, el avión hundido) · la playa · la estación de radio RCA, blanca, de dos pisos, abierta en corte · un cine de ladrillo con tres ventanas y la sala en corte. Debajo de todo, capas de tierra con piedras y fósiles. La tarde se hace atardecer y noche sin cortar.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar; en los viajes largos se aleja y se ve pasar el mundo
+Personajes dibujados (y a quién se parecen): Clint Eastwood joven (cara larga, ojos entrecerrados, copete castaño claro, uniforme caqui) y mojado con cara de susto; Clint mayor, de pelo blanco, en silla de director; el piloto con casco de cuero; el operador de radio con audífonos y lentes. Todos de frente, con dos ojos y brazos que se mueven. Tres crías y un tiburón blanco grande.
+Fotos reales (cuántas, de dónde, en qué segundo): 5 · Skyraider de la Marina, hacia 1950 (U.S. Navy) en la ventana de la torre, 10,9-13 s · Clint en 1959 (CBS), 1964 (publicidad) y 2010 (Raffi Asdourian, CC BY 2.0) en las tres ventanas del cine, 47,5-51,7 s · vuelo 1549 en el río Hudson, 2009 (Greg L, CC BY 2.0) en la pantalla de la sala, 56,5-59,3 s
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0 (no hay película del accidente)
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): epica.mp3 al 20 %, se aparta de la voz
+Efectos de sonido (cuántos y en qué palabras): 6 · papel-despliega (llega a la pista), metal (gasolina), golpe-seco (mar), whoosh-cine (tiran), whoosh-grave (llevar), subdrop (abajo)
+Audio original de los clips: no (son fotos)
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): 11 paradas, una por frase, ningún corte (la base pedía «cámara entra por un objeto»: aquí es viaje de lado); sigue al avión, se hunde con él, baja a los tiburones
+El primer segundo (qué se ve y qué se mueve): la cara de Clint con la boca abierta, agitando los brazos entre las olas, y la cámara se aleja mientras se hunde
+Portada (escena y titular): el objeto clave (20,5 s): el avión en corte, con Clint gritando adentro y las notas «sin radio», «sin oxígeno», «sin gasolina» · «CLINT EASTWOOD CAYÓ AL MAR» / «¿LO SABÍAS?»
+Texto de la publicación: pregunta (ver texto.txt)
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: texto_pub
+Historia: Tema: noticia/tendencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: suspenso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
+Publicación: Hora de subida: noche (18-20)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): contradicción y pregunta al abrir (075), desarrollo en dos versiones (075), lo real en ventanas (071), cara de cerca al empezar (071), calendario que corre
+Lo nuevo que se probó en este video:
+- Texto de la publicación: cifra → pregunta («¿Sabías que Clint Eastwood cayó al mar en un avión antes de ser famoso?») · va abajo (0,30 con 5): se mide otra vez con una historia fuerte antes de descartarla.
+Hipótesis (qué espero que pase): el nombre de la semana trae vistas y el cierre trae compartidos; si aun así el texto en pregunta queda bajo la media, se descarta.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +66,23 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 091. El soldado que cayó al mar antes de ser leyenda · Clint Eastwood, Point Reyes (California), 30 de septiembre de 1951
+# Fuentes: 1) Independent Journal (Marin), 1/10/1951, y nota de 2018 sobre la búsqueda del avión, reproducidas en The Clint Eastwood Archive (22/4/2018): 21 años, volvía de ver a sus padres en Seattle, vuelo gratis con uniforme, avión de la Marina, dos balsas, las olas lo tiraron y lo devolvían mar adentro, llegó gateando a la estación de radio RCA, el operador Earl Foster: «casi no podía hablar».
+# 2) Aviation Wings (9/7/2025, con The Mercury News): mismo relato y lo que Eastwood contó en 2015: «se fue la radio, se acabó el oxígeno y al final nos quedamos sin gasolina», y que años después supo que era zona de cría de tiburones blancos.
+# Apoyo: Wikipedia «Clint Eastwood» (Point Reyes; «Sully», 2016, la dirigió él). Muerte: Variety, NPR, Deadline y ABC7, 22/12/2026 (martes), 96 años, en Carmel.
+# Ojo: otros cuentan que nadó 2 millas; aquí, lo que dijo el diario del día siguiente. No se inventa ninguna frase suya.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Quién diría que este soldado que se hunde... iba a ser una *leyenda* del cine?
+NARRADOR [confidencial]: Es mil novecientos cincuenta y uno. Se llama Clint Eastwood... y no lo conoce *nadie*.
+NARRADOR [burla]: Vuelve gratis en un avión de la Marina... y cree que es un *paseo*.
+NARRADOR [tension]: Pero falla la radio, se acaba el oxígeno... y frente a California, se acaba la *gasolina*.
+NARRADOR [asombro]: El piloto posa el avión sobre el mar... y se les *hunde*.
+NARRADOR [tension]: Cada uno rema en su balsa... hasta que las olas tiran a Clint al agua.
+NARRADOR [indignado]: Cree que ya llega a la playa... pero cada vez, el mar se lo vuelve a *llevar*.
+NARRADOR [misterio]: Y lo peor lo supo años después. Ahí abajo se crían tiburones *blancos*.
+NARRADOR [conmovido]: Sale gateando hasta una estación de radio... y el operador contó que casi no podía *hablar*.
+NARRADOR [triste]: Aquel soldado vivió noventa y seis años... y murió este martes.
+NARRADOR [cierre]: Y una de sus últimas películas como director... fue sobre un piloto que aterriza en el *agua*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: #1 de hoy.md del 25/12; la noticia (murió el 22/12) se confirmó en cuatro medios. 2. Voz a medio y 1.00: 61,4 s; se recortaron silencios (voz, tiempos y boca juntos) y quedó en 59,3. 3. Mundo nuevo sobre la plantilla «corte» con títeres propios de frente. 4. Falló y se arregló en las muestras: el cielo quedaba marrón con la capa de noche (ahora hay un degradado de atardecer y la noche va en modo «multiply»); la ola mostraba su base; las balsas salían encima del avión; el pelo blanco parecía una corona; Clint gateaba acostado; un subtítulo caía sobre su cara. 5. En el primer render: la nota «tiburón blanco» tapaba una cría y la pantalla del cine salía cortada; segundo render limpio. 6. Se quitó una sexta foto (la estación RCA) para respetar la base «4-5». 7. Dos renders con --crf 23 y 4 trabajadores, 2 min 25 s cada uno.

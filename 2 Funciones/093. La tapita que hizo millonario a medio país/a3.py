@@ -1,0 +1,10 @@
+m=open('mundo.js',encoding='utf8').read(); p=open('pintar.js',encoding='utf8').read()
+def r(s,a,b):
+    assert s.count(a)==1,(s.count(a),a[:70]); return s.replace(a,b)
+m=r(m,'id="premio" x="590" y="306" text-anchor="middle" font-family="Lilita" font-size="104"','id="premio" x="604" y="304" text-anchor="middle" font-family="Lilita" font-size="92"')
+m=r(m,'[535, 500, 850]','[535, 548, 850]')
+m=r(m,'eIO(pr(t, M.q - 0.7, M.q + 0.3))','eIO(pr(t, M.q + 0.45, M.q + 1.35))')
+m=r(m,'[4640, 830, 800]','[4632, 830, 880]')
+m=r(m,'XC + 84, 808, 0.9','XC + 128, 800, 0.9'); m=r(m,'5524, 762, 1.05','5548, 770, 1.05')
+p=r(p,'Math.min(S[8] + 4, S[9])','M.q + 0.6')
+open('mundo.js','w',encoding='utf8').write(m); open('pintar.js','w',encoding='utf8').write(p)

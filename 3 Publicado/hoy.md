@@ -4,7 +4,7 @@ Las 3 historias del día, de 3 temas distintos (noticia/tendencia · golpe/estaf
 La armó la tarea 1 el 23/12 a las 17:30 (la PC despertó tarde; el laboratorio le dio DIA 2026-12-25 VIDEO 1). Franjas del laboratorio: video 1 noche (~19:00), video 2 noche tarde (~21:45), video 3 mañana (~8:30).
 Candidatas miradas: Clint Eastwood (murió el 22/12), el robo de Baker Street, Pepsi 349, el ciclón Tracy (Navidad de 1974), el engaño de la Luna de 1835, Harrison Okene (YA SE HIZO: 069), Larry Walters (YA SE HIZO: 061), Hatton Garden (YA SE HIZO: 041), Cybercab y la recuperación de las dos etapas de SpaceX (noticias sin historia detrás).
 
-## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El soldado que cayó al mar antes de ser leyenda (091)
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El soldado que cayó al mar antes de ser leyenda · HECHO (091, 18:48)
 - Tema: noticia/tendencia. Clint Eastwood murió el martes 22/12 a los 96. En 1951, con 21 años y soldado raso, el avión de la Marina en que iba gratis cayó al mar frente a Point Reyes; llegó gateando a una estación de radio. 65 años después dirigió «Sully».
 - Fuentes: 1) The Clint Eastwood Archive (reproduce el Independent Journal del 1/10/1951)  2) Aviation Wings (con The Mercury News). Muerte: Variety, NPR, ABC7.
 

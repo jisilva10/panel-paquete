@@ -1,0 +1,89 @@
+QUÉ SE HIZO · 092. El vecino que oyó el robo por la radio
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 092
+Título: El vecino que oyó el robo por la radio
+Nombre en el panel: 092. El vecino que oyó el robo por la radio
+Creado: 2026-12-23
+Hora programada: 2026-12-25 21:47 (Ecuador · viernes) · Instagram, TikTok y YouTube
+Duración (s): 58.0
+Tipo: golpe/estafa
+Tema en una frase: En 1971 una banda cavó un túnel hasta la bóveda de Lloyds en Baker Street, Londres; un vecino oyó sus radios, la policía creyó que era broma, revisó 750 bancos, pasó por el correcto sin darse cuenta y después pensó en procesar al vecino.
+Por qué debería enganchar: la policía escucha el robo en vivo y no lo encuentra; y el que avisó casi termina acusado.
+Fuentes: 1) Wikipedia (inglés) «Baker Street robbery»  2) History.co.uk (Sky History) «The Baker Street Robbery». Apoyo: Flashbak, documental «Britain's Biggest Heists», Crime Magazine, Camden New Journal. Ojo: el botín varía mucho (no se da cifra); que seguían adentro es lo que cree la policía; al vecino solo pensaron en acusarlo y el banco le dio 2.500 libras; no se tocan los rumores.
+
+== TEXTO ==
+Primera palabra: Cómo (pregunta)
+Gancho (primera frase, literal): «¿Cómo te robas un banco... con la policía escuchándote en vivo?»
+Tipo de gancho: contradicción
+Estructura: gancho en la bóveda y la onda hasta la radio (0-4,4) · Londres 1971, el vecino en la cama (4,6-10,2) · el vigía y los de abajo (10,3-15,0) · el túnel y la explosión (15,1-20,9) · la llamada y la broma (21,0-26,5) · la grabación y el vigía harto (26,7-31,4) · 750 bancos (31,5-36,8) · la bóveda cerrada (36,9-40,4) · seguían adentro (40,5-43,0) · 268 cajas (43,2-47,3) · el nombre real (47,5-51,8) · el vecino acusado (51,9-56,7) · se aleja (56,7-58,0)
+Desarrollo (cómo se cuenta): dos versiones (la policía cree que es broma y que la bóveda está intacta / lo que pasaba de verdad)
+Giros (cuántos y cuáles): 4 · le creen broma · pasan por el banco correcto y se van · cayeron por firmar con el nombre real · piensan en acusar al vecino
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador
+Cierre (estilo): giro final, sin llamado
+Frase de cierre (literal): «¿Y el vecino? Pensaron en acusarlo a él... por escuchar radio sin permiso.»
+Palabras totales: 146
+Emociones usadas en la voz: asombro, misterio, confidencial, tension, burla, burla, tension, misterio, confidencial, asombro, burla, cierre
+Ritmo de la voz: medio (con 4,0 s recortados de los silencios largos)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): Londres en CORTE, de izquierda a derecha: la casa del vecino (cuarto con radio arriba, sala con gato, cocina, sótano con barriles) · la comisaría con un tablero «BANCOS REVISADOS» · un edificio con tabaquería y el vigía en la azotea · el edificio de ladrillo con Lloyds, Chicken Inn y Le Sac; debajo, antesala, bóveda, despensa y sótano; debajo de todo, el túnel y un pozo viejo. De noche hasta los 36 s, después es domingo de día.
+Lugares y cómo se entra a cada uno: la cámara no corta: persigue las ondas de radio (bóveda → cuarto, cuarto → azotea, azotea → túnel) y la llamada por el cable del teléfono (cuarto → comisaría)
+Personajes dibujados (y a quién se parecen): el vecino Robert Rowlands (pelo oscuro, como en 1971, en pijama), tres ladrones, el vigía de gorro rojo, policías con casco y con gorra, el mesero, el que firma el contrato (calvo, bigote blanco: 64 años). Títere nuevo de dos ojos con brazos que apuntan.
+Fotos reales (cuántas, de dónde, en qué segundo): 2 · la bóveda saqueada, 1971 (43-47) · la foto de prensa con el túnel dibujado encima, 1971 (47-52); las dos de Flashbak
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · la puerta de Lloyds en 1971 (36,6-40,4) y el vecino de verdad en 1971 (51,6-56), archivo dentro del documental «Britain's Biggest Heists»; todos por ventanas de los edificios
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): epica.mp3 al 20 %, se aparta de la voz
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-cine (banco), golpe-seco (volaron), pop (llama), metal (cerrada), carton-cae (desapareció), papel-despliega (nombre)
+Audio original de los clips: no
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): 12 paradas, una por frase, ningún corte; viaje de lado (la base pedía «cámara entra por un objeto»: el corte no lo permite)
+El primer segundo (qué se ve y qué se mueve): la cara de un ladrón hablando por la radio dentro de la bóveda; la cámara se aleja y sale disparada detrás de la onda
+Portada (escena y titular): el objeto clave (la radio del ladrón, 0,2 s) · «ROBARON UN BANCO» / «¿EN VIVO?»
+Texto de la publicación: cifra (750 bancos; ver texto.txt)
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: camara
+Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · ★ Cámara: persigue lo que cruza · Fotos + clips reales: 4-5 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): corte con capas y algo que se vacía (071), política y policía con humor (075), contador que corre, lo real por ventanas, pregunta con contradicción
+Lo nuevo que se probó en este video:
+- Cámara: paneo suave → persigue lo que cruza · casi sin probar (solo el 090): aquí persigue tres ondas de radio y una llamada de teléfono.
+Hipótesis (qué espero que pase): perseguir la onda en el primer segundo sube la retención inicial, y el cierre (acusan al que avisó) trae comentarios indignados.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 092. El vecino que oyó el robo por la radio · Baker Street y Wimpole Street, Londres, 10-13 de septiembre de 1971
+# Fuentes: 1) Wikipedia (inglés), «Baker Street robbery» (consultada 23/12/2026): el túnel de 40 pies (12 m) desde Le Sac por debajo del Chicken Inn, gelignita, 268 cajas, el vigía en la azotea, la policía local cree que es una broma y le dice que grabe, a las 2:00 llama a Scotland Yard, 750 bancos, la visita al banco a las 15:30 del domingo con la bóveda cerrada, el contrato a nombre de Wolfe, pensaron en procesar a Rowlands por la ley de telegrafía de 1967, 231.000 libras recuperadas de un botín de entre 1,25 y 3 millones.
+# 2) History.co.uk (Sky History), «The Baker Street Robbery»: mismo relato (la tienda, los walkie-talkies, «grabe», Scotland Yard a las 2, los policías frente a la puerta de la bóveda, el nombre del contrato).
+# Apoyo: Flashbak (Rowlands en la cama buscando Radio Luxemburgo; la amenaza de procesarlo; fotos de 1971); documental «Britain's Biggest Heists» (Rowlands y dos detectives cuentan todo de viva voz; «probablemente seguían adentro»); Crime Magazine; Camden New Journal.
+# Ojo: el botín varía mucho según la fuente (no se da cifra). Que los ladrones seguían adentro es lo que CREE la policía. A él no lo acusaron: solo lo pensaron, y el banco le dio 2.500 libras. Nada de los rumores (fotos de la realeza): nadie los probó.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cómo te robas un banco... con la policía *escuchándote* en vivo?
+NARRADOR [misterio]: Londres, mil novecientos setenta y uno. Un vecino prende la radio... y oye a unos *ladrones*.
+NARRADOR [confidencial]: Uno vigila desde una azotea. Los otros... están bajo *tierra*.
+NARRADOR [tension]: Cavaron doce metros por debajo de un restaurante... y volaron el piso de la *bóveda*.
+NARRADOR [burla]: El vecino llama a la policía. Creen que es broma... y le dicen que lo *grabe*.
+NARRADOR [burla]: Lo graba. El de la azotea ya se quiere ir... y no lo *dejan*.
+NARRADOR [tension]: A las dos de la mañana por fin le creen... y revisan setecientos cincuenta *bancos*.
+NARRADOR [misterio]: Llegan al correcto. La bóveda está cerrada... y se *van*.
+NARRADOR [confidencial]: La policía cree que los ladrones seguían *adentro*.
+NARRADOR [asombro]: Vaciaron doscientas sesenta y ocho cajas... y casi todo *desapareció*.
+NARRADOR [burla]: Cayeron porque uno alquiló la tienda del túnel... con su nombre *real*.
+NARRADOR [cierre]: ¿Y el vecino? Pensaron en acusarlo a *él*... por escuchar radio sin permiso.
+
+== CÓMO SE ARMÓ ==
+1. Historia: #2 de hoy.md del 25/12 (DIA 2026-12-25 VIDEO 2). Al pedir el plan, el laboratorio daba gancho «en medio del lío»; al crear la carpeta esa prueba ya la tenía el 091 y tocó «cámara persigue lo que cruza». 2. El guion pasó de 165 a 146 palabras. 3. Mientras la tarjeta estaba ocupada, el mundo se probó con tiempos inventados (tiempos-prueba.json) y muestras. 4. Voz a medio y 1.00: 60,8 s; se recortaron los silencios de más de 0,23 s (voz, tiempos y boca juntos) y quedó en 58,0 con el final. 5. Falló y se arregló en las muestras: la sombra de la noche se veía como una franja en el cielo (ahora solo tiñe los edificios), el humo salía en dos bolas, las notas «12 metros» y «268 cajas» se cortaban.

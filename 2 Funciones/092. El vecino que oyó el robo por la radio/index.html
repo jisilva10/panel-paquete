@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Lilita"; src: url("fuentes/LilitaOne-Regular.ttf"); }
+      @font-face { font-family: "Rye"; src: url("fuentes/Rye-Regular.ttf"); }
+      @font-face { font-family: "Bagel"; src: url("fuentes/BagelFatOne-Regular.ttf"); }
+      @font-face { font-family: "Caveat"; src: url("fuentes/CaveatBrush-Regular.ttf"); }
+      html, body { margin: 0; background: #d3dccf; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #d3dccf; }
+      #escena, #escena svg { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #grano { position: absolute; inset: 0; pointer-events: none; }
+      .pre { position: absolute; left: -999px; font-size: 10px; }
+      /* títeres de papel: sombra, borde blanco y el dibujo encima (cada títere se dibuja 3 veces) */
+      .shd { opacity: .22 } .shd * { fill: #2a1a0e !important; stroke: #2a1a0e !important; stroke-width: 7px }
+      .brd * { fill: #fffaf0 !important; stroke: #fffaf0 !important; stroke-width: 8px; stroke-linejoin: round }
+      .top * { stroke: #2b1d14; stroke-width: 1.3px }
+    </style>
+  </head>
+  <body>
+    <div class="pre" style="font-family: Lilita">a</div><div class="pre" style="font-family: Rye">a</div><div class="pre" style="font-family: Bagel">a</div><div class="pre" style="font-family: Caveat">a</div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="58.021" data-width="1080" data-height="1920">
+      <div id="escena" class="clip" data-start="0" data-duration="58.021" data-track-index="1">
+        <svg id="sv" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="-1500" x2="0" y2="1000"><stop offset="0" stop-color="#9db8c2"/><stop offset=".62" stop-color="#d3dccf"/><stop offset="1" stop-color="#efe3c2"/></linearGradient>
+            <linearGradient id="nit" gradientUnits="userSpaceOnUse" x1="0" y1="-1500" x2="0" y2="1000"><stop offset="0" stop-color="#1c2a44"/><stop offset=".7" stop-color="#3a5570"/><stop offset="1" stop-color="#7d93a0"/></linearGradient>
+            <clipPath id="antc"><rect x="2054" y="1046" width="200" height="252"/></clipPath>
+            <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86a9ae"/><stop offset="1" stop-color="#4b7280"/></linearGradient>
+            <linearGradient id="salt" gradientUnits="userSpaceOnUse" x1="0" y1="1400" x2="0" y2="3400"><stop offset="0" stop-color="#f4f0e5"/><stop offset="1" stop-color="#d9d0bb"/></linearGradient>
+            <linearGradient id="sep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdb894"/><stop offset="1" stop-color="#8f7556"/></linearGradient>
+            <radialGradient id="glow"><stop offset="0" stop-color="#ffe7a0" stop-opacity=".75"/><stop offset="1" stop-color="#ffe7a0" stop-opacity="0"/></radialGradient>
+            <radialGradient id="vig" cx=".5" cy=".46" r=".75"><stop offset=".62" stop-color="#2a1d15" stop-opacity="0"/><stop offset="1" stop-color="#2a1d15" stop-opacity=".28"/></radialGradient>
+            <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="1.4" fill="#6e4f2e" opacity=".35"/><circle cx="18" cy="17" r="1.1" fill="#6e4f2e" opacity=".3"/><circle cx="20" cy="4" r=".8" fill="#fff" opacity=".35"/></pattern>
+            <pattern id="xtal" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M6 10l8 -4M28 30l9 3M20 18l-3 8M36 8l4 6M8 34l6 2" stroke="#b9ae95" stroke-width="1.3" fill="none" opacity=".7"/></pattern>
+            <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v6" stroke="#5b4636" stroke-width=".8" opacity=".35"/></pattern>
+          </defs>
+          <rect width="1080" height="1920" fill="#d3dccf"/>
+          <g id="cam"><g id="world"></g></g>
+          <rect width="1080" height="1920" fill="url(#vig)"/>
+          <text id="sub" x="540" y="1600" text-anchor="middle" font-family="Lilita" font-size="84" stroke="#1f1622" stroke-width="16" stroke-linejoin="round" paint-order="stroke"></text>
+        </svg>
+        <div id="grano"></div>
+      </div>
+      <audio id="mezcla" src="mezcla.wav" data-start="0" data-duration="58.021" data-track-index="30" data-volume="1"></audio>
+    </div>
+    <script>
+/* =====================================================================================
+   PLANTILLA «CORTE» (desde el 21/12/2026, JIS: «hagamos desde ahora de esa manera»)
+   Un SOLO dibujo grande en corte (como un libro de cortes transversales) y la cámara nunca corta:
+   viaja y se acerca a cada parte. Una frase del guion = una parada de la cámara.
+   Película del 092: el robo de Baker Street, Londres, 1971.
+
+   PARA OTRA HISTORIA se cambia:
+     1. EL MUNDO  (build): el corte de esa historia, de arriba abajo o de lado a lado, con capas y detalle.
+     2. LOS MOMENTOS (momentos): cada cosa atada a una PALABRA del guion con W("palabra", n).
+     3. LAS PARADAS (CAMS): una por frase. [x, y, ancho visible] en coordenadas del mundo.
+     4. LO QUE SE MUEVE (pintar): el estado de cada cosa en el segundo t.
+     5. LO REAL (REALES): fotos en fotos/ y clips (fotogramas) en clips/<nombre>/, dentro del mundo.
+   REGLAS DE LAS PARADAS (21/12/2026, tras el 087):
+     - CARAS GRANDES: al menos 3 paradas de cerca a un títere, con ancho visible ≈ 190-260 × su escala (la cara ocupa 1/8 del cuadro o más).
+     - Los 3 primeros segundos se mueven: abre cerca de alguien o de algo que pasa, y de ahí se aleja. Nunca un plano quieto.
+     - La cámara sale 0,75 s ANTES de la frase y llega 0,5 s después (ANTES / DESPUES): cuando la voz dice «Abajo…», ya se ve abajo.
+     - Ninguna zona grande vacía: cada parada tiene algo que mirar arriba y abajo. Detrás de los subtítulos (y≈1600 de 1920), dibujo tranquilo.
+     - Notas ≈ 5 % del ancho visible. Si la voz dice un número (11 barcazas), se dibuja ese número.
+   No se toca: utilidades, títeres, subtítulos, grano, reloj de Hyperframes.
+   ===================================================================================== */
+const T = {"fps": 30, "ritmo": "medio", "velocidad": 1.0, "dura": 58.021, "lineas": [{"quien": "NARRADOR", "emo": "asombro", "texto": "¿Cómo te robas un banco... con la policía *escuchándote* en vivo?", "ini": 0.0, "fin": 4.429, "palabras": [{"p": "¿Cómo", "a": 0.0, "f": 0.16}, {"p": "te", "a": 0.16, "f": 0.36}, {"p": "robas", "a": 0.36, "f": 0.7}, {"p": "un", "a": 0.7, "f": 0.86}, {"p": "banco...", "a": 0.86, "f": 1.24}, {"p": "con", "a": 1.24, "f": 1.967}, {"p": "la", "a": 1.967, "f": 2.127}, {"p": "policía", "a": 2.127, "f": 2.667}, {"p": "escuchándote", "a": 2.667, "f": 3.447}, {"p": "en", "a": 3.447, "f": 3.587}, {"p": "vivo?", "a": 3.587, "f": 3.767}]}, {"quien": "NARRADOR", "emo": "misterio", "texto": "Londres, mil novecientos setenta y uno. Un vecino prende la radio... y oye a unos *ladrones*.", "ini": 4.609, "fin": 10.163, "palabras": [{"p": "Londres,", "a": 5.293, "f": 5.847}, {"p": "mil", "a": 5.847, "f": 5.933}, {"p": "novecientos", "a": 5.933, "f": 6.25}, {"p": "setenta", "a": 6.25, "f": 6.452}, {"p": "y", "a": 6.452, "f": 6.502}, {"p": "uno.", "a": 6.481, "f": 6.567}, {"p": "Un", "a": 7.413, "f": 7.633}, {"p": "vecino", "a": 7.633, "f": 7.873}, {"p": "prende", "a": 7.873, "f": 8.213}, {"p": "la", "a": 8.213, "f": 8.333}, {"p": "radio...", "a": 8.333, "f": 8.653}, {"p": "y", "a": 8.653, "f": 9.047}, {"p": "oye", "a": 9.047, "f": 9.267}, {"p": "a", "a": 9.267, "f": 9.347}, {"p": "unos", "a": 9.347, "f": 9.467}, {"p": "ladrones.", "a": 9.467, "f": 9.927}]}, {"quien": "NARRADOR", "emo": "confidencial", "texto": "Uno vigila desde una azotea. Los otros... están bajo *tierra*.", "ini": 10.323, "fin": 15.003, "palabras": [{"p": "Uno", "a": 10.233, "f": 10.547}, {"p": "vigila", "a": 10.547, "f": 11.047}, {"p": "desde", "a": 11.047, "f": 11.327}, {"p": "una", "a": 11.327, "f": 11.567}, {"p": "azotea.", "a": 11.567, "f": 12.087}, {"p": "Los", "a": 12.373, "f": 12.493}, {"p": "otros...", "a": 12.493, "f": 12.833}, {"p": "están", "a": 12.833, "f": 13.74}, {"p": "bajo", "a": 13.74, "f": 14.413}, {"p": "tierra.", "a": 14.413, "f": 14.773}]}, {"quien": "NARRADOR", "emo": "tension", "texto": "Cavaron doce metros por debajo de un restaurante... y volaron el piso de la *bóveda*.", "ini": 15.117, "fin": 20.858, "palabras": [{"p": "Cavaron", "a": 15.087, "f": 15.507}, {"p": "doce", "a": 15.507, "f": 15.847}, {"p": "metros", "a": 15.847, "f": 16.347}, {"p": "por", "a": 16.347, "f": 16.707}, {"p": "debajo", "a": 16.707, "f": 17.147}, {"p": "de", "a": 17.147, "f": 17.327}, {"p": "un", "a": 17.327, "f": 17.467}, {"p": "restaurante...", "a": 17.467, "f": 18.227}, {"p": "y", "a": 18.227, "f": 18.693}, {"p": "volaron", "a": 18.693, "f": 19.173}, {"p": "el", "a": 19.173, "f": 19.433}, {"p": "piso", "a": 19.433, "f": 19.913}, {"p": "de", "a": 19.913, "f": 20.073}, {"p": "la", "a": 20.073, "f": 20.193}, {"p": "bóveda.", "a": 20.193, "f": 20.593}]}, {"quien": "NARRADOR", "emo": "burla", "texto": "El vecino llama a la policía. Creen que es broma... y le dicen que lo *grabe*.", "ini": 21.005, "fin": 26.545, "palabras": [{"p": "El", "a": 21.02, "f": 21.16}, {"p": "vecino", "a": 21.16, "f": 21.62}, {"p": "llama", "a": 21.62, "f": 21.98}, {"p": "a", "a": 21.98, "f": 22.2}, {"p": "la", "a": 22.2, "f": 22.28}, {"p": "policía.", "a": 22.28, "f": 22.96}, {"p": "Creen", "a": 23.387, "f": 23.527}, {"p": "que", "a": 23.527, "f": 23.727}, {"p": "es", "a": 23.727, "f": 23.907}, {"p": "broma...", "a": 23.907, "f": 24.307}, {"p": "y", "a": 24.307, "f": 24.833}, {"p": "le", "a": 24.833, "f": 24.953}, {"p": "dicen", "a": 24.953, "f": 25.333}, {"p": "que", "a": 25.333, "f": 25.813}, {"p": "lo", "a": 25.813, "f": 25.973}, {"p": "grabe.", "a": 25.973, "f": 26.293}]}, {"quien": "NARRADOR", "emo": "burla", "texto": "Lo graba. El de la azotea ya se quiere ir... y no lo *dejan*.", "ini": 26.659, "fin": 31.371, "palabras": [{"p": "Lo", "a": 26.927, "f": 27.121}, {"p": "graba.", "a": 27.121, "f": 27.9}, {"p": "El", "a": 27.9, "f": 28.14}, {"p": "de", "a": 28.14, "f": 28.26}, {"p": "la", "a": 28.26, "f": 28.4}, {"p": "azotea", "a": 28.4, "f": 29.04}, {"p": "ya", "a": 29.04, "f": 29.18}, {"p": "se", "a": 29.18, "f": 29.36}, {"p": "quiere", "a": 29.36, "f": 29.66}, {"p": "ir...", "a": 29.66, "f": 30.06}, {"p": "y", "a": 30.06, "f": 30.447}, {"p": "no", "a": 30.447, "f": 30.587}, {"p": "lo", "a": 30.587, "f": 30.747}, {"p": "dejan.", "a": 30.747, "f": 31.167}]}, {"quien": "NARRADOR", "emo": "tension", "texto": "A las dos de la mañana por fin le creen... y revisan setecientos cincuenta *bancos*.", "ini": 31.484, "fin": 36.767, "palabras": [{"p": "A", "a": 31.44, "f": 31.6}, {"p": "las", "a": 31.6, "f": 31.78}, {"p": "dos", "a": 31.78, "f": 31.94}, {"p": "de", "a": 31.94, "f": 32.1}, {"p": "la", "a": 32.1, "f": 32.2}, {"p": "mañana", "a": 32.2, "f": 32.58}, {"p": "por", "a": 32.94, "f": 33.02}, {"p": "fin", "a": 33.02, "f": 33.36}, {"p": "le", "a": 33.36, "f": 33.62}, {"p": "creen...", "a": 33.62, "f": 34.02}, {"p": "y", "a": 34.02, "f": 34.293}, {"p": "revisan", "a": 34.293, "f": 34.733}, {"p": "setecientos", "a": 34.733, "f": 35.173}, {"p": "cincuenta", "a": 35.173, "f": 35.533}, {"p": "bancos.", "a": 35.533, "f": 36.693}]}, {"quien": "NARRADOR", "emo": "misterio", "texto": "Llegan al correcto. La bóveda está cerrada... y se *van*.", "ini": 36.914, "fin": 40.413, "palabras": [{"p": "Llegan", "a": 36.84, "f": 37.18}, {"p": "al", "a": 37.18, "f": 37.38}, {"p": "correcto.", "a": 37.38, "f": 37.96}, {"p": "La", "a": 38.187, "f": 38.347}, {"p": "bóveda", "a": 38.347, "f": 38.627}, {"p": "está", "a": 38.627, "f": 38.867}, {"p": "cerrada...", "a": 38.867, "f": 39.347}, {"p": "y", "a": 39.347, "f": 39.773}, {"p": "se", "a": 39.773, "f": 39.913}, {"p": "van.", "a": 39.913, "f": 40.173}]}, {"quien": "NARRADOR", "emo": "confidencial", "texto": "La policía cree que los ladrones seguían *adentro*.", "ini": 40.54, "fin": 43.011, "palabras": [{"p": "La", "a": 40.5, "f": 40.66}, {"p": "policía", "a": 40.66, "f": 41.04}, {"p": "cree", "a": 41.04, "f": 41.3}, {"p": "que", "a": 41.3, "f": 41.46}, {"p": "los", "a": 41.46, "f": 41.6}, {"p": "ladrones", "a": 41.6, "f": 41.96}, {"p": "seguían", "a": 41.96, "f": 42.54}, {"p": "adentro.", "a": 42.54, "f": 42.96}]}, {"quien": "NARRADOR", "emo": "asombro", "texto": "Vaciaron doscientas sesenta y ocho cajas... y casi todo *desapareció*.", "ini": 43.158, "fin": 47.316, "palabras": [{"p": "Vaciaron", "a": 43.127, "f": 43.527}, {"p": "doscientas", "a": 43.527, "f": 44.154}, {"p": "sesenta", "a": 44.154, "f": 44.593}, {"p": "y", "a": 44.593, "f": 44.656}, {"p": "ocho", "a": 44.656, "f": 44.907}, {"p": "cajas...", "a": 44.907, "f": 45.487}, {"p": "y", "a": 45.487, "f": 45.853}, {"p": "casi", "a": 45.853, "f": 46.133}, {"p": "todo", "a": 46.133, "f": 46.473}, {"p": "desapareció.", "a": 46.473, "f": 47.233}]}, {"quien": "NARRADOR", "emo": "burla", "texto": "Cayeron porque uno alquiló la tienda del túnel... con su nombre *real*.", "ini": 47.463, "fin": 51.782, "palabras": [{"p": "Cayeron", "a": 47.44, "f": 47.92}, {"p": "porque", "a": 47.92, "f": 48.12}, {"p": "uno", "a": 48.12, "f": 48.36}, {"p": "alquiló", "a": 48.36, "f": 48.8}, {"p": "la", "a": 48.8, "f": 48.92}, {"p": "tienda", "a": 48.92, "f": 49.26}, {"p": "del", "a": 49.26, "f": 49.54}, {"p": "túnel...", "a": 49.54, "f": 50.04}, {"p": "con", "a": 50.04, "f": 50.547}, {"p": "su", "a": 50.547, "f": 50.747}, {"p": "nombre", "a": 50.747, "f": 51.027}, {"p": "real.", "a": 51.027, "f": 51.467}]}, {"quien": "NARRADOR", "emo": "cierre", "texto": "¿Y el vecino? Pensaron en acusarlo a *él*... por escuchar radio sin permiso.", "ini": 51.895, "fin": 56.661, "palabras": [{"p": "¿Y", "a": 51.98, "f": 52.039}, {"p": "el", "a": 52.039, "f": 52.166}, {"p": "vecino?", "a": 52.166, "f": 52.621}, {"p": "Pensaron", "a": 52.621, "f": 53.403}, {"p": "en", "a": 53.403, "f": 53.552}, {"p": "acusarlo", "a": 53.552, "f": 54.13}, {"p": "a", "a": 54.13, "f": 54.262}, {"p": "él...", "a": 54.262, "f": 54.514}, {"p": "por", "a": 54.514, "f": 54.881}, {"p": "escuchar", "a": 54.881, "f": 55.41}, {"p": "radio", "a": 55.41, "f": 55.727}, {"p": "sin", "a": 55.727, "f": 55.963}, {"p": "permiso.", "a": 55.963, "f": 56.513}]}], "boca": [0.17, 0.7, 0.81, 0.88, 1.0, 1.0, 0.26, 0.02, 0.41, 1.0, 0.61, 0.31, 0.46, 0.93, 1.0, 0.93, 1.0, 1.0, 0.7, 0.26, 0.26, 0.18, 0.49, 0.77, 0.73, 0.76, 0.44, 0.43, 1.0, 1.0, 0.8, 0.6, 0.62, 0.2, 0.01, 0.25, 0.53, 0.88, 0.74, 0.64, 0.58, 0.56, 0.47, 0.37, 0.26, 0.16, 0.12, 0.08, 0.06, 0.05, 0.03, 0.01, 0.0, 0.0, 0.0, 0.09, 0.1, 0.49, 0.49, 0.48, 0.51, 0.65, 0.47, 0.07, 0.0, 0.04, 0.47, 0.53, 0.3, 0.28, 0.26, 0.22, 0.23, 0.26, 0.26, 0.22, 0.4, 0.6, 0.76, 0.72, 0.63, 0.46, 0.37, 0.33, 0.25, 0.16, 0.2, 0.07, 0.01, 0.08, 0.22, 0.07, 0.04, 0.4, 0.34, 0.72, 0.65, 0.63, 0.46, 0.7, 0.23, 0.01, 0.2, 0.59, 0.47, 0.4, 0.35, 0.26, 0.14, 0.42, 0.46, 0.6, 0.25, 0.26, 0.34, 0.16, 0.07, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.02, 0.07, 0.11, 0.14, 0.16, 0.14, 0.12, 0.08, 0.04, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.09, 0.82, 1.0, 1.0, 0.93, 0.76, 0.72, 0.5, 0.4, 0.22, 0.33, 0.4, 0.37, 0.28, 0.39, 0.52, 0.48, 0.38, 0.19, 0.05, 0.0, 0.0, 0.01, 0.0, 0.0, 0.05, 0.66, 1.0, 1.0, 1.0, 1.0, 1.0, 0.94, 0.93, 0.84, 1.0, 0.92, 0.57, 0.8, 0.67, 0.37, 0.45, 0.34, 0.56, 0.78, 0.65, 0.47, 0.06, 0.11, 0.42, 0.38, 0.42, 0.43, 0.33, 0.46, 0.27, 0.03, 0.05, 0.52, 0.57, 0.49, 0.53, 0.43, 0.15, 0.16, 0.41, 0.38, 0.39, 0.2, 0.2, 0.38, 0.3, 0.29, 0.24, 0.2, 0.19, 0.16, 0.13, 0.1, 0.03, 0.01, 0.0, 0.0, 0.0, 0.0, 0.02, 0.1, 0.23, 0.76, 0.64, 0.6, 0.57, 0.5, 0.44, 0.55, 0.49, 0.57, 0.4, 0.31, 0.24, 0.06, 0.01, 0.36, 0.47, 0.4, 0.32, 0.32, 0.34, 0.35, 0.28, 0.25, 0.28, 0.22, 0.17, 0.26, 0.29, 0.26, 0.16, 0.04, 0.08, 0.11, 0.09, 0.12, 0.1, 0.06, 0.02, 0.0, 0.0, 0.0, 0.0, 0.03, 0.61, 0.93, 1.0, 1.0, 1.0, 1.0, 0.3, 0.61, 1.0, 1.0, 1.0, 1.0, 1.0, 0.89, 0.95, 0.92, 0.51, 0.29, 0.51, 0.76, 0.67, 0.29, 0.24, 0.32, 0.5, 0.32, 0.18, 0.13, 0.12, 0.08, 0.17, 0.34, 0.34, 0.19, 0.03, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.87, 0.46, 1.0, 0.52, 0.14, 0.11, 0.1, 0.08, 0.87, 0.89, 0.63, 0.3, 0.15, 0.27, 0.19, 0.16, 0.05, 0.05, 0.43, 0.55, 0.38, 0.21, 0.18, 0.43, 0.67, 0.68, 0.88, 0.83, 0.82, 0.81, 0.46, 0.29, 0.17, 0.45, 0.55, 0.07, 0.06, 0.36, 0.36, 0.16, 0.14, 0.14, 0.15, 0.16, 0.11, 0.03, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.19, 0.57, 0.88, 0.4, 0.31, 0.31, 0.21, 0.6, 0.82, 0.7, 0.05, 0.08, 0.55, 0.48, 0.63, 0.5, 0.24, 0.2, 0.22, 0.19, 0.17, 0.14, 0.1, 0.03, 0.0, 0.0, 0.01, 0.0, 0.0, 0.0, 0.12, 0.93, 0.73, 0.34, 0.26, 0.31, 0.25, 0.08, 0.0, 0.37, 0.79, 0.65, 0.76, 0.81, 0.54, 0.43, 0.39, 0.3, 0.23, 0.16, 0.11, 0.05, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.63, 0.71, 0.35, 0.13, 0.11, 0.26, 0.57, 0.44, 0.04, 0.05, 0.13, 0.3, 0.27, 0.16, 0.12, 0.07, 0.08, 0.1, 0.08, 0.06, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.61, 0.93, 0.77, 0.45, 0.63, 1.0, 1.0, 1.0, 0.78, 1.0, 0.99, 1.0, 1.0, 1.0, 0.3, 0.23, 1.0, 1.0, 1.0, 1.0, 0.58, 0.39, 0.35, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.52, 0.08, 0.01, 0.38, 0.69, 0.85, 0.69, 0.5, 0.31, 0.02, 0.0, 0.0, 0.61, 1.0, 1.0, 0.71, 0.73, 0.27, 0.69, 0.98, 0.79, 0.43, 0.91, 1.0, 0.87, 0.66, 0.38, 0.1, 0.13, 0.73, 0.59, 0.29, 0.64, 0.82, 0.82, 0.89, 0.87, 0.72, 0.44, 0.64, 0.78, 0.5, 0.33, 0.38, 0.04, 0.17, 0.66, 0.55, 0.41, 0.38, 0.23, 0.49, 0.49, 0.51, 0.42, 0.34, 0.31, 0.11, 0.0, 0.24, 0.3, 0.23, 0.18, 0.14, 0.08, 0.04, 0.03, 0.02, 0.0, 0.0, 0.0, 0.01, 0.6, 0.71, 0.56, 0.21, 0.31, 0.63, 0.57, 0.55, 0.55, 0.57, 0.58, 0.6, 0.67, 0.66, 0.48, 0.35, 0.32, 0.29, 0.24, 0.28, 0.38, 0.39, 0.36, 0.31, 0.13, 0.01, 0.0, 0.0, 0.0, 0.08, 0.78, 0.7, 0.43, 0.29, 0.33, 0.27, 0.26, 0.24, 0.28, 0.32, 0.27, 0.09, 0.22, 0.34, 0.25, 0.26, 0.34, 0.29, 0.11, 0.15, 0.43, 0.43, 0.39, 0.32, 0.13, 0.21, 0.29, 0.27, 0.11, 0.14, 0.28, 0.39, 0.34, 0.26, 0.13, 0.06, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.08, 0.3, 0.4, 0.42, 0.32, 0.23, 0.43, 0.46, 0.35, 0.39, 0.41, 0.42, 0.34, 0.72, 0.83, 0.93, 1.0, 1.0, 0.96, 0.92, 0.96, 0.73, 0.25, 0.18, 0.69, 0.81, 0.74, 0.85, 0.86, 0.96, 1.0, 0.94, 0.87, 0.88, 0.9, 0.86, 0.84, 0.81, 0.36, 0.01, 0.08, 0.52, 0.75, 0.65, 0.46, 0.57, 0.42, 0.34, 0.39, 0.36, 0.39, 0.61, 0.64, 0.59, 0.57, 0.41, 0.27, 0.23, 0.23, 0.25, 0.18, 0.1, 0.01, 0.0, 0.0, 0.0, 0.01, 0.01, 0.0, 0.19, 0.93, 0.97, 1.0, 1.0, 1.0, 1.0, 1.0, 0.79, 0.06, 0.47, 0.96, 0.91, 0.85, 0.85, 0.67, 0.39, 0.32, 0.26, 0.17, 0.36, 0.62, 0.65, 0.84, 0.92, 0.92, 0.89, 0.7, 0.77, 0.83, 0.82, 0.84, 0.79, 0.74, 0.48, 0.07, 0.01, 0.01, 0.01, 0.01, 0.01, 0.01, 0.0, 0.32, 0.65, 0.72, 0.6, 0.59, 0.7, 0.73, 0.46, 0.38, 0.75, 0.68, 0.7, 0.5, 0.25, 0.28, 0.24, 0.68, 0.74, 0.69, 0.71, 0.68, 0.52, 0.15, 0.01, 0.01, 0.01, 0.02, 0.01, 0.01, 0.0, 0.25, 0.78, 1.0, 0.81, 0.92, 0.87, 0.62, 0.15, 0.42, 0.83, 0.88, 1.0, 1.0, 1.0, 0.99, 0.89, 0.43, 0.63, 0.62, 0.38, 0.25, 0.15, 0.05, 0.0, 0.0, 0.0, 0.0, 0.0, 0.03, 0.11, 0.13, 0.25, 0.37, 0.43, 0.57, 0.67, 0.64, 0.55, 0.43, 0.27, 0.28, 0.39, 0.63, 0.76, 0.66, 0.94, 0.97, 1.0, 1.0, 1.0, 0.91, 0.61, 0.37, 0.49, 0.63, 0.59, 0.61, 0.59, 0.51, 0.36, 0.14, 0.01, 0.01, 0.01, 0.01, 0.0, 0.0, 0.05, 0.34, 0.58, 0.67, 0.64, 0.48, 0.59, 0.75, 0.64, 0.63, 0.81, 0.84, 0.85, 0.98, 0.98, 0.84, 0.55, 0.25, 0.21, 0.18, 0.55, 0.67, 0.48, 0.08, 0.01, 0.55, 0.9, 1.0, 1.0, 0.98, 0.94, 0.75, 0.68, 0.6, 0.7, 0.75, 0.52, 0.35, 0.36, 0.28, 0.5, 0.56, 0.24, 0.01, 0.14, 0.41, 0.81, 0.94, 0.89, 0.71, 0.84, 0.84, 0.8, 0.77, 0.83, 0.85, 1.0, 0.95, 0.91, 0.77, 0.71, 0.52, 0.33, 0.17, 0.02, 0.01, 0.01, 0.01, 0.0, 0.0, 0.01, 0.11, 0.44, 0.6, 0.6, 0.61, 0.76, 0.88, 0.99, 0.93, 0.96, 1.0, 1.0, 0.9, 0.62, 0.83, 1.0, 1.0, 1.0, 0.66, 0.34, 0.24, 0.24, 0.49, 0.56, 0.55, 0.33, 0.17, 0.08, 0.04, 0.03, 0.01, 0.0, 0.0, 0.0, 0.0, 0.58, 0.97, 1.0, 0.92, 1.0, 1.0, 0.74, 0.4, 0.17, 0.18, 0.51, 1.0, 1.0, 1.0, 0.46, 0.33, 1.0, 0.93, 0.78, 0.9, 0.92, 0.81, 0.82, 0.75, 0.67, 0.78, 0.78, 0.87, 0.92, 0.88, 0.76, 0.79, 0.67, 0.61, 0.58, 0.52, 0.31, 0.03, 0.01, 0.0, 0.0, 0.0, 0.24, 0.58, 0.43, 0.17, 0.1, 0.12, 0.14, 0.11, 0.72, 1.0, 1.0, 0.9, 0.83, 0.67, 0.49, 0.27, 0.12, 0.1, 0.19, 0.25, 0.36, 0.15, 0.01, 0.14, 0.57, 0.64, 0.72, 0.75, 0.5, 0.28, 0.17, 0.12, 0.09, 0.05, 0.03, 0.02, 0.0, 0.0, 0.0, 0.0, 0.62, 1.0, 0.84, 0.96, 1.0, 0.88, 0.36, 0.37, 1.0, 0.83, 0.81, 0.33, 0.31, 0.25, 0.85, 0.87, 0.88, 0.59, 0.27, 0.26, 0.73, 0.71, 0.17, 0.06, 0.72, 0.71, 0.37, 0.34, 0.31, 0.27, 0.84, 1.0, 0.88, 0.81, 0.55, 0.08, 0.23, 0.84, 0.75, 0.3, 0.28, 0.26, 0.46, 0.76, 0.67, 0.44, 0.09, 0.12, 0.81, 0.95, 0.7, 0.74, 0.56, 0.06, 0.41, 0.54, 0.32, 0.1, 0.65, 0.61, 0.32, 0.19, 0.11, 0.01, 0.1, 0.1, 0.06, 0.11, 0.25, 0.26, 0.23, 0.21, 0.16, 0.11, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.02, 0.17, 0.63, 1.0, 1.0, 1.0, 0.45, 0.64, 0.77, 0.65, 0.66, 0.87, 0.81, 0.4, 0.09, 0.07, 0.3, 0.53, 0.45, 0.31, 0.26, 0.38, 0.42, 0.26, 0.03, 0.12, 0.03, 0.07, 0.21, 0.16, 0.12, 0.1, 0.03, 0.01, 0.01, 0.0, 0.01, 0.01, 0.03, 0.13, 0.41, 0.63, 0.67, 0.43, 0.26, 0.75, 1.0, 0.84, 0.71, 1.0, 1.0, 0.63, 1.0, 1.0, 0.51, 0.39, 0.15, 0.41, 1.0, 0.81, 0.34, 0.32, 0.42, 0.68, 0.49, 0.36, 0.55, 0.95, 1.0, 1.0, 0.82, 0.27, 0.37, 0.24, 0.22, 0.14, 0.08, 0.01, 0.01, 0.01, 0.0, 0.0, 0.0, 0.01, 0.32, 0.33, 0.3, 0.32, 0.36, 0.69, 0.59, 0.31, 0.39, 1.0, 1.0, 1.0, 1.0, 0.83, 0.69, 0.57, 0.48, 0.29, 0.11, 0.06, 0.01, 0.01, 0.0, 0.0, 0.0, 0.06, 0.26, 0.86, 0.58, 0.03, 0.09, 0.67, 0.51, 0.49, 0.39, 0.08, 0.03, 0.26, 0.75, 1.0, 1.0, 0.38, 0.03, 0.33, 0.78, 0.8, 0.96, 0.97, 1.0, 0.3, 0.03, 0.42, 0.97, 0.62, 0.66, 0.88, 0.43, 0.14, 0.32, 0.7, 0.99, 0.42, 0.26, 0.61, 0.8, 1.0, 0.83, 0.54, 0.79, 0.98, 0.77, 0.34, 0.23, 0.2, 0.19, 0.21, 0.24, 0.64, 0.43, 0.18, 0.22, 0.34, 0.78, 0.98, 0.79, 0.77, 1.0, 0.68, 0.23, 0.51, 0.5, 0.26, 0.16, 0.05, 0.05, 0.08, 0.09, 0.06, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.24, 0.61, 0.32, 0.27, 0.28, 0.18, 0.95, 0.96, 0.7, 1.0, 0.92, 0.83, 0.84, 0.49, 0.77, 0.4, 0.22, 0.25, 0.26, 0.22, 0.58, 1.0, 1.0, 1.0, 0.4, 0.04, 0.62, 0.95, 0.61, 0.32, 0.37, 0.21, 0.98, 0.59, 0.49, 0.44, 0.37, 0.79, 1.0, 1.0, 0.83, 0.09, 0.61, 0.89, 0.98, 0.69, 0.82, 1.0, 1.0, 0.83, 0.05, 0.35, 0.22, 0.98, 0.82, 0.02, 0.39, 0.86, 0.97, 0.86, 0.38, 0.11, 0.11, 0.18, 0.5, 0.31, 0.15, 0.26, 0.28, 0.17, 0.09, 0.03, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.37, 0.67, 0.38, 0.08, 0.0, 0.0, 0.26, 1.0, 1.0, 0.44, 0.38, 0.29, 0.87, 0.52, 0.01, 0.15, 1.0, 1.0, 1.0, 0.87, 0.86, 0.93, 0.71, 0.46, 0.65, 0.6, 0.32, 0.31, 0.17, 0.57, 0.28, 0.01, 0.35, 0.48, 0.36, 0.42, 0.29, 0.19, 0.22, 0.2, 0.09, 0.27, 0.25, 0.15, 0.05, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.37, 0.79, 0.98, 0.85, 0.5, 0.4, 0.8, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.94, 0.2, 0.51, 0.77, 0.42, 0.17, 0.29, 0.32, 0.7, 0.73, 0.96, 1.0, 1.0, 1.0, 1.0, 0.86, 0.66, 0.43, 0.28, 0.04, 0.3, 0.33, 0.73, 0.65, 0.64, 0.88, 0.94, 0.84, 0.82, 0.71, 0.41, 0.07, 0.02, 0.0, 0.34, 0.88, 0.92, 1.0, 1.0, 1.0, 0.98, 0.73, 0.63, 0.47, 0.21, 0.25, 0.4, 0.31, 0.18, 0.11, 0.0, 0.0, 0.0, 0.0, 0.25, 0.39, 0.3, 0.22, 0.19, 0.16, 0.15, 0.18, 0.2, 0.18, 0.19, 0.12, 0.13, 0.11, 0.06, 0.03, 0.01, 0.0, 0.0, 0.0, 0.0, 0.17, 0.49, 0.95, 0.95, 0.67, 0.63, 0.39, 0.35, 0.29, 0.77, 0.93, 0.93, 0.84, 0.9, 0.92, 0.98, 0.82, 0.66, 0.58, 0.54, 0.44, 0.28, 0.23, 0.32, 0.45, 0.44, 0.47, 0.53, 0.57, 0.71, 0.61, 0.49, 0.36, 0.23, 0.16, 0.13, 0.09, 0.08, 0.06, 0.03, 0.01, 0.0, 0.0, 0.0, 0.0, 0.35, 0.51, 0.64, 0.48, 0.45, 0.31, 0.18, 0.57, 0.39, 0.33, 0.4, 0.38, 0.36, 0.78, 0.96, 0.91, 0.94, 1.0, 0.84, 0.6, 0.22, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.11, 1.0, 1.0, 1.0, 0.95, 0.44, 0.43, 0.46, 0.37, 0.97, 0.85, 0.84, 0.45, 0.75, 0.86, 0.76, 0.85, 0.91, 0.9, 0.89, 0.81, 0.83, 0.33, 0.13, 0.52, 0.81, 0.48, 0.3, 0.35, 0.51, 0.99, 0.95, 0.59, 0.61, 0.78, 0.96, 0.89, 0.74, 0.74, 0.65, 0.7, 0.8, 0.98, 1.0, 0.88, 0.82, 0.75, 0.46, 0.23, 0.08, 0.01, 0.01, 0.01, 0.01, 0.0, 0.01, 0.0, 0.14, 0.78, 1.0, 1.0, 0.51, 0.94, 0.59, 0.36, 0.21, 0.09, 0.4, 0.72, 0.18, 0.25, 0.58, 0.74, 0.91, 0.92, 0.59, 0.7, 0.5, 0.46, 0.81, 0.84, 0.85, 0.77, 0.22, 0.4, 0.6, 0.59, 0.58, 0.35, 0.33, 0.33, 0.29, 0.9, 0.9, 0.83, 0.34, 0.14, 0.64, 0.57, 0.39, 0.58, 0.68, 0.71, 0.6, 0.48, 0.26, 0.37, 0.35, 0.22, 0.25, 0.18, 0.13, 0.06, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]};
+const CLIPS = {"banco": 116, "vecino": 96};            // {"remolino": 75, ...} = cuántos fotogramas hay en clips/<nombre>/ (lo pone construir.py)
+const $ = (id) => document.getElementById(id);
+
+// ================= utilidades (no tocar) =================
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const pr = (t, a, b) => cl((t - a) / (b - a));
+const eIO = (x) => (x < 0.5 ? 4 * x * x * x : 1 - ((-2 * x + 2) ** 3) / 2);
+const eOut = (x) => 1 - (1 - x) ** 3;
+const eBack = (x) => { const c = 1.7; return x <= 0 ? 0 : 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; };
+const lerp = (a, b, k) => a + (b - a) * k;
+const f1 = (n) => Math.round(n * 10) / 10;
+let sd = 11; const rn = () => (sd = (sd * 16807) % 2147483647) / 2147483647;   // azar con semilla: igual en cada trabajador del render
+const INK = "#3a2a20";
+// trazo a mano: puntos → curva con un temblor leve
+function sm(p, close) { let d = `M${f1(p[0][0])} ${f1(p[0][1])}`; for (let i = 1; i < p.length - 1; i++) { const m = [(p[i][0] + p[i + 1][0]) / 2, (p[i][1] + p[i + 1][1]) / 2]; d += `Q${f1(p[i][0])} ${f1(p[i][1])} ${f1(m[0])} ${f1(m[1])}`; } const q = p[p.length - 1]; d += `L${f1(q[0])} ${f1(q[1])}`; return d + (close ? "Z" : ""); }
+function rough(p, close, a = 2.4, step = 34) { const o = []; const pts = close ? [...p, p[0]] : p; for (let i = 0; i < pts.length - 1; i++) { const [x0, y0] = pts[i], [x1, y1] = pts[i + 1]; const n = Math.max(1, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / step)); for (let j = 0; j < n; j++) { const k = j / n; o.push([x0 + (x1 - x0) * k + (rn() - 0.5) * a, y0 + (y1 - y0) * k + (rn() - 0.5) * a]); } } if (!close) o.push(pts[pts.length - 1]); return sm(o, close); }
+const P = (pts, fill, sw = 2, a = 2.4, step = 34) => `<path d="${rough(pts, true, a, step)}" fill="${fill}" stroke="${INK}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+// cada cosa se ata a una PALABRA del guion, no a un segundo: sirve igual con cualquier voz
+const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+const PAL = T.lineas.flatMap((l) => l.palabras.map((w) => ({ ...w, n: norm(w.p) })));
+function W(p, k = 1) { const n = norm(p); let c = 0; for (const w of PAL) if (w.n === n && ++c === k) return w.a; throw new Error("falta la palabra " + p + " #" + k); }
+const LINEA = (q, k = 1) => T.lineas.filter((l) => l.quien === q)[k - 1];
+const boca = (t, q) => { const l = T.lineas.find((l) => t >= l.ini && t <= l.fin); return l && l.quien === q ? T.boca[Math.min(T.boca.length - 1, Math.round(t * T.fps))] || 0 : 0; };
+const S = T.lineas.map((l) => l.ini);   // S[i] = cuándo empieza la frase i = cuándo llega la cámara a la parada i
+const FIN = T.dura;
+
+// ================= títeres de papel (no tocar la forma; sí la ropa, el pelo y el sombrero) =================
+function cuerpo(o) {
+  const s = o.skin || "#e6b58c", sh = o.shirt, pa = o.pants || "#3d4a5c";
+  let h = o.stick === 0 ? "" : `<rect x="-3.5" y="-8" width="7" height="${o.stick ?? 46}" rx="3" fill="#8a5a32"/>`;
+  h += `<path d="M-11 -40 L-12 -2 L-4 -2 L-2 -38Z M2 -38 L4 -2 L12 -2 L11 -40Z" fill="${pa}"/><path d="M-13 -2 h10 v4 h-12Z M4 -2 h10 l3 4 h-13Z" fill="#3a2a20"/>`;
+  h += `<path d="M-14 -38 Q-17 -58 -11 -70 Q0 -75 11 -70 Q17 -58 14 -38Z" fill="${sh}"/>`;
+  if (o.pick) h += `<path d="M20 -62 L27 -36 L24 -35 L17 -61Z" fill="#7a5a3a"/><path d="M10 -63 Q22 -71 34 -61 L31 -58 Q22 -66 13 -60Z" fill="#9a9a96"/>`;
+  h += `<path d="M8 -68 Q20 -60 24 -48 L19 -46 Q15 -56 6 -60Z" fill="${sh}"/><circle cx="22" cy="-47" r="3.8" fill="${s}"/>`;
+  h += `<rect x="-3.5" y="-77" width="7" height="8" fill="${s}"/><path d="M-12 -88 Q-12 -102 0 -102 Q13 -102 13 -88 Q13 -76 0 -75 Q-12 -76 -12 -88Z" fill="${s}"/><path d="M12 -91 q5 3 0 6Z" fill="${s}"/>`;
+  if (o.hair) h += o.hair;
+  h += `<circle cx="6" cy="-91" r="1.8" fill="#1f1622"/><circle cx="2" cy="-84" r="2.6" fill="#e0866e" opacity=".55"/><ellipse class="mo mo-${o.id}" cx="7" cy="-81" rx="3.3" ry="0.9" fill="#6b2323"/>`;
+  if (o.hat) h += o.hat;
+  return h;
+}
+// sin fill="none" dentro de un títere: el borde blanco lo rellenaría
+const titere = (o, x, y, sc, flip, id) => { const b = cuerpo(o); return `<g ${id ? `id="${id}"` : ""} transform="translate(${x} ${y})"><g transform="scale(${sc * (flip ? -1 : 1)} ${sc})"><g class="shd" transform="translate(3 4)">${b}</g><g class="brd">${b}</g><g class="top">${b}</g></g></g>`; };
+// la boca se abre con la voz: bocas("SUSAN","susan") en pintar()
+const BOCAS = {};
+function bocas(t, quien, id) { const v = boca(t, quien); (BOCAS[id] ||= [...document.querySelectorAll(".mo-" + id)]).forEach((m) => m.setAttribute("ry", f1(0.9 + 4.6 * v))); }
+
+// nota escrita a mano con su flecha (como en los libros de cortes); fs ≈ 5 % del ancho visible de la parada
+function nota(id, x, y, ax, ay, txt, fs) { const mx = (x + ax) / 2 + (ay - y) * 0.15, my = (y + ay) / 2; return `<g id="${id}" opacity="0"><path d="M${x + fs * 0.2} ${y + fs * 0.25}Q${f1(mx)} ${f1(my)} ${ax} ${ay}" fill="none" stroke="${INK}" stroke-width="${f1(fs * 0.06)}" stroke-linecap="round"/><circle cx="${ax}" cy="${ay}" r="${f1(fs * 0.12)}" fill="${INK}"/><text x="${x}" y="${y}" font-family="Caveat" font-size="${fs}" fill="${INK}" stroke="#f6eedb" stroke-width="${f1(fs * 0.22)}" paint-order="stroke" stroke-linejoin="round">${txt}</text></g>`; }
+
+// ================= LO REAL: fotos y clips dentro del mundo, con la fuente chiquita =================
+// Si el archivo no está, sale un papel rayado que dice qué va ahí (así la plantilla se ve sin material).
+const FOTOS = { tunel: "fotos/tunel.jpg", cajas: "fotos/cajas.jpg" };
+const IMG = {}; Object.entries(FOTOS).forEach(([k, src]) => { const im = new Image(); im.src = src; IMG[k] = im; });
+const CUADROS = {}; Object.entries(CLIPS).forEach(([k, n]) => { CUADROS[k] = []; for (let i = 1; i <= n; i++) { const im = new Image(); im.src = `clips/${k}/${String(i).padStart(3, "0")}.jpg`; CUADROS[k].push(im); } });
+// una hoja de papel con lo real adentro; w×h del hueco; la fuente va abajo, chiquita
+function hojaReal(id, w, h, pie, fuente) {
+  return `<g id="${id}" opacity="0"><g transform="rotate(-3) translate(0 ${f1(-h * 0.3)})"><rect x="${-w / 2 - 9}" y="${-h - 40}" width="${w + 18}" height="${f1(h * 1.3 + 40)}" fill="#fbf7ee" stroke="${INK}" stroke-width="1.4"/>` +
+    `<rect x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#sep)"/><rect id="${id}-vacio" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#hatch)"/>` +
+    `<image id="${id}-img" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>` +
+    `<text x="${-w / 2}" y="${f1(h * 0.13 - 24)}" font-family="Caveat" font-size="${f1(h * 0.16)}" fill="${INK}">${pie}</text><text x="${-w / 2}" y="${f1(h * 0.25 - 22)}" font-family="Lilita" font-size="${f1(h * 0.085)}" fill="${INK}" opacity=".7">${fuente}</text>` +
+    `<rect x="-22" y="${-h - 48}" width="44" height="14" fill="#dccb9e" opacity=".9" transform="rotate(3)"/></g></g>`;
+}
+function ponerFoto(id, k) { const im = IMG[k]; const ok = im && im.complete && im.naturalWidth > 0; const el = $(id + "-img"); if (ok && !el.getAttribute("href")) el.setAttribute("href", im.src); $(id + "-vacio").setAttribute("opacity", ok ? 0 : 1); }
+function ponerClip(id, k, t, desde) { const fr = CUADROS[k] || []; const el = $(id + "-img"); if (!fr.length) { $(id + "-vacio").setAttribute("opacity", 1); return; } const im = fr[Math.min(fr.length - 1, Math.max(0, Math.floor((t - desde) * 30)))]; if (el.getAttribute("href") !== im.src) el.setAttribute("href", im.src); $(id + "-vacio").setAttribute("opacity", 0); }
+
+// ================= títere propio (091+): dos ojos, brazos que apuntan, pelo y gorros =================
+const limb = (x0, y0, x1, y1, w, f) => { const a = Math.atan2(y1 - y0, x1 - x0), dx = -Math.sin(a) * w / 2, dy = Math.cos(a) * w / 2; return `<path d="M${f1(x0 + dx)} ${f1(y0 + dy)}L${f1(x1 + dx * .85)} ${f1(y1 + dy * .85)}Q${f1(x1 + Math.cos(a) * w * .5)} ${f1(y1 + Math.sin(a) * w * .5)} ${f1(x1 - dx * .85)} ${f1(y1 - dy * .85)}L${f1(x0 - dx)} ${f1(y0 - dy)}Q${f1(x0 - Math.cos(a) * w * .5)} ${f1(y0 - Math.sin(a) * w * .5)} ${f1(x0 + dx)} ${f1(y0 + dy)}Z" fill="${f}"/>`; };
+function brazo(hx, hy, codo, tx, ty, f, s) { const mx = (hx + tx) / 2 + codo[0], my = (hy + ty) / 2 + codo[1]; return limb(hx, hy, mx, my, 9, f) + limb(mx, my, tx, ty, 8, f) + `<circle cx="${tx}" cy="${ty}" r="4.6" fill="${s}"/>`; }
+function gente(o) {
+  const s = o.skin || "#e9bd96", sh = o.shirt, pa = o.pants || "#3d4a5c";
+  let h = o.stick ? `<rect x="-3.5" y="-6" width="7" height="${o.stick}" rx="3" fill="#8a5a32"/>` : "";
+  if (!o.sinPiernas) h += `<path d="M-13 -40 L-13 -2 L-3 -2 L-1 -36 L1 -36 L3 -2 L13 -2 L13 -40Z" fill="${pa}"/><path d="M-15 -3 h13 v5 h-13Z M2 -3 h13 v5 h-13Z" fill="#2c211b"/>`;
+  if (o.atras) h += o.atras;
+  h += `<path d="M-16 -36 Q-19 -58 -13 -69 Q0 -74 13 -69 Q19 -58 16 -36Z" fill="${sh}"/>`;
+  if (o.pecho) h += o.pecho;
+  h += brazo(-13, -64, o.codoI || [-5, 2], ...(o.manoI || [-19, -42]), sh, s);
+  h += `<rect x="-4" y="-76" width="8" height="8" fill="${s}"/><path d="M-17 -92 Q-17 -110 0 -110 Q17 -110 17 -92 Q17 -74 0 -73 Q-17 -74 -17 -92Z" fill="${s}"/><circle cx="-17" cy="-90" r="3.4" fill="${s}"/><circle cx="17" cy="-90" r="3.4" fill="${s}"/>`;
+  if (o.hair) h += o.hair;
+  const m = o.mira || 0;
+  h += `<ellipse cx="${-6 + m}" cy="-92" rx="2" ry="2.5" fill="#1f1622"/><ellipse cx="${7 + m}" cy="-92" rx="2" ry="2.5" fill="#1f1622"/>`;
+  h += o.cejas === "mal" ? `<path d="M${-11 + m} -100 L${-3 + m} -97 L${-3 + m} -95.4 L${-11 + m} -98.4Z M${12 + m} -100 L${4 + m} -97 L${4 + m} -95.4 L${12 + m} -98.4Z" fill="#2b1d14"/>` : `<path d="M${-10 + m} -99 Q${-6 + m} -102 ${-2 + m} -99 L${-2 + m} -98 Q${-6 + m} -100.6 ${-10 + m} -98Z M${3 + m} -99 Q${7 + m} -102 ${11 + m} -99 L${11 + m} -98 Q${7 + m} -100.6 ${3 + m} -98Z" fill="#2b1d14"/>`;
+  h += `<path d="M${m * 1.3 - 1} -90 Q${m * 1.3 + 4} -85 ${m * 1.3 - 1} -85.4Z" fill="#cf9a72"/><circle cx="-10" cy="-85" r="2.8" fill="#e0866e" opacity=".5"/><circle cx="11" cy="-85" r="2.8" fill="#e0866e" opacity=".5"/>`;
+  if (o.bigote) h += `<path d="M${-7 + m} -81 Q${m} -87 ${8 + m} -81 Q${m} -80 ${-7 + m} -81Z" fill="${o.bigote}"/>`;
+  h += `<ellipse class="mo mo-${o.id}" cx="${1 + m}" cy="-79" rx="${o.boca || 4}" ry="1.1" fill="#7a2626"/>`;
+  if (o.hat) h += o.hat;
+  h += brazo(13, -64, o.codoD || [5, 2], ...(o.manoD || [19, -42]), sh, s);
+  if (o.cosa) h += o.cosa;
+  return h;
+}
+const tit = (o, x, y, sc, flip, id) => { const b = gente(o); return `<g ${id ? `id="${id}"` : ""} transform="translate(${x} ${y})"><g transform="scale(${sc * (flip ? -1 : 1)} ${sc})"><g class="shd" transform="translate(3 4)">${b}</g><g class="brd">${b}</g><g class="top">${b}</g></g></g>`; };
+const WT = (x, y, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-4.5" y="-15" width="9" height="19" rx="1.5" fill="#3b4247"/><rect x="1.5" y="-36" width="2" height="22" fill="#8f9698"/><rect x="-3" y="-12" width="6" height="5" fill="#a9b3b0"/></g>`;
+const PELO_VEC = `<path d="M-18 -92 Q-21 -114 0 -115 Q20 -115 18 -92 L15 -88 L14.500 -98 Q8 -103 -3 -102 Q-11 -101 -14 -97 L-15 -88Z" fill="#3a2a22"/>`;
+const PELO = (c) => `<path d="M-18 -93 Q-20 -113 0 -114 Q20 -113 18 -93 L15 -97 Q0 -105 -15 -97Z" fill="${c}"/>`;
+const GORRO = (c) => `<path d="M-18 -96 Q-18 -117 0 -117 Q18 -117 18 -96Z" fill="${c}"/><rect x="-19" y="-100" width="38" height="7" rx="3" fill="${c}"/>`;
+const CASCO_BOBBY = `<path d="M-18 -98 Q-17 -128 0 -128 Q17 -128 18 -98Z" fill="#232f45"/><rect x="-21" y="-101" width="42" height="5" rx="2" fill="#1a2334"/><path d="M0 -119 L3.500 -113 L0 -106 L-3.500 -113Z" fill="#dfe3e4"/>`;
+const GORRA_POLI = `<path d="M-19 -101 Q-20 -115 0 -116 Q20 -115 19 -101Z" fill="#232f45"/><rect x="-18" y="-104" width="36" height="5" fill="#f1eee2"/><path d="M-15 -99 L15 -99 Q8 -94 0 -94 Q-8 -94 -15 -99Z" fill="#141b29"/><circle cx="0" cy="-109" r="2.600" fill="#dfe3e4"/>`;
+const BOTONES = `<circle cx="0" cy="-62" r="1.500" fill="#dfe3e4"/><circle cx="0" cy="-54" r="1.500" fill="#dfe3e4"/><circle cx="0" cy="-46" r="1.500" fill="#dfe3e4"/>`;
+const PIJAMA = `<path d="M-6 -71 L0 -62 L6 -71 L3 -72 L0 -68 L-3 -72Z" fill="#f4efe2"/><circle cx="0" cy="-56" r="1.300" fill="#f4efe2"/><circle cx="0" cy="-49" r="1.300" fill="#f4efe2"/>`;
+const POLVO = `<circle cx="-7" cy="-58" r="2.200" fill="#b0946a"/><circle cx="8" cy="-49" r="1.800" fill="#b0946a"/>`;
+const TEL = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><path d="M-3 -13 Q-7 0 -3 13 L4 13 L4 8 Q1 0 4 -8 L4 -13Z" fill="#2a2a2c"/></g>`;
+const LADR = [
+  { id: "l0", shirt: "#4b5a4a", pants: "#3a3f48", hair: PELO("#4a3426"), bigote: "#4a3426", cejas: "mal", pecho: POLVO },
+  { id: "l1", shirt: "#7a4a3a", pants: "#33383f", hat: GORRO("#2f3a44"), cejas: "mal", pecho: POLVO },
+  { id: "l2", shirt: "#8a7a4a", pants: "#46505c", hair: PELO("#8a5a2e"), hat: "", cejas: "mal", pecho: POLVO },
+];
+
+// ================= 1. EL MUNDO: Londres en corte, de la cama del vecino a la tienda del túnel =================
+const NY = 1000;   // la calle
+const win = (x, y, w, h, l) => `<rect x="${x - 4}" y="${y - 4}" width="${w + 8}" height="${h + 8}" fill="#efe6d2" stroke="${INK}" stroke-width="1.4"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${l ? "#f3d27a" : "#5f7c88"}"/><path d="M${x + w / 2} ${y}V${y + h}M${x} ${y + h / 2}H${x + w}" stroke="#efe6d2" stroke-width="3"/>` + (l ? "" : `<path d="M${x + w * .12} ${y + h * .4}L${x + w * .36} ${y + h * .1}" stroke="#b9cdd0" stroke-width="2" opacity=".7"/>`);
+const caja = (x, y, w, h, f, sw = 2) => P([[x, y], [x + w, y], [x + w, y + h], [x, y + h]], f, sw, 1.4, 40);
+const nube = (x, y, s) => { const b = [[-60, 0, 38], [-20, -22, 46], [30, -14, 40], [66, 4, 30], [0, 6, 40]]; return `<g transform="translate(${x} ${y}) scale(${s})">` + b.map(([a, c, r]) => `<ellipse cx="${a}" cy="${c}" rx="${r * 1.15}" ry="${r * 0.8}" fill="#f8f2e1"/>`).join("") + `</g>`; };
+const luz = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#glow)"/>`;
+const lampara = (x, y) => `<path d="M${x} ${y}v14" stroke="${INK}" stroke-width="2"/><path d="M${x - 16} ${y + 26} Q${x} ${y + 6} ${x + 16} ${y + 26}Z" fill="#c9683a" stroke="${INK}" stroke-width="1.400"/>` + luz(x, y + 34, 90);
+function farol(x) { return `<rect x="${x - 3}" y="850" width="6" height="150" fill="#2f3b3a"/><path d="M${x - 11} 850 L${x - 8} 822 L${x + 8} 822 L${x + 11} 850Z" fill="#ffe39a" stroke="${INK}" stroke-width="1.600"/><path d="M${x - 12} 822 L${x} 808 L${x + 12} 822Z" fill="#2f3b3a"/>` + luz(x, 836, 70); }
+function carro(id) { return `<g id="${id}"><path d="M-62 -14 Q-62 -32 -42 -34 L-28 -54 Q-24 -58 -16 -58 L20 -58 Q28 -58 33 -52 L44 -34 Q62 -32 62 -14Z" fill="#f4efe2" stroke="${INK}" stroke-width="2"/><path d="M-26 -36 L-16 -52 L0 -52 L0 -36Z M6 -36 L6 -52 L22 -52 L34 -36Z" fill="#7d9aa6" stroke="${INK}" stroke-width="1.200"/><rect x="-60" y="-30" width="121" height="9" fill="#3d6ea8"/><text x="0" y="-22.500" font-family="Lilita" font-size="9" fill="#fff" text-anchor="middle">POLICE</text><rect x="-7" y="-67" width="14" height="9" rx="3" fill="#3f7fd0" stroke="${INK}" stroke-width="1.200"/><circle class="sir" cx="0" cy="-64" r="30" fill="#6fb0ff" opacity="0"/><circle cx="-36" cy="-12" r="12" fill="#2a2a2a"/><circle cx="36" cy="-12" r="12" fill="#2a2a2a"/><circle cx="-36" cy="-12" r="5" fill="#b8b2a4"/><circle cx="36" cy="-12" r="5" fill="#b8b2a4"/></g>`; }
+function bus() { let h = `<path d="M-105 -12 V-128 Q-105 -136 -97 -136 H96 Q105 -136 105 -128 V-12Z" fill="#b8352b" stroke="${INK}" stroke-width="2.200"/><rect x="-105" y="-80" width="210" height="9" fill="#f0e2c0"/>`; for (let i = 0; i < 6; i++) h += `<rect x="${-96 + i * 32}" y="-124" width="25" height="26" fill="#8fa9b0" stroke="${INK}" stroke-width="1.200"/>` + (i ? `<rect x="${-96 + i * 32}" y="-64" width="25" height="28" fill="#8fa9b0" stroke="${INK}" stroke-width="1.200"/>` : ""); return `<g id="bus">${h}<text x="0" y="-86" font-family="Lilita" font-size="11" fill="#f0e2c0" text-anchor="middle">LONDON TRANSPORT</text><circle cx="-62" cy="-12" r="14" fill="#2a2a2a"/><circle cx="62" cy="-12" r="14" fill="#2a2a2a"/></g>`; }
+// casita del fondo
+const lejos = (x, w, h, f) => `<rect x="${x}" y="${NY - h}" width="${w}" height="${h}" fill="${f}"/><path d="M${x + w * .15} ${NY - h}v-26h18v26M${x + w * .65} ${NY - h}v-34h22v34" fill="${f}"/>`;
+const BOX = { x: 2296, y: 1066, c: 32, r: 14, w: 9.700, h: 12.600 };
+const LEJ = [[-500, 260, 330], [-260, 300, 250], [60, 200, 410], [760, 240, 470], [1000, 260, 330], [1400, 230, 420], [1890, 200, 520], [3450, 260, 460], [3700, 300, 330], [4000, 260, 420]];
+const ORD = (() => { const a = [...Array(BOX.c * BOX.r).keys()]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rn() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, 268); })();
+const cajita = (k) => { const x = BOX.x + (k % BOX.c) * BOX.w, y = BOX.y + Math.floor(k / BOX.c) * BOX.h; return `M${f1(x + 1)} ${f1(y + 1)}h7.700v10.600h-7.700Z`; };
+
+function build() {
+  let h = "";
+  h += `<rect x="-1500" y="-3000" width="7000" height="4100" fill="url(#sky)"/>` + nube(500, 120, 1.300) + nube(1350, -60, 1.100) + nube(2300, 60, 1.200) + nube(3300, -120, 1.400) + nube(-200, -80, 1) + nube(2050, 330, .8);
+  h += `<rect id="noche" x="-1500" y="-3000" width="7000" height="4100" fill="url(#nit)"/><g id="cielo">`;
+  for (let i = 0; i < 170; i++) h += `<circle cx="${f1(-900 + rn() * 5400)}" cy="${f1(-1700 + rn() * 2300)}" r="${f1(1 + rn() * 2.200)}" fill="#f6eedb" opacity="${f1(.4 + rn() * .6)}"/>`;
+  h += luz(1330, 60, 210) + `<circle cx="1330" cy="60" r="62" fill="#f6ecc9"/><circle cx="1312" cy="46" r="11" fill="#e2d5ab"/><circle cx="1350" cy="78" r="8" fill="#e2d5ab"/></g>`;
+  // Londres a lo lejos
+  h += `<g opacity=".85">` + LEJ.map(([x, w, a], i) => lejos(x, w, a, i % 2 ? "#a9b8b0" : "#b7c3b6")).join("");
+  h += `<path d="M1250 1000 V430 H1330 V1000Z M1244 430 H1336 L1330 350 H1250Z M1252 350 L1290 235 L1328 350Z" fill="#9dada6"/><circle cx="1290" cy="392" r="27" fill="#efe6cb"/><path d="M1290 392V373M1290 392L1303 399" stroke="#5b6a66" stroke-width="4"/></g>`;
+  h += `<g id="veloL">` + LEJ.map(([x, w, a], i) => lejos(x, w, a, i % 2 ? "#2c4159" : "#33495f")).join("") + `<path d="M1250 1000 V430 H1330 V1000Z M1244 430 H1336 L1330 350 H1250Z M1252 350 L1290 235 L1328 350Z" fill="#3b526a"/><circle cx="1290" cy="392" r="27" fill="#ffe39a"/><path d="M1290 392V373M1290 392L1303 399" stroke="#3a4a5a" stroke-width="4"/></g>`;
+  // la tierra
+  h += `<path d="${rough([[-1500, NY], [5500, NY], [5500, 4200], [-1500, 4200]], true, 1, 200)}" fill="#c0a06c"/>`;
+  h += `<path d="${rough([[-1500, 1330], [300, 1360], [1200, 1320], [2300, 1520], [3500, 1500], [5500, 1540], [5500, 4200], [-1500, 4200]], true, 8, 90)}" fill="#ad8b57"/><path d="${rough([[-1500, 1880], [700, 1910], [1900, 1860], [3400, 1930], [5500, 1880], [5500, 4200], [-1500, 4200]], true, 8, 90)}" fill="#96764a"/><path d="${rough([[-1500, 2400], [900, 2450], [2600, 2390], [5500, 2440], [5500, 4200], [-1500, 4200]], true, 8, 90)}" fill="#80643f"/><rect x="-1500" y="1000" width="7000" height="3200" fill="url(#dots)"/>`;
+  for (let i = 0; i < 60; i++) { const x = -600 + rn() * 4700, y = 1540 + rn() * 1200; h += `<ellipse cx="${f1(x)}" cy="${f1(y)}" rx="${f1(8 + rn() * 14)}" ry="${f1(6 + rn() * 8)}" fill="#a08a68" stroke="${INK}" stroke-width="1" opacity=".55"/>`; }
+  h += `<path d="M-1500 1006 H5500" stroke="#5d5a55" stroke-width="16"/><path d="M-1500 999 H5500" stroke="${INK}" stroke-width="2"/>`;
+  // el metro pasa por debajo
+  h += `<rect x="-1500" y="2010" width="7000" height="170" fill="#4a3d35" stroke="${INK}" stroke-width="3"/><rect x="-1500" y="2160" width="7000" height="12" fill="#2c241f"/>`;
+  for (let x = -1300; x < 5400; x += 260) h += `<circle cx="${x}" cy="2030" r="5" fill="#ffe08a"/>` + luz(x, 2040, 55);
+  h += `<g id="metro">` + [0, 1, 2, 3].map((i) => `<g transform="translate(${i * 330} 0)"><path d="M0 0 V-96 Q0 -112 18 -112 H300 Q318 -112 318 -96 V0Z" fill="#b8352b" stroke="${INK}" stroke-width="2.500"/>` + [0, 1, 2, 3, 4].map((j) => `<rect x="${18 + j * 58}" y="-90" width="44" height="40" fill="#ffe6a3" stroke="${INK}" stroke-width="1.500"/>`).join("") + `<circle cx="60" cy="4" r="12" fill="#222"/><circle cx="258" cy="4" r="12" fill="#222"/></g>`).join("") + `</g>`;
+
+  // ---------- fachadas (luego el velo de la noche) ----------
+  // casa del vecino, Wimpole Street
+  h += caja(120, 390, 600, 610, "#d9c7a0") + `<path d="M96 392 L160 300 H680 L744 392Z" fill="#6f5648" stroke="${INK}" stroke-width="2.500"/><path d="M200 300v-52h50v52M590 300v-60h54v60" fill="#a8674a" stroke="${INK}" stroke-width="2"/><path d="M208 248v-20h12v20M232 248v-20h12v20M600 240v-20h12v20M624 240v-20h12v20" fill="#c98a5e" stroke="${INK}" stroke-width="1.500"/>`;
+  h += `<path d="M690 300 V150" stroke="${INK}" stroke-width="3"/><path d="M660 165H720M666 180H714M672 195H708" stroke="${INK}" stroke-width="2"/>`;
+  // la azotea del vigía: tienda de tabaco abajo
+  h += caja(1560, 330, 330, 670, "#c08d68") + `<rect x="1545" y="316" width="360" height="18" fill="#e4d6b4" stroke="${INK}" stroke-width="2"/>`;
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) h += win(1585 + c * 78, 372 + r * 112, 42, 66, (r * 3 + c * 5) % 7 === 0);
+  h += `<rect x="1575" y="850" width="300" height="150" fill="#3f5a4a" stroke="${INK}" stroke-width="2"/><rect x="1590" y="858" width="270" height="30" fill="#e4d6b4" stroke="${INK}" stroke-width="1.500"/><text x="1725" y="881" font-family="Rye" font-size="22" text-anchor="middle" fill="${INK}">TABACO</text><rect x="1592" y="898" width="170" height="86" fill="#7d9aa6" stroke="${INK}" stroke-width="1.500"/><rect x="1786" y="898" width="62" height="102" fill="#6a4a30" stroke="${INK}" stroke-width="1.500"/>`;
+  // el edificio del banco, el restaurante y la tienda
+  h += caja(2040, 130, 1420, 640, "#a65f45") + `<rect x="2020" y="104" width="1460" height="28" fill="#e4d6b4" stroke="${INK}" stroke-width="2"/><rect x="2030" y="748" width="1440" height="24" fill="#e4d6b4" stroke="${INK}" stroke-width="2"/>`;
+  for (let y = 150; y < 740; y += 22) h += `<path d="M2044 ${y}H3456" stroke="#7d4431" stroke-width="1" opacity=".35"/>`;
+  for (let c = 0; c < 14; c++) for (let r = 0; r < 4; r++) { const x = 2070 + c * 100, y = 170 + r * 148; if (r === 3 && c >= 10) continue; if (r === 2 && c >= 10) continue; h += win(x, y, 54, 92, (c * 7 + r * 5) % 9 === 0); }
+  h += caja(2040, 770, 580, 230, "#d8ccb0") + caja(2620, 770, 410, 230, "#efe2c0") + caja(3030, 770, 430, 230, "#b99a72");
+  h += `<path id="velo" d="M96 392 L160 300 H200 V248 H250 V300 H590 V240 H644 V300 H680 L744 392 H722 V1000 H118 V392Z M1543 314H1907V336H1892V1000H1558V336H1543Z M2018 102H3482V134H3462V1000H2038V134H2018Z" fill="#1f2f4c" style="mix-blend-mode:multiply"/>`;
+  h += farol(860) + farol(1490) + farol(1965) + farol(3560);
+
+  // ---------- los cuartos en corte (con su luz) ----------
+  // cuarto del vecino
+  const piso = (x, y, w, a, pared, zoc) => caja(x, y, w, a, pared) + `<rect x="${x + 2}" y="${y + a - 60}" width="${w - 4}" height="58" fill="${zoc}" opacity=".55"/><rect x="${x - 6}" y="${y + a - 4}" width="${w + 12}" height="13" fill="#8a6a48" stroke="${INK}" stroke-width="1.600"/>`;
+  h += piso(136, 398, 568, 232, "#cfd8c0", "#9fae92");
+  for (let x = 160; x < 700; x += 36) h += `<path d="M${x} 402V566" stroke="#b9c5a8" stroke-width="5" opacity=".6"/>`;
+  h += piso(136, 646, 568, 166, "#e6cfa6", "#b98e62") + piso(136, 828, 568, 170, "#d9d2bd", "#8fa3a3");
+  h += lampara(420, 648) + `<rect x="190" y="730" width="150" height="72" rx="12" fill="#7a5a8a" stroke="${INK}" stroke-width="2"/><rect x="180" y="752" width="26" height="50" rx="8" fill="#6a4a7a" stroke="${INK}" stroke-width="1.500"/><rect x="326" y="752" width="26" height="50" rx="8" fill="#6a4a7a" stroke="${INK}" stroke-width="1.500"/><path d="M222 754 Q226 726 256 728 Q276 728 280 742 L282 730 L290 738 L298 730 L301 746 Q302 758 288 759 H230 Q212 760 206 748 Q214 754 222 754Z" fill="#c98a3e" stroke="${INK}" stroke-width="1.500"/><path d="M284 748q3 -3 5 0M293 748q3 -3 5 0" fill="none" stroke="${INK}" stroke-width="1.300"/><path d="M240 730l3 9M252 728l2 9" stroke="#8a5a26" stroke-width="2.500"/><rect x="520" y="690" width="120" height="112" fill="#7a5638" stroke="${INK}" stroke-width="2"/>` + [0, 1, 2].map((r) => [0, 1, 2, 3, 4, 5, 6, 7, 8].map((c) => `<rect x="${527 + c * 12}" y="${697 + r * 34}" width="10" height="26" fill="${["#b8452e", "#3f6a7a", "#d8a33e", "#5a7a4a"][(c + r) % 4]}" stroke="${INK}" stroke-width=".8"/>`).join("")).join("");
+  h += lampara(420, 830) + `<rect x="180" y="920" width="150" height="70" fill="#8fa7a0" stroke="${INK}" stroke-width="2"/><rect x="200" y="900" width="40" height="20" fill="#d8d2c2" stroke="${INK}" stroke-width="1.500"/><path d="M400 990V940H520V990M390 940H530" stroke="${INK}" stroke-width="5" fill="none"/><rect x="600" y="872" width="70" height="118" fill="#4f6b8a" stroke="${INK}" stroke-width="2"/><circle cx="612" cy="935" r="3.500" fill="#d8b03e"/>`;
+  // sótano del vecino: barriles
+  h += piso(150, 1030, 520, 130, "#6d5a4a", "#5a4839") + [200, 260, 320, 560, 620].map((x) => `<ellipse cx="${x}" cy="1118" rx="26" ry="33" fill="#8a5a32" stroke="${INK}" stroke-width="2"/><path d="M${x - 24} 1106h48M${x - 24} 1130h48" stroke="${INK}" stroke-width="2.500"/>`).join("") + luz(440, 1070, 80);
+  // cuadro, ventana real, cama, mesa con la radio
+  h += lampara(330, 400) + `<rect x="168" y="452" width="64" height="48" fill="#8a6a48" stroke="${INK}" stroke-width="2"/><rect x="175" y="459" width="50" height="34" fill="#a9c0b8"/><path d="M175 493 L192 472 L204 484 L212 476 L225 493Z" fill="#6f8a64"/>`;
+  h += ventana("vV", 462, 428, 214, 116, "Video: archivo de 1971 / «Britain's Biggest Heists»");
+  h += `<path d="M152 626 V520 Q152 512 162 512 H170 V626Z" fill="#7a4f30" stroke="${INK}" stroke-width="2"/><rect x="168" y="584" width="230" height="40" fill="#f1ead8" stroke="${INK}" stroke-width="2"/><rect x="172" y="556" width="56" height="30" rx="10" fill="#fbf6ea" stroke="${INK}" stroke-width="1.600"/>`;
+  h += tit({ id: "vec", shirt: "#7f9cc0", pants: "#7f9cc0", hair: PELO_VEC, mira: 2.500, pecho: PIJAMA, sinPiernas: 1, manoD: [30, -48], codoD: [0, 7] }, 290, 636, 1.150, false, "vec");
+  h += tit({ id: "vet", shirt: "#7f9cc0", pants: "#7f9cc0", hair: PELO_VEC, mira: 2, pecho: PIJAMA, sinPiernas: 1, manoD: [21, -84], codoD: [10, 4], cosa: TEL(20, -87, 8) }, 290, 636, 1.150, false, "vet");
+  h += `<path d="${rough([[238, 580], [300, 570], [396, 582], [400, 626], [232, 626]], true, 2, 22)}" fill="#a8473a" stroke="${INK}" stroke-width="2"/><path d="M246 596 H396 M242 612 H398" stroke="#d98a5e" stroke-width="4"/>`;
+  h += `<rect x="452" y="586" width="236" height="10" fill="#7a5638" stroke="${INK}" stroke-width="1.600"/><path d="M462 596V624M678 596V624" stroke="${INK}" stroke-width="6"/>`;
+  h += `<g id="radio"><rect x="470" y="536" width="104" height="50" rx="3" fill="#5a4636" stroke="${INK}" stroke-width="2"/><rect x="478" y="543" width="58" height="20" fill="#ffe6a3" stroke="${INK}" stroke-width="1.200"/><path d="M482 556h50" stroke="#8a6a48" stroke-width="1.500" stroke-dasharray="2 3"/><path id="aguja" d="M500 545v16" stroke="#c0392b" stroke-width="2"/><circle cx="553" cy="553" r="9" fill="#cfc6b2" stroke="${INK}" stroke-width="1.500"/><circle cx="488" cy="575" r="5" fill="#cfc6b2" stroke="${INK}" stroke-width="1.200"/><circle cx="506" cy="575" r="5" fill="#cfc6b2" stroke="${INK}" stroke-width="1.200"/><rect x="520" y="569" width="46" height="11" fill="#3a2c22"/></g>` + luz(507, 553, 50);
+  h += `<g id="grab"><rect x="596" y="562" width="76" height="24" rx="3" fill="#dcd5c4" stroke="${INK}" stroke-width="1.800"/><rect x="604" y="567" width="44" height="14" fill="#4a4a4c"/><g id="ca1"><circle cx="615" cy="574" r="5" fill="#efe6d2"/><path d="M615 569v10M610 574h10" stroke="#4a4a4c" stroke-width="1.500"/></g><g id="ca2"><circle cx="637" cy="574" r="5" fill="#efe6d2"/><path d="M637 569v10M632 574h10" stroke="#4a4a4c" stroke-width="1.500"/></g><circle id="rec" cx="660" cy="574" r="5" fill="#d8322a"/></g>`;
+  h += `<g id="polis">` + tit({ id: "po1", shirt: "#26344c", pants: "#26344c", hat: CASCO_BOBBY, pecho: BOTONES, mira: 2, manoD: [22, -86], codoD: [10, 6] }, 404, 626, 1.080, false, "po1") + tit({ id: "po2", shirt: "#26344c", pants: "#26344c", hat: GORRA_POLI, pecho: BOTONES, mira: 2, bigote: "#7a5230" }, 640, 626, 1.080, true, "po2") + `</g>`;
+  h += `<g id="multa">` + tit({ id: "po3", shirt: "#26344c", pants: "#26344c", hat: CASCO_BOBBY, pecho: BOTONES, mira: 2, cejas: "mal", manoD: [36, -62], codoD: [0, 4], cosa: `<path d="M32 -84 L58 -88 L62 -56 L36 -52Z" fill="#fbf6ea"/><path d="M37 -78l18 -3M38 -72l18 -3M39 -66l12 -2" stroke="#b23a2a" stroke-width="2"/>` }, 452, 626, 1.120, true, "po3") + `</g>`;
+  // la comisaría
+  h += caja(960, 640, 380, 360, "#8fa3b0") + `<rect x="946" y="622" width="408" height="22" fill="#e4d6b4" stroke="${INK}" stroke-width="2"/>`;
+  h += `<rect x="985" y="664" width="330" height="96" fill="#f3ead6" stroke="${INK}" stroke-width="2.500"/><text x="1150" y="691" font-family="Lilita" font-size="22" text-anchor="middle" fill="${INK}">BANCOS REVISADOS</text><text id="cont" x="1150" y="748" font-family="Lilita" font-size="56" text-anchor="middle" fill="#b23a2a">0</text>`;
+  h += piso(972, 790, 356, 206, "#e3dcc4", "#7f98a6") + lampara(1100, 792) + `<rect x="1296" y="700" width="1" height="1"/>`;
+  h += `<circle cx="1010" cy="838" r="25" fill="#fbf6ea" stroke="${INK}" stroke-width="2.500"/><path id="hh" d="M1010 838V824" stroke="${INK}" stroke-width="4" stroke-linecap="round"/><path id="mm" d="M1010 838V818" stroke="${INK}" stroke-width="2.500" stroke-linecap="round"/>`;
+  h += `<rect x="1212" y="820" width="86" height="60" fill="#d9c08c" stroke="${INK}" stroke-width="2"/><path d="M1222 834h30M1222 846h44M1222 858h36" stroke="#8a6a48" stroke-width="2"/><rect x="1264" y="830" width="24" height="28" fill="#f3ead6" stroke="${INK}" stroke-width="1.200"/>`;
+  h += `<g transform="translate(1362 760)"><path d="M-10 0h20" stroke="${INK}" stroke-width="4"/><rect x="-6" y="4" width="26" height="36" rx="3" fill="#3f7fd0" stroke="${INK}" stroke-width="2"/><text x="7" y="26" font-family="Lilita" font-size="7" fill="#fff" text-anchor="middle">POLICE</text></g>` + luz(1369, 782, 60);
+  h += tit({ id: "cop", shirt: "#26344c", pants: "#26344c", hat: GORRA_POLI, pecho: BOTONES, mira: -2, bigote: "#8a5a30", boca: 5, manoI: [-21, -84], codoI: [-10, 4], cosa: TEL(-20, -87, -8) + "" }, 1140, 990, 1.150, false, "cop");
+  h += `<rect x="1040" y="948" width="210" height="46" fill="#7a5638" stroke="${INK}" stroke-width="2"/><rect x="1032" y="940" width="226" height="10" fill="#94694a" stroke="${INK}" stroke-width="1.600"/><rect x="1060" y="924" width="34" height="16" rx="3" fill="#2a2a2c" stroke="${INK}" stroke-width="1.200"/><path d="M1200 940 v-16 h20 v16Z" fill="#fbf6ea" stroke="${INK}" stroke-width="1.500"/><path d="M1220 928 q8 4 0 8" fill="none" stroke="${INK}" stroke-width="2"/>`;
+  // el cable del teléfono
+  h += `<g id="cab"><path id="cable" d="M640 586 L700 600 L742 640 V1190 Q742 1210 762 1210 H930 Q950 1210 950 1190 V960 L1062 934" fill="none" stroke="#b23a2a" stroke-width="5" stroke-linejoin="round"/></g><g id="pulso"><circle r="26" fill="#ffd23f" opacity=".35"/><circle r="13" fill="#ffd23f" stroke="${INK}" stroke-width="2"/></g>`;
+
+  // ---------- el banco, el restaurante y la tienda ----------
+  h += piso(2052, 782, 556, 214, "#eadfc3", "#7f9a86");
+  h += `<rect x="2040" y="752" width="580" height="34" fill="#1f5a48" stroke="${INK}" stroke-width="2"/><text x="2200" y="778" font-family="Rye" font-size="25" text-anchor="middle" fill="#f3ead6">LLOYDS BANK</text>`;
+  h += `<path d="M2070 996V900H2190V996" fill="#94694a" stroke="${INK}" stroke-width="2"/><path d="M2062 900H2198" stroke="${INK}" stroke-width="6"/>` + [2090, 2120, 2150].map((x) => `<path d="M${x} 896V858" stroke="#c9a24a" stroke-width="3"/>`).join("") + lampara(2130, 786);
+  h += ventana("vB", 2268, 796, 290, 164, "Video: archivo de 1971 / «Britain's Biggest Heists»");
+  h += piso(2632, 782, 386, 214, "#f3e3b8", "#c9683a") + `<rect x="2620" y="752" width="410" height="34" fill="#c9482e" stroke="${INK}" stroke-width="2"/><text x="2825" y="778" font-family="Rye" font-size="25" text-anchor="middle" fill="#f3ead6">CHICKEN INN</text>` + lampara(2730, 786) + lampara(2920, 786);
+  h += [2700, 2860].map((x) => `<path d="M${x} 940h90M${x + 45} 940v52" stroke="${INK}" stroke-width="5"/><ellipse cx="${x + 45}" cy="935" rx="28" ry="5" fill="#fbf6ea" stroke="${INK}" stroke-width="1.300"/><path d="M${x + 25} 933 q4 -20 24 -17 q20 2 16 17Z" fill="#c98a3e" stroke="${INK}" stroke-width="1.500"/><path d="M${x + 65} 922 l12 -7" stroke="#f3ead6" stroke-width="4"/>`).join("");
+  h += tit({ id: "mes", shirt: "#fbf6ea", pants: "#2b2b30", hair: PELO("#2b1d18"), pecho: `<path d="M-6 -69 L6 -65 L6 -69 L-6 -65Z" fill="#b23a2a"/>` }, 2826, 992, 1, false, "mes");
+  h += piso(3042, 782, 406, 214, "#e6cfa6", "#8a6a48") + `<rect x="3030" y="752" width="430" height="34" fill="#3b2f3a" stroke="${INK}" stroke-width="2"/><text x="3245" y="779" font-family="Rye" font-size="27" text-anchor="middle" fill="#ffd23f">LE SAC</text>` + lampara(3190, 786);
+  h += `<path d="M3056 850H3150M3350 850H3440" stroke="${INK}" stroke-width="4"/>` + [[3066, "#8a4a2e"], [3108, "#4f6b4a"], [3358, "#b8783a"], [3400, "#6a3a4a"]].map(([x, c]) => `<path d="M${x + 8} 852 q9 -16 18 0" fill="none" stroke="${INK}" stroke-width="2.500"/><rect x="${x}" y="852" width="34" height="27" rx="4" fill="${c}" stroke="${INK}" stroke-width="1.600"/><circle cx="${x + 17}" cy="862" r="2.500" fill="#e8c66a"/>`).join("");
+  h += ventana("vT", 3074, 444, 372, 248, "Foto: prensa, 1971 / Flashbak");
+  h += tit({ id: "wol", shirt: "#7a7466", pants: "#4a463e", hair: `<path d="M-18 -90 Q-19 -101 -14 -102 L-14 -92Z M18 -90 Q19 -101 14 -102 L14 -92Z" fill="#e8e2d2"/>`, bigote: "#e8e2d2", mira: 2, pecho: `<path d="M-3 -70 L3 -70 L4 -50 L0 -45 L-4 -50Z" fill="#8a3a2e"/>`, manoD: [32, -52], codoD: [-2, 7], cosa: `<path d="M30 -48 L40 -66 L42 -65 L33 -47Z" fill="#2f4a7a"/>` }, 3180, 992, 1.200, false, "wol");
+  h += `<rect x="3204" y="944" width="220" height="48" fill="#7a5638" stroke="${INK}" stroke-width="2"/><rect x="3196" y="936" width="236" height="10" fill="#94694a" stroke="${INK}" stroke-width="1.600"/>`;
+  h += `<g id="papel"><path d="${rough([[3218, 862], [3336, 854], [3342, 934], [3224, 938]], true, 1, 30)}" fill="#fbf6ea" stroke="${INK}" stroke-width="2"/><text x="3280" y="880" transform="rotate(-3 3280 880)" font-family="Rye" font-size="14" text-anchor="middle" fill="${INK}">CONTRATO</text><path d="M3234 891l90 -5M3235 901l90 -5" stroke="#a89a80" stroke-width="2.500"/><g transform="rotate(-4 3232 926)"><text id="firma" x="3232" y="926" font-family="Caveat" font-size="26" fill="#2f4a9a"></text></g></g>`;
+  // sótanos: antesala, bóveda, restaurante, tienda
+  h += piso(2052, 1046, 204, 254, "#b9b6a6", "#7f8a86") + lampara(2150, 1048) + `<path d="M2060 1296 V1270 H2084 V1244 H2064" fill="none" stroke="${INK}" stroke-width="0"/>`;
+  h += `<rect x="2256" y="1040" width="366" height="272" fill="#7f8480" stroke="${INK}" stroke-width="3"/><rect x="2290" y="1060" width="322" height="222" fill="#c9cdbf" stroke="${INK}" stroke-width="2"/>`;
+  { let d = "", e = ""; for (let k = 0; k < BOX.c * BOX.r; k++) { d += cajita(k); const x = BOX.x + (k % BOX.c) * BOX.w + 4.800, y = BOX.y + Math.floor(k / BOX.c) * BOX.h + 6; e += `M${f1(x)} ${f1(y)}h1.500`; } h += `<path d="${d}" fill="#9fb0ad" stroke="#5a6664" stroke-width=".9"/><path d="${e}" stroke="#3a4644" stroke-width="1.600"/>`; }
+  h += `<path id="abiertas" d="" fill="#2e2a2a" stroke="#d8b03e" stroke-width=".9"/>` + luz(2450, 1130, 150);
+  h += `<rect x="2282" y="1282" width="336" height="44" fill="#8f8f88" stroke="${INK}" stroke-width="2"/><rect x="2282" y="1282" width="336" height="44" fill="url(#hatch)"/>`;
+  h += `<g id="puerta"><rect x="2240" y="1092" width="44" height="200" rx="4" fill="#6f7a80" stroke="${INK}" stroke-width="2.500"/><circle cx="2240" cy="1190" r="26" fill="#a9b3b6" stroke="${INK}" stroke-width="2.500"/><path d="M2240 1160V1220M2210 1190H2270M2219 1169L2261 1211M2261 1169L2219 1211" stroke="${INK}" stroke-width="3.500"/><circle cx="2240" cy="1190" r="7" fill="#d8b03e" stroke="${INK}" stroke-width="1.500"/></g>`;
+  h += piso(2634, 1046, 382, 254, "#cdbb95", "#a8875a") + lampara(2830, 1048) + `<rect x="2660" y="1130" width="110" height="162" fill="#e8e4d6" stroke="${INK}" stroke-width="2"/><path d="M2660 1190H2770" stroke="${INK}" stroke-width="2"/><rect x="2756" y="1150" width="5" height="26" fill="${INK}"/><rect x="2850" y="1236" width="136" height="56" fill="#94694a" stroke="${INK}" stroke-width="2"/>` + [2870, 2912, 2954].map((x) => `<path d="M${x} 1100v26" stroke="${INK}" stroke-width="2"/><path d="M${x - 11} 1162 q-4 -34 11 -36 q15 2 11 36 q-11 9 -22 0Z" fill="#eac9a0" stroke="${INK}" stroke-width="1.500"/>`).join("") + `<path d="M2856 1100H2970" stroke="${INK}" stroke-width="3"/>`;
+  h += piso(3042, 1046, 406, 254, "#a8957a", "#7a6248") + lampara(3250, 1048);
+  h += [[3340, 1292, 1], [3300, 1292, .8], [3390, 1292, 1.200]].map(([x, y, s]) => `<path d="M${x - 60 * s} ${y} Q${x - 20 * s} ${y - 66 * s} ${x + 8 * s} ${y - 58 * s} Q${x + 40 * s} ${y - 46 * s} ${x + 62 * s} ${y}Z" fill="#9a7a4e" stroke="${INK}" stroke-width="2"/>`).join("") + `<path d="M3420 1290 L3400 1190" stroke="#8a5a32" stroke-width="6"/><path d="M3388 1192 q10 -34 24 -4Z" fill="#8f9698" stroke="${INK}" stroke-width="1.500"/>`;
+  // el túnel (se va abriendo) y el pozo viejo
+  h += `<path d="M2446 1476 h66 v300 h-66Z" fill="#6a5a4e" stroke="${INK}" stroke-width="2.500"/><rect x="2456" y="1640" width="46" height="132" fill="#5f8fa0"/>`;
+  for (let y = 1490; y < 1770; y += 22) h += `<path d="M2446 ${y}h10M2502 ${y}h10" stroke="${INK}" stroke-width="1.500"/>`;
+  h += `<clipPath id="tc"><rect id="tcr" x="2390" y="1290" width="800" height="230"/></clipPath><g clip-path="url(#tc)"><path d="${rough([[3080, 1296], [3150, 1296], [3156, 1476], [2420, 1484], [2404, 1440], [2412, 1326], [2560, 1326], [2570, 1352], [3074, 1350]], true, 5, 30)}" fill="#3f3129" stroke="${INK}" stroke-width="3"/><path d="M2430 1478 H3140" stroke="#5e4a3a" stroke-width="10"/>` + [2620, 2800, 2980].map((x) => `<circle cx="${x}" cy="1364" r="5" fill="#ffe08a"/>` + luz(x, 1378, 85)).join("") + `<path d="M3100 1296V1470M3128 1296V1470M3100 1320h28M3100 1350h28M3100 1380h28M3100 1410h28M3100 1440h28" stroke="#b98a52" stroke-width="5"/></g>`;
+  h += `<g id="hoyo"><path d="${rough([[2438, 1276], [2512, 1278], [2520, 1332], [2430, 1332]], true, 6, 14)}" fill="#3f3129" stroke="${INK}" stroke-width="2.500"/></g>`;
+  h += `<g id="gato"><rect x="2446" y="1440" width="60" height="34" fill="#c9482e" stroke="${INK}" stroke-width="2"/><rect x="2466" y="1356" width="20" height="86" fill="#a9b3b6" stroke="${INK}" stroke-width="2"/></g>`;
+  // los ladrones: en el túnel, en la bóveda
+  const pico = `<path d="M24 -64 L46 -92 L49 -90 L27 -61Z" fill="#8a5a32"/><path d="M34 -100 Q52 -98 60 -80 L56 -79 Q48 -91 34 -95Z" fill="#a9b3b6"/>`;
+  h += `<g clip-path="url(#tc)">` + tit({ ...LADR[1], mira: 2, manoD: [26, -62], codoD: [0, 6], cosa: pico }, 0, 0, .95, true, "cav") + tit({ ...LADR[0], id: "l0b", mira: 1, manoI: [-22, -60], cosa: WT(-22, -62, -6) }, 0, 0, .95, true, "cav2") + `</g>`;
+  h += tit({ ...LADR[0], mira: 1, boca: 5, manoI: [-20, -72], codoI: [-9, 5], cosa: WT(-21, -74, 10) }, 2400, 1282, 1.300, false, "b0") + tit({ ...LADR[1], id: "l1c", mira: -2, manoD: [3, -80], codoD: [14, 6] }, 2480, 1282, 1.300, false, "b1") + tit({ ...LADR[2], mira: -2 }, 2560, 1282, 1.300, false, "b2");
+  h += `<g id="sacos">` + [0, 1, 2].map((i) => `<g id="sa${i}"><path d="M-22 0 Q-30 -34 -8 -42 L-12 -54 L12 -54 L8 -42 Q30 -34 22 0Z" fill="#c9ad78" stroke="${INK}" stroke-width="2"/><text x="0" y="-10" font-family="Lilita" font-size="24" text-anchor="middle" fill="${INK}">£</text></g>`).join("") + `</g>`;
+  h += `<g id="humo">` + Array.from({ length: 16 }, (_, i) => `<circle cx="0" cy="0" r="${18 + (i * 7) % 22}" fill="${i % 3 ? "#e6dcc6" : "#f1c36a"}"/>`).join("") + `</g>`;
+  // policías en la antesala
+  h += `<g id="ante" clip-path="url(#antc)">` + tit({ id: "an1", shirt: "#26344c", pants: "#26344c", hat: CASCO_BOBBY, pecho: BOTONES, mira: 2.500 }, 2098, 1290, 1.250, false, "an1") + tit({ id: "an2", shirt: "#26344c", pants: "#26344c", hat: GORRA_POLI, pecho: BOTONES, mira: 2.500, bigote: "#7a5230", manoD: [24, -66], codoD: [4, 6] }, 2168, 1290, 1.250, false, "an2") + `</g>`;
+  // el vigía en la azotea
+  h += `<rect x="1580" y="270" width="54" height="50" fill="#a8674a" stroke="${INK}" stroke-width="2"/><path d="M1588 270v-24h14v24M1612 270v-24h14v24" fill="#c98a5e" stroke="${INK}" stroke-width="1.500"/><path d="M1846 316V200M1822 212H1870M1828 226H1864" stroke="${INK}" stroke-width="2.500"/>`;
+  h += tit({ id: "vig", shirt: "#5d5348", pants: "#33383f", hat: GORRO("#8a3a2e"), cejas: "mal", mira: 1.500, boca: 5, pecho: `<path d="M-14 -72 Q0 -62 14 -72 L14 -66 Q0 -56 -14 -66Z" fill="#c9a24a"/>`, manoI: [-21, -76], codoI: [-10, 5], cosa: WT(-22, -78, -10) }, 1730, 317, 1.150, false, "vig");
+  h += bus() + carro("p0") + carro("p1") + carro("p2");
+  h += `<path id="onda" d="" fill="none" stroke="#b23a2a" stroke-width="4" stroke-dasharray="4 16" stroke-linecap="round"/><g id="paq">` + [16, 32, 48].map((r) => `<path d="M${f1(-r * .7)} ${f1(-r * .7)}A${r} ${r} 0 0 1 ${f1(r * .7)} ${f1(-r * .7)}" fill="none" stroke="#b23a2a" stroke-width="6" stroke-linecap="round" transform="rotate(90)"/>`).join("") + `<circle r="8" fill="#b23a2a"/></g>`;
+  // notas
+  h += nota("c0", 830, 640, 700, 470, "Londres, 1971", 82) + nota("c1", 1590, 120, 1700, 178, "el vigía", 32) + nota("c2", 2345, 1552, 2420, 1486, "12 metros de túnel", 40);
+  h += nota("c3", 1180, 830, 1158, 862, "¡ja, ja!", 26) + nota("c4", 1560, 110, 1690, 180, "¡me quiero ir!", 34) + nota("c5", 2072, 1096, 2222, 1180, "cerrada", 34) + nota("c6", 2092, 1118, 2300, 1150, "268 cajas", 36) + nota("c7", 2062, 1082, 2100, 1122, "domingo, 3:30 p. m.", 23);
+  return h;
+}
+function ventana(id, x, y, w, a, fuente) {
+  return `<rect x="${x - 10}" y="${y - 10}" width="${w + 20}" height="${a + 20}" fill="#f3ead6" stroke="${INK}" stroke-width="2.500"/><rect x="${x}" y="${y}" width="${w}" height="${a}" fill="#4f6b7a"/><g id="${id}" opacity="0"><svg x="${x}" y="${y}" width="${w}" height="${a}" viewBox="0 0 ${w} ${a}" overflow="hidden"><image id="${id}-img" x="0" y="0" width="${w}" height="${a}" preserveAspectRatio="xMidYMid slice"/><rect id="${id}-vacio" width="${w}" height="${a}" fill="url(#hatch)" opacity="0"/></svg></g><rect x="${x}" y="${y}" width="${w}" height="${a}" fill="none" stroke="${INK}" stroke-width="1.500"/><rect x="${x - 16}" y="${y + a + 10}" width="${w + 32}" height="9" fill="#e4d6b4" stroke="${INK}" stroke-width="1.500"/><text id="${id}-f" x="${x + 2}" y="${y + a + 30}" font-family="Lilita" font-size="${f1(w * .038)}" fill="${INK}" stroke="#f3ead6" stroke-width="2.500" paint-order="stroke" opacity="0">${fuente}</text>`.replace(id === "vV" ? `y="${y + a + 30}"` : "@@", `y="${y - 14}"`);
+}
+
+// ================= 2. LOS MOMENTOS (atados a palabras) =================
+const M = {};
+function momentos() {
+  M.banco = W("banco"); M.escu = W("escuchandote"); M.vecino = W("vecino", 1); M.radio = W("radio", 1); M.ladrones = W("ladrones", 1);
+  M.otros = W("otros"); M.tierra = W("tierra"); M.doce = W("doce"); M.rest = W("restaurante"); M.volaron = W("volaron");
+  M.llama = W("llama"); M.creen = W("Creen"); M.grabe = W("grabe"); M.azot = W("azotea", 2); M.ir = W("ir"); M.dejan = W("dejan");
+  M.revisan = W("revisan"); M.cerrada = W("cerrada"); M.van = W("van"); M.adentro = W("adentro"); M.vaciaron = W("Vaciaron"); M.cajas = W("cajas"); M.desa = W("desaparecio");
+  M.alquilo = W("alquilo"); M.nombre = W("nombre"); M.acusar = W("acusarlo");
+  M.notas = [[S[1] + 0.2, M.vecino + 0.5], [S[2] + 0.2, M.otros], [M.doce, M.volaron], [M.creen + 0.5, S[5] - 0.3], [M.ir - 0.3, S[6] - 0.3], [M.cerrada - 0.1, S[8] - 0.2], [M.vaciaron + 0.4, S[10]], [S[7] + 0.1, M.cerrada - 0.4]];
+}
+const viaje = (A, B, k, h) => { const r = L3(A, B, k); r[2] *= 1 + h * Math.sin(Math.PI * k); return r; };
+const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp(Math.log(A[2]), Math.log(B[2]), k))];
+const bez = (a, c, b, k) => [(1 - k) ** 2 * a[0] + 2 * k * (1 - k) * c[0] + k * k * b[0], (1 - k) ** 2 * a[1] + 2 * k * (1 - k) * c[1] + k * k * b[1]];
+const RADIO = [522, 540], VIG = [1704, 222];
+// las ondas de radio: [desde, curva, hasta, sale, llega]. La cámara las persigue.
+const ONDAS = () => [[[2372, 1186], [1450, -260], RADIO, M.banco + 0.05, Math.max(M.escu + 0.15, M.banco + 1.5)], [RADIO, [1100, 20], VIG, S[2] - 0.75, S[2] + 0.45], [VIG, [2500, 200], [3040, 1410], M.otros - 0.1, M.tierra + 0.1], [RADIO, [1100, 20], VIG, M.azot - 1.1, M.azot + 0.3]];
+const sigue = (i, t, A, B, h) => { const [a, c, b, t0, t1] = ONDAS()[i]; const k = eIO(pr(t, t0, t1)); const p = bez(a, c, b, k); const r = viaje(A, B, k, h); const q = Math.sin(Math.PI * k); r[0] = lerp(r[0], p[0], q); r[1] = lerp(r[1], p[1], q); return r; };
+const cavX = (t) => lerp(2960, 2530, pr(t, S[3] - 0.2, M.volaron - 0.5) * 0.8 + 0.2 * eIO(pr(t, S[3], M.volaron - 0.5)));
+// el pulso del teléfono baja por la casa y sube a la comisaría
+const CAB = [[640, 586], [700, 600], [742, 640], [742, 1200], [950, 1210], [950, 960], [1062, 934]];
+const porCable = (k) => { const L = []; let tot = 0; for (let i = 1; i < CAB.length; i++) { const d = Math.hypot(CAB[i][0] - CAB[i - 1][0], CAB[i][1] - CAB[i - 1][1]); L.push(d); tot += d; } let r = k * tot; for (let i = 0; i < L.length; i++) { if (r <= L[i]) { const q = r / L[i]; return [lerp(CAB[i][0], CAB[i + 1][0], q), lerp(CAB[i][1], CAB[i + 1][1], q)]; } r -= L[i]; } return CAB[CAB.length - 1]; };
+const kCab = (t) => eIO(pr(t, M.llama - 0.1, M.creen + 0.1));
+
+// ================= 3. LAS PARADAS: una por frase =================
+const CAMS = [
+  (t) => sigue(0, t, L3([2404, 1176, 225], [2410, 1180, 300], pr(t, 0, M.banco)), [450, 552, 520], 1.4),        // la cara del ladrón → persigue la onda → la radio con los policías
+  (t) => (t < M.vecino ? L3([760, 660, 1500], [700, 700, 1300], pr(t, S[1], M.vecino)) : viaje([700, 700, 1300], [375, 545, 470], eIO(pr(t, M.vecino - 0.1, M.vecino + 1.3)), 0)),
+  (t) => (t < M.otros - 0.1 ? [1730, 225, 400] : sigue(2, t, [1730, 225, 400], [3010, 1370, 520], 0.8)),          // el vigía → la onda baja al túnel
+  (t) => L3([cavX(t) + 40, 1350, 560], [2480, 1250, 600], eIO(pr(t, M.volaron - 0.6, M.volaron + 0.3))),              // cava con ellos → la bóveda
+  (t) => { const k = kCab(t), p = porCable(k), q = Math.sin(Math.PI * k); const r = viaje([330, 552, 380], [1120, 890, 470], k, 0.7); return [lerp(r[0], p[0], q * .8), lerp(r[1], p[1], q * .8), r[2]]; }, // persigue la llamada por el cable
+  (t) => sigue(3, t, [470, 552, 470], [1735, 225, 380], 0.8),                                                   // la grabadora → el vigía
+  (t) => L3([1090, 895, 440], [1150, 840, 1050], eIO(pr(t, M.revisan - 0.5, M.revisan + 0.6))),
+  (t) => [2285, 1105, 690],
+  (t) => [2480, 1185, 400],
+  (t) => [2402, 1068, 650],
+  (t) => L3([3245, 770, 560], [3250, 880, 340], eIO(pr(t, M.nombre - 0.5, M.nombre + 0.5))),
+  (t) => L3(L3([415, 540, 580], [338, 548, 330], eIO(pr(t, M.acusar + 0.2, M.acusar + 1.4))), [640, 760, 1700], eIO(pr(t, T.lineas[11].fin + 0.1, FIN + 0.3)) * 0.8),
+];
+const ANTES = 0.75, DESPUES = 0.5;   // sale antes de la frase y llega con ella
+function camara(t) {
+  let i = 0; for (let j = 0; j < S.length; j++) if (t >= S[j] - ANTES) i = j;
+  const nx = i + 1 < S.length ? S[i + 1] : FIN; const cur = CAMS[i](t); cur[2] *= 1 - 0.05 * pr(t, S[i], nx);
+  if (i === 0) return cur;
+  const k = eIO(pr(t, S[i] - ANTES, S[i] + DESPUES)); if (k >= 1) return cur;
+  const pv = CAMS[i - 1](t); pv[2] *= 1 - 0.05 * pr(t, S[i - 1], S[i]);
+  if (i === 2) return sigue(1, t, pv, cur, 1.2);          // persigue la onda de la radio a la azotea
+  return viaje(pv, cur, k, Math.min(0.6, Math.hypot(pv[0] - cur[0], pv[1] - cur[1]) / 2500));
+}
+
+// ================= subtítulos: hasta 3 palabras, la que suena en amarillo (no tocar) =================
+// cortan en la puntuación; sin «...» ni «:» ni coma o punto final
+const GRUPOS = [];
+T.lineas.forEach((l, li) => { let cur = []; l.palabras.forEach((w, wi) => { cur.push(w); if (cur.length === 3 || /[.,:;!?…]$/.test(w.p) || wi === l.palabras.length - 1) { GRUPOS.push({ ws: cur, li }); cur = []; } }); });
+GRUPOS.forEach((g) => (g.a = Math.max(0, g.ws[0].a)));
+GRUPOS.forEach((g, i) => { const nx = GRUPOS[i + 1]; g.b = nx && nx.li === g.li ? nx.a : T.lineas[g.li].fin + 0.2; });
+const limpia = (p) => p.replace(/\.\.\.|…|:/g, "").replace(/[*,.;]+$/g, "");
+let grupoActual = null, spans = [];
+function subs(t) {
+  const SUB = $("sub"); const gr = GRUPOS.find((x) => t >= x.a && t < x.b) || null;
+  if (gr !== grupoActual) { grupoActual = gr; SUB.textContent = ""; spans = []; SUB.removeAttribute("transform"); if (gr) gr.ws.forEach((w, i) => { const s = document.createElementNS("http://www.w3.org/2000/svg", "tspan"); s.textContent = (i ? " " : "") + limpia(w.p); SUB.appendChild(s); spans.push(s); }); }
+  if (!gr) return;
+  const fit = Math.min(1, 940 / Math.max(1, SUB.getComputedTextLength())); const pop = eBack(pr(t, gr.a, gr.a + 0.16)); const sc = fit * (0.86 + 0.14 * pop);
+  SUB.setAttribute("transform", `translate(540 1600) scale(${sc.toFixed(3)}) translate(-540 -1600)`);
+  gr.ws.forEach((w, i) => spans[i].setAttribute("fill", t >= w.a && t < (w.f ?? w.a + 0.3) + 0.06 ? "#ffd23f" : "#fffaf0"));
+}
+
+// ================= 4. LO QUE SE MUEVE: pintar un fotograma =================
+const tr = (el, x, y, r = 0, s = 1, sy) => el.setAttribute("transform", `translate(${f1(x)} ${f1(y)}) rotate(${f1(r)}) scale(${s} ${sy ?? s})`);
+const op = (el, v) => el.setAttribute("opacity", f1(cl(v) * 100) / 100);
+const E = new Proxy({}, { get: (o, k) => (o[k] ||= $(k)) });
+const entre = (t, a, b, f = 0.3) => pr(t, a, a + f) * (1 - pr(t, b - f, b));
+const habla = (id, t, on) => { (BOCAS[id] ||= [...document.querySelectorAll(".mo-" + id)]).forEach((m) => m.setAttribute("ry", f1(on ? 1.2 + 3 * Math.abs(Math.sin(t * 11)) : 1.1))); };
+const bob = (t, v, a) => -Math.abs(Math.sin(t * v)) * a;
+function real(id, k, v, t, desde, fuente) { op(E[id], v); op(E[id + "-f"], v); if (v <= 0) return; if (fuente && E[id + "-f"].textContent !== fuente) E[id + "-f"].textContent = fuente; const el = E[id + "-img"]; const im = desde === null ? IMG[k] : (CUADROS[k] || [])[Math.min((CUADROS[k] || []).length - 1, Math.max(0, Math.floor((t - desde) * 30)))]; if (im && el.getAttribute("href") !== im.src) el.setAttribute("href", im.src); }
+let ultN = -1;
+function pintar(t) {
+  const [cx, cy, vw] = camara(t); const s = 1080 / vw; let ox = 0, oy = 0;
+  const sk = pr(t, M.volaron + 0.1, M.volaron + 0.9); if (sk > 0 && sk < 1) { ox = Math.sin(t * 95) * 14 * (1 - sk); oy = Math.cos(t * 81) * 12 * (1 - sk); }
+  E.cam.setAttribute("transform", `translate(${f1(540 - cx * s + ox)} ${f1(960 - cy * s + oy)}) scale(${s.toFixed(4)})`);
+  // noche → día (el domingo a las 3:30 llega la policía)
+  const n = 1 - eIO(pr(t, S[7] - 0.8, S[7] + 0.5)); op(E.noche, n); op(E.cielo, n); op(E.velo, n * 0.62); op(E.veloL, n); op(E.cab, t > S[1] + 1.3 && t < S[7] ? 1 : 0);
+  tr(E.metro, ((t * 420 + 1700) % 7600) - 2900, 2160); tr(E.bus, lerp(-900, -30, eOut(pr(t, 2, S[1] + 4))), 1000);
+  // las ondas
+  let hay = false; for (const [a, c, b, t0, t1] of ONDAS()) if (t >= t0 && t <= t1 + 0.25) { hay = true; const k = eIO(pr(t, t0, t1)), p = bez(a, c, b, k), p2 = bez(a, c, b, Math.min(1, k + 0.02)), p0 = bez(a, c, b, Math.max(0, k - 0.02)); E.onda.setAttribute("d", `M${a[0]} ${a[1]}Q${f1(lerp(a[0], c[0], k))} ${f1(lerp(a[1], c[1], k))} ${f1(p[0])} ${f1(p[1])}`); tr(E.paq, p[0], p[1], (Math.atan2(p2[1] - p0[1], p2[0] - p0[0]) * 180) / Math.PI, Math.max(0.35, vw / 900)); E.onda.setAttribute("stroke-width", f1(vw * 0.006)); E.onda.setAttribute("stroke-dasharray", `${f1(vw * 0.004)} ${f1(vw * 0.022)}`); const v = pr(t, t0, t0 + 0.1) * (1 - pr(t, t1 + 0.05, t1 + 0.25)); op(E.onda, v); op(E.paq, v * (1 - pr(k, 0.97, 1))); }
+  if (!hay) { op(E.onda, 0); op(E.paq, 0); }
+  // el cuarto del vecino
+  const tel = t > S[4] - 0.6 && t < S[5] - 0.4; op(E.vec, tel ? 0 : 1); op(E.vet, tel ? 1 : 0); const vy = 636 + Math.sin(t * 2) * 1.2 + (t > M.ladrones && t < S[2] ? bob(t, 16, 5) : 0) + (t > M.acusar ? bob(t, 13, 4) : 0);
+  tr(E.vec, 290, vy, Math.sin(t * 1.7) * 1.5 + (t > S[1] && t < S[2] ? 3 : 0)); tr(E.vet, 290, vy, Math.sin(t * 6) * 1.5); habla("vet", t, tel && t < M.creen);
+  op(E.polis, t < S[1] + 1.3 ? 1 : 0); tr(E.po1, 404, 626 + bob(t, 4, 2), 5 + Math.sin(t * 3) * 1.5); tr(E.po2, 640, 626 + bob(t + 1, 4, 2), -5);
+  const mu = eBack(pr(t, S[11] - 0.5, S[11] + 0.3)); op(E.multa, t > S[11] - 0.8 ? 1 : 0); tr(E.po3, 425, 626 + bob(t, 6, 2), (t > M.acusar ? Math.sin(t * 9) * 4 : 0) + (1 - mu) * 8); habla("po3", t, t > M.acusar - 0.6 && t < T.lineas[11].fin);
+  tr(E.radio, 0, 0); E.aguja.setAttribute("transform", `translate(${f1(8 + Math.sin(t * 2.3) * 12)} 0)`);
+  const gr = t > S[5] - 0.6 ? 1 : 0; op(E.grab, gr); if (gr) { E.ca1.setAttribute("transform", `rotate(${f1((t * 160) % 360)} 615 574)`); E.ca2.setAttribute("transform", `rotate(${f1((t * 160) % 360)} 637 574)`); op(E.rec, 0.35 + 0.65 * (Math.sin(t * 7) > 0 ? 1 : 0)); }
+  // la llamada por el cable y la comisaría
+  const kc = kCab(t); op(E.pulso, entre(t, M.llama - 0.2, M.creen + 0.2, 0.15)); { const p = porCable(kc); tr(E.pulso, p[0], p[1], 0, Math.max(0.6, vw / 700)); }
+  const rie = t > M.creen && t < S[5]; tr(E.cop, 1140, 990 + bob(t, rie ? 12 : 2, rie ? 6 : 1.5) + (t > S[6] ? bob(t, 8, 3) : 0), rie ? Math.sin(t * 9) * 4 : 0); habla("cop", t, rie || (t > S[6] && t < M.revisan));
+  const hora = t < S[5] + 1 ? [11.5, 0.5] : [2, 0]; E.hh.setAttribute("transform", `rotate(${f1(hora[0] * 30)} 1010 838)`); E.mm.setAttribute("transform", `rotate(${f1(hora[1] * 360)} 1010 838)`);
+  E.cont.textContent = t < M.revisan ? "0" : String(Math.round(750 * eOut(pr(t, M.revisan, S[7] - 1))));
+  const ca = [[1440, 1], [860, -1], [1440, 1]]; ca.forEach(([x0, d], i) => { const a = M.revisan - 0.2 + i * 0.55; const g = E["p" + i]; const mv = Math.max(0, t - a); tr(g, x0 + d * (mv * mv * 420), 1002 + (mv > 0 ? bob(t, 18, 2) : 0), 0, i === 1 ? -1 : 1, 1); op(g, t > S[6] - 1.2 && mv < 3 && (i < 2 || mv > 0) ? 1 : 0); g.querySelector(".sir").setAttribute("opacity", mv > 0 && Math.sin(t * 16 + i) > 0 ? 0.55 : 0); });
+  // la azotea
+  const q = t > M.azot && t < S[6]; tr(E.vig, 1730, 317 + bob(t, q ? 9 : 2.5, q ? 4 : 1.5), q ? Math.sin(t * 24) * 1.6 : Math.sin(t * 1.5) * 2); habla("vig", t, (t > S[2] - 0.2 && t < M.otros) || (q && t < M.dejan));
+  // el túnel
+  const cx1 = cavX(t); E.tcr.setAttribute("x", f1(t < S[1] + 1 || t > M.volaron ? 2380 : cx1 - 62)); E.tcr.setAttribute("width", 900);
+  const tun = t > S[1] + 1 && t < S[4] + 0.5; op(E.cav, tun ? 1 : 0); op(E.cav2, tun ? 1 : 0); const cv = t < M.volaron - 0.4; tr(E.cav, cx1, 1476 + (cv ? bob(t, 7, 3) : 0), cv ? Math.sin(t * 9) * 9 : 0); tr(E.cav2, cx1 + 105, 1476 + bob(t, 4, 2)); habla("l0b", t, t > M.otros && t < S[3] + 1.5);
+  const vol = t > M.volaron + 0.1; op(E.hoyo, t < S[1] + 1 || vol ? 1 : 0); op(E.gato, 0);
+  for (let i = 0; i < 16; i++) { const g = E.humo.children[i]; const a = -Math.PI * (((i * 7) % 16) + 0.5) / 16, k = pr(t, M.volaron + 0.05, M.volaron + 1.5 + (i % 4) * 0.2), r = eOut(k) * (110 + (i * 37) % 130); g.setAttribute("transform", `translate(${f1(2476 + Math.cos(a) * r)} ${f1(1290 + Math.sin(a) * r * 0.9)}) scale(${f1(0.4 + k * 1.9)})`); op(g, k > 0 && k < 1 ? 0.95 * (1 - k * k) : 0); }
+  // la bóveda: los ladrones, las cajas y los sacos
+  const den = t < S[1] + 1 || t > S[4] + 1; const baja = (i) => eIO(pr(t, M.desa - 0.1 + i * 0.12, M.desa + 0.6 + i * 0.12)); [2400, 2480, 2560].forEach((x, i) => { const g = E["b" + i], k = baja(i), callado = t > S[8] - 0.6 && t < S[9]; op(g, den ? 1 - pr(k, 0.5, 0.95) : 0); tr(g, lerp(x, 2476, k), 1282 + k * 150 + (callado ? 0 : bob(t + i, t > S[9] ? 10 : 5, t > S[9] ? 5 : 2)), callado ? Math.sin(t * 1.2 + i) * 1.2 : Math.sin(t * 4 + i) * 2.5); });
+  habla("l0", t, t < M.banco + 0.4);
+  const nb = t < S[1] + 1 ? 70 : t < S[4] + 1 ? 0 : t < S[9] - 0.2 ? 130 : Math.round(lerp(130, 268, eOut(pr(t, M.vaciaron, M.cajas + 0.3)))); if (nb !== ultN) { ultN = nb; E.abiertas.setAttribute("d", ORD.slice(0, nb).map(cajita).join("")); } $("c6").querySelector("text").textContent = `${nb} cajas`;
+  for (let i = 0; i < 3; i++) { const g = E["sa" + i], k = eIO(pr(t, M.desa - 0.3 + i * 0.15, M.desa + 0.3 + i * 0.15)), k2 = eIO(pr(t, M.desa + 0.3 + i * 0.15, M.desa + 1.6 + i * 0.15)); op(g, t > S[7] - 1 ? 1 - pr(k2, 0.8, 1) : 0); tr(g, lerp(lerp([2345, 2440, 2598][i], 2476, k), 2900, k2), 1282 + k * 190); }
+  // la policía frente a la puerta cerrada, y se va
+  const va = eIO(pr(t, M.van - 0.15, M.van + 0.9)); op(E.ante, t > S[6] + 1 && t < S[8] + 0.6 ? 1 : 0); ["an1", "an2"].forEach((k, i) => tr(E[k], [2098, 2172][i] - va * 190, 1290 + (va > 0 && va < 1 ? bob(t, 12, 6) : bob(t + i, 2, 1.5)), va > 0 ? 0 : Math.sin(t * 2 + i) * 2, va > 0.02 ? -1 : 1, 1));
+  // la tienda: firma con su nombre
+  tr(E.wol, 3180, 992 + bob(t, 3, 1.5), Math.sin(t * 5) * 1.5); E.firma.textContent = "B. Wolfe".slice(0, Math.round(8 * pr(t, M.nombre - 0.5, M.nombre + 0.6))); tr(E.mes, 2826 + Math.sin(t * 0.8) * 30, 992 + bob(t, 4, 2));
+  // lo real, por las ventanas
+  if (t < S[9] - 0.8) real("vB", "banco", pr(t, S[7] - 0.3, S[7] + 0.1) * (1 - pr(t, S[8] - 0.1, S[8] + 0.5)), t, S[7] - 0.3, "Video: archivo de 1971 / «Britain's Biggest Heists»");
+  else real("vB", "cajas", pr(t, S[9] - 0.7, S[9] - 0.3), t, null, "Foto: la bóveda, 1971 / Flashbak");
+  real("vT", "tunel", pr(t, S[10] - 0.8, S[10] - 0.4), t, null); real("vV", "vecino", pr(t, S[11] - 0.6, S[11] - 0.2), t, S[11] - 0.3); if (t > M.acusar) op(E["vV-f"], 1 - pr(t, M.acusar + 0.2, M.acusar + 0.6));
+  M.notas.forEach(([a, b], i) => op(E["c" + i], entre(t, a, b))); $("c2").querySelector("text").textContent = `${Math.max(1, Math.round(12 * pr(t, M.doce, M.rest + 0.2)))} metros de túnel`; E.c2.setAttribute("transform", `translate(${f1(cx - 2480)} 0)`);
+  subs(t);
+}
+
+// ================= grano de papel (con semilla: igual en todos los trabajadores) =================
+{ const c = document.createElement("canvas"); c.width = c.height = 220; const g = c.getContext("2d"), im = g.createImageData(220, 220); let z = 7; const r = () => (z = (z * 16807) % 2147483647) / 2147483647; for (let i = 0; i < im.data.length; i += 4) { im.data[i] = 90; im.data[i + 1] = 62; im.data[i + 2] = 34; im.data[i + 3] = r() < 0.55 ? r() * 30 : 0; } g.putImageData(im, 0, 0); $("grano").style.backgroundImage = `url(${c.toDataURL()})`; }
+
+// ================= reloj de Hyperframes (no tocar) =================
+// Pinta SIEMPRE, aunque falte cargar una foto o un clip (si no, salen cuadros vacíos: el «destello celeste» del 25/11/2026).
+$("world").innerHTML = build();
+momentos();
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true }); const rel = { t: 0 }; window.__ultimoT = 0;
+tl.to(rel, { t: T.dura, duration: T.dura, ease: "none", onUpdate: () => { window.__ultimoT = rel.t; pintar(rel.t); } }, 0);
+window.__timelines["main"] = tl; window.__hfTimelinesBuilding = true; window.pintar = pintar; window.M = M;
+pintar(0);
+const cargar = (im) => new Promise((r) => (im.complete ? r() : ((im.onload = r), (im.onerror = r))));
+Promise.all([...Object.values(IMG), ...Object.values(CUADROS).flat()].map(cargar))
+  .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel", "60px Caveat"].map((f) => document.fonts.load(f))))
+  .then(() => { window.__listo = true; grupoActual = null; pintar(window.__ultimoT || 0); window.__hfTimelinesBuilding = false; window.dispatchEvent(new Event("hf-timelines-built")); });
+    </script>
+  </body>
+</html>
