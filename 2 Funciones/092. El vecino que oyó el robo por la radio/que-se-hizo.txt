@@ -37,7 +37,7 @@ Fotos reales (cuántas, de dónde, en qué segundo): 2 · la bóveda saqueada, 1
 Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2 · la puerta de Lloyds en 1971 (36,6-40,4) y el vecino de verdad en 1971 (51,6-56), archivo dentro del documental «Britain's Biggest Heists»; todos por ventanas de los edificios
 Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
 Música (cuál y a qué volumen): epica.mp3 al 20 %, se aparta de la voz
-Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-cine (banco), golpe-seco (volaron), pop (llama), metal (cerrada), carton-cae (desapareció), papel-despliega (nombre)
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-cine (banco), golpe-seco (volaron), pop (llama), metal (cerrada), carton-cae (casi todo), papel-despliega (túnel, la firma)
 Audio original de los clips: no
 Silencios: no
 Transiciones y cámara (cómo cambia y cada cuánto): 12 paradas, una por frase, ningún corte; viaje de lado (la base pedía «cámara entra por un objeto»: el corte no lo permite)
@@ -86,4 +86,4 @@ NARRADOR [burla]: Cayeron porque uno alquiló la tienda del túnel... con su nom
 NARRADOR [cierre]: ¿Y el vecino? Pensaron en acusarlo a *él*... por escuchar radio sin permiso.
 
 == CÓMO SE ARMÓ ==
-1. Historia: #2 de hoy.md del 25/12 (DIA 2026-12-25 VIDEO 2). Al pedir el plan, el laboratorio daba gancho «en medio del lío»; al crear la carpeta esa prueba ya la tenía el 091 y tocó «cámara persigue lo que cruza». 2. El guion pasó de 165 a 150 palabras. 3. Mientras la tarjeta estaba ocupada, el mundo se probó con tiempos inventados (tiempos-prueba.json) y muestras. 4. Voz a medio y 1.00: 60,8 s; se recortaron los silencios de más de 0,23 s (voz, tiempos y boca juntos) y quedó en 58,0 con el final. 5. Falló y se arregló en las muestras: la sombra de la noche se veía como una franja en el cielo (ahora solo tiñe los edificios), el humo salía en dos bolas, las notas «12 metros» y «268 cajas» se cortaban.
+1. Historia: #2 de hoy.md del 25/12 (DIA 2026-12-25 VIDEO 2). Al pedir el plan, el laboratorio daba gancho «en medio del lío»; al crear la carpeta esa prueba ya la tenía el 091 y tocó «cámara persigue lo que cruza». 2. El guion pasó de 165 a 150 palabras. 3. Mientras la tarjeta estaba ocupada, el mundo se probó con tiempos inventados (tiempos-prueba.json) y muestras. 4. Voz a medio y 1.00: 60,8 s; se recortaron los silencios de más de 0,23 s (voz, tiempos y boca juntos) y quedó en 58,0 con el final. 5. Dos renders (2 min cada uno, --crf 23, 41 MB): en el primero la firma casi no se leía, los policías se iban tarde y los sacos caían con la cámara ya en otro lado. 6. Falló y se arregló en las muestras: la sombra de la noche se veía como una franja en el cielo (ahora solo tiñe los edificios), el humo salía en dos bolas, las notas «12 metros» y «268 cajas» se cortaban.

@@ -8,7 +8,7 @@ Candidatas miradas: Clint Eastwood (murió el 22/12), el robo de Baker Street, P
 - Tema: noticia/tendencia. Clint Eastwood murió el martes 22/12 a los 96. En 1951, con 21 años y soldado raso, el avión de la Marina en que iba gratis cayó al mar frente a Point Reyes; llegó gateando a una estación de radio. 65 años después dirigió «Sully».
 - Fuentes: 1) The Clint Eastwood Archive (reproduce el Independent Journal del 1/10/1951)  2) Aviation Wings (con The Mercury News). Muerte: Variety, NPR, ABC7.
 
-## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · El radioaficionado que oyó un robo en vivo
+## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · El radioaficionado que oyó un robo en vivo · HECHO (092. El vecino que oyó el robo por la radio, 21:47)
 - Tema: golpe/estafa. Londres, septiembre de 1971: una banda cava un túnel desde una tienda de cuero hasta la bóveda de Lloyds en Baker Street; un vecino los oye por la radio, los graba, y la policía no le cree. Se presta perfecto al corte (radio arriba, tienda, túnel, bóveda).
 - Fuentes: 1) Wikipedia «Baker Street robbery»  2) History.co.uk «The Baker Street Robbery». Apoyo: Camden New Journal. Ojo: el botín varía mucho según la fuente; nada de la teoría de las fotos de la realeza.
 
