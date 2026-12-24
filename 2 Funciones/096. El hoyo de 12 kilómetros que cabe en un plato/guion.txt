@@ -1,0 +1,12 @@
+# 096. El hoyo de 12 kilómetros que cabe en un plato
+# Fuentes: 1) Wikipedia «Kola Superdeep Borehole» (consultada 24/12/2026)  2) BBC Future, «The deepest hole we have ever dug» (03/05/2019)
+# Datos con cuidado: el pozo mide 23 cm de ancho (un plato) y 12.262 m de hondo (tercer ramal, 1989). Los 180 °C se midieron en el cuarto ramal, a 11.882 m (1992): por eso «casi a los doce». La meta de 15.000 m es de 1974 (la torre Uralmash-15000). «Veinte años» = 1970-1992, redondeado (BBC: «almost 20 years»). La corteza ahí tiene unos 35-40 km: llegaron a un tercio. Nada de la leyenda de los «gritos».
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿El hoyo más hondo del mundo... se tapa con un *plato*?
+NARRADOR [misterio]: 1970. Los soviéticos quieren bajar quince kilómetros.
+NARRADOR [tension]: A los cinco, debía estar seco... y encuentran *agua*.
+NARRADOR [asombro]: A los seis... *fósiles* de plancton.
+NARRADOR [burla]: A los siete, esperaban basalto... y sale más *granito*.
+NARRADOR [tension]: Casi a los doce, 180 grados... y el taladro se rinde.
+NARRADOR [resignado]: Hoy lo cierra una tapa oxidada.
+NARRADOR [cierre]: Veinte años bajando... y no pasaron ni la *cáscara* de la Tierra.

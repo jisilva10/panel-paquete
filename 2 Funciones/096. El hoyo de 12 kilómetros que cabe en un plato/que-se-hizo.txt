@@ -1,0 +1,85 @@
+QUÉ SE HIZO · 096. El hoyo de 12 kilómetros que cabe en un plato
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 096
+Título: El hoyo de 12 kilómetros que cabe en un plato
+Nombre en el panel: 096. El hoyo de 12 kilómetros que cabe en un plato
+Creado: 2026-12-24 (tarea «video 3» de la PC; con adelanto: el laboratorio le dio DIA 2026-12-26 VIDEO 3; historia #3 de hoy.md)
+Hora programada: 2026-12-26 21:52 (Ecuador · sábado) · franja noche tarde (21-23), sugerida 21:45 (el 25/12 fue 21:47: se cambió la hora exacta)
+Duración (s): 29.6
+Tipo: inventos y ciencia
+Tema en una frase: El pozo superprofundo de Kola (SG-3), en la URSS, empezado el 24/5/1970: 23 cm de ancho y 12.262 m de hondo (el punto más hondo hecho por la gente). Hallaron agua donde se creía que la roca estaba seca, fósiles microscópicos de plancton a 6 km y granito donde esperaban basalto (7 km); en 1992 pararon por 180 °C, casi el doble de lo esperado. Hoy lo cierra una tapa oxidada y solo llegaron a un tercio de la corteza.
+Por qué debería enganchar: la contradicción se entiende sin sonido en un segundo (un hombre con un plato frente al hoyo más hondo del mundo) y cada kilómetro trae algo que no debía estar ahí.
+Fuentes: 1) Wikipedia «Kola Superdeep Borehole» (consultada 24/12/2026)  2) BBC Future «The deepest hole we have ever dug» (03/05/2019). Apoyo para fósiles, basalto y ancho (vistas solo en el resumen del buscador; las páginas bloquean la lectura): Atlas Obscura, IFLScience.
+Datos con cuidado: los 12.262 m son del tercer ramal (1989) y los 180 °C del cuarto, a 11.882 m (1992): por eso «casi a los doce» y el contador para en 11.882. La meta de 15.000 m es de 1974; en 1970 apuntaban a 7.000. «Veinte años» es redondeado (BBC: casi 20). El agua: Wikipedia dice entre 3 y 6 km; BBC, que se creía imposible a 5 km. Los fósiles están en Wikipedia, no en la BBC. Nada de la leyenda de los «gritos». El reloj del clip es de la sala de control, NO es un termómetro: por eso solo lleva la fuente.
+
+== TEXTO ==
+Primera palabra: ¿El (pregunta)
+Gancho (primera frase, literal): «¿El hoyo más hondo del mundo... se tapa con un plato?»
+Tipo de gancho: contradicción
+Estructura: gancho: la cara del perforista con un plato; la cámara se abre y lo pone sobre el hoyo, nota «23 cm de ancho» (0-3 s) · 1970: la torre entera, contador en 0 m, «la meta: 15 km» (3-6,7 s) · la cámara se mete por la boca del hoyo (6,7-8,1 s) · 5 km: SECO → ¡AGUA! (8-11 s) · 6 km: la geóloga y la lupa; la cámara entra en la lupa, plancton (11-13,5 s) · 7 km: BASALTO → GRANITO (13,9-17,4 s) · casi 12 km: termómetro a 180° y el taladro saca bandera blanca (17,7-21,8 s) · sube por dentro del hoyo · hoy: ruinas, tapa oxidada, el perforista ya viejo con su plato (22,5-24,3 s) · la cámara se aleja hasta la Tierra entera, que sonríe: 12 km de 35 (24,5-29,6 s)
+Desarrollo (cómo se cuenta): dos versiones (LO QUE CREÍAN / LO QUE HALLARON)
+Giros (cuántos y cuáles): 3 o más · el agua, los fósiles, el granito y que no pasaron ni la cáscara
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador
+Cierre (estilo): giro final
+Frase de cierre (literal): «Veinte años bajando... y no pasaron ni la cáscara de la Tierra.»
+Palabras totales: 71
+Emociones usadas en la voz: asombro, misterio, tension, asombro, burla, tension, resignado, cierre
+Ritmo de la voz: medio (con 2,5 s recortados de los silencios largos)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo corte de la Tierra a escala (1 km = 800 unidades): torre amarilla y galpones arriba, el pozo con su regla de kilómetros, roca gris, granito rosado y roca roja caliente; el mismo dibujo llega hasta el planeta entero (la corteza y el pozo sí a escala; manto y núcleo no).
+Lugares y cómo se entra a cada uno: superficie → por la boca del hoyo a 5 km → 6 km (por la lupa) → 7 km → casi 12 km → por dentro del hoyo hasta la superficie de hoy → la Tierra entera.
+Personajes dibujados (y a quién se parecen): sin nombre: perforista de casco (joven y viejo), geóloga, geólogo; el taladro con cara y la Tierra con cara. Nadie real.
+Fotos reales (cuántas, de dónde, en qué segundo): ninguna
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 4, en ventanas · la torre de Kola (3-7 s) · la obra (7,8-11 s) · reloj de la sala de control (18-21,7 s), los tres del video de David Smythe de 1992 (YouTube P4mzEGeMNAI) · la tapa oxidada (22,6-25 s), Science Channel (YouTube n7PSUOk9Nq0)
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, la palabra que suena en amarillo
+Música (cuál y a qué volumen): suspenso, 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · metal en «plato» · whoosh grave al entrar al hoyo · whoosh corto en «agua» · cartón en «granito» · metal suave en «oxidada» · whoosh al alejarse a la Tierra
+Audio original de los clips: no
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): 8 paradas en 29 s (≈3,7 s cada una), sin cortes; la cámara entra por la boca del hoyo, por la lupa y vuelve por el hoyo; dentro de cada parada, acercamiento del 5 %
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara asombrada del perforista con el plato que se mece; la cámara ya se abre
+Portada (escena y titular): el objeto clave (1,25 s): el plato junto a la cara, con el hoyo abajo · «12 KM DE HONDO» / «¿Y CABE EN UN PLATO?» (afirmación + pregunta)
+Texto de la publicación: cifra · «12.262 metros de hondo y 23 centímetros de ancho: el hoyo que cabe en un plato.»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: duracion, transicion
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: no
+Edición y sonido: ★ Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: ★ Duración: 20-30 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): contradicción en pregunta y dos versiones con tarjetas que dan la vuelta (075 Sealand); el mismo lugar que cambia de época (071 Guatavita); inventos y ciencia con remate (009).
+Lo nuevo que se probó en este video: (una línea por prueba)
+- duracion · de 50-60 s a 20-30 s · la rival más cercana: ver si una historia de un solo golpe se ve entera
+- transicion · cámara entra por un objeto (la boca del hoyo, la lupa) · se vuelve a medir dentro del formato corte
+Hipótesis (qué espero que pase): la retención sube bastante por durar la mitad; si además suben los compartidos, repetir 20-30 s en historias de un solo objeto.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 096. El hoyo de 12 kilómetros que cabe en un plato
+# Fuentes: 1) Wikipedia «Kola Superdeep Borehole» (consultada 24/12/2026)  2) BBC Future, «The deepest hole we have ever dug» (03/05/2019)
+# Datos con cuidado: el pozo mide 23 cm de ancho (un plato) y 12.262 m de hondo (tercer ramal, 1989). Los 180 °C se midieron en el cuarto ramal, a 11.882 m (1992): por eso «casi a los doce». La meta de 15.000 m es de 1974 (la torre Uralmash-15000). «Veinte años» = 1970-1992, redondeado (BBC: «almost 20 years»). La corteza ahí tiene unos 35-40 km: llegaron a un tercio. Nada de la leyenda de los «gritos».
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿El hoyo más hondo del mundo... se tapa con un *plato*?
+NARRADOR [misterio]: 1970. Los soviéticos quieren bajar quince kilómetros.
+NARRADOR [tension]: A los cinco, debía estar seco... y encuentran *agua*.
+NARRADOR [asombro]: A los seis... *fósiles* de plancton.
+NARRADOR [burla]: A los siete, esperaban basalto... y sale más *granito*.
+NARRADOR [tension]: Casi a los doce, 180 grados... y el taladro se rinde.
+NARRADOR [resignado]: Hoy lo cierra una tapa oxidada.
+NARRADOR [cierre]: Veinte años bajando... y no pasaron ni la *cáscara* de la Tierra.
+
+== CÓMO SE ARMÓ ==
+1. Historia: #3 de hoy.md. 2. Voz a medio y 1.00: 31,1 s; se recortaron los silencios de más de 1/6 de segundo (voz, tiempos y boca juntos) y quedó en 28,7 + 0,9 de cola; la frase de la tapa se regrabó (la voz se comía el final de «oxidada») y se pegó en su sitio. 3. Mundo nuevo sobre la plantilla «corte». 4. Se arregló en las muestras: nota de los 23 cm cortada, el contador encima del termómetro y del clip, la cámara se iba antes de «agua», «plancton» y «granito» (salida propia, SALE), bordes del detalle visibles al alejarse. 5. Fallas del render: la parada de la tapa se acercaba sin parar (la lista de la parada se modificaba en cada cuadro: devolver una copia) y las ventanas salían en blanco 2-6 cuadros justo donde arranca cada proceso del render (882/6 = cuadros 588 y 735): con --workers 2 el empalme cae en el 444, donde no hay ventana. 6. Render final limpio: 1 min 12 s, --crf 21, 33 MB, −14,0 LUFS, 0 cuadros vacíos.

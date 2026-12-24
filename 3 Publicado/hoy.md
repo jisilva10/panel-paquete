@@ -12,7 +12,7 @@ Candidatas miradas: Tilly Smith (aniversario del tsunami, 26/12), Paricutín, el
 - Tema: latinoamérica. México, 20/2/1943: a Dionisio Pulido se le abre la tierra mientras prepara la siembra; en un día hay un cerro, en nueve años uno de 424 m que tapa dos pueblos. Al irse, cuentan que dejó un letrero diciendo que el volcán era suyo.
 - Fuentes: 1) Wikipedia «Parícutin»  2) Smithsonian (Global Volcanism Program) o Britannica. Corte perfecto: maizal arriba, magma abajo. Ojo: confirmar el letrero en la segunda fuente.
 
-## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · El hoyo más hondo del mundo, que cabe en un plato
+## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · El hoyo más hondo del mundo, que cabe en un plato · HECHO (096, 21:52)
 - Tema: inventos y ciencia. Pozo de Kola (Rusia), 1970-1992: 12.262 m de hondo y 23 cm de ancho; esperaban basalto y hallaron más granito, agua y fósiles; paró por 180 °C donde esperaban unos 100. Hoy es una tapa oxidada en un sitio abandonado.
 - Fuentes: 1) Wikipedia «Kola Superdeep Borehole»  2) Scientific American o Atlas Obscura. Corte vertical con contador de metros. Nada de la leyenda de los «gritos» (religiosa y falsa).
 
