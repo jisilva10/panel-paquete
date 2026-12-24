@@ -1,0 +1,19 @@
+# 095. El volcán que nació en un basurero · Dionisio Pulido, Paricutín (Michoacán, México), 20 de febrero de 1943
+# Fuentes: 1) Wikipedia, «Parícutin» (20/2/1943, 4 p. m., 50 m en un día, 424 m en nueve años, evacuación sin muertos por la lava, la iglesia que queda, el letrero «este volcán es de Dionisio Pulido»)
+# 2) Atlas Obscura, «What It Was Like To See A Volcano Being Born» (con el informe de William Foshag, Smithsonian: el hueco que usaba de basurero y no se llenaba, los niños, el calorcito, la mina española) y «Meet the People Who Bought Volcanoes» (Robert Ripley quiso comprarlo; lo compró el Dr. Atl, que no se lo vendió a ningún precio; cita TIME y Arizona Republic, 1952).
+# Apoyo: C+Tec, dossier 2013 (paricutin.umich.mx): Dr. Atl le compró el volcán a Pulido.
+# Ojo: el precio cambia según la fuente (7, 100 o 500 pesos): se dice «unos pocos pesos». El letrero, otras fuentes lo dan como «se vende»: se dice «cuentan que». Tres personas murieron por rayos de la erupción, ninguna por la lava.
+# El nombre del pintor (Dr. Atl, Gerardo Murillo) va escrito en una nota a mano: la voz lo pronunciaba mal y se cortó.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Qué haces si el hueco donde botas la basura... resulta ser un *volcán*?
+NARRADOR [confidencial]: En México, Dionisio Pulido tiene un hueco en su maizal... y todos creen que es una *mina* vieja.
+NARRADOR [misterio]: Él le echa basura durante meses... y el hueco nunca se *llena*.
+NARRADOR [confidencial]: Los niños juegan ahí, porque sale calorcito... y abajo suenan *piedras*.
+NARRADOR [tension]: Pero mucho más abajo... lo que viene subiendo es *magma*.
+NARRADOR [alarma]: Una tarde, la tierra truena, se hincha... y empieza a botar *humo*.
+NARRADOR [asombro]: Al día siguiente, hay un cerro de cincuenta *metros*.
+NARRADOR [triste]: La gente alcanza a irse. Pero la lava se traga dos pueblos... y deja solo una *iglesia*.
+NARRADOR [burla]: ¿Y Dionisio? Cuentan que clava un letrero. Este volcán es de Dionisio *Pulido*.
+NARRADOR [confidencial]: Y Robert Ripley, el de Aunque usted no lo crea, se lo quiere *comprar*.
+NARRADOR [asombro]: Pero le gana un pintor... por unos pocos *pesos*.
+NARRADOR [cierre]: Ripley insiste. Y el pintor dice que no, a ningún precio... aunque usted no lo *crea*.

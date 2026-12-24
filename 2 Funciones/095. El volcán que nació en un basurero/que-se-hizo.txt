@@ -1,0 +1,90 @@
+QUÉ SE HIZO · 095. El volcán que nació en un basurero
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 095
+Título: El volcán que nació en un basurero
+Nombre en el panel: 095. El volcán que nació en un basurero
+Creado: 2026-12-24 (tarea «video 2», 4:15; con adelanto: el laboratorio le dio DIA 2026-12-26 VIDEO 2)
+Hora programada: 2026-12-26 15:24 (Ecuador · sábado) · Instagram, TikTok y YouTube · franja tarde
+Duración (s): 59.6
+Tipo: latinoamérica
+Tema en una frase: Dionisio Pulido, campesino de Michoacán, usaba de basurero un hueco de su maizal que nunca se llenaba; el 20/2/1943 salió de ahí el volcán Paricutín, que tapó dos pueblos; cuentan que puso un letrero de dueño, Robert Ripley (el de «Aunque usted no lo crea») lo quiso comprar y se lo quedó un pintor, el Dr. Atl, que no se lo vendió a ningún precio.
+Por qué debería enganchar: basurero = volcán se entiende en un segundo, es de Latinoamérica y el remate (Ripley, el de lo increíble, se queda sin el volcán) es una vuelta que casi nadie conoce.
+Fuentes: 1) Wikipedia «Parícutin»  2) Atlas Obscura, dos notas: «What It Was Like To See A Volcano Being Born» (con el informe de William Foshag, Smithsonian) y la de los que compraron volcanes (cita TIME y Arizona Republic, 1952). Apoyo: C+Tec, dossier 2013 (paricutin.umich.mx). Ojo: el precio cambia (7, 100 o 500 pesos según la fuente) y el letrero también («es de» / «se vende»): por eso «unos pocos pesos» y «cuentan que». La lava no mató a nadie; tres personas murieron por rayos de la erupción.
+
+== TEXTO ==
+Primera palabra: Qué (pregunta)
+Gancho (primera frase, literal): «¿Qué haces si el hueco donde botas la basura... resulta ser un volcán?»
+Tipo de gancho: contradicción
+Estructura: gancho, de la cara al magma (0-4,7) · todos creen que es una mina vieja (4,7-10,8) · echa basura y no se llena (10,8-16,6) · los niños, el calorcito y las piedras (16,6-21) · el magma sube (21-25,4) · la tierra truena, se hincha y echa humo (25,4-30,4) · el cerro de 50 metros (30,4-34,2) · la gente se va, la lava se traga dos pueblos, queda la iglesia (34,2-39,8) · el letrero (39,8-44,6) · Ripley lo quiere comprar (44,6-49,8) · se lo lleva el pintor (49,8-52,8) · Ripley insiste y el pintor dice que no (52,8-59,6)
+Desarrollo (cómo se cuenta): dos versiones (creían que era una mina vieja / era la boca de un volcán)
+Giros (cuántos y cuáles): 4 · el basurero es un volcán · él se declara dueño · Ripley lo quiere comprar · se lo gana un pintor y no lo suelta
+Narrador en: tercera persona (el gancho, en «tú»)
+Personajes que hablan: solo el narrador
+Cierre (estilo): giro final (con juego sobre el nombre del programa de Ripley)
+Frase de cierre (literal): «Y el pintor dice que no, a ningún precio... aunque usted no lo crea.»
+Palabras totales: 154
+Emociones usadas en la voz: asombro, confidencial, misterio, confidencial, tension, alarma, asombro, triste, burla, confidencial, asombro, cierre
+Ritmo de la voz: medio (con 2,4 s recortados de los silencios largos)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo corte de izquierda a derecha: San Juan (iglesia de una torre, casas de madera, pinos) · la milpa de Dionisio con su hueco, un buey y una troje · debajo, la chimenea con recodos hasta una cámara de magma que burbujea · el letrero · la cabaña del Dr. Atl · el Golfo con un barco · Nueva York con la oficina de Ripley. El volcán crece durante el video.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar; en los viajes largos se aleja y se ve pasar el mundo
+Personajes dibujados (y a quién se parecen): Dionisio Pulido (sombrero de paja, bigote, camisa y calzón de manta); Robert Ripley (pelo peinado hacia atrás, corbatín, dientes salidos y su manzana, como en la foto); Dr. Atl (calvo, barba blanca larga, pincel, como en la foto); tres niños; siete vecinos con sus bultos.
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · el Paricutín en 1943 (K. Segerstrom, USGS, dominio público; 30,4-34 s) · Robert Ripley (Wikimedia; 45-49,5 s y 53 s) · el Dr. Atl pintando (Mediateca INAH, hacia 1960; 50-52,8 s)
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 2, mudos, por ventanas · la lava avanzando (noticiero United News, 1943; 34-37 s, en la ventana de una casa) · las ruinas de la iglesia hoy (BBC News Mundo; 37,8-39,8 s, en la fachada de la iglesia)
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso.mp3 al 20 %, se aparta de la voz
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh-grave (resulta), subdrop (magma), golpe-seco (truena), carton-cae (traga), golpe-seco (clava), pop (pesos)
+Audio original de los clips: no
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): 12 paradas, una por frase, ningún corte (la base pedía «cámara entra por un objeto»; el corte no lo permite: viaje de lado)
+El primer segundo (qué se ve y qué se mueve): la cara de Dionisio volcando la canasta; la basura vuela al hueco y la cámara se aleja
+Portada (escena y titular): el objeto clave (59,3 s): el volcán entero con su letrero · «LE NACIÓ UN VOLCÁN» / «¿Y LO VENDIÓ?» (afirmación + pregunta)
+Texto de la publicación: cifra (ver texto.txt)
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: texto_pantalla
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: ventana · ★ Letreros en pantalla: notas a mano · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): pregunta con contradicción y dos versiones (075), un lugar que se transforma entero y lo real en ventanas (071), cara de cerca al empezar, música de suspenso baja
+Lo nuevo que se probó en este video:
+- Letreros en pantalla: contador o calendario que corre → notas a mano · casi no se había medido (1 video): 14 notas chicas con flecha que cuentan lo que la voz no dice («aquí bota la basura», «¿una mina vieja?», «Dr. Atl», «7, 100 o 500… según quién lo cuente», «424 metros»).
+Hipótesis (qué espero que pase): las notas dan algo que leer en cada parada y suben la retención; si queda bajo el contador (0,65), se vuelve al contador.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 095. El volcán que nació en un basurero · Dionisio Pulido, Paricutín (Michoacán, México), 20 de febrero de 1943
+# Fuentes: 1) Wikipedia, «Parícutin» (20/2/1943, 4 p. m., 50 m en un día, 424 m en nueve años, evacuación sin muertos por la lava, la iglesia que queda, el letrero «este volcán es de Dionisio Pulido»)
+# 2) Atlas Obscura, «What It Was Like To See A Volcano Being Born» (con el informe de William Foshag, Smithsonian: el hueco que usaba de basurero y no se llenaba, los niños, el calorcito, la mina española) y «Meet the People Who Bought Volcanoes» (Robert Ripley quiso comprarlo; lo compró el Dr. Atl, que no se lo vendió a ningún precio; cita TIME y Arizona Republic, 1952).
+# Apoyo: C+Tec, dossier 2013 (paricutin.umich.mx): Dr. Atl le compró el volcán a Pulido.
+# Ojo: el precio cambia según la fuente (7, 100 o 500 pesos): se dice «unos pocos pesos». El letrero, otras fuentes lo dan como «se vende»: se dice «cuentan que». Tres personas murieron por rayos de la erupción, ninguna por la lava.
+# El nombre del pintor (Dr. Atl, Gerardo Murillo) va escrito en una nota a mano: la voz lo pronunciaba mal y se cortó.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Qué haces si el hueco donde botas la basura... resulta ser un *volcán*?
+NARRADOR [confidencial]: En México, Dionisio Pulido tiene un hueco en su maizal... y todos creen que es una *mina* vieja.
+NARRADOR [misterio]: Él le echa basura durante meses... y el hueco nunca se *llena*.
+NARRADOR [confidencial]: Los niños juegan ahí, porque sale calorcito... y abajo suenan *piedras*.
+NARRADOR [tension]: Pero mucho más abajo... lo que viene subiendo es *magma*.
+NARRADOR [alarma]: Una tarde, la tierra truena, se hincha... y empieza a botar *humo*.
+NARRADOR [asombro]: Al día siguiente, hay un cerro de cincuenta *metros*.
+NARRADOR [triste]: La gente alcanza a irse. Pero la lava se traga dos pueblos... y deja solo una *iglesia*.
+NARRADOR [burla]: ¿Y Dionisio? Cuentan que clava un letrero. Este volcán es de Dionisio *Pulido*.
+NARRADOR [confidencial]: Y Robert Ripley, el de Aunque usted no lo crea, se lo quiere *comprar*.
+NARRADOR [asombro]: Pero le gana un pintor... por unos pocos *pesos*.
+NARRADOR [cierre]: Ripley insiste. Y el pintor dice que no, a ningún precio... aunque usted no lo *crea*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: #2 de hoy.md del 26/12; al buscar la segunda fuente apareció algo mejor que el letrero solo: el basurero, Ripley y el Dr. Atl. 2. Voz a medio y 1.00: la primera versión (175 palabras) dio 70 s; se recortó el guion. «Atl» sonaba mal: se quitó «el Doctor Atl» del audio (voz, tiempos y boca juntos) y el nombre va en una nota. 3. Mundo nuevo sobre la plantilla «corte»; el cono, la lava y el magma se dibujan cuadro a cuadro según la palabra. 4. Se arregló en las muestras: el cono no se veía (el degradado y el dibujo tenían el mismo id), notas cortadas o bajo el subtítulo, fuentes tapadas por títeres, la lava llegaba tarde, la cámara dejaba el letrero antes de «Pulido».

@@ -1,0 +1,26 @@
+m=open('mundo.js',encoding='utf8').read(); p=open('pintar.js',encoding='utf8').read()
+def r(s,a,b):
+    assert s.count(a)==1,(s.count(a),a); return s.replace(a,b)
+m=r(m,'<linearGradient id="cono"','<linearGradient id="gcono"'); m=r(m,'fill="url(#cono)"','fill="url(#gcono)"')
+m=r(m,'nota("c2", 2150, 1408,','nota("c2", 2130, 1366,')
+m=r(m,'nota("c8", 560, 1130, 660, 930, "aquí abajo quedó el pueblo", 36)','nota("c8", 500, 1056, 850, 940, "aquí abajo quedó el pueblo", 36)')
+m=r(m,'nota("c9", 5400, 846, 5672, 886,','nota("c9", 5548, 748, 5690, 886,')
+m=r(m,'nota("c10", 3640, 1090, 3895, 925, "7, 100 o 500, según quién lo cuente", 31)','nota("c10", 3762, 1052, 3952, 925, "7, 100 o 500…</text><text x="3762" y="1082" font-family="Caveat" font-size="30" fill="#3a2a20" stroke="#f6eedb" stroke-width="7" paint-order="stroke">según quién lo cuente", 30)')
+m=r(m,'[S[5] + 0.3, M.humo + 0.2]','[M.truena + 0.8, S[6] - 0.3]'); m=r(m,'[M.magma - 0.9, S[5] - 0.3]','[M.magma - 1.1, S[5] + 0.1]')
+m=r(m,'M.traga = W("traga");','M.traga = W("traga"); M.lava = W("lava");')
+m=r(m,'lerp(1900, 1500, pr(t, S[7] - 0.3, M.traga - 0.3)), 120, eIO(pr(t, M.traga - 0.3, M.deja + 0.5))','lerp(1900, 1580, pr(t, S[7] - 0.3, M.lava - 0.3)), 120, eIO(pr(t, M.lava - 0.4, M.deja + 0.4))')
+m=r(m,'L3([1330, 840, 660], [900, 780, 1080], eIO(pr(t, M.traga - 0.7, M.traga + 0.5)))','L3([1170, 850, 640], [960, 780, 1080], eIO(pr(t, S[7] + 0.7, M.lava + 0.3)))')
+m=r(m,'ventana("v2", 1172, 690, 246, 150','ventana("v2", 1172, 652, 246, 150'); m=r(m,'ventana("v3", 610, 612, 330, 212','ventana("v3", 610, 592, 330, 200')
+m=r(m,'5: 0.35, 6: 0.3, 7: 0.3, 8: 0.35, 9: 0.35, 10: 0.35, 11: 0.35','5: 0.4, 6: 0.35, 7: 0.4, 8: 0.6, 9: 0.6, 10: 0.6, 11: 0.5'); m=r(m,'(SALE[i] ? 0.75 : DESPUES)','(SALE[i] ? 0.55 : DESPUES)')
+m=r(m,'L3([2308, 912, 200]','L3([2306, 900, 176]'); m=r(m,'L3([2560, 890, 300]','L3([2590, 905, 240]')
+m=r(m,'}), 3850, G - 14, 1.2, false, "d6")','}), 3905, G - 14, 1.2, false, "d6")')
+m=m.replace('4020, G - 14, 1.28','4048, G - 14, 1.28'); m=r(m,'[3950, 900, 440]','[3965, 895, 440]'); m=r(m,'[4020, 885, 270]','[4048, 885, 270]')
+# un buey y su arado en la milpa
+buey='''  h += `<g id="buey" transform="translate(2852 ${G})"><path d="M-62 -14 V-52 Q-66 -84 -30 -84 H34 Q52 -84 54 -64 L52 -14 H40 V-38 H-40 L-48 -14Z M-34 -38 L-30 -10 H-42Z" fill="#a5704a" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/><path d="M-20 -84 Q-4 -60 20 -84Z M-58 -60 Q-44 -50 -46 -30 L-60 -30Z" fill="#e6d3b4" opacity=".8"/><g><path d="M-58 -88 Q-84 -98 -98 -78 Q-104 -58 -90 -50 Q-72 -48 -56 -62Z" fill="#b57d54" stroke="${INK}" stroke-width="2"/><ellipse cx="-94" cy="-58" rx="10" ry="8" fill="#e6c3a4" stroke="${INK}" stroke-width="1.4"/><circle cx="-80" cy="-78" r="3" fill="#1f1622"/><path d="M-70 -94 Q-74 -114 -90 -112 Q-82 -106 -80 -93Z M-60 -92 Q-52 -110 -40 -104 Q-48 -100 -52 -86Z" fill="#f1ede2" stroke="${INK}" stroke-width="1.5"/></g><path d="M54 -74 Q72 -50 62 -28" stroke="${INK}" stroke-width="3" fill="none"/></g>`;
+'''
+m=r(m,'  // el cono crece;',buey+'  // el cono crece;')
+p=r(p,'op(e$("milpa"),','op(e$("buey"), 1 - pr(t, M.truena, M.truena + 0.5)); tr(e$("buey"), 2852 + pr(t, M.truena - 0.1, M.truena + 0.6) * 160, G, Math.sin(t * 1.5) * 0.6); op(e$("milpa"),')
+p=p.replace('L${HX - 22} ${G + 60}L${HX + 22} ${G + 60}','L${HX - 33} ${G + 62}L${HX + 33} ${G + 62}').replace('L${HX - 8} ${G + 60}L${HX + 8} ${G + 60}','L${HX - 15} ${G + 62}L${HX + 15} ${G + 62}')
+p=r(p,'t - (S[7] - 0.2)); tr(e$("ge" + i), x + 190 - d * 235 - i * d * 4','t - (S[7] - 0.8)); tr(e$("ge" + i), x + 270 - d * 330 - i * d * 4')
+p=p.replace('tr(e$("a1"), 4020,','tr(e$("a1"), 4048,').replace('tr(e$("a2"), 4020 +','tr(e$("a2"), 4048 +').replace('tr(e$("d6"), 3850,','tr(e$("d6"), 3905,').replace('lerp(3978, 3892','lerp(4004, 3947')
+open('mundo.js','w',encoding='utf8').write(m); open('pintar.js','w',encoding='utf8').write(p)
