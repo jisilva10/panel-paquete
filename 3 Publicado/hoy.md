@@ -8,7 +8,7 @@ Candidatas miradas: Tilly Smith (aniversario del tsunami, 26/12), Paricutín, el
 - Tema: persona increíble. Tilly Smith, 10 años, playa Mai Khao (Phuket), 26/12/2004: ve la espuma que su profesor le había mostrado dos semanas antes en un video de Hawái de 1946; la playa se vacía a tiempo. Sale justo en el aniversario.
 - Fuentes: 1) Wikipedia «Tilly Smith»  2) Snopes (11/4/2024), con AP, National Geographic y Surrey Live. Apoyo: documental de la ONU (UNDRR). Con respeto por los muertos.
 
-## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · El campesino al que le nació un volcán en el maizal
+## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · El campesino al que le nació un volcán en el maizal · HECHO (095. El volcán que nació en un basurero, 15:24)
 - Tema: latinoamérica. México, 20/2/1943: a Dionisio Pulido se le abre la tierra mientras prepara la siembra; en un día hay un cerro, en nueve años uno de 424 m que tapa dos pueblos. Al irse, cuentan que dejó un letrero diciendo que el volcán era suyo.
 - Fuentes: 1) Wikipedia «Parícutin»  2) Smithsonian (Global Volcanism Program) o Britannica. Corte perfecto: maizal arriba, magma abajo. Ojo: confirmar el letrero en la segunda fuente.
 
