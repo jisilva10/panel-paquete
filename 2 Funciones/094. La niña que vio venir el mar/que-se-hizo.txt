@@ -45,7 +45,13 @@ El primer segundo (qué se ve y qué se mueve): la cara de Tilly gritando y agit
 Portada (escena y titular): el objeto clave (2,2 s): la ola sobre la playa llena · «UNA CLASE SALVÓ A» / «100» (cifra gigante)
 Texto de la publicación: cifra (ver texto.txt)
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: portada_titular
+Historia: Tema: persona increíble · Época: 2000-2015 · Dónde pasó: Asia · Tono: suspenso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 4-5 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: no
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · ★ Titular de portada: cifra gigante · Texto de la publicación: cifra
+Publicación: Hora de subida: mediodía (11-13)
 
 == QUÉ SE PROBÓ ==
 Modo del laboratorio: ganador
@@ -80,4 +86,4 @@ NARRADOR [triste]: Ese día murieron más de doscientas mil personas. En esa pla
 NARRADOR [cierre]: ¿Y su trabajo de geografía? Le pusieron una B. Ni siquiera era la nota más *alta*.
 
 == CÓMO SE ARMÓ ==
-1. Historia: #1 de hoy.md del 26/12 (aniversario del tsunami). 2. Voz a medio y 1.00: 63,3 s; se recortaron los silencios de más de 0,2 s (voz, tiempos y boca juntos) y quedó en 59,8. 3. Mundo nuevo sobre la plantilla «corte», con títeres de frente y poses por función (brazos, cejas, mirada, boca). 4. Se arregló en las muestras: ventana de la escuela vacía (ahora toda ventana muestra su primer cuadro), la ola llegaba tarde a «traga», la fuente del video tapada por los niños, el trozo de Tilly mal elegido, el kanji sobre el gorro, la nota del terremoto cortada.
+1. Historia: #1 de hoy.md del 26/12 (aniversario del tsunami). 2. Voz a medio y 1.00: 63,3 s; se recortaron los silencios de más de 0,2 s (voz, tiempos y boca juntos) y quedó en 59,8. 3. Mundo nuevo sobre la plantilla «corte», con títeres de frente y poses por función (brazos, cejas, mirada, boca). 4. Se arregló en las muestras: ventana de la escuela vacía (ahora toda ventana muestra su primer cuadro), la ola llegaba tarde a «traga», la fuente del video tapada por los niños, el trozo de Tilly mal elegido, el kanji sobre el gorro, la nota del terremoto cortada. 5. Primer render con dos fallas: la cámara se iba antes de «rompió» (ahora espera) y el trozo de Phuket cambiaba de plano. Segundo render limpio (2 min 10 s, --crf 23, 50 MB, −14,1 LUFS, 0 cuadros vacíos).

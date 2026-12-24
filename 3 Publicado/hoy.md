@@ -4,7 +4,7 @@ Las 3 historias del día, de 3 temas distintos (persona increíble · latinoamé
 La armó la tarea 1 el 24/12 a las 3:20 (el laboratorio le dio DIA 2026-12-26 VIDEO 1, con adelanto). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 tarde (~15:30), video 3 noche tarde (~21:45). Las tres se prestan al «corte».
 Candidatas miradas: Tilly Smith (aniversario del tsunami, 26/12), Paricutín, el pozo de Kola, el engaño de la Luna de 1835, Derinkuyu, el hombre de Somerton, Ken McElroy, la Lotería de Navidad de España (22/12: anécdotas, sin historia detrás), el budín de 52 años (corta), tendencias de México, Colombia y Argentina (deportes y balances del año).
 
-## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · La niña que reconoció el tsunami por una clase de geografía
+## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · La niña que reconoció el tsunami por una clase de geografía · HECHO (094. La niña que vio venir el mar, 11:52)
 - Tema: persona increíble. Tilly Smith, 10 años, playa Mai Khao (Phuket), 26/12/2004: ve la espuma que su profesor le había mostrado dos semanas antes en un video de Hawái de 1946; la playa se vacía a tiempo. Sale justo en el aniversario.
 - Fuentes: 1) Wikipedia «Tilly Smith»  2) Snopes (11/4/2024), con AP, National Geographic y Surrey Live. Apoyo: documental de la ONU (UNDRR). Con respeto por los muertos.
 
