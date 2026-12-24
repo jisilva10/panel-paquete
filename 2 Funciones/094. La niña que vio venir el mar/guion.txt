@@ -1,0 +1,18 @@
+# 094. La niña que vio venir el mar · Tilly Smith, playa Mai Khao (Phuket, Tailandia), 26 de diciembre de 2004
+# Fuentes: 1) Wikipedia, «Tilly Smith» (10 años; clase de geografía de Andrew Kearney en Danes Hill School, Oxshott, dos semanas antes; el video en blanco y negro del tsunami de 1946 en Hawái; la espuma «como la de una cerveza»; los padres no le creían; el papá le dice al guardia que pensará que está loco; unas 100 personas; ninguna muerte en esa playa)
+# 2) Snopes, «10-Year-Old Girl's Warning Ahead of Tsunami…» (11/4/2024, veredicto: cierto), con AP (4/11/2005: el agua «entraba y entraba», el cocinero nacido en Japón que conocía la palabra, él y un guardia avisan), National Geographic (18/1/2005: se refugian arriba en el hotel) y Surrey Live (5/1/2005: la B en el trabajo de geografía que había entregado antes del viaje).
+# Apoyo: documental de la ONU «Lessons save lives» (UNDRR), con la propia Tilly y el profesor; Britannica (más de 225.000 muertos en una docena de países).
+# Ojo: unas notas dicen que el mar se retiró; Tilly dijo que solo entraba y entraba: se cuenta lo que dijo ella. La B: la publicó Surrey Live y la recoge Snopes. Ninguna frase inventada: lo que dicen va contado.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cómo salva una niña de diez años a cien personas... con una clase de *geografía*?
+NARRADOR [confidencial]: Dos semanas antes, en Inglaterra, su profesor les pone un video viejo... de un *tsunami* en Hawái.
+NARRADOR [misterio]: Y Tilly aprende la señal. El mar se llena de espuma... como la de una *cerveza*.
+NARRADOR [confidencial]: Veintiséis de diciembre, Tailandia. Todos creen que es una mañana *perfecta*.
+NARRADOR [tension]: Pero lejos, en el fondo del mar... la tierra ya se *rompió*.
+NARRADOR [misterio]: Tilly mira la orilla. El agua burbujea... y solo entra, y entra, y *entra*.
+NARRADOR [indignado]: Avisa que viene un tsunami... y su mamá sigue *caminando*.
+NARRADOR [tension]: Su papá sí le hace caso... aunque el guardia piense que está *loco*.
+NARRADOR [asombro]: Y el cocinero del hotel, que nació en Japón, conoce esa *palabra*. Tsunami.
+NARRADOR [alarma]: La playa se vacía... y minutos después, el mar se la *traga*.
+NARRADOR [triste]: Ese día murieron más de doscientas mil personas. En esa playa... *ninguna*.
+NARRADOR [cierre]: ¿Y su trabajo de geografía? Le pusieron una B. Ni siquiera era la nota más *alta*.

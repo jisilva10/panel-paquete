@@ -1,10 +1,10 @@
-# Ganadores · 2026-12-23 17:01
+# Ganadores · 2026-12-24 03:10
 
-80 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
+81 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
 ## Los que más ganan (copiar)
 
-### 009. El inventor que dañó el planeta dos veces · puntaje 0.963
+### 009. El inventor que dañó el planeta dos veces · puntaje 0.964
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, musica, ritmo
   Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: EE. UU. · Tono: indignante
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): uno solo: la laguna en CORTE, como una maqueta (cráter con la tierra cortada a la vista, vetas, pasto de páramo arriba, frailejones a los lados, la pared del fondo del cráter más oscura). Izquierda: el bohío muisca; centro: el cráter; derecha: la casa (colonial de tejas rojas en el siglo XVI, la de madera «CONTRACTORS LTD.» en 1910). El agua sube y baja según la época; el corte de Sepúlveda se abre en el borde derecho y queda; el túnel de 1910 cruza la tierra por debajo.
 - Portada (escena y titular): el gancho (1,2 s): el inglés en el borde con la laguna y el oro del fondo, sin subtítulos (index sin subs + hyperframes snapshot). Placas «VACIARON LA LAGUNA DE EL DORADO» (amarilla) y «Y PERDIERON PLATA» (tinta). portada_ms 1200.
 
-### 075. El país que cabe en una plataforma · puntaje 0.884
+### 075. El país que cabe en una plataforma · puntaje 0.886
 - Palancas:
   Modo: ganador · Pruebas: desarrollo
   Historia: Tema: política · Época: siglo XX · Dónde pasó: Europa · Tono: chistoso
@@ -69,7 +69,7 @@
 
 ## Los que menos (evitar)
 
-### 042. La guerra que se ganó un balde · puntaje 0.076
+### 042. La guerra que se ganó un balde · puntaje 0.075
 - Palancas:
   Modo: explorar · Pruebas: desarrollo, subtitulos, texto_pub
   Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: Europa · Tono: chistoso
@@ -133,23 +133,24 @@
 - Portada (escena y titular): el gancho (2,0 s): Jenkins en el Rebecca con las velas, sin subtítulos (index con SIN_SUBS + hyperframes snapshot). Placas «LE CORTARON UNA OREJA» (amarilla) y «Y EMPEZÓ UNA GUERRA» (tinta). portada_ms 2000.
 
 ## Por tema (mejor → peor dentro de cada uno)
-- noticia/tendencia: 6 piezas · mejor «047. La presa que salió vestida de su hija» (0.798) · peor «068. El búho que atacó a 42 vecinos» (0.109)
-- historia absurda: 8 piezas · mejor «061. El hombre que voló en una silla de jardín» (0.411) · peor «072. La guerra que empezó por una oreja» (0.025)
-- persona increíble: 10 piezas · mejor «033. Los cinco misiles que no existían» (0.789) · peor «059. El oso que fue soldado» (0.141)
-- error de millones: 9 piezas · mejor «076. Los trenes que no cabían en los túneles» (0.781) · peor «060. El buque que se hundió en su estreno» (0.125)
-- golpe/estafa: 12 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.876) · peor «067. Los billetes falsos que eran de verdad» (0.362)
-- política: 9 piezas · mejor «075. El país que cabe en una plataforma» (0.884) · peor «017. El hombre que fue presidente 45 minutos» (0.35)
-- crimen: 9 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.714) · peor «041. Los abuelos que vaciaron una bóveda» (0.253)
-- inventos y ciencia: 8 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.963) · peor «054. Las palomas que iban a guiar bombas» (0.028)
-- latinoamérica: 9 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.938) · peor «036. El partido que acabó en guerra» (0.334)
+- noticia/tendencia: 6 piezas · mejor «047. La presa que salió vestida de su hija» (0.801) · peor «068. El búho que atacó a 42 vecinos» (0.108)
+- historia absurda: 8 piezas · mejor «061. El hombre que voló en una silla de jardín» (0.412) · peor «072. La guerra que empezó por una oreja» (0.025)
+- persona increíble: 10 piezas · mejor «033. Los cinco misiles que no existían» (0.789) · peor «059. El oso que fue soldado» (0.139)
+- error de millones: 9 piezas · mejor «076. Los trenes que no cabían en los túneles» (0.784) · peor «060. El buque que se hundió en su estreno» (0.123)
+- golpe/estafa: 12 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.877) · peor «067. Los billetes falsos que eran de verdad» (0.364)
+- política: 9 piezas · mejor «075. El país que cabe en una plataforma» (0.886) · peor «017. El hombre que fue presidente 45 minutos» (0.351)
+- crimen: 9 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.716) · peor «041. Los abuelos que vaciaron una bóveda» (0.25)
+- inventos y ciencia: 9 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.964) · peor «054. Las palomas que iban a guiar bombas» (0.028)
+- latinoamérica: 9 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.938) · peor «036. El partido que acabó en guerra» (0.332)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 086. La madrugada que Suecia cambió de lado
+- 087. El mesero que vivió 133 días en una balsa
 - 085. La isla donde desapareció una emperatriz
 - 082. La película que Marvel mandó destruir
 - 084. El ejército que invadió a su vecino sin querer
 - 083. La mina de oro que no tenía oro
-- 081. El invento que pagaron con dos dólares

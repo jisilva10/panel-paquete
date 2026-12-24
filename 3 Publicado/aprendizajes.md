@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-24 (día 32 · lo escribió la tarea 1, que hace el video 1 del 26/12)
+- 81 piezas con 48 h (entra 081, el microondas de los dos dólares). Arriba siguen 009 Midgley 0,96, 071 Guatavita 0,94 y 075 Sealand 0,89; abajo 054 y 072 (0,03): los extremos no se mueven desde hace una semana.
+- «Contradicción» queda en 0,65 con 8 y golpe/estafa en 0,67 con 12: lideran sin pasar el corte del 20 %. Letreros «contador que corre» (0,65 con 9) es lo único vigente que va ganando y sirve en «corte».
+- Entre lo que tiene pocos datos, «ventana» para lo real (0,75) y cierre «giro final» (0,65) mandan en la base con solo 2 videos cada una: se usan, no se fijan.
+- Los primeros «corte» (085-087) salieron el 23/12: cumplen 48 h el 25/12. Hasta entonces no se sabe si el formato rinde.
+- El video de hoy (Tilly Smith, en el aniversario del tsunami) prueba el **titular «cifra gigante»** (0,40 con 5: va último; si vuelve a caer, se descarta).
+
 ## 2026-12-23 (día 31 · lo escribió la tarea 1, que hace el video 1 del 25/12)
 - 80 piezas con 48 h (entran 076 a 080: 0,78 · 0,44 · 0,57 · 0,78 · 0,73). Arriba siguen 009 Midgley 0,96, 071 Guatavita 0,94 y 075 Sealand 0,88; abajo 054 y 072 (0,03).
 - Tres de las cinco nuevas quedan entre las 17 primeras y las cinco tienen más de 700 vistas en IG: la caída de reparto de 067-070 no siguió. 079 (el aeropuerto de mentira) tiene la mejor retención de las nuevas: 55 %.

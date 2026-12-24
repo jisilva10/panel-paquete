@@ -1,3 +1,26 @@
+# Hoy · 26/12/2026
+
+Las 3 historias del día, de 3 temas distintos (persona increíble · latinoamérica · inventos y ciencia). Tres lugares distintos (Tailandia/Inglaterra 2004, México 1943, Rusia 1970-1992).
+La armó la tarea 1 el 24/12 a las 3:20 (el laboratorio le dio DIA 2026-12-26 VIDEO 1, con adelanto). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 tarde (~15:30), video 3 noche tarde (~21:45). Las tres se prestan al «corte».
+Candidatas miradas: Tilly Smith (aniversario del tsunami, 26/12), Paricutín, el pozo de Kola, el engaño de la Luna de 1835, Derinkuyu, el hombre de Somerton, Ken McElroy, la Lotería de Navidad de España (22/12: anécdotas, sin historia detrás), el budín de 52 años (corta), tendencias de México, Colombia y Argentina (deportes y balances del año).
+
+## #1 · VIDEO 1 · franja mediodía (11-13, cerca de las 12:00) · La niña que reconoció el tsunami por una clase de geografía
+- Tema: persona increíble. Tilly Smith, 10 años, playa Mai Khao (Phuket), 26/12/2004: ve la espuma que su profesor le había mostrado dos semanas antes en un video de Hawái de 1946; la playa se vacía a tiempo. Sale justo en el aniversario.
+- Fuentes: 1) Wikipedia «Tilly Smith»  2) Snopes (11/4/2024), con AP, National Geographic y Surrey Live. Apoyo: documental de la ONU (UNDRR). Con respeto por los muertos.
+
+## #2 · VIDEO 2 · franja tarde (14-17, cerca de las 15:30) · El campesino al que le nació un volcán en el maizal
+- Tema: latinoamérica. México, 20/2/1943: a Dionisio Pulido se le abre la tierra mientras prepara la siembra; en un día hay un cerro, en nueve años uno de 424 m que tapa dos pueblos. Al irse, cuentan que dejó un letrero diciendo que el volcán era suyo.
+- Fuentes: 1) Wikipedia «Parícutin»  2) Smithsonian (Global Volcanism Program) o Britannica. Corte perfecto: maizal arriba, magma abajo. Ojo: confirmar el letrero en la segunda fuente.
+
+## #3 · VIDEO 3 · franja noche tarde (21-23, cerca de las 21:45) · El hoyo más hondo del mundo, que cabe en un plato
+- Tema: inventos y ciencia. Pozo de Kola (Rusia), 1970-1992: 12.262 m de hondo y 23 cm de ancho; esperaban basalto y hallaron más granito, agua y fósiles; paró por 180 °C donde esperaban unos 100. Hoy es una tapa oxidada en un sitio abandonado.
+- Fuentes: 1) Wikipedia «Kola Superdeep Borehole»  2) Scientific American o Atlas Obscura. Corte vertical con contador de metros. Nada de la leyenda de los «gritos» (religiosa y falsa).
+
+## Reservas
+- golpe/estafa · El diario que encontró vida en la Luna (The Sun, Nueva York, 1835) · Wikipedia «Great Moon Hoax» + Smithsonian / History.
+- historia absurda · El hombre que halló una ciudad detrás de su pared (Derinkuyu, Turquía, 1963) · Wikipedia + BBC Travel.
+
+---
 # Hoy · 25/12/2026
 
 Las 3 historias del día, de 3 temas distintos (noticia/tendencia · golpe/estafa · error de millones). Tres lugares distintos (California 1951, Londres 1971, Filipinas 1992).
