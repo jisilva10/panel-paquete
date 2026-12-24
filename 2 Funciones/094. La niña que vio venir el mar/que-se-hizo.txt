@@ -5,53 +5,54 @@ QUÉ SE HIZO · 094. La niña que vio venir el mar
 Número: 094
 Título: La niña que vio venir el mar
 Nombre en el panel: 094. La niña que vio venir el mar
-Creado: 2026-12-24
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-24 (tarea «video 1», 3:10; con adelanto: el laboratorio le dio DIA 2026-12-26 VIDEO 1)
+Hora programada: 2026-12-26 11:52 (Ecuador · sábado) · Instagram, TikTok y YouTube · franja mediodía
+Duración (s): 59.8
+Tipo: persona increíble
+Tema en una frase: Tilly Smith, inglesa de 10 años, reconoció la espuma del tsunami del 26/12/2004 en la playa Mai Khao (Phuket) porque dos semanas antes su profesor de geografía les había mostrado un video del de Hawái de 1946; avisó, la playa se vació y allí no murió nadie; el trabajo de geografía que había entregado antes del viaje sacó una B.
+Por qué debería enganchar: una tarea de colegio salva cien vidas: se entiende en una frase; sale en el aniversario exacto y el final (la B) da ganas de contarlo.
+Fuentes: 1) Wikipedia «Tilly Smith»  2) Snopes (11/4/2024, «cierto»), con AP (4/11/2005), National Geographic (18/1/2005) y Surrey Live (5/1/2005). Apoyo: documental de la ONU (UNDRR) con Tilly y su profesor, Britannica. Ojo: la B la publicó Surrey Live y la recoge Snopes (no se pudo abrir la nota original); unas fuentes dicen que el mar se retiró, ella dijo que solo entraba.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: Cómo (pregunta)
+Gancho (primera frase, literal): «¿Cómo salva una niña de diez años a cien personas... con una clase de geografía?»
+Tipo de gancho: contradicción
+Estructura: gancho, Tilly grita, la ola y las 100 personas (0-5,8) · la clase en Inglaterra y el video de Hawái (5,8-12,5) · la señal: espuma de cerveza (12,5-17,9) · 26/12, mañana perfecta (17,9-23,3) · la tierra se rompe bajo el mar (23,3-26,6) · el agua burbujea y solo entra (26,6-32,3) · avisa y la mamá sigue caminando (32,3-35,7) · el papá y el guardia (35,7-39,9) · el cocinero japonés entiende «tsunami» (39,9-44,3) · la playa se vacía y el mar se la traga (44,3-48,1) · los muertos de ese día; en esa playa, ninguno (48,1-53,9) · la B (53,9-59,8)
+Desarrollo (cómo se cuenta): dos versiones (todos creen que es una mañana perfecta / la tierra ya se rompió; los grandes no le creen / tenía razón)
+Giros (cuántos y cuáles): 4 · la mañana perfecta ya estaba condenada · la mamá sigue caminando · el cocinero conoce la palabra · la nota fue una B
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador
+Cierre (estilo): giro final
+Frase de cierre (literal): «¿Y su trabajo de geografía? Le pusieron una B. Ni siquiera era la nota más alta.»
+Palabras totales: 161
+Emociones usadas en la voz: asombro, confidencial, misterio, confidencial, tension, misterio, indignado, tension, asombro, alarma, triste, cierre
+Ritmo de la voz: medio (con 3 s recortados del medio de los silencios largos)
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): un solo corte de izquierda a derecha: el fondo del mar con dos placas y su falla · el mar con barco y peces · la playa con sombrillas y 100 personas · palmas y piscina · el hotel de tres pisos abierto (cocina abajo, refugio arriba) con una torre de dos ventanas · letrero INGLATERRA · la escuela de ladrillo rojo con la clase abierta. Debajo, capas de tierra con piedras y caracoles.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar; en los viajes largos se aleja y se ve pasar el mundo
+Personajes dibujados (y a quién se parecen): Tilly (rubia, cola de caballo; en la playa de camiseta y short, en la escuela con su suéter gris y cuello celeste, como en el video de la ONU); su profesor Andrew Kearney (pelo ondulado castaño, lentes, traje oscuro y corbata roja, como en el video); papá, mamá y hermana (sin copiar a nadie); guardia, cocinero, tres compañeros y 100 bañistas.
+Fotos reales (cuántas, de dónde, en qué segundo): 0
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 5, mudos, por ventanas y la pantalla de la clase · Andrew Kearney (ONU/UNDRR, 5,6-9,4 s) · Hilo, Hawái, 1946 (RandomArchive, 9,3-13 s, en la pantalla de la clase) · la ola llegando a Railay, Krabi, 26/12/2004 (Tsunami Archives, 47,4-51,7 s) · Phuket desde el aire, 2004 (ONU, 47,6-51 s) · Tilly Smith (ONU, 53,2-56,9 s)
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso.mp3 al 20 %, se aparta de la voz
+Efectos de sonido (cuántos y en qué palabras): 6 · papel-despliega (llega a la escuela), subdrop (tierra), golpe-seco (avisa), metal (Japón), whoosh-cine (minutos), pop (B)
+Audio original de los clips: no
+Silencios: no
+Transiciones y cámara (cómo cambia y cada cuánto): 12 paradas, una por frase, ningún corte (la base pedía «cámara entra por un objeto»; el corte no lo permite: viaje de lado)
+El primer segundo (qué se ve y qué se mueve): la cara de Tilly gritando y agitando los brazos; la cámara se aleja y aparece la ola
+Portada (escena y titular): el objeto clave (2,2 s): la ola sobre la playa llena · «UNA CLASE SALVÓ A» / «100» (cifra gigante)
+Texto de la publicación: cifra (ver texto.txt)
 
 == PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): pregunta con contradicción y dos versiones (075), un lugar que se dibuja entero (071 y 075), lo real en ventanas y cara de cerca al empezar (071), calendario y contador que corren
+Lo nuevo que se probó en este video:
+- Titular de portada: afirmación + pregunta → cifra gigante («UNA CLASE SALVÓ A / 100») · va última (0,40 con 5): se mide otra vez con una cifra que ES la historia, antes de descartarla.
+Hipótesis (qué espero que pase): el aniversario suma búsquedas y la B trae compartidos y comentarios; si aun así la portada con cifra queda bajo la media, se descarta.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +60,24 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 094. La niña que vio venir el mar · Tilly Smith, playa Mai Khao (Phuket, Tailandia), 26 de diciembre de 2004
+# Fuentes: 1) Wikipedia, «Tilly Smith» (10 años; clase de geografía de Andrew Kearney en Danes Hill School, Oxshott, dos semanas antes; el video en blanco y negro del tsunami de 1946 en Hawái; la espuma «como la de una cerveza»; los padres no le creían; el papá le dice al guardia que pensará que está loco; unas 100 personas; ninguna muerte en esa playa)
+# 2) Snopes, «10-Year-Old Girl's Warning Ahead of Tsunami…» (11/4/2024, veredicto: cierto), con AP (4/11/2005: el agua «entraba y entraba», el cocinero nacido en Japón que conocía la palabra, él y un guardia avisan), National Geographic (18/1/2005: se refugian arriba en el hotel) y Surrey Live (5/1/2005: la B en el trabajo de geografía que había entregado antes del viaje).
+# Apoyo: documental de la ONU «Lessons save lives» (UNDRR), con la propia Tilly y el profesor; Britannica (más de 225.000 muertos en una docena de países).
+# Ojo: unas notas dicen que el mar se retiró; Tilly dijo que solo entraba y entraba: se cuenta lo que dijo ella. La B: la publicó Surrey Live y la recoge Snopes. Ninguna frase inventada: lo que dicen va contado.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cómo salva una niña de diez años a cien personas... con una clase de *geografía*?
+NARRADOR [confidencial]: Dos semanas antes, en Inglaterra, su profesor les pone un video viejo... de un *tsunami* en Hawái.
+NARRADOR [misterio]: Y Tilly aprende la señal. El mar se llena de espuma... como la de una *cerveza*.
+NARRADOR [confidencial]: Veintiséis de diciembre, Tailandia. Todos creen que es una mañana *perfecta*.
+NARRADOR [tension]: Pero lejos, en el fondo del mar... la tierra ya se *rompió*.
+NARRADOR [misterio]: Tilly mira la orilla. El agua burbujea... y solo entra, y entra, y *entra*.
+NARRADOR [indignado]: Avisa que viene un tsunami... y su mamá sigue *caminando*.
+NARRADOR [tension]: Su papá sí le hace caso... aunque el guardia piense que está *loco*.
+NARRADOR [asombro]: Y el cocinero del hotel, que nació en Japón, conoce esa *palabra*. Tsunami.
+NARRADOR [alarma]: La playa se vacía... y minutos después, el mar se la *traga*.
+NARRADOR [triste]: Ese día murieron más de doscientas mil personas. En esa playa... *ninguna*.
+NARRADOR [cierre]: ¿Y su trabajo de geografía? Le pusieron una B. Ni siquiera era la nota más *alta*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: #1 de hoy.md del 26/12 (aniversario del tsunami). 2. Voz a medio y 1.00: 63,3 s; se recortaron los silencios de más de 0,2 s (voz, tiempos y boca juntos) y quedó en 59,8. 3. Mundo nuevo sobre la plantilla «corte», con títeres de frente y poses por función (brazos, cejas, mirada, boca). 4. Se arregló en las muestras: ventana de la escuela vacía (ahora toda ventana muestra su primer cuadro), la ola llegaba tarde a «traga», la fuente del video tapada por los niños, el trozo de Tilly mal elegido, el kanji sobre el gorro, la nota del terremoto cortada.

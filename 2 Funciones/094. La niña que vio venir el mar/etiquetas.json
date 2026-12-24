@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "persona increíble",
+ "epoca": "2000-2015",
+ "region": "Asia",
+ "tono": "suspenso",
  "gancho": "contradicción",
  "primera_palabra": "pregunta",
  "desarrollo": "dos versiones (lo que creían vs. lo que pasó)",
@@ -11,7 +11,7 @@
  "voces": "solo narrador",
  "cierre": "giro final",
  "llamado": "no",
- "transicion": "cámara entra por un objeto",
+ "transicion": "viaje de lado",
  "cortes": "tranquilo (4-5 s)",
  "camara": "paneo suave",
  "reales": "4-5",
@@ -36,8 +36,9 @@
  "pruebas": [
   "portada_titular"
  ],
- "novedad": "",
+ "novedad": "100 personas dibujadas una por una que corren y suben un contador «a salvo»; dos países en el mismo corte (Tailandia e Inglaterra); ola de papel que cruza el mundo",
  "edicion": "corte",
  "dia": "2026-12-26",
- "hora_sugerida": "12:00"
+ "hora_sugerida": "12:00",
+ "portada_ms": 2200
 }
