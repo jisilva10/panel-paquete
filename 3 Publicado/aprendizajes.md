@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-25 (día 33 · 84 videos con 48 h)
+- Arriba siguen 009, 071 y 075; abajo 072 (la oreja) y 054 (las palomas).
+- «Fotos + clips reales: 0-1» pasa a ir ganando (0,71 con 3) y «ventana» también (0,78 con 3): pocos videos, pero apuntan a lo mismo, menos material real y que salga de algo del dibujo. Letreros «contador que corre» queda fijo (0,67 con 12).
+- Gancho «contradicción» 0,67 con 11 y cierre «giro final» 0,71 con 3 lideran sin pasar el corte. Historia absurda sigue última (0,20 con 8): hoy se prueba contada en 20-30 s.
+- La fila de los últimos días sale coja: 090 y 093 no se publicaron (almacén de Vercel bloqueado). No leer su falta de números como mal rendimiento.
+
 ## 2026-12-24 (día 32 · lo escribió la tarea 1, que hace el video 1 del 26/12)
 - 81 piezas con 48 h (entra 081, el microondas de los dos dólares). Arriba siguen 009 Midgley 0,96, 071 Guatavita 0,94 y 075 Sealand 0,89; abajo 054 y 072 (0,03): los extremos no se mueven desde hace una semana.
 - «Contradicción» queda en 0,65 con 8 y golpe/estafa en 0,67 con 12: lideran sin pasar el corte del 20 %. Letreros «contador que corre» (0,65 con 9) es lo único vigente que va ganando y sirve en «corte».

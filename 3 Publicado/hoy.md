@@ -1,3 +1,26 @@
+# Hoy · 27/12/2026
+
+Las 3 historias del día, de 3 temas distintos (historia absurda · política · crimen). Tres lugares distintos (Turquía 1963, Alemania 1989, EE. UU. 1981).
+La armó la tarea 1 el 25/12 a las 10:15 (la PC despertó tarde y las tres tareas arrancaron juntas; el laboratorio le dio DIA 2026-12-27 VIDEO 1). Franjas del laboratorio: video 1 noche (~19:00), video 2 mañana (~8:30), video 3 mediodía (~12:00). Se eligieron los 3 temas que hacen más que no salen.
+Candidatas miradas: Derinkuyu, Schabowski y el Muro de Berlín, Ken McElroy, el rascacielos Citicorp (1978), el submarino U-1206, la inundación de los túneles de Chicago (1992), la mujer que dejó sin internet a Armenia con una pala (2011), el engaño de la Luna de 1835, tendencias del 25/12 (clima, fútbol, la serie de Harry Potter, el actor venezolano hallado en la calle: caso delicado de una persona, no).
+
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El hombre que halló una ciudad detrás de su pared
+- Tema: historia absurda. Derinkuyu, Turquía, 1963: un vecino arregla su casa, rompe la pared del sótano y hay un cuarto; detrás, túneles; abajo, una ciudad de unos 85 m de hondo donde cabían hasta 20.000 personas con sus animales.
+- Fuentes: 1) Wikipedia «Derinkuyu underground city»  2) National Geographic (26/03/2015: la más grande excavada, 20.000 personas) y BBC News (video). Nada religioso.
+
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · El papel mal leído que tumbó el Muro de Berlín
+- Tema: política. 9/11/1989: Günter Schabowski, vocero de Alemania Oriental, lee en una rueda de prensa una nota sobre viajes que no conocía bien; le preguntan desde cuándo vale y contesta que de inmediato. Miles van a los pasos y esa noche se abren.
+- Fuentes: 1) Wikipedia «Günter Schabowski»  2) BBC / DW / History.com. Hay video real de la rueda de prensa. Ojo: verificar la frase literal y qué periodista preguntó (está discutido).
+
+## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · El pueblo que no vio nada
+- Tema: crimen. Skidmore, Misuri, 1981: Ken McElroy, acusado muchas veces y casi nunca condenado, es baleado a plena luz del día delante de decenas de vecinos; nadie dijo quién fue y nunca hubo un condenado.
+- Fuentes: 1) Wikipedia «Ken McElroy»  2) NYT / A&E / Kansas City Star. Ojo: nada de lo sexual, no nombrar a ningún sospechoso, no celebrar la muerte.
+
+## Reservas
+- error de millones · El rascacielos de Nueva York que un viento podía tumbar (Citicorp, 1978) · Wikipedia «Citicorp Center engineering crisis» + The New Yorker. No con otra de EE. UU. el mismo día.
+- golpe/estafa · El diario que encontró vida en la Luna (The Sun, Nueva York, 1835) · Wikipedia «Great Moon Hoax» + Smithsonian / History. No con otra de EE. UU.
+
+---
 # Hoy · 26/12/2026
 
 Las 3 historias del día, de 3 temas distintos (persona increíble · latinoamérica · inventos y ciencia). Tres lugares distintos (Tailandia/Inglaterra 2004, México 1943, Rusia 1970-1992).
