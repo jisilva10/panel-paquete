@@ -1,0 +1,20 @@
+# 098. El papel que tumbó el Muro de Berlín · Günter Schabowski y Harald Jäger, Berlín Oriental, 9 de noviembre de 1989
+# Fuentes: 1) Wikipedia, «Günter Schabowski», «Harald Jäger» y «Bornholmer Straße border crossing» (la nota entregada poco antes, que no se podía contar hasta la mañana siguiente; él no estuvo cuando se discutió; «de inmediato, sin demora»; pasaportes anulados sin avisar; 23:30; unas 20.000 personas en una hora)
+# 2) The Irish Times, Derek Scally, «Border guard's snap decision ensured joyful end to Wall» (7/11/2014): el pan, «no tengo órdenes», dejar pasar a los más alborotados, perdió el trabajo porque ya no había frontera que cuidar.
+# Apoyo: AFP en Taipei Times (7/11/2014: 14 hombres a su cargo, casi se ahoga con el pan); Der Spiegel, entrevista a Jäger (9/11/2009).
+# Ojo: quién hizo la pregunta está discutido (Ehrman o Brinkmann): se dice «un periodista». Otro oficial dice que abrió antes otro paso (Waltersdorf): no se dice «el primero».
+# Los nombres alemanes van en notas a mano, no en la voz. Una frase = una parada. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El Muro de Berlín aguantó veintiocho años... y lo tumbó un hombre leyendo un *papel*.
+NARRADOR [misterio]: Noviembre de 1989. Al vocero de la Alemania comunista le dan una nota... justo antes de hablar con la prensa.
+NARRADOR [confidencial]: Dice que la gente por fin podrá salir del país... pero no se puede contar hasta *mañana*.
+NARRADOR [burla]: Eso nadie se lo explica. Y un periodista pregunta... ¿desde cuándo?
+NARRADOR [tension]: Él busca en el papel, no lo encuentra... y contesta. De *inmediato*.
+NARRADOR [alarma]: Sale en la tele... y miles de personas corren a la *frontera*.
+NARRADOR [burla]: Ahí, el jefe de guardia está cenando frente a la tele... y casi se ahoga con el *pan*.
+NARRADOR [tension]: Llama a su jefe una y otra vez... y nadie le da *órdenes*.
+NARRADOR [confidencial]: Solo un truco. Dejar salir a los más gritones... con el pasaporte anulado, y sin *avisarles*.
+NARRADOR [alarma]: Sale peor. La multitud empuja la barrera... y él solo tiene catorce *hombres*.
+NARRADOR [solemne]: Once y media de la noche. Sin permiso de nadie, da la orden... *abran*.
+NARRADOR [asombro]: En una hora pasan unas veinte mil *personas*.
+NARRADOR [cierre]: ¿Y el guardia que abrió la barrera? Se quedó sin trabajo... ya no había frontera que *cuidar*.
+NARRADOR [burla]: Síguenos... y lee siempre hasta la última *línea*.
