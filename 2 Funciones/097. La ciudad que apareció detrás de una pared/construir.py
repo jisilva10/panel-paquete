@@ -23,7 +23,7 @@ def W(p, k=1):
 ini = [l['ini'] for l in T['lineas']]   # cuándo empieza cada frase = cuándo la cámara llega a esa parada
 
 # (archivo, segundo, volumen) · un whoosh suave en cada viaje de la cámara, y los golpes en sus palabras
-FX = [('golpe-seco', W('rompe'), .7), ('papel-swish', W('cuarto'), .6), ('whoosh-grave', W('abajo') - .4, .45),
+FX = [('golpe-seco', W('rompe'), .7), ('papel-swish', W('encuentra') + .4, .6), ('whoosh-grave', W('abajo') - .4, .45),
       ('carton-cae', W('cerraban') + .3, .7), ('whoosh-cine', W('cabian') - .6, .45), ('pop.wav', W('casas'), .5)]
 dura = T['dura']
 clips = {d: len([f for f in os.listdir(os.path.join('clips', d)) if f.endswith('.jpg')])
