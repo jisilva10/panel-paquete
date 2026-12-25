@@ -6,7 +6,7 @@ Número: 097
 Título: La ciudad que apareció detrás de una pared
 Nombre en el panel: 097. La ciudad que apareció detrás de una pared
 Creado: 2026-12-25 (tarea «video 1» de la PC; con adelanto: el laboratorio le dio DIA 2026-12-27 VIDEO 1; historia #1 de hoy.md)
-Hora programada: @@HORA@@
+Hora programada: SIN PROGRAMAR al 25/12/2026: el almacén de Vercel está suspendido. Hora prevista: 2026-12-27 19:06 (Ecuador · domingo) · franja noche (18-20)
 Duración (s): 29.98
 Tipo: historia absurda
 Tema en una frase: Derinkuyu (Turquía), 1963: un vecino arregla su casa, rompe una pared del sótano y detrás hay un cuarto; de ahí salen túneles a una ciudad excavada de unos 85 m de hondo, con establos, cocinas y puertas redondas de piedra que se cerraban por dentro, donde cabían hasta 20.000 personas; hay más de 600 entradas, algunas debajo de casas.
@@ -82,3 +82,4 @@ NARRADOR [burla]: ¿Y la única entrada? No. Hay más de *seiscientas*... y vari
 
 == CÓMO SE ARMÓ ==
 1. Historia: #1 de hoy.md (llevaba tres días de reserva). 2. Voz: la tarjeta estaba ocupada por un juego y por las voces de las otras dos sesiones (una frase en 3 minutos); se pasó al procesador (QWEN_DISPOSITIVO=cpu QWEN_HILOS=5): unos 14 minutos. 3. Salió de 41,5 s con 77 palabras: Qwen a medio y 1.00 da ~1,9 palabras por segundo con frases cortadas por «...». Se quitaron tres frases y se recortaron silencios hasta 30 s. Para 20-30 s: 55 palabras. 4. El dibujo se probó antes con tiempos inventados. 5. Se arregló en las muestras: el mazo tapaba la cara, tarjetas cortadas, el clip se asomaba antes de tiempo, lámparas detrás de una cabeza. 6. Como la frase «síguenos» no cupo, el llamado va en «no»; la base pedía «cámara entra por un objeto» y quedó «viaje de lado».
+7. Render final: --crf 21 --workers 2, 3 min 35 s, 45 MB, −14,5 LUFS, 0 cuadros vacíos.

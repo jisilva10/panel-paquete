@@ -4,7 +4,7 @@ Las 3 historias del día, de 3 temas distintos (historia absurda · política ·
 La armó la tarea 1 el 25/12 a las 10:15 (la PC despertó tarde y las tres tareas arrancaron juntas; el laboratorio le dio DIA 2026-12-27 VIDEO 1). Franjas del laboratorio: video 1 noche (~19:00), video 2 mañana (~8:30), video 3 mediodía (~12:00). Se eligieron los 3 temas que hacen más que no salen.
 Candidatas miradas: Derinkuyu, Schabowski y el Muro de Berlín, Ken McElroy, el rascacielos Citicorp (1978), el submarino U-1206, la inundación de los túneles de Chicago (1992), la mujer que dejó sin internet a Armenia con una pala (2011), el engaño de la Luna de 1835, tendencias del 25/12 (clima, fútbol, la serie de Harry Potter, el actor venezolano hallado en la calle: caso delicado de una persona, no).
 
-## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El hombre que halló una ciudad detrás de su pared
+## #1 · VIDEO 1 · franja noche (18-20, cerca de las 19:00) · El hombre que halló una ciudad detrás de su pared · HECHO, FALTA PROGRAMAR (097, 19:06; almacén suspendido)
 - Tema: historia absurda. Derinkuyu, Turquía, 1963: un vecino arregla su casa, rompe la pared del sótano y hay un cuarto; detrás, túneles; abajo, una ciudad de unos 85 m de hondo donde cabían hasta 20.000 personas con sus animales.
 - Fuentes: 1) Wikipedia «Derinkuyu underground city»  2) National Geographic (26/03/2015: la más grande excavada, 20.000 personas) y BBC News (video). Nada religioso.
 
