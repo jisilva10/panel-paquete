@@ -333,11 +333,12 @@ const CAMS = [
   (t) => [3418, 330, 230],
 ];
 const ANTES = 0.75, DESPUES = 0.5;
+const SALE = (j) => ({ 1: 0.3, 4: 0.3, 8: 0.45, 13: 0.25 }[j] ?? ANTES);   // en los remates («nada», «calla», «va», «callan») la cámara espera la última palabra
 function camara(t) {
-  let i = 0; for (let j = 0; j < S.length; j++) if (t >= S[j] - ANTES) i = j;
+  let i = 0; for (let j = 0; j < S.length; j++) if (t >= S[j] - SALE(j)) i = j;
   const nx = i + 1 < S.length ? S[i + 1] : FIN; const cur = [...CAMS[i](t)]; cur[2] *= 1 - 0.05 * pr(t, S[i], nx);
   if (i === 0) return cur;
-  const k = eIO(pr(t, S[i] - ANTES, S[i] + DESPUES)); if (k >= 1) return cur;
+  const k = eIO(pr(t, S[i] - SALE(i), S[i] + DESPUES)); if (k >= 1) return cur;
   const pv = [...CAMS[i - 1](t)]; pv[2] *= 1 - 0.05 * pr(t, S[i - 1], S[i]); const c = L3(pv, cur, k);
   // en los viajes largos se aleja un poco: se ve el pueblo entero pasar, no una mancha
   const dist = Math.hypot(cur[0] - pv[0], cur[1] - pv[1]); c[2] += Math.sin(Math.PI * k) * Math.min(1500, Math.max(0, dist - 500) * 0.55);
@@ -401,7 +402,7 @@ function pintar(t) {
   E.r.forEach((g, i) => tr(g, 4738 + i * 62, 992 - (i % 2) * 10 - Math.abs(Math.sin(t * 2.6 + i)) * 3, resp(i + 3))); voltea("t2", t, M.va - 0.75);
   const sa = eIO(pr(t, M.va - 1.1, M.va - 0.35)), sv = pr(t, M.va - 0.1, M.va + 1.6); tr(E.sheriff, lerp(5165, 5440, sa), 992 - Math.abs(Math.sin(sa * 14)) * 5, resp(8)); op(E.sheriff, sa < 0.96 ? 1 : 0); tr(E.pat, 5450 + 900 * sv * sv, 1000 - (sv > 0 ? Math.abs(Math.sin(t * 22)) * 1.5 : 0)); op(E.pat, t < S[9] ? 1 : 0);
   // la camioneta frente a los vecinos
-  op(E.kenE, t > S[1] - 0.5 && t < M.disparos ? 1 : 0); op(E.trenaE, t > S[1] && t < M.disparos ? 1 : 0); op(E.grieta, t > M.disparos || t < S[1] ? 1 : 0);
+  op(E.kenE, t > S[2] && t < M.disparos ? 1 : 0); op(E.trenaE, t > S[2] && t < M.disparos ? 1 : 0); op(E.grieta, t > M.disparos || t < S[2] ? 1 : 0);
   E.p.forEach((g, i) => { const k = t - (M.disparos + i * 0.04); if (k < 0 || k > 4) return op(g, 0); op(g, 1); const f = Math.sin(t * 26 + i) * 9; tr(g, 3790 + i * 48 + (i - 4) * 70 * k, 500 - (i % 3) * 26 - 150 * k - (i % 2) * 30 * k, 0, 1.1); E.pa[i].setAttribute("d", `M-20 ${f1(-f)} Q-9 -6 0 2 Q9 -6 20 ${f1(-f)} Q9 2 0 9 Q-9 2 -20 ${f1(-f)}Z`); });
   tr(E.trena, 3542, 998, resp(9) * 0.8); op(E.trena, t > M.nadie && t < S[13] + 9 ? 1 : 0);
   const fb = eBack(pr(t, S[11] - 0.7, S[11] - 0.2)); op(E.ag0, t > S[11] - 0.75 ? 1 : 0); op(E.ag1, t > S[11] - 0.75 ? 1 : 0); tr(E.ag0, 4486 + Math.sin(t * 1.8) * 5, 1000, resp(1)); tr(E.ag1, 4584, 1000, resp(2)); op(E.placa, t > S[11] - 0.75 ? 1 : 0); voltea("t3", t, M.acusado - 0.45);

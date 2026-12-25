@@ -25,8 +25,8 @@ function contador(t) {
   if (t < S[7]) return [HORA(h(18 + 53 / 60, 18 + 57 / 60, S[4], S[6])), D];
   if (t < S[8]) return [HORA(h(18 + 57 / 60, 21, S[7], S[8] - 0.4)), D];
   if (t < S[10]) return [HORA(h(21, 23 + 29 / 60, S[8], S[10] - 0.3)), D];
-  if (t < S[11] - 0.3) return [t < M.abran ? "23:29" : "23:30", D];
-  if (t < S[12] - 0.4) return [Math.round(20000 * eOut(pr(t, S[11] - 0.2, M.veinte + 0.6)) / 50) * 50 + "", "personas en una hora"];
+  if (t < S[11] + 0.45) return [t < M.abran ? "23:29" : "23:30", D];
+  if (t < S[12] - 0.4) return [Math.round(20000 * eOut(pr(t, S[11] + 0.45, M.veinte + 0.6)) / 50) * 50 + "", "personas en una hora"];
   return null;
 }
 function pintar(t) {
@@ -34,11 +34,11 @@ function pintar(t) {
   const em = pr(t, M.empuja, M.empuja + 0.9); if (em > 0 && em < 1) { ox = Math.sin(t * 60) * 7 * (1 - em); oy = Math.cos(t * 53) * 5 * (1 - em); }
   E.cam.setAttribute("transform", `translate(${f1(540 - cx * s + ox)} ${f1(960 - cy * s + oy)}) scale(${s.toFixed(4)})`);
   // contador de arriba
-  const c = contador(t); op(E.reloj, c ? 1 : 0); if (c) { const n = c[0].length > 4 && !c[0].includes(":") ? c[0].replace(/(\d+)(\d{3})$/, "$1.$2") : c[0]; if (E.rnum.textContent !== n) E.rnum.textContent = n; if (E.rtxt.textContent !== c[1]) E.rtxt.textContent = c[1]; }
+  const c = contador(t); op(E.reloj, c ? 1 : 0); if (c) { const n = c[1].startsWith("personas") && c[0].length > 3 ? c[0].replace(/(\d+)(\d{3})$/, "$1.$2") : c[0]; if (E.rnum.textContent !== n) E.rnum.textContent = n; if (E.rtxt.textContent !== c[1]) E.rtxt.textContent = c[1]; }
   // vigía de la torre
   gesto("vig", t, { cab: Math.sin(t * 1.6) * 7, mx: Math.sin(t * 2.2) * 3.2, bi: 14, bd: -120 + Math.sin(t * 3) * 6, cej: -2 });
   // Schabowski y su papel
-  const hablaS = t > M.de - 0.05 && t < M.fin[4] + 0.1, busca = t > S[4] - 0.3 && t < M.de - 0.45, final = t > S[13] - 1;
+  const hablaS = t > M.de - 0.05 && t < M.fin[4] + 0.1, busca = t > S[4] - 0.3 && t < M.de - 0.45;
   const conPapel = t < S[1] + 0.15 || t > M.nota + 0.2;
   const gS = { bi: 26, bd: conPapel ? -58 : -14, mx: conPapel ? 3 : -1, my: conPapel ? 3 : 0, cab: conPapel ? 6 : 0 };
   if (t > S[3] - 0.4 && t < S[4]) Object.assign(gS, { mx: -3, my: 0, cab: -7, cej: -5, bi: 26 + 30 * eIO(pr(t, S[3], S[3] + 0.5)) });
@@ -50,7 +50,7 @@ function pintar(t) {
   tr(E.papel, fuera ? lerp(990, PAX, kn) : PAX, fuera ? lerp(-300, PAY, kn) : PAY + (busca ? Math.sin(t * 9) * 4 : 0), fuera ? lerp(24, 4, kn) : 4 + vib);
   op(E.papel, fuera && t < M.nota - 0.6 ? 0 : 1); op(E.mano, fuera ? 0 : 1); tr(E.mano, PAX - 50, PAY + 6 + (busca ? Math.sin(t * 9) * 4 : 0), 80);
   const bx = lerp(990, PAX + 44, kn) + 260 * eIO(pr(t, M.nota + 0.3, M.nota + 0.9)); tr(E.bnota, bx + 40, lerp(-300, PAY, kn) + 8); op(E.bnota, t > M.nota - 0.65 && t < M.nota + 1 ? 1 : 0);
-  E.marca.setAttribute("stroke-dashoffset", f1(200 * (1 - (final ? eOut(pr(t, M.ult - 0.1, M.ult + 0.5)) : eOut(pr(t, M.mañana - 0.3, M.mañana + 0.3)) * (t < S[4] ? 1 : 0)))));
+  E.marca.setAttribute("stroke-dashoffset", f1(200 * (1 - (eOut(pr(t, M.mañana - 0.3, M.mañana + 0.3)) * (t < S[4] ? 1 : 0)))));
   // la ventana con lo real (siempre muestra un cuadro)
   { const fr = CUADROS.rueda || []; if (fr.length) { const im = fr[Math.min(fr.length - 1, Math.max(0, Math.floor((t - S[3]) * 30)))]; if (E["ven-img"].getAttribute("href") !== im.src) E["ven-img"].setAttribute("href", im.src); } }
   // periodistas
@@ -70,7 +70,7 @@ function pintar(t) {
   gesto("jag", t, g); tr(E.jag, jx, jy, 0, 1.08);
   const adentro = enC ? E.mesaJ : E.grit; if (E.jag.nextSibling !== adentro) adentro.parentNode.insertBefore(E.jag, adentro);
   { const cena = t < S[7] - 0.4, vuelo = pr(t, M.ahoga, M.ahoga + 0.8); tr(E.pan, lerp(JX - 98, JX - 150, vuelo), -186 + (ah > 0 ? -60 * Math.sin(vuelo * Math.PI) + 150 * vuelo * vuelo : Math.sin(t * 3.4) * 5), -200 * vuelo); op(E.pan, cena ? 1 : 0);
-    op(E.miga, vuelo > 0 && vuelo < 1 ? 1 : 0); [...E.miga.children].forEach((m, i) => { m.setAttribute("cx", f1(JX + (i - 2) * 46 * vuelo)); m.setAttribute("cy", f1(-190 - Math.sin(vuelo * 3) * (30 + i * 9) + 60 * vuelo)); }); }
+    op(E.miga, vuelo > 0 && vuelo < 1 ? 1 : 0); [...E.miga.children].forEach((m, i) => { m.setAttribute("cx", f1(JX + (i < 2 ? i - 2.6 : i - 1.4) * 62 * eOut(vuelo))); m.setAttribute("cy", f1(-190 - Math.sin(vuelo * 3) * (12 + i * 5) + 60 * vuelo)); }); }
   const tel = t > S[7] - 0.2 && enC; tr(E.tubo, tel ? jx + 46 : 2900, tel ? -205 : -222, tel ? 0 : -90); 
   op(E.pulso, t > S[7] && t < S[8] - 0.4 ? 1 : 0); E.pulso.setAttribute("stroke-dashoffset", f1(-t * 420));
   { const enc = eBack(pr(t, M.nadie + 0.1, M.nadie + 0.5)); gesto("jef", t, { bi: 10 + 62 * enc, bd: -10 - 62 * enc, cej: -6 * enc, mx: Math.sin(t * 2) * 2, cab: 9 * enc, cy: 3 * enc }); }
@@ -86,7 +86,7 @@ function pintar(t) {
     tr(el, x, y, corre > 0 ? Math.sin(t * 9 + i) * 4 : 0, q.s); op(el, (t < M.miles - 0.1 ? 0 : 1) * (t > S[12] - 0.5 ? 1 - pr(t, S[12] - 0.5, S[12]) : 1));
   });
   // catorce guardias; al abrir se apartan
-  G14.forEach(([x, y], i) => { const el = $("gg" + i); tr(el, x + 0, y - (t > S[9] ? Math.abs(Math.sin(t * 6 + i)) * 3 : 0) - 30 * ab, 0, 0.72); op(el, t < S[9] - 0.6 || t > S[11] - 0.5 ? (t < S[9] - 0.6 ? 0 : 1 - pr(t, S[11] - 0.5, S[11])) : pr(t, S[9] - 0.6, S[9] - 0.3)); });
+  G14.forEach(([x, y], i) => { const el = $("gg" + i); tr(el, x + 0, y - (t > S[9] ? Math.abs(Math.sin(t * 6 + i)) * 3 : 0) - 30 * ab, 0, 0.72); op(el, t < S[9] - 0.6 || t > M.abran + 0.9 ? (t < S[9] - 0.6 ? 0 : 1 - pr(t, M.abran + 0.9, M.abran + 1.4)) : pr(t, S[9] - 0.6, S[9] - 0.3)); });
   // el gritón del truco: pasa feliz con el pasaporte anulado
   { const v = t > S[8] - 0.6 && t < S[9] + 0.2; op(E.grit, v ? 1 : 0); const k = pr(t, S[8] + 1.2, S[8] + 2.0); tr(E.grit, lerp(3120, 3130, k), 26 - Math.abs(Math.sin(t * 6)) * 8, 0, 1.12); gesto("gri", t, { bi: 160 + Math.sin(t * 12) * 10, bd: -30, boca: t < M.anul ? 0.4 + 0.5 * Math.abs(Math.sin(t * 8)) : 0.25, enojo: t < S[8] + 1.6 ? 12 : -4, cej: -3, mx: 3 });
     const kp = eBack(pr(t, S[8] + 1.5, S[8] + 2.1)); tr(E.pasa, 3330, -270, 7 + Math.sin(t * 2) * 1.5, Math.max(0.001, kp * (t > S[9] - 0.3 ? 1 - pr(t, S[9] - 0.3, S[9]) : 1))); op(E.pasa, v && kp > 0.01 ? 1 : 0);
@@ -98,7 +98,7 @@ function pintar(t) {
   tr(E.trab, 2700 + Math.max(0, t - S[11] + 0.6) * 300, -30 - Math.abs(Math.sin(t * 13)) * 2, 0, 1.15); op(E.trab, t > S[11] - 0.8 && t < S[12] - 0.2 ? 1 : 0);
   { const u = t > M.abran + 0.5 && t < S[12]; op(E.conf, u ? 1 - pr(t, S[12] - 0.6, S[12]) : 0); if (u) [...E.conf.children].forEach((e, i) => { const y = ((i * 137 + t * (150 + (i % 5) * 26)) % 900) - 960; e.setAttribute("transform", `translate(${f1(3100 + (i * 277) % 1800 + Math.sin(t * 2 + i) * 30)} ${f1(y)}) rotate(${f1(t * 160 + i * 40)})`); }); }
   // al final las placas del lado del paso se inclinan y caen: ya no hay muro que cuidar
-  for (let i = 0; i < 17; i++) { const el = $("pl" + i); if (!el) continue; const x = MX0 + i * 118 + 58; const k = i < 6 || (i > 6 && i < 14) ? eIO(pr(t, M.trabajo + 0.4 + (i % 6) * 0.12, M.trabajo + 1.4 + (i % 6) * 0.12)) : 0; const ya = t > S[13] - 0.2 ? 0 : k; el.setAttribute("transform", ya ? `translate(${x} 0) scale(1 ${f1((1 - ya * 0.97) * 1000) / 1000}) translate(${-x} 0)` : ""); }
+  for (let i = 0; i < 17; i++) { const el = $("pl" + i); if (!el) continue; const x = MX0 + i * 118 + 58; const k = i < 6 || (i > 6 && i < 14) ? eIO(pr(t, M.trabajo + 0.4 + (i % 6) * 0.12, M.trabajo + 1.4 + (i % 6) * 0.12)) : 0; const ya = k; el.setAttribute("transform", ya ? `translate(${x} 0) scale(1 ${f1((1 - ya * 0.97) * 1000) / 1000}) translate(${-x} 0)` : ""); }
   ["n0", "n1", "n2"].forEach((k, i) => { const [a, b] = M.notas[i]; op($(k), pr(t, a, a + 0.35) * (1 - pr(t, b - 0.3, b))); });
   subs(t);
 }

@@ -5,53 +5,55 @@ QUÉ SE HIZO · 098. El papel que tumbó el Muro de Berlín
 Número: 098
 Título: El papel que tumbó el Muro de Berlín
 Nombre en el panel: 098. El papel que tumbó el Muro de Berlín
-Creado: 2026-12-25
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-25 (tarea «video 3», arrancó 10:02; con adelanto: el laboratorio le dio DIA 2026-12-27 VIDEO 2)
+Hora programada: __HORA__
+Duración (s): 59.5
+Tipo: política
+Tema en una frase: el 9/11/1989, Günter Schabowski, vocero de Alemania Oriental, leyó en una rueda de prensa una nota sobre viajes que nadie le había explicado, contestó que valía «de inmediato» y la gente corrió a la frontera; el jefe de turno Harald Jäger, sin órdenes, abrió la barrera de la Bornholmer Straße a las 23:30 y después se quedó sin trabajo.
+Por qué debería enganchar: el muro más famoso del mundo cae por un papel mal leído; se entiende en un segundo, tiene video real y casi nadie conoce al guardia.
+Fuentes: 1) Wikipedia «Günter Schabowski», «Harald Jäger» y «Bornholmer Straße border crossing»  2) The Irish Times (Derek Scally, 7/11/2014). Apoyo: AFP en Taipei Times (7/11/2014), entrevista de Der Spiegel a Jäger (9/11/2009). Ojo: está discutido quién preguntó («un periodista») y si otro paso abrió antes (no se dice «el primero»). La nota del dibujo resume el texto real: el cartel «Publicar el 10 de noviembre» es la fecha en que debía salir.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El Muro de Berlín aguantó veintiocho años... y lo tumbó un hombre leyendo un papel.»
+Tipo de gancho: contradicción
+Estructura: gancho, de la torre al papel (0-4,4) · le dan la nota (4,6-7,2) · qué dice (7,5-12,6) · nadie se lo explica y preguntan desde cuándo (13-17,4) · «De inmediato» (17,6-21,7) · la tele y la gente corre (22,3-25,9) · el guardia se ahoga con el pan (26,1-31) · nadie le da órdenes (31,3-34) · el truco del pasaporte anulado (34,1-41,3) · la multitud y los catorce (41,6-45,3) · «abran» (45,5-49,8) · veinte mil (49,9-53) · el guardia sin trabajo (53,3-58,8)
+Desarrollo (cómo se cuenta): dos versiones (lo que decía el papel: mañana y con permiso / lo que él dijo: de inmediato)
+Giros (cuántos y cuáles): 4 · contesta «de inmediato» · nadie da órdenes · el pasaporte anulado empeora todo · el que abrió se queda sin trabajo
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador (Schabowski y Jäger mueven la boca en «De inmediato» y «abran»)
+Cierre (estilo): giro final
+Frase de cierre (literal): «Se quedó sin trabajo... ya no había frontera que cuidar.»
+Palabras totales: 135
+Emociones usadas en la voz: asombro, misterio, confidencial, burla, tension, alarma, burla, tension, confidencial, alarma, solemne, asombro, cierre
+Ritmo de la voz: medio (con silencios recortados a 0,145 s)
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): Berlín de noche en un solo corte, de izquierda a derecha: el CENTRO DE PRENSA (mesa, cortinas verdes, periodistas en butacas rojas, cámara de TV) · un edificio de departamentos con seis cuartos y sus teles · EL MANDO · la caseta BORNHOLMER STR. · la barrera · el Muro de frente con su torre · Berlín Occidental, pintado. Abajo: tubos, el cable del teléfono, una estación de metro CERRADA y conejos (vivían junto al Muro).
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar; en los viajes largos se aleja. En «Sale en la tele» entra por el visor de la cámara de TV y sale por la tele de una sala (es la misma imagen en los dos aparatos, por eso no se nota el salto).
+Personajes dibujados (y a quién se parecen): Schabowski (canoso peinado hacia atrás, lentes dorados, traje azul gris, como en el video); Harald Jäger (uniforme verde gris y gorra de banda verde); el jefe calvo en su oficina; el vigía; 4 periodistas; una familia; 34 personas y 13 sobre el Muro; 14 guardias exactos.
+Fotos reales (cuántas, de dónde, en qué segundo): 0
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1, mudo · la rueda de prensa real (DDR-TV 1989, DRA / rbb), 4 s (14-18 s), por la ventana de la sala
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): triste.mp3 al 20 %, se aparta de la voz ★
+Efectos de sonido (cuántos y en qué palabras): 6 · papel-aletea (papel), papel-swish (nota), whoosh-grave (entra al visor), golpe-seco (anulado), carton-cae (empuja), metal (abran)
+Audio original de los clips: no
+Silencios: 2 · todo calla 0,5 s antes de «De inmediato» y de «abran»
+Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas, una por frase (4-5 s), ningún corte
+El primer segundo (qué se ve y qué se mueve): la cara del vigía en su torre, mira a los lados, los años corren desde 1961 y la cámara se aleja
+Portada (escena y titular): el objeto clave (8,8 s): Schabowski con el papel · «LO TUMBÓ UN PAPEL» / «¿NADIE LO LEYÓ?»
+Texto de la publicación: cifra (ver texto.txt)
 
 == PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): el lugar entero que cambia (071), dos versiones con política europea absurda (075), el contador que corre (años, hora y personas), cara de cerca al empezar, lo real por una ventana
+Lo nuevo que se probó en este video:
+- Música: suspenso → triste · tenía solo 2 videos (0,20) y ninguno en formato corte; aquí el piano triste acompaña 28 años de encierro y al guardia que se queda solo.
+Hipótesis (qué espero que pase): si la música triste era el problema, este baja de la media aunque el resto sea la fórmula ganadora; si llega a 0,55 o más, lo malo eran aquellas historias.
+Fuera del plan: el llamado «pide seguir» se quitó (no) porque la voz salía de 75 s; así cierra con la frase del guardia.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +61,25 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 098. El papel que tumbó el Muro de Berlín · Günter Schabowski y Harald Jäger, Berlín Oriental, 9 de noviembre de 1989
+# Fuentes: 1) Wikipedia, «Günter Schabowski», «Harald Jäger» y «Bornholmer Straße border crossing» (la nota entregada poco antes, que no se podía contar hasta la mañana siguiente; él no estuvo cuando se discutió; «de inmediato, sin demora»; pasaportes anulados sin avisar; 23:30; unas 20.000 personas en una hora)
+# 2) The Irish Times, Derek Scally, «Border guard's snap decision ensured joyful end to Wall» (7/11/2014): el pan, «no tengo órdenes», dejar pasar a los más alborotados, perdió el trabajo porque ya no había frontera que cuidar.
+# Apoyo: AFP en Taipei Times (7/11/2014: 14 hombres a su cargo, casi se ahoga con el pan); Der Spiegel, entrevista a Jäger (9/11/2009).
+# Ojo: quién hizo la pregunta está discutido (Ehrman o Brinkmann): se dice «un periodista». Otro oficial dice que abrió antes otro paso (Waltersdorf): no se dice «el primero».
+# Los nombres alemanes van en notas a mano, no en la voz. Una frase = una parada. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El Muro de Berlín aguantó veintiocho años... y lo tumbó un hombre leyendo un *papel*.
+NARRADOR [misterio]: Al vocero de la Alemania comunista le dan una *nota*.
+NARRADOR [confidencial]: Dice que la gente por fin podrá salir del país... pero no se puede contar hasta *mañana*.
+NARRADOR [burla]: Eso nadie se lo explica. Y un periodista pregunta... ¿desde cuándo?
+NARRADOR [tension]: Él busca en el papel... y contesta. De *inmediato*.
+NARRADOR [alarma]: Sale en la tele... y miles de personas corren a la *frontera*.
+NARRADOR [burla]: Ahí, el jefe de guardia está cenando... y casi se ahoga con el *pan*.
+NARRADOR [tension]: Llama a su jefe... y nadie le da *órdenes*.
+NARRADOR [confidencial]: Solo un truco. Dejar salir a los más gritones... con el pasaporte anulado, y sin *avisarles*.
+NARRADOR [alarma]: La multitud empuja la barrera... y él solo tiene catorce *hombres*.
+NARRADOR [solemne]: Once y media. Sin permiso de nadie, da la orden... *abran*.
+NARRADOR [asombro]: En una hora pasan unas veinte mil *personas*.
+NARRADOR [cierre]: ¿Y el guardia que abrió la barrera? Se quedó sin trabajo... ya no había frontera que *cuidar*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: #2 de hoy.md del 27/12; al leer la segunda fuente apareció algo mejor para el cierre: el guardia que abrió se quedó sin trabajo. 2. Voz a medio y 1.00: 183 palabras dieron 80 s (apuntar a 135). No se regrabó: se quitaron seis trozos y la última frase cortando en el punto más callado, y se recortaron los silencios (voz, tiempos y boca juntos); Whisper oyó todo bien. 3. Mundo nuevo sobre la plantilla «corte»; se dibujó y probó con tiempos inventados mientras la tarjeta estaba ocupada (~2 min por frase con un juego abierto). 4. Se arregló en las muestras: gorra del vigía cortada, título fuera del papel, un pan que parecía hamburguesa, el contrapeso de la barrera sobre el guardia, los palitos que atravesaban los pisos, los planos generales con mucha tierra vacía. 5. Dos renders (--crf 21, --workers 2, 5 min 30 s, 65 MB): en el primero las 23:30 duraban un parpadeo, salía «9650» sin punto y la cámara dejaba al jefe antes de «órdenes».

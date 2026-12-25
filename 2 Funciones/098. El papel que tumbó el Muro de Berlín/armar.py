@@ -2,7 +2,7 @@ import re
 b=open('../../.motor/base/plantilla.html',encoding='utf8').read()
 i=b.index('// ================= 1. EL MUNDO'); j=b.index('// ================= subtítulos'); k=b.index('// ================= 4. LO QUE SE MUEVE'); g=b.index('// ================= grano de papel')
 m1=open('mundo.js',encoding='utf8').read(); m2=open('mundo2.js',encoding='utf8').read()
-m1=m1.replace('const SALE = {};','const ANTES = 0.75, DESPUES = 0.5;   // sale antes de la frase y llega con ella\nconst SALE = {};   // salida propia de una parada, si hace falta\nconst ANT = (j) => SALE[j] ?? ANTES;')
+m1=m1.replace('const SALE = { 8: 0.35 };','const ANTES = 0.75, DESPUES = 0.5;   // sale antes de la frase y llega con ella\nconst SALE = { 8: 0.35 };   // salida propia de una parada, si hace falta\nconst ANT = (j) => SALE[j] ?? ANTES;')
 s=b[:i]+m1+'\n'+b[j:k]+m2+'\n'+b[g:]
 s=re.sub(r'const FOTOS = \{.*?\};','const FOTOS = {};',s)
 s=re.sub(r'\["cam", "hole".*?\n.*?\n.*?\n','',s,count=1)

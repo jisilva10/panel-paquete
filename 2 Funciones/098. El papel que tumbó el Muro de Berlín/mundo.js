@@ -162,7 +162,7 @@ function build() {
   // el pasaporte con su sello
   h += `<g id="pasa"><rect x="-61" y="-84" width="130" height="178" rx="8" fill="#2a1a0e" opacity=".25"/><rect x="-65" y="-90" width="130" height="178" rx="8" fill="#3f5a78" stroke="#fffaf0" stroke-width="6"/><rect x="-65" y="-90" width="130" height="178" rx="8" fill="none" stroke="${INK}" stroke-width="1.6"/><text y="-58" text-anchor="middle" font-family="Rye" font-size="18" fill="#e2c46a">PASAPORTE</text><circle cy="-2" r="30" fill="none" stroke="#e2c46a" stroke-width="4"/><path d="M0 -24L6 -6L24 -4L10 8L14 24L0 14L-14 24L-10 8L-24 -4L-6 -6Z" fill="#e2c46a"/><g id="sello" opacity="0"><rect x="-76" y="-22" width="152" height="44" fill="#fbf0e2" stroke="#c8362a" stroke-width="6"/><text y="13" text-anchor="middle" font-family="Rye" font-size="29" fill="#c8362a">ANULADO</text></g></g>`;
   // Berlín Occidental: letrero, árbol pelado
-  h += `<g transform="translate(4180 0)">` + linea("M-120 0V-150M120 0V-150", 9, "#5d5850") + rect(-190, -262, 380, 116, "#f7f0dc", `stroke="${INK}" stroke-width="3"`) + `<text y="-212" text-anchor="middle" font-family="Rye" font-size="34" fill="${INK}">BERLÍN</text><text y="-170" text-anchor="middle" font-family="Rye" font-size="34" fill="${INK}">OCCIDENTAL</text></g>`;
+  h += `<g transform="translate(4180 0)">` + linea("M-120 0V-280M120 0V-280", 9, "#5d5850") + rect(-190, -392, 380, 116, "#f7f0dc", `stroke="${INK}" stroke-width="3"`) + `<text y="-342" text-anchor="middle" font-family="Rye" font-size="34" fill="${INK}">BERLÍN</text><text y="-300" text-anchor="middle" font-family="Rye" font-size="34" fill="${INK}">OCCIDENTAL</text></g>`;
   h += `<g id="conf">${Array.from({ length: 60 }, (_, i) => `<rect width="13" height="9" fill="${["#ffd23f", "#c8362a", "#f6f1e4", "#4f7a8c"][i % 4]}"/>`).join("")}</g>`;
   // notas a mano
   h += nota("n0", 520, -455, 680, -352, "Günter Schabowski", 42) + nota("n1", 2480, -372, 2680, -290, "Harald Jäger", 30) + nota("n2", 3130, -470, 3225, -330, "¡déjennos salir!", 46);
@@ -175,7 +175,7 @@ function momentos() {
   const L = T.lineas; M.fin = L.map((l) => l.fin);
   M.tumbo = W("tumbó"); M.nota = W("nota"); M.mañana = W("mañana"); M.period = W("periodista"); M.desde = W("desde"); M.busca = W("busca"); M.inm = W("inmediato"); M.de = M.inm - 0.25;
   M.tele = W("tele", 1); M.miles = W("miles"); M.front = W("frontera", 1); M.ahoga = W("ahoga"); M.llama = W("Llama"); M.nadie = W("nadie", 2); M.anul = W("anulado"); M.empuja = W("empuja"); M.catorce = W("catorce");
-  M.abran = W("abran"); M.veinte = W("veinte"); M.guardia = W("guardia", 2); M.trabajo = W("trabajo"); M.cuidar = W("cuidar"); M.ult = W("última");
+  M.abran = W("abran"); M.veinte = W("veinte"); M.guardia = W("guardia", 2); M.trabajo = W("trabajo"); M.cuidar = W("cuidar");
   M.salto = Math.max(M.tele - 0.1, M.fin[4] + 0.55);
   M.notas = [[S[1] + 0.8, S[2] - 0.5], [S[6] + 0.6, M.ahoga - 0.2], [S[9] + 0.3, M.catorce - 0.7]];
 }
@@ -186,7 +186,7 @@ const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp
 const viaje = (A, B, k) => { const r = L3(A, B, k); const d = Math.hypot(B[0] - A[0], B[1] - A[1]) / Math.max(A[2], B[2]); r[2] *= 1 + Math.min(1.3, Math.max(0, d - 1) * 0.42) * Math.sin(Math.PI * k); return r; };
 const CAMS = [
   (t) => viaje(L3([3700, -668, 290], [3560, -430, 1500], eIO(pr(t, 0.35, 3.0))), [712, -262, 380], eIO(pr(t, M.tumbo - 0.75, M.tumbo + 0.75))),
-  (t) => L3([520, -330, 1000], [700, -270, 520], eIO(pr(t, M.nota - 0.9, M.nota + 0.5))),
+  (t) => L3([520, -410, 1000], [700, -270, 520], eIO(pr(t, M.nota - 0.9, M.nota + 0.5))),
   (t) => L3([785, -232, 270], [790, -205, 170], eIO(pr(t, M.mañana - 1.6, M.mañana - 0.2))),
   (t) => L3([700, -285, 400], [255, -326, 570], eIO(pr(t, M.period - 0.55, M.period + 0.45))),
   (t) => L3([705, -270, 420], [690, -300, 250], eIO(pr(t, M.de - 1.4, M.de - 0.2))),
@@ -194,13 +194,12 @@ const CAMS = [
   (t) => L3([2660, -225, 620], [2735, -245, 300], eIO(pr(t, M.ahoga - 1.1, M.ahoga - 0.1))),
   (t) => L3([2780, -250, 420], [2190, -480, 440], eIO(pr(t, M.nadie - 0.65, M.nadie + 0.35))),
   (t) => [3235, -245, 540],
-  (t) => L3([3200, -280, 760], [3650, -250, 880], eIO(pr(t, M.catorce - 0.9, M.catorce + 0.1))),
+  (t) => L3([3200, -280, 760], [3650, -340, 880], eIO(pr(t, M.catorce - 0.9, M.catorce + 0.1))),
   (t) => L3([3455, -225, 330], [3440, -320, 1050], eIO(pr(t, M.abran + 0.05, M.abran + 1.3))),
   (t) => L3([3650, -320, 1150], [4080, -320, 1200], pr(t, S[11], S[12])),
   (t) => L3([3455, -230, 340], [3500, -310, 1000], eIO(pr(t, M.trabajo + 0.5, M.cuidar))),
-  (t) => L3([775, -240, 420], [790, -190, 175], eIO(pr(t, M.ult - 0.9, M.ult + 0.4))),
 ];
-const SALE = {};
+const SALE = { 8: 0.35 };
 function camara(t) {
   let i = 0; for (let j = 0; j < S.length; j++) if (t >= S[j] - ANT(j)) i = j;
   const nx = i + 1 < S.length ? S[i + 1] : FIN; const cur = [...CAMS[i](t)]; if (i !== 5) cur[2] *= 1 - 0.04 * pr(t, S[i], nx);

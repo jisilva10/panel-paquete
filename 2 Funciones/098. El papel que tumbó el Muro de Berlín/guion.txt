@@ -5,16 +5,15 @@
 # Ojo: quién hizo la pregunta está discutido (Ehrman o Brinkmann): se dice «un periodista». Otro oficial dice que abrió antes otro paso (Waltersdorf): no se dice «el primero».
 # Los nombres alemanes van en notas a mano, no en la voz. Una frase = una parada. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
 NARRADOR [asombro]: El Muro de Berlín aguantó veintiocho años... y lo tumbó un hombre leyendo un *papel*.
-NARRADOR [misterio]: Noviembre de 1989. Al vocero de la Alemania comunista le dan una nota... justo antes de hablar con la prensa.
+NARRADOR [misterio]: Al vocero de la Alemania comunista le dan una *nota*.
 NARRADOR [confidencial]: Dice que la gente por fin podrá salir del país... pero no se puede contar hasta *mañana*.
 NARRADOR [burla]: Eso nadie se lo explica. Y un periodista pregunta... ¿desde cuándo?
-NARRADOR [tension]: Él busca en el papel, no lo encuentra... y contesta. De *inmediato*.
+NARRADOR [tension]: Él busca en el papel... y contesta. De *inmediato*.
 NARRADOR [alarma]: Sale en la tele... y miles de personas corren a la *frontera*.
-NARRADOR [burla]: Ahí, el jefe de guardia está cenando frente a la tele... y casi se ahoga con el *pan*.
-NARRADOR [tension]: Llama a su jefe una y otra vez... y nadie le da *órdenes*.
+NARRADOR [burla]: Ahí, el jefe de guardia está cenando... y casi se ahoga con el *pan*.
+NARRADOR [tension]: Llama a su jefe... y nadie le da *órdenes*.
 NARRADOR [confidencial]: Solo un truco. Dejar salir a los más gritones... con el pasaporte anulado, y sin *avisarles*.
-NARRADOR [alarma]: Sale peor. La multitud empuja la barrera... y él solo tiene catorce *hombres*.
-NARRADOR [solemne]: Once y media de la noche. Sin permiso de nadie, da la orden... *abran*.
+NARRADOR [alarma]: La multitud empuja la barrera... y él solo tiene catorce *hombres*.
+NARRADOR [solemne]: Once y media. Sin permiso de nadie, da la orden... *abran*.
 NARRADOR [asombro]: En una hora pasan unas veinte mil *personas*.
 NARRADOR [cierre]: ¿Y el guardia que abrió la barrera? Se quedó sin trabajo... ya no había frontera que *cuidar*.
-NARRADOR [burla]: Síguenos... y lee siempre hasta la última *línea*.

@@ -10,7 +10,7 @@
  "narrador": "tercera persona",
  "voces": "solo narrador",
  "cierre": "giro final",
- "llamado": "pide seguir",
+ "llamado": "no",
  "transicion": "cámara entra por un objeto",
  "cortes": "tranquilo (4-5 s)",
  "camara": "paneo suave",
@@ -39,5 +39,6 @@
  "novedad": "la cámara entra por el visor de una cámara de TV y sale por la tele de una sala",
  "edicion": "corte",
  "dia": "2026-12-27",
- "hora_sugerida": "08:30"
+ "hora_sugerida": "08:30",
+ "portada_ms": 8800
 }

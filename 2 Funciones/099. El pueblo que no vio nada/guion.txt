@@ -1,15 +1,16 @@
 # 099. El pueblo que no vio nada
 # Fuentes: 1) Wikipedia «Ken McElroy» (consultada 25/12/2026)  2) Mental Floss, Jake Rossen, «Killing Fields: The Town That Got Away With Murder» (01/04/2019). Apoyo: A&E «Ken Rex McElroy» y CBS «60 Minutes» (reportaje de la época, de donde sale el clip).
 # Datos con cuidado: 21 acusaciones y solo la última terminó en condena (Wikipedia). «Cuentan que»: lo de los testigos es lo que dijeron vecinos; su abogado lo negó en 60 Minutes. Testigos: entre 30 y 46 según la fuente → «más de treinta». La esposa sí dijo que vio a alguien y dio un nombre: el video NO lo nombra (nunca lo acusaron). No se cuenta nada de lo sexual. No se celebra la muerte ni se muestra.
+# Las fechas (1980 y julio de 1981) van en los calendarios del dibujo, no en la voz.
 # Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
 NARRADOR [misterio]: ¿El pueblo estaba ahí cuando lo mataron... y nadie vio *nada*?
 NARRADOR [tension]: Skidmore, Misuri. Ken McElroy los tiene *aterrados*.
 NARRADOR [asombro]: Lo acusan veintiuna veces... y veinte sale *libre*.
 NARRADOR [confidencial]: ¿El truco? Cuentan que se estaciona frente a la casa del testigo... y el testigo se *calla*.
-NARRADOR [tension]: En 1980, por una pelea de dulces, le dispara al *tendero*, de setenta años.
+NARRADOR [tension]: Por una pelea de dulces, le dispara al *tendero*.
 NARRADOR [asombro]: Pero el viejo sobrevive... y *habla*. Dos años de cárcel.
 NARRADOR [indignado]: ¿Preso? No. Sale con fianza... y vuelve al bar con un *rifle*.
-NARRADOR [tension]: Julio de 1981. El pueblo se reúne. El sheriff les pide no enfrentarlo... y se *va*.
+NARRADOR [tension]: El pueblo se reúne. El sheriff les pide no enfrentarlo... y se *va*.
 NARRADOR [misterio]: McElroy sube a su camioneta. Afuera hay más de treinta *vecinos*.
 NARRADOR [resignado]: Suenan disparos. Y nadie llama a una *ambulancia*.
 NARRADOR [asombro]: Su esposa dice que vio quién fue. Los demás... que se tiraron al *suelo*.
