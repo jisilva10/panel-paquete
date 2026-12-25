@@ -42,14 +42,14 @@ Audio original de los clips: no
 Silencios: sí: todo calla antes de «Suenan disparos»
 Transiciones y cámara (cómo cambia y cada cuánto): 14 paradas (≈4,2 s cada una), viajes de lado por la calle; sin cortes
 El primer segundo (qué se ve y qué se mueve): primer plano de las caras de los vecinos; la cámara ya se aleja
-Portada (escena y titular): __PORTADA__
+Portada (escena y titular): el objeto clave (3,6 s): la camioneta con el vidrio roto y los 32 vecinos tapándose los ojos · «30 TESTIGOS» / «¿Y NADIE VIO NADA?» (afirmación + pregunta)
 Texto de la publicación: cifra · «Más de 30 vecinos en la calle, un crimen a plena luz del día... y 0 acusados.»
 
 == PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
 Modo: ganador · Pruebas: gancho
 Historia: Tema: crimen · Época: siglo XX · Dónde pasó: EE. UU. · Tono: suspenso
-Texto: ★ Tipo de gancho: pregunta · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
-Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Texto: ★ Tipo de gancho: pregunta · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
 Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
 Publicación: Hora de subida: mediodía (11-13)
 
