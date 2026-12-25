@@ -6,7 +6,7 @@ Número: 098
 Título: El papel que tumbó el Muro de Berlín
 Nombre en el panel: 098. El papel que tumbó el Muro de Berlín
 Creado: 2026-12-25 (tarea «video 3», arrancó 10:02; con adelanto: el laboratorio le dio DIA 2026-12-27 VIDEO 2)
-Hora programada: __HORA__
+Hora programada: SIN PROGRAMAR (prevista 2026-12-27 08:34, Ecuador · domingo · franja mañana): el almacén de Vercel está suspendido
 Duración (s): 59.5
 Tipo: política
 Tema en una frase: el 9/11/1989, Günter Schabowski, vocero de Alemania Oriental, leyó en una rueda de prensa una nota sobre viajes que nadie le había explicado, contestó que valía «de inmediato» y la gente corrió a la frontera; el jefe de turno Harald Jäger, sin órdenes, abrió la barrera de la Bornholmer Straße a las 23:30 y después se quedó sin trabajo.
@@ -24,7 +24,7 @@ Narrador en: tercera persona
 Personajes que hablan: solo el narrador (Schabowski y Jäger mueven la boca en «De inmediato» y «abran»)
 Cierre (estilo): giro final
 Frase de cierre (literal): «Se quedó sin trabajo... ya no había frontera que cuidar.»
-Palabras totales: 135
+Palabras totales: 160
 Emociones usadas en la voz: asombro, misterio, confidencial, burla, tension, alarma, burla, tension, confidencial, alarma, solemne, asombro, cierre
 Ritmo de la voz: medio (con silencios recortados a 0,145 s)
 Velocidad de la voz: 1.00
@@ -45,7 +45,13 @@ El primer segundo (qué se ve y qué se mueve): la cara del vigía en su torre, 
 Portada (escena y titular): el objeto clave (8,8 s): Schabowski con el papel · «LO TUMBÓ UN PAPEL» / «¿NADIE LO LEYÓ?»
 Texto de la publicación: cifra (ver texto.txt)
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: musica
+Historia: Tema: política · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso
+Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: no
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · ★ Música: triste · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
 
 == QUÉ SE PROBÓ ==
 Modo del laboratorio: ganador
@@ -82,4 +88,4 @@ NARRADOR [asombro]: En una hora pasan unas veinte mil *personas*.
 NARRADOR [cierre]: ¿Y el guardia que abrió la barrera? Se quedó sin trabajo... ya no había frontera que *cuidar*.
 
 == CÓMO SE ARMÓ ==
-1. Historia: #2 de hoy.md del 27/12; al leer la segunda fuente apareció algo mejor para el cierre: el guardia que abrió se quedó sin trabajo. 2. Voz a medio y 1.00: 183 palabras dieron 80 s (apuntar a 135). No se regrabó: se quitaron seis trozos y la última frase cortando en el punto más callado, y se recortaron los silencios (voz, tiempos y boca juntos); Whisper oyó todo bien. 3. Mundo nuevo sobre la plantilla «corte»; se dibujó y probó con tiempos inventados mientras la tarjeta estaba ocupada (~2 min por frase con un juego abierto). 4. Se arregló en las muestras: gorra del vigía cortada, título fuera del papel, un pan que parecía hamburguesa, el contrapeso de la barrera sobre el guardia, los palitos que atravesaban los pisos, los planos generales con mucha tierra vacía. 5. Dos renders (--crf 21, --workers 2, 5 min 30 s, 65 MB): en el primero las 23:30 duraban un parpadeo, salía «9650» sin punto y la cámara dejaba al jefe antes de «órdenes».
+1. Historia: #2 de hoy.md del 27/12; al leer la segunda fuente apareció algo mejor para el cierre: el guardia que abrió se quedó sin trabajo. 2. Voz a medio y 1.00: 194 palabras dieron 80 s (apuntar a 145). No se regrabó: se quitaron seis trozos y la última frase cortando en el punto más callado, y se recortaron los silencios (voz, tiempos y boca juntos); Whisper oyó todo bien. 3. Mundo nuevo sobre la plantilla «corte»; se dibujó y probó con tiempos inventados mientras la tarjeta estaba ocupada (~2 min por frase con un juego abierto). 4. Se arregló en las muestras: gorra del vigía cortada, título fuera del papel, un pan que parecía hamburguesa, el contrapeso de la barrera sobre el guardia, los palitos que atravesaban los pisos, los planos generales con mucha tierra vacía. 5. Dos renders (--crf 21, --workers 2, 5 min 30 s, 65 MB): en el primero las 23:30 duraban un parpadeo, salía «9650» sin punto y la cámara dejaba al jefe antes de «órdenes».

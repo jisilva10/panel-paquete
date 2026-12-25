@@ -8,7 +8,7 @@ Candidatas miradas: Derinkuyu, Schabowski y el Muro de Berlín, Ken McElroy, el 
 - Tema: historia absurda. Derinkuyu, Turquía, 1963: un vecino arregla su casa, rompe la pared del sótano y hay un cuarto; detrás, túneles; abajo, una ciudad de unos 85 m de hondo donde cabían hasta 20.000 personas con sus animales.
 - Fuentes: 1) Wikipedia «Derinkuyu underground city»  2) National Geographic (26/03/2015: la más grande excavada, 20.000 personas) y BBC News (video). Nada religioso.
 
-## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · El papel mal leído que tumbó el Muro de Berlín
+## #2 · VIDEO 2 · franja mañana (7-10, cerca de las 8:30) · El papel mal leído que tumbó el Muro de Berlín · HECHO, SIN PROGRAMAR (098, almacén suspendido)
 - Tema: política. 9/11/1989: Günter Schabowski, vocero de Alemania Oriental, lee en una rueda de prensa una nota sobre viajes que no conocía bien; le preguntan desde cuándo vale y contesta que de inmediato. Miles van a los pasos y esa noche se abren.
 - Fuentes: 1) Wikipedia «Günter Schabowski»  2) BBC / DW / History.com. Hay video real de la rueda de prensa. Ojo: verificar la frase literal y qué periodista preguntó (está discutido).
 
