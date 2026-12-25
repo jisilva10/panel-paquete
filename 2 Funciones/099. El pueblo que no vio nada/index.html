@@ -310,7 +310,7 @@ function momentos() {
   M.casa = W("casa"); M.testigo2 = W("testigo", 2); M.calla = W("calla"); M.dulces = W("dulces"); M.dispara = W("dispara"); M.tendero = W("tendero");
   M.sobrevive = W("sobrevive"); M.habla = W("habla"); M.dos = W("dos"); M.no = W("no", 1); M.fianza = W("fianza"); M.vuelve = W("vuelve"); M.rifle = W("rifle");
   M.reune = W("reune"); M.sheriff = W("sheriff"); M.va = W("va"); M.camioneta = W("camioneta"); M.vecinos = W("vecinos"); M.disparos = W("disparos"); M.nadie = W("nadie", 2); M.ambul = W("ambulancia");
-  M.demas = W("demas"); M.tiraron = W("tiraron"); M.fbi = W("fbi"); M.acusado = W("acusado"); M.crimen = W("crimen"); M.resolver = W("resolver"); M.porque = W("porque"); M.callan = W("callan"); M.algo = W("algo");
+  M.demas = W("demas"); M.tiraron = W("tiraron"); M.fbi = W("fbi"); M.acusado = W("acusado"); M.crimen = W("crimen"); M.resolver = W("resolver"); M.porque = W("porque"); M.callan = W("testigos", 2) + 0.15; M.algo = W("algo");
 }
 
 // ================= 3. LAS PARADAS: una por frase =================
@@ -324,12 +324,12 @@ const CAMS = [
   (t) => L3([2520, 800, 620], [2470, 815, 360], eIO(pr(t, M.dispara + 0.55, M.dispara + 1.5))),
   (t) => L3([2470, 815, 330], [2405, 800, 430], eIO(pr(t, M.dos - 0.7, M.dos + 0.3))),
   (t) => L3([3190, 800, 520], [3188, 812, 420], eIO(pr(t, M.vuelve - 0.1, M.rifle))),
-  (t) => L3(L3([4960, 800, 640], [5160, 815, 360], eIO(pr(t, M.sheriff - 0.5, M.sheriff + 0.5))), [5585, 830, 640], eIO(pr(t, M.va - 0.7, M.va + 0.1))),
+  (t) => L3(L3([4960, 800, 640], [5160, 815, 360], eIO(pr(t, M.sheriff - 0.5, M.sheriff + 0.5))), [5585, 830, 640], eIO(pr(t, M.va - 0.5, M.va + 0.2))),
   (t) => L3([3950, 820, 300], [3985, 800, 760], eIO(pr(t, M.camioneta + 0.3, M.camioneta + 1.5))),
   (t) => L3([3985, 720, 780], [4395, 830, 340], eIO(pr(t, M.nadie - 0.5, M.nadie + 0.6))),
   (t) => L3([3545, 815, 300], [3985, 800, 740], eIO(pr(t, M.demas - 0.4, M.demas + 0.6))),
   (t) => [4515, 800, 440],
-  (t) => L3(L3([3985, 760, 420], [3975, 1800, 400], eIO(pr(t, M.crimen - 1.1, M.crimen + 0.1))), [3985, 785, 640], eIO(pr(t, M.porque - 0.5, M.porque + 0.7))),
+  (t) => L3(L3([3985, 760, 420], [3975, 1800, 400], eIO(pr(t, M.crimen - 1.1, M.crimen + 0.1))), [3985, 770, 520], eIO(pr(t, M.porque - 0.55, M.porque + 0.5))),
   (t) => [3418, 330, 230],
 ];
 const ANTES = 0.75, DESPUES = 0.5;
@@ -399,8 +399,8 @@ function pintar(t) {
   voltea("t1", t, M.no); tr(E.kenB, 3240, 992 - Math.abs(Math.sin(t * 3)) * 2, resp(6) * 0.9 - 4 * eOut(pr(t, M.rifle - 0.1, M.rifle + 0.2))); op(E.kenB, t > S[5] && t < S[8] - 0.7 ? 1 : 0); tr(E.barman, 3398, 984 + 30 * eOut(pr(t, M.rifle - 0.1, M.rifle + 0.3)) * (t < S[8] ? 1 : 0), resp(7));
   // el salón y el sheriff que se va
   { const k = eOut(pr(t, S[7] - 0.3, S[7] + 1)); txt(E.cal2n, Math.round(lerp(1970, 1981, k))); }
-  E.r.forEach((g, i) => tr(g, 4738 + i * 62, 992 - (i % 2) * 10 - Math.abs(Math.sin(t * 2.6 + i)) * 3, resp(i + 3))); voltea("t2", t, M.va - 0.75);
-  const sa = eIO(pr(t, M.va - 1.1, M.va - 0.35)), sv = pr(t, M.va - 0.1, M.va + 1.6); tr(E.sheriff, lerp(5165, 5440, sa), 992 - Math.abs(Math.sin(sa * 14)) * 5, resp(8)); op(E.sheriff, sa < 0.96 ? 1 : 0); tr(E.pat, 5450 + 900 * sv * sv, 1000 - (sv > 0 ? Math.abs(Math.sin(t * 22)) * 1.5 : 0)); op(E.pat, t < S[9] ? 1 : 0);
+  E.r.forEach((g, i) => tr(g, 4738 + i * 62, 992 - (i % 2) * 10 - Math.abs(Math.sin(t * 2.6 + i)) * 3, resp(i + 3))); voltea("t2", t, M.va - 1.35);
+  const sa = eIO(pr(t, M.va - 0.8, M.va - 0.1)), sv = pr(t, M.va + 0.05, M.va + 1.7); tr(E.sheriff, lerp(5165, 5440, sa), 992 - Math.abs(Math.sin(sa * 14)) * 5, resp(8)); op(E.sheriff, sa < 0.96 ? 1 : 0); tr(E.pat, 5450 + 900 * sv * sv, 1000 - (sv > 0 ? Math.abs(Math.sin(t * 22)) * 1.5 : 0)); op(E.pat, t < S[9] ? 1 : 0);
   // la camioneta frente a los vecinos
   op(E.kenE, t > S[2] && t < M.disparos ? 1 : 0); op(E.trenaE, t > S[2] && t < M.disparos ? 1 : 0); op(E.grieta, t > M.disparos || t < S[2] ? 1 : 0);
   E.p.forEach((g, i) => { const k = t - (M.disparos + i * 0.04); if (k < 0 || k > 4) return op(g, 0); op(g, 1); const f = Math.sin(t * 26 + i) * 9; tr(g, 3790 + i * 48 + (i - 4) * 70 * k, 500 - (i % 3) * 26 - 150 * k - (i % 2) * 30 * k, 0, 1.1); E.pa[i].setAttribute("d", `M-20 ${f1(-f)} Q-9 -6 0 2 Q9 -6 20 ${f1(-f)} Q9 2 0 9 Q-9 2 -20 ${f1(-f)}Z`); });
