@@ -99,6 +99,7 @@ function ponerClip(id, k, t, desde) { const fr = CUADROS[k] || []; const el = $(
 function persona(o) {
   const s = o.skin || "#e6b58c", w = o.w || 1, sh = o.shirt || "#7a8f9a", pa = o.pants || "#3d4a5c", X = (n) => f1(n * w);
   let h = o.stick === 0 ? "" : `<rect x="-3" y="-6" width="6" height="34" rx="3" fill="#8a5a32"/>`;
+  if (o.atras) h += o.atras;
   h += `<path d="M${X(-14)} -40 L${X(-13)} -3 L-2 -3 L0 -34 L2 -3 L${X(13)} -3 L${X(14)} -40Z" fill="${pa}"/><path d="M${X(-15)} -4 h${X(13)} v5 h${X(-15)}Z M${X(2)} -4 h${X(13)} l2 5 h${X(-15)}Z" fill="#33241b"/>`;
   if (o.falda) h += `<path d="M${X(-13)} -42 L${X(-18)} -14 Q0 -9 ${X(18)} -14 L${X(13)} -42Z" fill="${pa}"/>`;
   const brazo = (k) => `<path d="M${X(k * 13)} -70 Q${X(k * 22)} -64 ${X(k * 22)} -40 L${X(k * 15.5)} -39 Q${X(k * 16)} -54 ${X(k * 11)} -60Z" fill="${sh}"/><circle cx="${X(k * 18.7)}" cy="-36.5" r="4" fill="${s}"/>`;
@@ -108,7 +109,6 @@ function persona(o) {
   h += `<path class="ns" d="M${X(4)} -75 Q${X(9)} -75 ${X(15)} -70 Q${X(19)} -58 ${X(16)} -37 L${X(8)} -35 Q${X(10)} -56 ${X(4)} -75Z" fill="#2a1a0e" opacity=".16"/>`;
   if (o.ropa) h += o.ropa;
   h += `<path d="M-5.5 -78 h11 v6 Q0 -67 -5.5 -72Z" fill="${s}"/>`;
-  if (o.atras) h += o.atras;
   h += `<circle cx="-16" cy="-91" r="3.6" fill="${s}"/><circle cx="16" cy="-91" r="3.6" fill="${s}"/>`;
   h += `<path d="M-16 -96 Q-16 -110 0 -110 Q16 -110 16 -96 Q17 -83 9 -77 Q0 -72 -9 -77 Q-17 -83 -16 -96Z" fill="${s}"/>`;
   h += `<path class="ns" d="M7 -109 Q16 -107 16 -96 Q17 -83 9 -77 Q5 -75 2 -74.500 Q12 -84 11 -96 Q11 -104 7 -109Z" fill="#7a3a1a" opacity=".2"/>`;
@@ -132,7 +132,7 @@ const manosBoca = (o) => { const s = o.skin || "#e6b58c", sh = o.shirt || "#7a8f
 const GORRA_F = (c) => `<path d="M-17 -100 Q-17 -117 0 -117 Q17 -117 17 -100Z" fill="${c}"/><path d="M-18 -101 Q0 -109 18 -101 Q19 -97 13 -98.500 Q0 -103 -13 -98.500 Q-19 -97 -18 -101Z" fill="${c}"/><path d="M-6 -114 h12 v8 h-12Z" fill="#fff6e0"/>`;
 const SOMBRERO = (c) => `<path d="M-30 -103 Q0 -96 30 -103 Q28 -99 17 -98 Q0 -95 -17 -98 Q-28 -99 -30 -103Z" fill="${c}"/><path d="M-16 -101 Q-17 -121 -7 -121 Q0 -117 7 -121 Q17 -121 16 -101 Q0 -97 -16 -101Z" fill="${c}"/><path d="M-16 -105 Q0 -101 16 -105 L16 -101.500 Q0 -97.500 -16 -101.500Z" fill="#3a2a20"/>`;
 const PELO_C = (c) => `<path d="M-17 -93 Q-20 -114 0 -114 Q20 -114 17 -93 Q15 -103 8 -105 Q-4 -103 -12 -105 Q-16 -101 -17 -93Z" fill="${c}"/>`;
-const PELO_L = (c) => ({ atras: `<path d="M-18 -98 Q-21 -76 -17 -66 Q0 -60 17 -66 Q21 -76 18 -98 Q14 -114 0 -114 Q-14 -114 -18 -98Z" fill="${c}"/>`, pelo: `<path d="M-17 -90 Q-20 -115 0 -115 Q20 -115 17 -90 Q15 -102 4 -107 Q-9 -104 -17 -90Z" fill="${c}"/>` });
+const PELO_L = (c) => ({ atras: `<path d="M-18 -98 Q-23 -78 -22 -62 Q-14 -58 -8 -62 L8 -62 Q14 -58 22 -62 Q23 -78 18 -98 Q14 -114 0 -114 Q-14 -114 -18 -98Z" fill="${c}"/>`, pelo: `<path d="M-17 -90 Q-20 -115 0 -115 Q20 -115 17 -90 Q15 -102 4 -107 Q-9 -104 -17 -90Z" fill="${c}"/>` });
 const CHALECO = (c) => `<path d="M-15 -70 L-6 -75 L-3 -36 L-16 -37Z M15 -70 L6 -75 L3 -36 L16 -37Z" fill="${c}"/>`;
 const TIRANTES = `<path d="M-10 -73 L-7 -74.500 L-6 -37 L-10 -37Z M10 -73 L7 -74.500 L6 -37 L10 -37Z" fill="#6b4a2c"/>`;
 const CUADROS_R = `<path class="ns" d="M-16 -60 H16 M-16 -50 H16 M-8 -74 V-36 M8 -74 V-36" style="stroke:#fff6e0;stroke-width:1.600;opacity:.55"/>`;
@@ -239,7 +239,7 @@ function build() {
   h += `<g id="camA" transform="translate(500 1000) scale(1.250)">${camioneta("A", papel(persona(KEN({ stick: 0 })), "", -6, -48, 1.05, false))}</g>`;
 
   // ---- B. letrero, McElroy y el diario con la ventana ----
-  h += `<g transform="translate(818 1000)"><rect x="-58" y="-150" width="9" height="150" fill="#8a8478" stroke="${INK}" stroke-width="1.300"/><rect x="49" y="-150" width="9" height="150" fill="#8a8478" stroke="${INK}" stroke-width="1.300"/><rect x="-84" y="-236" width="168" height="98" rx="8" fill="#3f6b4a" stroke="#fffaf0" stroke-width="7"/><rect x="-84" y="-236" width="168" height="98" rx="8" fill="none" stroke="${INK}" stroke-width="1.800"/><text x="0" y="-198" text-anchor="middle" font-family="Lilita" font-size="30" fill="#fffaf0">SKIDMORE</text><text x="0" y="-160" text-anchor="middle" font-family="Lilita" font-size="22" fill="#fffaf0">440 habitantes</text></g>`;
+  h += `<g transform="translate(752 1000)"><rect x="-58" y="-150" width="9" height="150" fill="#8a8478" stroke="${INK}" stroke-width="1.300"/><rect x="49" y="-150" width="9" height="150" fill="#8a8478" stroke="${INK}" stroke-width="1.300"/><rect x="-84" y="-236" width="168" height="98" rx="8" fill="#3f6b4a" stroke="#fffaf0" stroke-width="7"/><rect x="-84" y="-236" width="168" height="98" rx="8" fill="none" stroke="${INK}" stroke-width="1.800"/><text x="0" y="-198" text-anchor="middle" font-family="Lilita" font-size="30" fill="#fffaf0">SKIDMORE</text><text x="0" y="-160" text-anchor="middle" font-family="Lilita" font-size="22" fill="#fffaf0">440 habitantes</text></g>`;
   { const x = 1030, w = 340; h += `<rect x="${x + 10}" y="452" width="${w}" height="548" fill="#2a1a0e" opacity=".18"/>` + P([[x, 440], [x + w, 440], [x + w, PISO], [x, PISO]], "#b9705a", 2.4, 2, 40); for (let y = 452; y < 996; y += 17) h += `<path d="M${x + 3} ${y} H${x + w - 3}" stroke="#8f4f3e" stroke-width="1.400" opacity=".6"/>`; for (let y = 452, r = 0; y < 990; y += 17, r++) for (let a = x + (r % 2 ? 20 : 38); a < x + w - 6; a += 38) h += `<path d="M${a} ${y} v17" stroke="#8f4f3e" stroke-width="1.200" opacity=".5"/>`;
     h += P([[x - 14, 440], [x - 14, 356], [x + w + 14, 356], [x + w + 14, 440]], "#4f5f6b", 2.4, 2, 40) + `<rect x="${x - 20}" y="432" width="${w + 40}" height="14" fill="#6a4a30" stroke="${INK}" stroke-width="1.800"/><text x="${x + w / 2}" y="414" text-anchor="middle" font-family="Rye" font-size="44" fill="#fff6e0">EL DIARIO</text>`;
     [1068, 1165, 1262].forEach((a) => (h += `<rect x="${a}" y="510" width="70" height="112" fill="#a9c3c6" stroke="#f3ead6" stroke-width="7"/><path d="M${a + 35} 510 v112 M${a} 566 h70" stroke="#f3ead6" stroke-width="5"/><path d="M${a - 8} 628 h86 v9 h-86Z" fill="#d9ccb0" stroke="${INK}" stroke-width="1.200"/>`));
@@ -255,8 +255,8 @@ function build() {
 
   // ---- D. la tienda de Bo ----
   h += edificio(2200, 600, { muro: "#d8b98c", papel: "#e0cfa2", papel2: "#cbb48a", raya: "#c9a868", zocalo: "#7f8f57", frente: "#4f6b4a", nombre: "LA TIENDA", fs: 54 });
-  h += [0, 1, 2, 3, 4].map((i) => caja(2236 + i * 104, 668, 84, 58 + (i % 3) * 18, ["#b98a56", "#c9a06a", "#a8784a"][i % 3])).join("") + caja(2290, 592, 70, 46, "#c9a06a") + caja(2510, 592, 66, 50) + estante(2232, 716, 150, 3) + estante(2560, 716, 68, 3) + lampara(2440, 684, 14) + calendario("cal1", 2690, 762, 0.85, "AÑO");
-  h += papel(persona(BO), "bo", 2478, 984, 2, false, `<g id="venda" opacity="0"><path d="M-7 -79 h14 v7 h-14Z" fill="#fffdf6" stroke="#2b1d14" stroke-width="1.200"/><path d="M-6 -77 l12 3 M-6 -74 l10 2" stroke="#c9bfa8" stroke-width="1"/></g>` + `<g id="dedo" opacity="0">${["brd", "top"].map((c) => `<g class="${c}"><path d="M13 -68 L30 -86 L34 -82 L18 -58Z" fill="#c9b88e"/><path d="M29 -86 L31 -92 L36 -102 L39 -101 L37 -91 L36 -83Z" fill="#eabf9d"/></g>`).join("")}</g>`);
+  h += [0, 1, 2, 3, 4].map((i) => caja(2236 + i * 104, 668, 84, 58 + (i % 3) * 18, ["#b98a56", "#c9a06a", "#a8784a"][i % 3])).join("") + caja(2290, 592, 70, 46, "#c9a06a") + caja(2510, 592, 66, 50) + estante(2232, 716, 150, 3) + lampara(2440, 684, 14) + calendario("cal1", 2606, 762, 0.92, "AÑO");
+  h += `<clipPath id="cbo"><rect x="2216" y="600" width="568" height="391"/></clipPath><g clip-path="url(#cbo)">` + papel(persona({ ...BO, stick: 0 }), "bo", 2478, 984, 2, false, `<g id="venda" opacity="0"><path d="M-7 -79 h14 v7 h-14Z" fill="#fffdf6" stroke="#2b1d14" stroke-width="1.200"/><path d="M-6 -77 l12 3 M-6 -74 l10 2" stroke="#c9bfa8" stroke-width="1"/></g>` + `<g id="dedo" opacity="0">${["brd", "top"].map((c) => `<g class="${c}"><path d="M13 -68 L30 -86 L34 -82 L18 -58Z" fill="#c9b88e"/><path d="M29 -86 L31 -92 L36 -102 L39 -101 L37 -91 L36 -83Z" fill="#eabf9d"/></g>`).join("")}</g>`) + `</g>`;
   h += P([[2320, 992], [2320, 900], [2600, 900], [2600, 992]], "#94663e", 2.2, 1.6, 30) + `<rect x="2310" y="888" width="300" height="15" fill="#b98a56" stroke="${INK}" stroke-width="1.800"/>` + [2340, 2408, 2476, 2544].map((x) => `<rect x="${x}" y="914" width="50" height="66" fill="none" stroke="${INK}" stroke-width="1.400"/>`).join("") + `<path d="M2540 888 v-30 h52 v30Z" fill="#8a8478" stroke="${INK}" stroke-width="1.800"/><rect x="2548" y="850" width="36" height="14" fill="#f6eedb" stroke="${INK}" stroke-width="1.300"/>`;
   const dul = (i) => `<circle cx="${2350 + (i % 6) * 11 + ((i * 3) % 4)}" cy="${880 - Math.floor(i / 6) * 11}" r="6" fill="${["#d8513a", "#ffd23f", "#5d8a6a", "#e08aa0", "#5d86b8"][i % 5]}" stroke="${INK}" stroke-width="1"/>`;
   h += `<g id="frasco"><path d="M2338 888 V836 Q2338 826 2350 824 H2408 Q2420 826 2420 836 V888Z" fill="#dfeceb" opacity=".6" stroke="${INK}" stroke-width="2"/><rect x="2346" y="812" width="66" height="14" rx="4" fill="#b8392c" stroke="${INK}" stroke-width="1.500"/></g>` + Array.from({ length: 26 }, (_, i) => `<g id="d${i}">${dul(i)}</g>`).join("");
@@ -266,11 +266,11 @@ function build() {
   // ---- E. el bar ----
   h += edificio(2990, 500, { muro: "#a8684a", papel: "#8f5a44", papel2: "#a08a68", raya: "#6f4030", zocalo: "#5a3a26", frente: "#7a2f28", nombre: "BAR D&amp;G", fs: 58, letra: "#ffd23f" });
   h += `<rect x="3030" y="560" width="200" height="106" fill="#3f6b4a" stroke="${INK}" stroke-width="2"/><rect x="3022" y="552" width="216" height="14" fill="#7a5636" stroke="${INK}" stroke-width="1.500"/><circle cx="3080" cy="546" r="7" fill="#d8513a" stroke="${INK}" stroke-width="1"/><circle cx="3110" cy="546" r="7" fill="#ffd23f" stroke="${INK}" stroke-width="1"/><path d="M3140 546 L3290 500" stroke="#c9a06a" stroke-width="5"/>` + caja(3340, 668, 90, 80) + caja(3360, 588, 60, 44, "#c9a06a");
-  h += estante(3300, 724, 164, 2, "botella") + lampara(3185, 684, 10) + `<rect x="3026" y="860" width="12" height="4"/>`;
+  h += estante(3300, 724, 164, 2, "botella") + lampara(3185, 684, 10);
   h += papel(persona({ ...VEC(12), shirt: "#fff6e0", boca: "o", ropa: `<path d="M-12 -62 h24 v26 h-24Z" fill="#8a3a30"/>`, ceja: 1.2 }), "barman", 3398, 984, 1.95, false) + P([[3318, 992], [3318, 894], [3472, 894], [3472, 992]], "#6b4022", 2.2, 1.6, 30) + `<rect x="3306" y="882" width="170" height="15" fill="#94663e" stroke="${INK}" stroke-width="1.800"/><path d="M3330 882 v-26 h20 v26Z" fill="#f2c230" stroke="${INK}" stroke-width="1.500"/><path d="M3328 856 q12 -12 24 0Z" fill="#fffaf0" stroke="${INK}" stroke-width="1.200"/>`;
   h += [3050, 3120].map((x) => `<path d="M${x - 14} 992 L${x - 5} 924 M${x + 14} 992 L${x + 5} 924 M${x - 11} 964 h22" stroke="${INK}" stroke-width="5"/><ellipse cx="${x}" cy="920" rx="26" ry="8" fill="#b8392c" stroke="${INK}" stroke-width="1.800"/>`).join("");
-  h += tarjeta("t1", 3095, 780, 176, "PRESO", "LIBRE", 40);
-  h += papel(persona(KEN({ sinI: 1, sinD: 1, boca: "risa", delante: RIFLE })), "kenB", 3215, 992, 2.15, false);
+  h += tarjeta("t1", 3082, 782, 144, "PRESO", "LIBRE", 34);
+  h += papel(persona(KEN({ sinI: 1, sinD: 1, boca: "risa", delante: `<g transform="rotate(-52 -4 -54)">${RIFLE}</g>` })), "kenB", 3240, 992, 2.15, false);
   h += `<g id="gato" transform="translate(3420 356)">${`<g class="shd" transform="translate(3 3)">${GATO}</g><g class="brd">${GATO}</g><g class="top">${GATO}</g><g id="patas" opacity="0"><g class="brd">${PATAS}</g><g class="top">${PATAS}</g></g>`}</g>`;
 
   // ---- F. la calle, la loma y los vecinos ----
@@ -280,17 +280,17 @@ function build() {
   h += GENTE.map((g, i) => { const o = VEC(i); return papel(persona(o), "v" + i, f1(g.x), g.y, g.sc, false, capas(manosOjos(o), "mo2") + capas(manosBoca(o), "mb")); }).join("");
   h += `<g id="camE" transform="translate(3975 1000) scale(1.250)">${camioneta("E", `<g id="trenaE">${papel(persona({ ...TRENA, stick: 0, boca: "serio" }), "", 30, -44, 0.92, false)}</g><g id="kenE">${papel(persona(KEN({ stick: 0 })), "", -28, -50, 1.05, false)}</g>`, true)}</g>`;
   h += Array.from({ length: 9 }, (_, i) => `<g id="p${i}"><path id="pa${i}" d="" fill="#3a2f2a"/></g>`).join("");
-  h += papel(persona(TRENA), "trena", 3560, 998, 2.1, false);
+  h += papel(persona(TRENA), "trena", 3542, 998, 2.1, false);
   // la cabina de teléfono: nadie llama
   h += `<g transform="translate(4400 1000)"><rect x="-46" y="-268" width="100" height="268" fill="#2a1a0e" opacity=".18"/><rect x="-52" y="-272" width="104" height="272" fill="#b8392c" stroke="${INK}" stroke-width="2.200"/><rect x="-42" y="-232" width="84" height="222" fill="#cfe0da" stroke="${INK}" stroke-width="1.600"/><text x="0" y="-243" text-anchor="middle" font-family="Lilita" font-size="21" fill="#fffaf0">TELÉFONO</text><rect x="-24" y="-206" width="48" height="74" rx="4" fill="#34343a" stroke="${INK}" stroke-width="1.600"/><circle cx="2" cy="-160" r="15" fill="#d8d8d2" stroke="${INK}" stroke-width="1.200"/>${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => `<circle cx="${f1(2 + Math.cos(i * 0.785) * 10)}" cy="${f1(-160 + Math.sin(i * 0.785) * 10)}" r="2" fill="#34343a"/>`).join("")}<path d="M-20 -198 h40 v8 q-6 3 -10 -2 h-20 q-4 5 -10 2Z" fill="#17171b"/><path d="M-22 -140 q-14 40 0 60 q12 14 2 34" fill="none" stroke="#17171b" stroke-width="3"/><rect x="-34" y="-96" width="68" height="8" fill="#8a8478" stroke="${INK}" stroke-width="1"/><path d="M-36 -226 L6 -226 L-36 -120Z" fill="#fff" opacity=".35"/><path d="M-40 -270 l24 0 M-42 -232 l26 0 M-42 -232 l0 26 M-42 -222 q8 0 10 -10 M-42 -212 q16 -2 20 -20" stroke="#fffaf0" stroke-width="1.300" fill="none"/></g>`;
-  h += papel(persona({ ...AGENTE(0), sinD: 1, delante: `<path d="M13 -69 Q24 -62 28 -54 L23 -49 Q17 -56 10 -59Z" fill="#2f3542"/><path d="M24 -51 L34 -66 L38 -64 L29 -47Z" fill="#6b4022"/><circle cx="41" cy="-76" r="12" fill="#cfe0e2" fill-opacity=".7"/><circle cx="26" cy="-50" r="4.200" fill="#e2b48e"/>` }), "ag0", 4486, 1000, 2, false);
+  h += papel(persona({ ...AGENTE(0), sinD: 1, delante: `<path d="M13 -69 Q24 -62 28 -54 L23 -49 Q17 -56 10 -59Z" fill="#2f3542"/><path d="M24 -51 L34 -66 L38 -64 L29 -47Z" fill="#6b4022"/><circle cx="41" cy="-76" r="12" fill="#cfe0e2" fill-opacity=".7"/><circle cx="26" cy="-50" r="4.200" fill="#e2b48e"/>` }), "ag0", 4486, 1000, 2, true);
   h += papel(persona({ ...AGENTE(1), sinI: 1, delante: `<path d="M-13 -69 Q-24 -62 -22 -52 L-10 -47 L-8 -53 L-15 -57Z" fill="#2f3542"/><path d="M-14 -60 h24 v20 h-24Z" fill="#fffaf0"/><path d="M-11 -55 h18 M-11 -50 h18 M-11 -45 h12" fill="#000"/><circle cx="-10" cy="-47" r="4" fill="#c99a72"/>` }), "ag1", 4584, 1000, 2, false);
-  h += `<g id="placa">${tarjeta("t3", 4520, 700, 226, "ALGUIEN HABLA", "0 ACUSADOS", 27)}</g>`;
+  h += `<g id="placa">${tarjeta("t3", 4520, 640, 226, "ALGUIEN HABLA", "0 ACUSADOS", 24)}</g>`;
 
   // ---- G. el salón de la reunión y la patrulla ----
   h += edificio(4670, 620, { muro: "#cdbb94", papel: "#b3a27a", papel2: "#c2b594", raya: "#94835a", zocalo: "#6b5236", frente: "#3f5a7a", nombre: "SALÓN DEL PUEBLO", fs: 46 });
-  h += [0, 1, 2, 3, 4].map((i) => `<g transform="translate(${4720 + i * 62} 664)"><path d="M-16 0 V-30 H16 V0 M-16 -30 V-72 H-10 V-30" fill="none" stroke="#6b4022" stroke-width="6"/></g>`).join("") + caja(5080, 668, 100, 70) + caja(5100, 598, 60, 44, "#c9a06a") + lampara(4850, 684, 10) + lampara(5110, 684, 10) + calendario("cal2", 4752, 770, 0.95, "JULIO");
-  h += tarjeta("t2", 5010, 772, 214, "LA LEY AYUDA", "SE VA", 30);
+  h += [2, 3, 4].map((i) => `<g transform="translate(${4720 + i * 62} 664)"><path d="M-16 0 V-30 H16 V0 M-16 -30 V-72 H-10 V-30" fill="none" stroke="#6b4022" stroke-width="6"/></g>`).join("") + lampara(4850, 684, 10) + lampara(5110, 684, 10) + calendario("cal2", 4762, 568, 1.1, "JULIO");
+  h += tarjeta("t2", 5140, 560, 214, "LA LEY AYUDA", "SE VA", 24);
   h += [0, 1, 2, 3, 4, 5].map((i) => papel(persona(VEC([3, 6, 10, 15, 17, 22][i])), "r" + i, 4738 + i * 62, 992 - (i % 2) * 10, 1.75, false)).join("");
   h += `<g id="pat">${patrulla()}</g>` + papel(persona(SHERIFF), "sheriff", 5165, 992, 2.05, false);
 
@@ -318,17 +318,17 @@ const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp
 const v0 = GENTE[26]; // la vecina o el vecino que abre el video
 const CAMS = [
   (t) => L3([3990, 700, 215], [3985, 800, 760], eIO(pr(t, 0.25, M.mataron + 0.5))),
-  (t) => L3([946, 830, 290], [1112, 800, 650], eIO(pr(t, M.ken - 0.1, M.ken + 1.1))),
+  (t) => L3([964, 830, 250], [1015, 800, 745], eIO(pr(t, M.ken - 0.1, M.ken + 1.1))),
   (t) => L3([1750, 800, 620], [1925, 820, 330], eIO(pr(t, M.libre - 0.7, M.libre + 0.2))),
   (t) => L3([330, 800, 640], [40, 830, 300], eIO(pr(t, M.testigo2 - 0.5, M.testigo2 + 0.4))),
   (t) => L3([2520, 800, 620], [2470, 815, 360], eIO(pr(t, M.dispara + 0.55, M.dispara + 1.5))),
   (t) => L3([2470, 815, 330], [2405, 800, 430], eIO(pr(t, M.dos - 0.7, M.dos + 0.3))),
-  (t) => L3([3165, 800, 520], [3225, 815, 340], eIO(pr(t, M.vuelve - 0.1, M.rifle))),
-  (t) => L3(L3([4960, 800, 640], [5160, 815, 360], eIO(pr(t, M.sheriff - 0.5, M.sheriff + 0.5))), [5430, 830, 640], eIO(pr(t, M.va - 0.7, M.va + 0.1))),
+  (t) => L3([3190, 800, 520], [3188, 812, 420], eIO(pr(t, M.vuelve - 0.1, M.rifle))),
+  (t) => L3(L3([4960, 800, 640], [5160, 815, 360], eIO(pr(t, M.sheriff - 0.5, M.sheriff + 0.5))), [5585, 830, 640], eIO(pr(t, M.va - 0.7, M.va + 0.1))),
   (t) => L3([3950, 820, 300], [3985, 800, 760], eIO(pr(t, M.camioneta + 0.3, M.camioneta + 1.5))),
   (t) => L3([3985, 720, 780], [4395, 830, 340], eIO(pr(t, M.nadie - 0.5, M.nadie + 0.6))),
-  (t) => L3([3562, 815, 300], [3985, 800, 740], eIO(pr(t, M.demas - 0.4, M.demas + 0.6))),
-  (t) => [4505, 810, 420],
+  (t) => L3([3545, 815, 300], [3985, 800, 740], eIO(pr(t, M.demas - 0.4, M.demas + 0.6))),
+  (t) => [4515, 800, 440],
   (t) => L3(L3([3985, 760, 420], [3975, 1800, 400], eIO(pr(t, M.crimen - 1.1, M.crimen + 0.1))), [3985, 785, 640], eIO(pr(t, M.porque - 0.5, M.porque + 0.7))),
   (t) => [3418, 330, 230],
 ];
@@ -375,7 +375,7 @@ function pintar(t) {
   const tapa = eBack(pr(t, M.nada1 - 0.12, M.nada1 + 0.22)) * (t < S[1] + 0.8 ? 1 : 0), boca2 = pr(t, M.callan - 0.15, M.callan + 0.15), hoy = t > S[8] - 1;
   E.v.forEach((g, i) => {
     const p = GENTE[i], d = (i * 7 % 11) * 0.02, baja = eOut(pr(t, M.disparos + d, M.disparos + 0.35 + d)) * (1 - eIO(pr(t, M.demas - 1.4 + d * 4, M.demas - 0.7 + d * 4))), otra = eOut(pr(t, M.tiraron + d, M.tiraron + 0.35 + d)) * (1 - eIO(pr(t, S[11] - 0.2, S[11] + 0.4)));
-    tr(g, p.x + resp(i) * 0.8, p.y + Math.max(baja, otra) * 105 * p.sc / 1.7 + Math.abs(resp(i * 2)) * 1.2, resp(i) * 0.9);
+    tr(g, p.x + resp(i) * 0.8, p.y + Math.max(baja, otra) * 62 + Math.abs(resp(i * 2)) * 1.2, resp(i) * 0.9);
     op(E.vo[i], tapa > 0.05 ? 1 : 0); E.vo[i].setAttribute("transform", `translate(0 ${f1((1 - tapa) * 26)})`);
     op(E.vb[i], t > M.callan - 0.15 + d ? 1 : 0); E.vb[i].setAttribute("transform", `translate(0 ${f1((1 - eOut(pr(t, M.callan - 0.15 + d, M.callan + 0.15 + d))) * 22)})`);
     const mx = hoy && t < S[9] ? cl((3930 - p.x) / 160, -1.5, 1.5) : t > S[11] ? (i % 2 ? 1.6 : -1.6) * eIO(pr(t, M.porque, M.porque + 0.6)) : resp(i * 0.6) * 0.7; E.vp[i].forEach((q) => q.setAttribute("transform", `translate(${f1(mx)} 0)`));
@@ -395,7 +395,7 @@ function pintar(t) {
   const sus = eOut(pr(t, M.dispara, M.dispara + 0.25)) * (1 - eIO(pr(t, S[5] - 0.3, S[5] + 0.3))); tr(E.bo, 2478 + sus * 14, 984 + sus * 46, sus * 5 + resp(4) * 0.8); op(E.venda, t > S[5] - 0.6 ? 1 : 0); op(E.dedo, t > M.habla - 0.15 ? 1 : 0); E.dedo.setAttribute("transform", `rotate(${f1((1 - eBack(pr(t, M.habla - 0.15, M.habla + 0.2))) * 50)} 14 -64)`);
   const cp = eBack(pr(t, M.dos - 0.2, M.dos + 0.25)); tr(E.papel2, 2322, 760 - (1 - cp) * 70, -4, 1); op(E.papel2, pr(t, M.dos - 0.2, M.dos - 0.05));
   // el bar
-  voltea("t1", t, M.no); tr(E.kenB, 3215, 992 - Math.abs(Math.sin(t * 3)) * 2, resp(6) * 0.9 - 4 * eOut(pr(t, M.rifle - 0.1, M.rifle + 0.2))); op(E.kenB, t > S[5] && t < S[8] - 0.7 ? 1 : 0); tr(E.barman, 3398, 984 + 30 * eOut(pr(t, M.rifle - 0.1, M.rifle + 0.3)) * (t < S[8] ? 1 : 0), resp(7));
+  voltea("t1", t, M.no); tr(E.kenB, 3240, 992 - Math.abs(Math.sin(t * 3)) * 2, resp(6) * 0.9 - 4 * eOut(pr(t, M.rifle - 0.1, M.rifle + 0.2))); op(E.kenB, t > S[5] && t < S[8] - 0.7 ? 1 : 0); tr(E.barman, 3398, 984 + 30 * eOut(pr(t, M.rifle - 0.1, M.rifle + 0.3)) * (t < S[8] ? 1 : 0), resp(7));
   // el salón y el sheriff que se va
   { const k = eOut(pr(t, S[7] - 0.3, S[7] + 1)); txt(E.cal2n, Math.round(lerp(1970, 1981, k))); }
   E.r.forEach((g, i) => tr(g, 4738 + i * 62, 992 - (i % 2) * 10 - Math.abs(Math.sin(t * 2.6 + i)) * 3, resp(i + 3))); voltea("t2", t, M.va - 0.75);
@@ -403,7 +403,7 @@ function pintar(t) {
   // la camioneta frente a los vecinos
   op(E.kenE, t > S[1] - 0.5 && t < M.disparos ? 1 : 0); op(E.trenaE, t > S[1] && t < M.disparos ? 1 : 0); op(E.grieta, t > M.disparos || t < S[1] ? 1 : 0);
   E.p.forEach((g, i) => { const k = t - (M.disparos + i * 0.04); if (k < 0 || k > 4) return op(g, 0); op(g, 1); const f = Math.sin(t * 26 + i) * 9; tr(g, 3790 + i * 48 + (i - 4) * 70 * k, 500 - (i % 3) * 26 - 150 * k - (i % 2) * 30 * k, 0, 1.1); E.pa[i].setAttribute("d", `M-20 ${f1(-f)} Q-9 -6 0 2 Q9 -6 20 ${f1(-f)} Q9 2 0 9 Q-9 2 -20 ${f1(-f)}Z`); });
-  tr(E.trena, 3560, 998, resp(9) * 0.8); op(E.trena, t > M.nadie && t < S[13] + 9 ? 1 : 0);
+  tr(E.trena, 3542, 998, resp(9) * 0.8); op(E.trena, t > M.nadie && t < S[13] + 9 ? 1 : 0);
   const fb = eBack(pr(t, S[11] - 0.7, S[11] - 0.2)); op(E.ag0, t > S[11] - 0.75 ? 1 : 0); op(E.ag1, t > S[11] - 0.75 ? 1 : 0); tr(E.ag0, 4486 + Math.sin(t * 1.8) * 5, 1000, resp(1)); tr(E.ag1, 4584, 1000, resp(2)); op(E.placa, t > S[11] - 0.75 ? 1 : 0); voltea("t3", t, M.acusado - 0.45);
   // abajo: el expediente sin resolver
   const fo = eBack(pr(t, M.crimen - 0.2, M.crimen + 0.3)); tr(E.folder, 3975, 1486 - fo * 40, -5 + resp(1), 1); const se = eOut(pr(t, M.resolver - 0.45, M.resolver - 0.1)); op(E.sello, se > 0 ? 1 : 0); E.sello.setAttribute("transform", `scale(${(1.7 - 0.7 * se).toFixed(3)}) rotate(-6)`);

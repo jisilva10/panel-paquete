@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "crimen",
+ "epoca": "siglo XX",
+ "region": "EE. UU.",
+ "tono": "suspenso",
  "gancho": "pregunta",
  "primera_palabra": "el/la + cosa",
  "desarrollo": "dos versiones (lo que creían vs. lo que pasó)",
@@ -36,7 +36,7 @@
  "pruebas": [
   "gancho"
  ],
- "novedad": "",
+ "novedad": "32 vecinos distintos dibujados uno por uno que se tapan los ojos en el gancho y la boca en el cierre; personas de frente; el expediente enterrado debajo del pueblo; un gato que lo vio todo",
  "edicion": "corte",
  "dia": "2026-12-27",
  "hora_sugerida": "12:00"

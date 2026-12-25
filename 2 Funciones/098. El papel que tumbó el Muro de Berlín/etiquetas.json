@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "política",
+ "epoca": "siglo XX",
+ "region": "Europa",
+ "tono": "suspenso",
  "gancho": "contradicción",
  "primera_palabra": "el/la + cosa",
  "desarrollo": "dos versiones (lo que creían vs. lo que pasó)",
@@ -36,7 +36,7 @@
  "pruebas": [
   "musica"
  ],
- "novedad": "",
+ "novedad": "la cámara entra por el visor de una cámara de TV y sale por la tele de una sala",
  "edicion": "corte",
  "dia": "2026-12-27",
  "hora_sugerida": "08:30"
