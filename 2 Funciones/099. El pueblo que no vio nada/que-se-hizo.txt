@@ -6,7 +6,7 @@ Número: 099
 Título: El pueblo que no vio nada
 Nombre en el panel: 099. El pueblo que no vio nada
 Creado: 2026-12-25
-Hora programada: 2026-12-27 12:11 (Ecuador · domingo) · franja mediodía (11-13), sugerida 12:00
+Hora programada: SIN PROGRAMAR (almacén de Vercel suspendido); prevista 2026-12-27 12:11 (Ecuador · domingo) · franja mediodía (11-13), sugerida 12:00
 Duración (s): 58.5
 Tipo: crimen
 Tema en una frase: Skidmore, Misuri (EE. UU., unos 440 habitantes): Ken McElroy fue acusado 21 veces y solo lo condenaron la última (1981, por dispararle en 1980 al tendero Bo Bowenkamp, de 70 años, que sobrevivió y declaró). Quedó libre con fianza y volvió al bar con un rifle. El 10 de julio de 1981 el pueblo se reunió, el sheriff pidió no enfrentarlo y se fue; McElroy murió a tiros en su camioneta delante de 30 a 46 personas. Nadie llamó a una ambulancia, casi todos dijeron que no vieron nada, y ni el fiscal ni el FBI lograron acusar a nadie.
@@ -88,4 +88,4 @@ NARRADOR [cierre]: Se pasó la vida callando testigos... y su crimen sigue sin r
 NARRADOR [confidencial]: Síguenos... y si viste algo, *cuéntalo*.
 
 == CÓMO SE ARMÓ ==
-1. Historia #3 de hoy.md del 27/12. 2. El plan pedía «sin música», pero al crear la carpeta esa prueba ya la tenía el 098 y tocó «gancho en pregunta». 3. Mundo nuevo sobre la plantilla «corte», con títeres de frente; probado con tiempos estimados mientras la tarjeta estaba ocupada (25 min de cola). 4. La voz dio 69,7 s: se cortaron del audio «En 1980», «de setenta años» y «Julio de 1981» (las fechas van en calendarios) y los silencios largos. 5. voces.py puso mal los tiempos de «Skidmore… aterrados»: se rehicieron con una segunda pasada de Whisper con pista de los nombres. 6. Se arregló en las muestras: calendarios y tarjetas tapados, pelo largo que parecía barba, piernas de Bo bajo el mostrador, rifle que apuntaba al cantinero.
+1. Historia #3 de hoy.md del 27/12. 2. El plan pedía «sin música», pero al crear la carpeta esa prueba ya la tenía el 098 y tocó «gancho en pregunta». 3. Mundo nuevo sobre la plantilla «corte», con títeres de frente; probado con tiempos estimados mientras la tarjeta estaba ocupada (25 min de cola). 4. La voz dio 69,7 s: se cortaron del audio «En 1980», «de setenta años» y «Julio de 1981» (las fechas van en calendarios) y los silencios largos. 5. voces.py puso mal los tiempos de «Skidmore… aterrados»: se rehicieron con una segunda pasada de Whisper con pista de los nombres. 6. Se arregló en las muestras: calendarios y tarjetas tapados, pelo largo que parecía barba, piernas de Bo bajo el mostrador, rifle que apuntaba al cantinero. 7. Dos renders (3 min 35 s el primero, --crf 21 = 71 MB; el bueno con --crf 23 = 49 MB): en el primero las manos en la boca de «se callan» y la tarjeta «SE VA» casi no se veían.

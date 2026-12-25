@@ -12,7 +12,7 @@ Candidatas miradas: Derinkuyu, Schabowski y el Muro de Berlín, Ken McElroy, el 
 - Tema: política. 9/11/1989: Günter Schabowski, vocero de Alemania Oriental, lee en una rueda de prensa una nota sobre viajes que no conocía bien; le preguntan desde cuándo vale y contesta que de inmediato. Miles van a los pasos y esa noche se abren.
 - Fuentes: 1) Wikipedia «Günter Schabowski»  2) BBC / DW / History.com. Hay video real de la rueda de prensa. Ojo: verificar la frase literal y qué periodista preguntó (está discutido).
 
-## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · El pueblo que no vio nada
+## #3 · VIDEO 3 · franja mediodía (11-13, cerca de las 12:00) · El pueblo que no vio nada · HECHO, SIN PROGRAMAR (099, prevista 12:11; almacén suspendido)
 - Tema: crimen. Skidmore, Misuri, 1981: Ken McElroy, acusado muchas veces y casi nunca condenado, es baleado a plena luz del día delante de decenas de vecinos; nadie dijo quién fue y nunca hubo un condenado.
 - Fuentes: 1) Wikipedia «Ken McElroy»  2) NYT / A&E / Kansas City Star. Ojo: nada de lo sexual, no nombrar a ningún sospechoso, no celebrar la muerte.
 
