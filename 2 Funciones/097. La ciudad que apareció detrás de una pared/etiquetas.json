@@ -10,7 +10,7 @@
  "narrador": "tercera persona",
  "voces": "solo narrador",
  "cierre": "giro final",
- "llamado": "pide seguir",
+ "llamado": "no",
  "transicion": "viaje de lado",
  "cortes": "tranquilo (4-5 s)",
  "camara": "paneo suave",
@@ -39,5 +39,6 @@
  "novedad": "",
  "edicion": "corte",
  "dia": "2026-12-27",
- "hora_sugerida": "19:00"
+ "hora_sugerida": "19:00",
+ "portada_ms": 750
 }

@@ -2,12 +2,11 @@
 # Fuentes: 1) Wikipedia «Derinkuyu underground city» (consultada 25/12/2026)  2) National Geographic, «Massive Underground City Found in Cappadocia» (26/03/2015: 20.000 personas, puertas redondas de piedra). Apoyo (resúmenes del buscador): History.com, IFLScience, Atlas Obscura: la pared del sótano en 1963 y los 85 metros.
 # Datos con cuidado: el número de niveles cambia según la fuente (8 o 18): no se dice. «Unos 85 metros» y «hasta 20.000 personas» son estimaciones. Lo de las gallinas que se perdían por una grieta es otra versión: no se cuenta. Nada religioso.
 # Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Se grabaron además «Turquía, 1963.», «Se escondían de las invasiones.» y «Síguenos... y revisa tu pared.»: se quitaron en el montaje para quedar en 30 s (el calendario y una nota a mano dicen lo primero y lo segundo).
 NARRADOR [asombro]: La pared de este sótano... escondía una *ciudad* entera.
-NARRADOR [misterio]: Turquía, 1963. Un vecino arregla su casa y la rompe.
+NARRADOR [misterio]: Un vecino arregla su casa y la *rompe*.
 NARRADOR [burla]: Esperaba tierra... y encuentra un *cuarto*.
 NARRADOR [tension]: Detrás, un túnel... y abajo, establos y cocinas.
 NARRADOR [asombro]: Más abajo, puertas de piedra... que se cerraban desde *adentro*.
 NARRADOR [tension]: Bajaba unos 85 metros... y cabían hasta 20 mil *personas*.
-NARRADOR [misterio]: Se escondían de las invasiones.
 NARRADOR [burla]: ¿Y la única entrada? No. Hay más de *seiscientas*... y varias, debajo de otras casas.
-NARRADOR [cierre]: Síguenos... y revisa tu *pared*.

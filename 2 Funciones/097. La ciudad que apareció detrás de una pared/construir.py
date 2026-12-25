@@ -24,7 +24,7 @@ ini = [l['ini'] for l in T['lineas']]   # cuándo empieza cada frase = cuándo l
 
 # (archivo, segundo, volumen) · un whoosh suave en cada viaje de la cámara, y los golpes en sus palabras
 FX = [('golpe-seco', W('rompe'), .7), ('papel-swish', W('cuarto'), .6), ('whoosh-grave', W('abajo') - .4, .45),
-      ('carton-cae', W('cerraban') + .3, .7), ('whoosh-cine', W('cabian') - .6, .45), ('pop.wav', W('pared', 2), .5)]
+      ('carton-cae', W('cerraban') + .3, .7), ('whoosh-cine', W('cabian') - .6, .45), ('pop.wav', W('casas'), .5)]
 dura = T['dura']
 clips = {d: len([f for f in os.listdir(os.path.join('clips', d)) if f.endswith('.jpg')])
          for d in sorted(os.listdir('clips')) if os.path.isdir(os.path.join('clips', d))} if os.path.isdir('clips') else {}
@@ -37,7 +37,7 @@ if not os.path.exists(voz):
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', str(dura), voz], check=True)
 ins = ['-i', voz, '-stream_loop', '-1', '-i', MUS]
 f = ['[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,asplit=2[voz][llave]',
-     f"[1:a]aresample=48000,atrim=12:{12+dura},asetpts=N/SR/TB,volume=0.20,volume=0:enable='between(t,{ini[7]-0.55},{ini[7]+0.02})',afade=t=out:st={dura-2}:d=2[m0]",
+     f"[1:a]aresample=48000,atrim=12:{12+dura},asetpts=N/SR/TB,volume=0.20,volume=0:enable='between(t,{W(chr(110)+'o')-0.5},{W(chr(110)+'o')+0.02})',afade=t=out:st={dura-2}:d=2[m0]",
      '[m0][llave]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[mus]']
 mix = ['[voz]', '[mus]']
 # Audio original de los clips reales: (archivo, desde qué segundo del original, en qué segundo entra, cuánto dura). Si el archivo no está, se salta.

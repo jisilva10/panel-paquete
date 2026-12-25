@@ -5,53 +5,60 @@ QUÉ SE HIZO · 097. La ciudad que apareció detrás de una pared
 Número: 097
 Título: La ciudad que apareció detrás de una pared
 Nombre en el panel: 097. La ciudad que apareció detrás de una pared
-Creado: 2026-12-25
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Creado: 2026-12-25 (tarea «video 1» de la PC; con adelanto: el laboratorio le dio DIA 2026-12-27 VIDEO 1; historia #1 de hoy.md)
+Hora programada: @@HORA@@
+Duración (s): 29.98
+Tipo: historia absurda
+Tema en una frase: Derinkuyu (Turquía), 1963: un vecino arregla su casa, rompe una pared del sótano y detrás hay un cuarto; de ahí salen túneles a una ciudad excavada de unos 85 m de hondo, con establos, cocinas y puertas redondas de piedra que se cerraban por dentro, donde cabían hasta 20.000 personas; hay más de 600 entradas, algunas debajo de casas.
+Por qué debería enganchar: todos tienen una pared en casa: la contradicción (sótano / ciudad) se ve sin sonido en 3 segundos.
+Fuentes: 1) Wikipedia «Derinkuyu underground city» (consultada 25/12/2026)  2) National Geographic, 26/03/2015 (la más grande excavada de Capadocia, 20.000 personas; puertas redondas de piedra en la región). Apoyo, solo el resumen del buscador: History.com, IFLScience, Atlas Obscura (la pared en 1963, los 85 m). Ojo: los niveles cambian según la fuente (8 o 18) y no se dicen; las 600 entradas salen solo de Wikipedia; lo de las gallinas es otra versión y no se cuenta. BBC y Atlas Obscura no dejaron leer su página.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: La (el/la + cosa)
+Gancho (primera frase, literal): «La pared de este sótano... escondía una ciudad entera.»
+Tipo de gancho: contradicción
+Estructura: gancho: cara del vecino con el mazo junto a la pared, la cámara se abre hasta la ciudad entera (0-3,2 s) · la casa con el calendario TURQUÍA 1963, tres golpes de mazo y cae la pared (3,2-6 s) · asomado al hueco: tarjeta «esperaba TIERRA» que da la vuelta a «encontró UN CUARTO» y se enciende la luz (6-9,5 s) · el túnel (clip real), establo y cocina, contador de metros (9,5-13,5 s) · la piedra rueda y tapa la entrada, cara del guardián, nota de las invasiones (13,5-17,6 s) · bajada hasta el fondo, 85 m, y la ciudad entera (17,6-23,4 s) · «¿única entrada?», silencio, «No»: el contador corre hasta +600 entradas (23,4-27 s) · el sótano de otra vecina: en su pared se abre una grieta con ojos (27-30 s)
+Desarrollo (cómo se cuenta): dos versiones (esperaba TIERRA / encontró UN CUARTO; creía única entrada / hay 600)
+Giros (cuántos y cuáles): 3 o más · el cuarto, la ciudad de 85 m con puertas por dentro, las 600 entradas
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador
+Cierre (estilo): giro final
+Frase de cierre (literal): «Hay más de seiscientas... y varias, debajo de otras casas.»
+Palabras totales: 66
+Emociones usadas en la voz: asombro, misterio, burla, tension, asombro, tension, burla
+Ritmo de la voz: medio (silencios recortados a 0,1 s, salvo antes del «No»)
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): un solo corte vertical a escala (1 m = 40 unidades): pueblo de piedra y chimeneas de la Capadocia arriba; casa abierta y sótano; ocho niveles de cuartos en arco con lámparas, escaleras excavadas, un pozo de aire hasta el agua y una regla de 0 a 85 m
+Lugares y cómo se entra a cada uno: sótano → por el hueco de la pared → cuarto → túnel → establo y cocina → puerta de piedra → fondo → el corte entero → superficie → sótano de la vecina; siempre viajando
+Personajes dibujados (y a quién se parecen): sin nombre: el vecino (boina y bigote; no hay foto suya confirmada), el guardián, la cocinera, la vecina, unas 40 personas, vaca y cabras
+Fotos reales (cuántas, de dónde, en qué segundo): ninguna
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · túnel de una ciudad subterránea de Capadocia, Great Big Story (YouTube Wc7MgKMYN7s), 9-13 s, en una ventana en arco de la roca. El video no asegura que sea Derinkuyu: la fuente dice «Capadocia»
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, la palabra que suena en amarillo
+Música (cuál y a qué volumen): suspenso, 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · golpe en «rompe» · papel en «cuarto» · whoosh grave en «abajo» · cartón en «cerraban» · whoosh en «cabían» · pop en «casas»
+Audio original de los clips: no
+Silencios: sí: la música calla medio segundo antes del «No»
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado, sin cortes; 7 paradas en 30 s (≈4,3 s cada una), acercamiento del 5 %
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara del vecino, el mazo se balancea y la cámara ya se abre
+Portada (escena y titular): el objeto clave (0,75 s): la pared y el vecino con el mazo · «LA PARED DE SU SÓTANO» / «¿ESCONDÍA UNA CIUDAD?» (afirmación + pregunta)
+Texto de la publicación: cifra · «85 metros bajo su sótano: la ciudad para 20.000 personas que apareció al romper una pared.»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: duracion
+Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: Asia · Tono: suspenso
+Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: ★ Duración: 20-30 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche (18-20)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): contradicción y tarjeta que da la vuelta (075); un mismo lugar mirado en corte (071); contador que corre; un solo clip y por una ventana (va ganando 0-1 y ventana)
+Lo nuevo que se probó en este video:
+- duracion · de 50-60 s a 20-30 s · ver si una historia absurda (el tema más flojo, 0,20) se ve entera y sube si dura la mitad
+Hipótesis (qué espero que pase): más retención que las otras historias absurdas; si supera 45 % en Instagram, contar ese tema siempre corto
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +66,19 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 097. La ciudad que apareció detrás de una pared
+# Fuentes: 1) Wikipedia «Derinkuyu underground city» (consultada 25/12/2026)  2) National Geographic, «Massive Underground City Found in Cappadocia» (26/03/2015: 20.000 personas, puertas redondas de piedra). Apoyo (resúmenes del buscador): History.com, IFLScience, Atlas Obscura: la pared del sótano en 1963 y los 85 metros.
+# Datos con cuidado: el número de niveles cambia según la fuente (8 o 18): no se dice. «Unos 85 metros» y «hasta 20.000 personas» son estimaciones. Lo de las gallinas que se perdían por una grieta es otra versión: no se cuenta. Nada religioso.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+# Se grabaron además «Turquía, 1963.», «Se escondían de las invasiones.» y «Síguenos... y revisa tu pared.»: se quitaron en el montaje para quedar en 30 s (el calendario y una nota a mano dicen lo primero y lo segundo).
+NARRADOR [asombro]: La pared de este sótano... escondía una *ciudad* entera.
+NARRADOR [misterio]: Un vecino arregla su casa y la *rompe*.
+NARRADOR [burla]: Esperaba tierra... y encuentra un *cuarto*.
+NARRADOR [tension]: Detrás, un túnel... y abajo, establos y cocinas.
+NARRADOR [asombro]: Más abajo, puertas de piedra... que se cerraban desde *adentro*.
+NARRADOR [tension]: Bajaba unos 85 metros... y cabían hasta 20 mil *personas*.
+NARRADOR [burla]: ¿Y la única entrada? No. Hay más de *seiscientas*... y varias, debajo de otras casas.
+
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: #1 de hoy.md (llevaba tres días de reserva). 2. Voz: la tarjeta estaba ocupada por un juego y por las voces de las otras dos sesiones (una frase en 3 minutos); se pasó al procesador (QWEN_DISPOSITIVO=cpu QWEN_HILOS=5): unos 14 minutos. 3. Salió de 41,5 s con 77 palabras: Qwen a medio y 1.00 da ~1,9 palabras por segundo con frases cortadas por «...». Se quitaron tres frases y se recortaron silencios hasta 30 s. Para 20-30 s: 55 palabras. 4. El dibujo se probó antes con tiempos inventados. 5. Se arregló en las muestras: el mazo tapaba la cara, tarjetas cortadas, el clip se asomaba antes de tiempo, lámparas detrás de una cabeza. 6. Como la frase «síguenos» no cupo, el llamado va en «no»; la base pedía «cámara entra por un objeto» y quedó «viaje de lado».
