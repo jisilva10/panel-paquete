@@ -8,7 +8,7 @@ Candidatas miradas: el rascacielos Citicorp (1978), The Shed at Dulwich (2017), 
 - Tema: error de millones. Nueva York, 1978: el ingeniero William LeMessurier descubre que su torre de 59 pisos, recién estrenada, puede caerse con una tormenta; la arreglan de noche y en secreto mientras se acerca un huracán.
 - Fuentes: 1) Wikipedia «Citicorp Center engineering crisis»  2) The New Yorker, Joe Morgenstern, «The Fifty-Nine-Story Crisis» (1995) y NIST, «Blown Away». La frase «I had information that nobody else in the world had» es suya. Nada del suicidio.
 
-## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · El mejor restaurante de Londres era un cobertizo
+## #2 · VIDEO 2 · franja noche tarde (21-23, cerca de las 21:45) · El mejor restaurante de Londres era un cobertizo · HECHO, SIN PROGRAMAR (102, prevista 21:38; almacén suspendido)
 - Tema: golpe/estafa. 2017: Oobah Butler, que había cobrado por reseñas falsas, registra el cobertizo de su jardín como restaurante en TripAdvisor, con fotos de «platos» hechos con espuma de afeitar y pastillas de lavavajillas; llega a ser el número 1 de Londres sin haber servido un plato. Abre una sola noche con comida lista de una libra, y algunos quieren volver.
 - Fuentes: 1) Wikipedia «The Shed at Dulwich»  2) NPR (09/12/2017), CBC o The Irish Times. Hay video real (VICE). Ojo: el menú tenía un «plato» llamado Lust: no se nombra.
 

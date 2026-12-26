@@ -6,52 +6,61 @@ Número: 102
 Título: El mejor restaurante de Londres era un cobertizo
 Nombre en el panel: 102. El mejor restaurante de Londres era un cobertizo
 Creado: 2026-12-26
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: SIN PROGRAMAR (almacén de Vercel suspendido); prevista 2026-12-28 21:38 (Ecuador · lunes) · franja noche tarde (21-23), sugerida 21:45
+Duración (s): 59.9
+Tipo: golpe/estafa
+Tema en una frase: Oobah Butler, que había cobrado 10 libras por reseña falsa, registra en TripAdvisor el cobertizo donde vive, en el sur de Londres, con fotos de «platos» hechos de espuma de afeitar y un huevo sobre su propio pie; sus amigos escriben las reseñas, por teléfono siempre está lleno, y en seis meses pasa del puesto 18.149 al número 1; abre una sola noche con comida de microondas de una libra y una clienta pregunta si ahora será más fácil reservar.
+Por qué debería enganchar: la contradicción se ve sin sonido (un cobertizo con el cartel «Nº 1 de Londres» y un plato vacío), y cada parte de la mentira se descubre dibujada: lo que ven / lo que es.
+Fuentes: 1) VICE, Oobah Butler, «I Made My Shed the Top-Rated Restaurant on TripAdvisor» (06/12/2017) y su documental  2) Wikipedia «The Shed at Dulwich». Ojo: esa noche no cobró (dijo que lo grababan para la tele) y varias mesas eran actores; el video no lo cuenta por tiempo. «Seis meses» = desde la ficha aprobada (05/05/2017) hasta el 01/11/2017; el documental dice siete desde que empezó.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: ¿El (pregunta)
+Gancho (primera frase, literal): «¿El mejor restaurante de Londres? Un cobertizo... que nunca había servido un plato.»
+Tipo de gancho: contradicción
+Estructura: gancho: cara de Butler, se abre al cobertizo con el cartel Nº 1 y vuelve al plato vacío con la mosca (0-4,3) · la ventana con el cobertizo real y los billetes de 10 libras (4,4-9,2) · la idea: ¿un restaurante falso? (9,4-14,9) · fotos: crema = espuma, jamón = su pie (15-20,9) · el sótano de la torre, puesto 18.149 (21-25,9) · los amigos y el cobertizo que sube (26-29,9) · el teléfono y las mesas vacías «reservadas» (30-33,4) · sube al 41, al 2, silencio y Nº 1 (33,5-38,7) · «Abrirlo»: cae la noche y se prenden las luces (38,8-40,7) · clientes con los ojos vendados → microondas, £1 (40,9-46,9) · el DJ y el ¡DING! (47-51,9) · la clienta quiere volver (52-58) · «Síguenos», se caen las cinco estrellas (58,1-59,9)
+Desarrollo (cómo se cuenta): dos versiones (tarjetas LO QUE VEN / LO QUE ES)
+Giros (cuántos y cuáles): 3 o más · la comida es espuma y un pie · decir que no lo hace subir al número 1 · lo abre de verdad con comida de una libra · quieren volver
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador (la clienta tiene un globo con su pregunta resumida, sin voz)
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «¿Lo descubrieron? Una clienta preguntó si ahora era más fácil reservar.» + «Síguenos.»
+Palabras totales: 140
+Emociones usadas en la voz: asombro, confidencial, misterio, burla, tension, confidencial, burla, asombro, tension, confidencial, burla, cierre, burla
+Ritmo de la voz: medio (se grabó en dramatico, como pedía la base, pero los silencios se recortaron a 0,24 s para entrar en 60 s, menos el del giro: cuenta como medio)
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): un jardín del sur de Londres en corte, de izquierda a derecha: la casa de ladrillo, la cerca y las mesas, el cobertizo azul abierto (cuarto y cocina) y, al lado, el ranking como una TORRE de 16 restaurantes, del sótano (el último) al techo (el número 1), con un montacargas por donde sube el cobertizo. Debajo del jardín: un topo con servilleta, una tetera, una ánfora y un hueso.
+Lugares y cómo se entra a cada uno: la cámara vuela de una parte a otra; en los vuelos largos se abre a mitad de camino.
+Personajes dibujados (y a quién se parecen): Oobah Butler (rubio platino, cuello alto azul; de noche, boina verde, como en el documental), tres amigos, un DJ, comensales, tres clientes vendados y una clienta, genéricos.
+Fotos reales (cuántas, de dónde, en qué segundo): ninguna
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · VICE (YouTube bqPARIKHbN8, 1:36-1:40), Butler llegando a su cobertizo, ~3,5 s (4,2-8 s), por la ventana del cuarto al abrirse las persianas; se recortó el logo y va la fuente en el alféizar
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, la palabra que suena en amarillo
+Música (cuál y a qué volumen): suspenso, 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · metal en «nunca» (la campana) · cartón en «falso» · papel en «propio» · aleteo en «uno» · whoosh al bajar de la torre · metal en «oiga» (el microondas)
+Audio original de los clips: no
+Silencios: sí: todo calla entre «meses» y «uno»
+Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas (≈4,6 s), viajes de lado y verticales, sin cortes
+El primer segundo (qué se ve y qué se mueve): primer plano de la cara de Butler con la campana de plata; la cámara ya se aleja
+Portada (escena y titular): la cara del protagonista (0,3 s) (PRUEBA) · «Nº 1 DE LONDRES» / «¿Y LA COMIDA?» (afirmación + pregunta)
+Texto de la publicación: cifra · «Su cobertizo pasó del puesto 18.149 al número 1 de Londres... sin haber servido un solo plato.»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: portada_escena
+Historia: Tema: golpe/estafa · Época: últimos 10 años · Dónde pasó: Europa · Tono: chistoso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · ★ Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): el corte que se entiende sin explicación y el contador que corre (088); las dos versiones con tarjetas (075); el remate con ironía (071)
+Lo nuevo que se probó en este video: 
+- portada_escena · del objeto clave a la cara del protagonista · es la menos probada del grupo (6 usos)
+- (cambio de la base) transicion · «viaje de lado» en vez de «cámara entra por un objeto»: el corte no lo permite
+- (no es palanca) un dato abstracto, el ranking, dibujado como un edificio que se recorre
+Hipótesis (qué espero que pase): retención de 50 % o más por la subida del 18.149 al 1, y comentarios de gente que desconfía de las reseñas.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +68,24 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 102. El mejor restaurante de Londres era un cobertizo · The Shed at Dulwich, sur de Londres (Inglaterra), 2017
+# Fuentes: 1) VICE, Oobah Butler, «I Made My Shed the Top-Rated Restaurant on TripAdvisor» (06/12/2017) y su documental «How to Become TripAdvisor's #1 Fake Restaurant»: le pagaban 10 libras por reseña falsa; vive en el cobertizo; ficha aprobada el 5/5/2017; arranca en el puesto 18.149, el último; amigos escriben las reseñas; platos de espuma de afeitar y un huevo sobre su pie; por teléfono siempre dice que está lleno; número 1 el 1/11/2017; abre una noche: clientes con los ojos vendados, comida lista de 1 libra, un DJ con sonidos de restaurante para tapar el microondas; una clienta pregunta si ahora será más fácil reservar.
+# 2) Wikipedia (inglés), «The Shed at Dulwich» (consultada 26/12/2026): 10 libras por reseña, espuma de afeitar y pastillas de lavavajillas, número 1 de Londres, una sola noche en noviembre de 2017, diez clientes, comida lista de 1 libra, algunos querían volver.
+# Datos con cuidado: esa noche no cobró (dijo que lo estaban grabando) y varias mesas eran actores. «Seis meses» = desde la ficha aprobada (en el documental dice siete desde que empezó). Nadie real habla: solo el narrador.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿El mejor restaurante de Londres? Un *cobertizo*... que nunca había servido un plato.
+NARRADOR [confidencial]: Ahí vive Oobah Butler. Escribía reseñas falsas, a diez *libras*.
+NARRADOR [misterio]: Y un día se pregunta... ¿y si el *restaurante* también es falso?
+NARRADOR [burla]: Saca fotos deliciosas. Pero la crema es espuma de *afeitar*... y esto, su propio *pie*.
+NARRADOR [tension]: Arranca último en TripAdvisor... puesto dieciocho mil ciento cuarenta y *nueve*.
+NARRADOR [confidencial]: Sus amigos escriben reseñas... y el cobertizo empieza a *subir*.
+NARRADOR [burla]: ¿Una mesa? Imposible. Siempre está todo *lleno*.
+NARRADOR [asombro]: Mientras más dice que no, más llaman. Y en seis meses... es el número *uno*.
+NARRADOR [tension]: Ya solo queda una locura. *Abrirlo*.
+NARRADOR [confidencial]: Una noche recibe clientes con los ojos vendados... y les da comida de microondas, de una *libra*.
+NARRADOR [burla]: Un DJ pone ruido de restaurante... para que nadie oiga el *microondas*.
+NARRADOR [cierre]: ¿Lo descubrieron? Una clienta preguntó si ahora era más fácil *reservar*.
+NARRADOR [burla]: *Síguenos*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia #2 de hoy.md del 28/12 (la eligió la tarea 2). 2. El plan pedía modo «nuevo», pero al crear la carpeta esas pruebas ya las tenía el 100: tocó «ganador» con la portada. 3. Mundo nuevo con títeres de frente; se dibujó y se revisó con tiempos inventados mientras la voz esperaba la tarjeta (compartida con un juego: ~10 min las 13 frases). 4. La voz dio 73,7 s con 150 palabras a dramático: se recortaron silencios y se quitaron del audio «cada una», «Al irse» y «y desconfía de las cinco estrellas», sin regrabar. 5. Al cortar se perdió «también» de los tiempos: se repuso a mano. 6. Corregido en las muestras: fuente tapada por la cabeza, un poste delante de Butler, raíces que parecían personas, reseñas que tapaban caras, nota cortada. 7. Dos renders (~2 min cada uno; --crf 21 = 65 MB, el bueno con --crf 23 = 48 MB): en el primero los globitos del teléfono salían cortados por el borde.
