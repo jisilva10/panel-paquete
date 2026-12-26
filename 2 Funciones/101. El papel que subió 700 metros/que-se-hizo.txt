@@ -1,0 +1,89 @@
+QUÉ SE HIZO · 101. El papel que subió 700 metros
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 101
+Título: El papel que subió 700 metros
+Nombre en el panel: 101. El papel que subió 700 metros
+Creado: 2026-12-26
+Hora programada: @@HORA@@
+Duración (s): 59.3
+Tipo: latinoamérica
+Tema en una frase: Mina San José (Copiapó, Chile), 5/8/2010: 33 mineros quedan atrapados a unos 700 m; la salida por el ducto de ventilación no tenía la escalera; a los 17 días una sonda entra, le amarran el papel que José Ojeda ya tenía escrito («Estamos bien en el refugio los 33») y sube; salen todos el día 69. La frase quedó registrada a nombre de Ojeda; por el derrumbe, la fiscalía cerró en 2013 sin acusados.
+Por qué debería enganchar: la contradicción se ve sin sonido (un hombre enterrado escribe «estamos bien»), es una historia que toda Latinoamérica recuerda, y el remate casi nadie lo sabe: la frase tiene dueño y el derrumbe no.
+Fuentes: 1) Wikipedia «2010 Copiapó mining accident» (consultada 26/12/2026)  2) Minería Chilena (mch.cl), «Los hitos en el rescate de San José» y «La despedida de José Ojeda del mensaje…». Apoyo: Cooperativa 23/08/2010 (la comida), El Universal/AFP 22/08/2011 (la frase registrada), Diario de Cuyo (la escalera), El Mostrador 01/08/2013 (caso cerrado sin acusados), Surdoc (el papel en el museo). No se nombra a los dueños ni se dice que sean culpables.
+
+== TEXTO ==
+Primera palabra: ¿Quién (pregunta)
+Gancho (primera frase, literal): «¿Quién escribe "estamos bien"... enterrado a setecientos metros?»
+Tipo de gancho: contradicción
+Estructura: gancho: cara de Ojeda escribiendo → se aleja hasta ver los 700 m (0-5) · la entrada de la mina, el derrumbe, baja a los 33 (5,1-10,4) · el ducto con la escalera cortada (10,6-13,9) · dos cucharadas de atún y medio vaso de leche, DÍA 2-4-6 (14,1-19,6) · arriba: la torre, el plano viejo, el taladro se desvía (19,8-25,9) · la galería vacía (26-29,3) · abajo sí lo oyen; Ojeda y el papel (29,6-34,4) · día 17: silencio y la punta rompe la roca (34,6-37,5) · la golpean, amarran el papel y la cámara sube con él (37,8-41,8) · el papel real en la ventana (42-44,9) · la cápsula, contador 1→33, DÍA 69, 54 cm (45,1-50,9) · el archivo: LA FRASE a nombre de José Ojeda, EL DERRUMBE a nombre de ____ SIN ACUSADOS (51,1-56,1) · Ojeda con el papel, llamado (56,5-59,3)
+Desarrollo (cómo se cuenta): dos versiones (arriba no oyen nada / abajo sí oyen el taladro)
+Giros (cuántos y cuáles): 3 o más · a la salida le falta la escalera · llegan a donde deberían estar y no se oye nada · ellos sí oían y el papel ya estaba escrito · la frase tiene dueño y el derrumbe no
+Narrador en: tercera persona
+Personajes que hablan: solo el narrador (la frase del papel también la lee él)
+Cierre (estilo): ironía
+Frase de cierre (literal): «La frase quedó registrada a nombre de Ojeda. El derrumbe... a nombre de nadie.» + «Síguenos... y avisa que llegaste bien.»
+Palabras totales: 151
+Emociones usadas en la voz: misterio, tension, indignado, confidencial, tension, misterio, asombro, alarma, tension, asombro, asombro, cierre, confidencial
+Ritmo de la voz: dramatico (silencios de más de 0,33 s recortados; antes de «¡la punta» se dejó 0,45)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): la mina San José en un corte vertical: el desierto de Atacama arriba, seis capas de roca cada vez más oscuras con vetas de cobre y oro, la rampa en zigzag, la regla de 100 a 600 m junto al agujero y el refugio abajo.
+Lugares y cómo se entra a cada uno: refugio · entrada de la mina · ducto de ventilación · torre de sondaje · galería vacía · cabina con la ventana · torre de rescate · archivo de dos pisos. La cámara baja y sube por la roca siguiendo el taladro y el papel, y entra por la ventana de la cabina.
+Personajes dibujados (y a quién se parecen): José Ojeda (calvo y robusto, como en su foto de Emol), los otros 32 mineros, todos distintos (casco, barba, ropa), y dos rescatistas genéricos.
+Fotos reales (cuántas, de dónde, en qué segundo): ninguna
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · 24 Horas TVN, 22/08/2010 (YouTube mwE_LhK-gVw, min 4:13), unas manos sostienen el papel de verdad, ~3 s, por la ventana de la cabina cuando se abren los postigos; se recortó el cintillo del noticiero
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, la palabra que suena en amarillo
+Música (cuál y a qué volumen): suspenso, 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · golpe grave en «derrumba» · metal en «falta» · golpe seco en «rompe» · metal en «golpean» · whoosh en «papel sube» · cartón en «nadie»
+Audio original de los clips: no
+Silencios: sí: todo calla antes de «¡la punta rompe la roca!»
+Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas (≈4,5 s cada una), paneo suave, sin cortes; en la última la cámara sale 0,6 s más tarde para que se lea el sello
+El primer segundo (qué se ve y qué se mueve): primer plano de Ojeda escribiendo «Esta…» con lápiz rojo; la cámara ya se aleja
+Portada (escena y titular): el objeto clave (33,2 s): Ojeda y el papel completo · «ENTERRADOS A 700 METROS» / «¿Y ESCRIBEN ESTO?» (afirmación + pregunta)
+Texto de la publicación: pregunta (PRUEBA) · «¿Cómo avisas que estás vivo... a 700 metros bajo tierra?»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: texto_pub
+Historia: Tema: latinoamérica · Época: 2000-2015 · Dónde pasó: latinoamérica · Tono: suspenso
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): la desproporción en una línea y el corte con lo de abajo a la vista (088); el mismo lugar en varios momentos (071); remate con ironía (009)
+Lo nuevo que se probó en este video: 
+- texto_pub · de cifra a pregunta · la menos probada del grupo de publicación
+- (idea nueva, fuera de las palancas) el papel se escribe letra por letra en el primer segundo y después la cámara sube pegada a él
+Hipótesis (qué espero que pase): ver escribir la frase mientras la voz pregunta retiene los 3 primeros segundos; una pregunta que cualquiera puede contestar trae más comentarios que la cifra.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 101. El papel que subió 700 metros
+# Fuentes: 1) Wikipedia «2010 Copiapó mining accident» (consultada 26/12/2026)  2) Minería Chilena (mch.cl): «Los hitos en el rescate de San José» y «La despedida de José Ojeda del mensaje…». Apoyo: Cooperativa (23/08/2010, la comida), El Universal/AFP (22/08/2011, el registro de la frase y cómo la escribió), Diario de Cuyo («Sin escape por falta de una escalera»), El Mostrador y El Dínamo (01/08/2013, la fiscalía cerró el caso sin acusados), Surdoc (ficha del papel en el Museo Regional de Atacama).
+# Datos con cuidado: la nota la escribió Ojeda el 10 de agosto (día 5), con marcador rojo casi seco, y subió el 22. La escalera: faltaba (Golborne; Wikipedia). El 19 de agosto una sonda llegó al nivel donde debían estar y no halló señales. «A nombre de nadie» = cerró sin acusados (2013); no se nombra a los dueños ni se dice que sean culpables.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: ¿Quién escribe "estamos bien"... enterrado a setecientos *metros*?
+NARRADOR [tension]: Chile, dos mil diez. La mina se derrumba... y adentro quedan treinta y *tres*.
+NARRADOR [indignado]: Hay una salida de emergencia... pero le falta la *escalera*.
+NARRADOR [confidencial]: Y cada dos días les toca esto... dos cucharadas de atún y medio vaso de *leche*.
+NARRADOR [tension]: Arriba los buscan con un taladro... pero los planos son viejos, y el taladro se *desvía*.
+NARRADOR [misterio]: Otro llega adonde deberían estar... y no se oye *nada*.
+NARRADOR [asombro]: Pero ellos sí oyen el taladro... y José Ojeda ya tiene el papel *listo*.
+NARRADOR [alarma]: Día diecisiete... ¡la punta rompe la *roca*!
+NARRADOR [tension]: La golpean, le amarran el papel... y el papel *sube*.
+NARRADOR [asombro]: "Estamos bien en el refugio... los treinta y *tres*".
+NARRADOR [asombro]: A los sesenta y nueve días salen todos... uno por uno, en un tubo de medio *metro*.
+NARRADOR [cierre]: La frase quedó registrada a nombre de Ojeda. El derrumbe... a nombre de *nadie*.
+NARRADOR [confidencial]: Síguenos... y avisa que llegaste *bien*.
+
+== CÓMO SE ARMÓ ==
+1. Historia #3 de hoy.md del 28/12. 2. El plan al empezar daba modo «nuevo» con 3 pruebas; al crear la carpeta, el 100 ya las tenía y quedó «ganador» con texto_pub. 3. Mundo nuevo sobre la plantilla «corte», probado con tiempos estimados mientras la tarjeta hacía la voz del 100. 4. La voz dio 65,5 s con 151 palabras: se recortaron 21 silencios (voz, tiempos y boca juntos) y quedó en 59,3. 5. Se arregló en las muestras: cejas de Ojeda que parecían gafas, calendario tapado por los cascos, plano que tapaba una cara, títeres debajo de la punta, «54 cm» cortado, la cámara se iba antes del sello. 6. Dos renders (--crf 23, --workers 2, ~5 min cada uno con otras sesiones trabajando): en el primero el contador salía del cuadro en 26 y no llegaba a 33.

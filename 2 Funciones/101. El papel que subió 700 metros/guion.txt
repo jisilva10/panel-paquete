@@ -1,0 +1,17 @@
+# 101. El papel que subió 700 metros
+# Fuentes: 1) Wikipedia «2010 Copiapó mining accident» (consultada 26/12/2026)  2) Minería Chilena (mch.cl): «Los hitos en el rescate de San José» y «La despedida de José Ojeda del mensaje…». Apoyo: Cooperativa (23/08/2010, la comida), El Universal/AFP (22/08/2011, el registro de la frase y cómo la escribió), Diario de Cuyo («Sin escape por falta de una escalera»), El Mostrador y El Dínamo (01/08/2013, la fiscalía cerró el caso sin acusados), Surdoc (ficha del papel en el Museo Regional de Atacama).
+# Datos con cuidado: la nota la escribió Ojeda el 10 de agosto (día 5), con marcador rojo casi seco, y subió el 22. La escalera: faltaba (Golborne; Wikipedia). El 19 de agosto una sonda llegó al nivel donde debían estar y no halló señales. «A nombre de nadie» = cerró sin acusados (2013); no se nombra a los dueños ni se dice que sean culpables.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: ¿Quién escribe "estamos bien"... enterrado a setecientos *metros*?
+NARRADOR [tension]: Chile, dos mil diez. La mina se derrumba... y adentro quedan treinta y *tres*.
+NARRADOR [indignado]: Hay una salida de emergencia... pero le falta la *escalera*.
+NARRADOR [confidencial]: Y cada dos días les toca esto... dos cucharadas de atún y medio vaso de *leche*.
+NARRADOR [tension]: Arriba los buscan con un taladro... pero los planos son viejos, y el taladro se *desvía*.
+NARRADOR [misterio]: Otro llega adonde deberían estar... y no se oye *nada*.
+NARRADOR [asombro]: Pero ellos sí oyen el taladro... y José Ojeda ya tiene el papel *listo*.
+NARRADOR [alarma]: Día diecisiete... ¡la punta rompe la *roca*!
+NARRADOR [tension]: La golpean, le amarran el papel... y el papel *sube*.
+NARRADOR [asombro]: "Estamos bien en el refugio... los treinta y *tres*".
+NARRADOR [asombro]: A los sesenta y nueve días salen todos... uno por uno, en un tubo de medio *metro*.
+NARRADOR [cierre]: La frase quedó registrada a nombre de Ojeda. El derrumbe... a nombre de *nadie*.
+NARRADOR [confidencial]: Síguenos... y avisa que llegaste *bien*.
