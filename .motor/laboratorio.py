@@ -117,16 +117,16 @@ def estadistica(fs):
             estado = 'fijo' if con[0]['nm'] >= 10 and con[0]['tipos'] >= 3 else 'va ganando'
         elif len(con) >= 2:
             rival = con[1]['op']
-        # base: el líder; si no hay, el mejor con 2+ maduros; si no, lo más usado; si no, la primera opción
+        # base: el líder; si no hay, el mejor con 3+ maduros (mejora 2, 26/12/2026); si no, lo más usado; si no, la primera opción
         if lider: base = lider
         else:
-            dos = sorted([f for f in filas if f['nm'] >= 2], key=lambda f: -f['prom'])
+            dos = sorted([f for f in filas if f['nm'] >= 3], key=lambda f: -f['prom'])
             usadas = sorted([f for f in filas if f['n']], key=lambda f: -f['n'])
             base = (dos or usadas or filas)[0]['op']
         # opciones retiradas (variables.json → "retiradas"): siguen contando, pero nunca son base ni prueba
         ret = v.get('retiradas', [])
         if base in ret:
-            vivas = [f for f in sorted([f for f in filas if f['nm'] >= 2], key=lambda f: -f['prom']) + sorted([f for f in filas if f['n']], key=lambda f: -f['n']) + filas if f['op'] not in ret]
+            vivas = [f for f in sorted([f for f in filas if f['nm'] >= 3], key=lambda f: -f['prom']) + sorted([f for f in filas if f['n']], key=lambda f: -f['n']) + filas if f['op'] not in ret]
             base = vivas[0]['op']
         if rival in ret: rival = None
         est[k] = dict(filas=filas, estado=estado, lider=lider, rival=rival, base=base,

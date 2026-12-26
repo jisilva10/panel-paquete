@@ -62,8 +62,8 @@ Lo nuevo que se probó en este video:
 Hipótesis (qué espero que pase): una frase literal y absurda del video da más clics en YouTube (título) y más comentarios que una afirmación general; si las vistas de YouTube de este pasan la media de los últimos 10, la frase del video sirve como título.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
-48 h · TikTok: ___  Instagram: ___  YouTube: ___
-Retención IG: ___
+48 h · TikTok: —  Instagram: 248  YouTube: 172
+Retención IG: 25 %  · puntaje 0.202 (puesto 77 de 89)
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==

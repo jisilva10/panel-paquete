@@ -7,7 +7,7 @@ Las pruebas de cada video (gancho, música, etc.) NO van aquí: van en `etiqueta
 
 ---
 
-## Mejora 1 · El puntaje ya no lo decide YouTube (14/12/2026) · EN MEDICIÓN
+## Mejora 1 · El puntaje ya no lo decide YouTube (14/12/2026) · FUNCIONA (medida el 26/12/2026)
 
 **Qué se cambió**: `.motor/puntaje.py` (nuevo; lo usan `ganadores.py` y `laboratorio.py`, una sola fórmula).
 - Antes: puntaje = promedio del percentil de vistas en TikTok, Instagram y YouTube + empuje (compartidos y guardados de IG).
@@ -23,17 +23,27 @@ Las pruebas de cada video (gancho, música, etc.) NO van aquí: van en `etiqueta
 
 | Señal | Línea base (032-053) | Después (17-23/12) |
 |---|---|---|
-| Vistas TikTok | 357 (15 videos con TikTok) | |
-| Vistas Instagram | 911 | |
-| Retención IG | 37,7 % | |
-| Tiempo medio IG | 19,5 s | |
-| Vistas YouTube (solo mirar) | 1.010 | |
+| Vistas TikTok | 357 (15 videos con TikTok) | sin datos (1 solo video salió ahí) |
+| Vistas Instagram | 911 | 1.274 (+39 %) |
+| Retención IG | 37,7 % | 43,7 % (+16 %) |
+| Tiempo medio IG | 19,5 s | 20,9 s (+6 %) |
+| Vistas YouTube (solo mirar) | 1.010 | 908 |
 
 - **Funciona** si al menos 2 de las 4 primeras suben 10 % o más y ninguna baja más de 10 %.
 - **No funciona** si 2 o más bajan 10 % o más: se vuelve a la v1 (`VERSION = 1` en `puntaje.py`, con YouTube) y se anota.
 - Ojo al leer: si JIS no publica en TikTok, esa fila se lee con los que sí salieron (de 041 a 056, 9 de 16 no salieron en TikTok).
 
-**Se revisa**: el **26/12/2026** (cuando los del 23/12 cumplen 48 h). Resultado: _(pendiente)_
+**Se revisa**: el **26/12/2026** (cuando los del 23/12 cumplen 48 h). Resultado (21 videos, 067-087): **funciona**. Suben más de 10 % las vistas y la retención de Instagram, el tiempo medio casi igual y nada baja. TikTok no se puede leer: solo 1 de los 21 tiene números ahí. Ojo: en esas fechas también cambiaron la fase (de explorar a ganador) y el dibujo (corte, desde el 082), así que la subida no es solo del puntaje.
+
+---
+
+## Mejora 2 · La base solo con 3+ videos (26/12/2026) · EN MEDICIÓN
+
+**Qué se cambió**: `laboratorio.py`, función `estadistica`: una opción entra en la BASE solo con 3 o más videos de 48 h (antes 2). Si ninguna llega, queda la más usada.
+**Por qué**: con 2 videos la base cambiaba 5-9 palancas de un día a otro por azar. Hoy el cambio no mueve nada en el plan (todas las opciones de la base ya tienen 3+): protege a las opciones nuevas de entrar antes de tiempo.
+**Cómo se mide**: las mismas medianas, en los videos que salen del 28/12 al 08/01, contra los del 17-23/12 (Instagram 1.274 · retención 43,7 % · tiempo medio 20,9 s), y cuántas palancas de la base cambian por día. Funciona si cambian 3 o menos por día y ninguna mediana baja más de 10 %.
+**Se revisa**: el **10/01/2027**. Resultado: _(pendiente)_
+**Ojo**: con el almacén bloqueado los videos no salen; si sigue así, la fecha se corre.
 
 ---
 
@@ -56,6 +66,6 @@ Las pruebas de cada video (gancho, música, etc.) NO van aquí: van en `etiqueta
 
 ## La cola (la siguiente entra cuando la anterior esté medida)
 
-1. **La base solo con 3+ videos.** Hoy `laboratorio.py` pone en la BASE la mejor opción con apenas **2 videos con 48 h**, así que la base cambia casi todas las palancas de un día a otro (el 14/12, con el puntaje nuevo, 9 palancas cambiaron de golpe: gancho «pregunta», desarrollo «cuenta regresiva», narrador «tú»… cada una con 2 videos). Cambio: la base usa la opción líder solo si tiene 3+ videos con 48 h; si no, se queda con la más usada que no esté descartada. Medir: cuántas palancas de la base cambian por día (hoy ~5-9) y las mismas 4 medianas de arriba.
+1. (pasó a ser la mejora 2, aplicada el 26/12/2026)
 2. **Los videos sin TikTok.** 10 de los 52 con 48 h no tienen números de TikTok (008, 012, 024, 026, 041, 045, 047, 049, 050, 051; y van igual 054, 055, 056): no se publicaron desde el panel. Sin tocar la cuenta: que el panel muestre arriba cuántos videos esperan «Publicar en TikTok» y desde cuándo, para que no se pierdan. Medir: % de videos con TikTok en la semana siguiente.
 3. **YouTube decide en la primera hora.** A unos les da ~1.100 y a otros ~10-500 (005, 025, 027, 044). Cruzar con la hora de subida y con el título (primera línea de `texto.txt`) para ver si es algo que se puede controlar.

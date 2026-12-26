@@ -2,6 +2,13 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-26 (día 34 · 89 videos con 48 h · lo escribió la tarea 1, que hace el video 2 del 28/12)
+- Entra arriba 088 (Centralia, los 175 dólares) con 0,94, puesto 2: 54 % de retención y 32 s de tiempo medio. Es el primer «corte» entre los mejores: el infierno debajo del pueblo se ve desde el segundo 2.
+- El formato «corte» retiene: 082, 084, 086, 087 y 088 van de 48 a 55 % (lo normal era 38 %). Los siete últimos (083-089) tienen 28,9 s de tiempo medio contra 19,6 s de los de antes.
+- Dos cortes fallan, 085 (la emperatriz) y 089 (los rehenes), con 25 y 24 % de retención y ~230 vistas. Se parecen: mucha gente con nombre y nada que se entienda solo por el dibujo. Hipótesis: el corte gana cuando lo de abajo sorprende sin explicación.
+- «Contradicción» 0,64 con 16 y golpe/estafa 0,66 con 13 siguen arriba sin pasar el corte; historia absurda sigue última (0,20 con 8). Pausa «dramático» sube a 0,59 con 6 y entra en la base.
+- Con el almacén bloqueado no salen 090-094 en ninguna red: esos huecos no son mal rendimiento.
+
 ## 2026-12-25 (día 33 · 84 videos con 48 h)
 - Arriba siguen 009, 071 y 075; abajo 072 (la oreja) y 054 (las palomas).
 - «Fotos + clips reales: 0-1» pasa a ir ganando (0,71 con 3) y «ventana» también (0,78 con 3): pocos videos, pero apuntan a lo mismo, menos material real y que salga de algo del dibujo. Letreros «contador que corre» queda fijo (0,67 con 12).
