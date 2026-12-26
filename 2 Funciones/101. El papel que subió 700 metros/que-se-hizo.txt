@@ -6,7 +6,7 @@ Número: 101
 Título: El papel que subió 700 metros
 Nombre en el panel: 101. El papel que subió 700 metros
 Creado: 2026-12-26
-Hora programada: @@HORA@@
+Hora programada: SIN PROGRAMAR (almacén de Vercel suspendido); prevista 2026-12-28 18:49 (Ecuador · lunes) · franja noche (18-20), sugerida 19:00
 Duración (s): 59.3
 Tipo: latinoamérica
 Tema en una frase: Mina San José (Copiapó, Chile), 5/8/2010: 33 mineros quedan atrapados a unos 700 m; la salida por el ducto de ventilación no tenía la escalera; a los 17 días una sonda entra, le amarran el papel que José Ojeda ya tenía escrito («Estamos bien en el refugio los 33») y sube; salen todos el día 69. La frase quedó registrada a nombre de Ojeda; por el derrumbe, la fiscalía cerró en 2013 sin acusados.

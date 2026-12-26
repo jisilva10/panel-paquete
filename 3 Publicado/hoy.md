@@ -12,7 +12,7 @@ Candidatas miradas: el rascacielos Citicorp (1978), The Shed at Dulwich (2017), 
 - Tema: golpe/estafa. 2017: Oobah Butler, que había cobrado por reseñas falsas, registra el cobertizo de su jardín como restaurante en TripAdvisor, con fotos de «platos» hechos con espuma de afeitar y pastillas de lavavajillas; llega a ser el número 1 de Londres sin haber servido un plato. Abre una sola noche con comida lista de una libra, y algunos quieren volver.
 - Fuentes: 1) Wikipedia «The Shed at Dulwich»  2) NPR (09/12/2017), CBC o The Irish Times. Hay video real (VICE). Ojo: el menú tenía un «plato» llamado Lust: no se nombra.
 
-## #3 · VIDEO 3 · franja noche (18-20, cerca de las 19:00) · El papelito que subió pegado a un taladro
+## #3 · VIDEO 3 · franja noche (18-20, cerca de las 19:00) · El papelito que subió pegado a un taladro · HECHO, SIN PROGRAMAR (101, prevista 18:49; almacén suspendido)
 - Tema: latinoamérica. Mina San José (Copiapó, Chile), 5/8/2010: 33 mineros quedan atrapados a 700 m; a los 17 días una sonda sube con una nota amarrada: «Estamos bien en el refugio los 33». Salen uno por uno a los 69 días. Corte vertical perfecto.
 - Fuentes: 1) Wikipedia «2010 Copiapó mining accident»  2) CNN Chile (a 10 años) o El Universo (10/10/2010). Ojo: confirmar las raciones de comida en dos fuentes antes de decirlas.
 
