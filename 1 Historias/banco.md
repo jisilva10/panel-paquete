@@ -6,7 +6,7 @@ Columnas: tipo · por qué engancha · fuentes por confirmar. Se tacha cuando sa
 
 ## Tendencia (noviembre 2026)
 - **Jensen Huang deja Nvidia** · tendencia · 33 años al mando y fuera «antes de que abriera la bolsa» (12/11). Contar la caída y la empresa, no los detalles íntimos. · nvidianews.nvidia.com (comunicado), Al Jazeera, SCMP
-- **Ajedrez a 6.277 m en Ecuador** · tendencia + Ecuador · dos amigos subieron el Chimborazo para jugar la partida más alta del mundo (récord Guinness). · UPI Odd News 23-24/11, Guinness
+- (pasó a `ecuador.md`, categoría PER) **Ajedrez a 6.277 m en Ecuador** · tendencia + Ecuador · dos amigos subieron el Chimborazo para jugar la partida más alta del mundo (récord Guinness). · UPI Odd News 23-24/11, Guinness
 - **«No soy un hombre lagarto»** · política + meme · un asambleísta de Nueva York tuvo que aclararlo tras un gesto de ojos detrás del alcalde. · Mediaite, Fox News
 - **La Llorona grabada por un militar** · misterio · solo si hay video; tratarlo como «lo que dicen», nunca como cierto. · Telemundo
 

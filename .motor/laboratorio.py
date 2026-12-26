@@ -17,6 +17,7 @@ Uso:
 """
 import datetime, hashlib, json, os, re, sys, urllib.request
 import puntaje   # .motor/puntaje.py: la fórmula del puntaje
+import ecuador   # .motor/ecuador.py: 2 de los 3 videos del día son de Ecuador (cupos, categorías y registro)
 try: sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # la consola de Windows no siempre es UTF-8
 except Exception: pass
 
@@ -74,6 +75,8 @@ def funciones():
         except Exception: e = {}
         try: c = campos(open(os.path.join(d, 'que-se-hizo.txt'), encoding='utf8').read())
         except Exception: c = {}
+        e['nicho'] = e.get('nicho') or 'mundo'                            # los de antes del 29/12/2026 no lo traen
+        e['categoria_ec'] = e.get('categoria_ec') or 'no es de Ecuador'
         m = re.match(r'([\d.]+)', c.get('Duración (s)', ''))
         if m: e['duracion'] = balde_duracion(float(m.group(1)))          # la real manda
         m = re.match(r'(\d{4}-\d\d-\d\d) (\d\d):(\d\d)', c.get('Hora programada', ''))
@@ -237,6 +240,7 @@ def main():
     if pl['hoy']: o.append('  Ya se prueba hoy en otros videos: ' + '; '.join(f"{f['nombre']}: {', '.join(f['e'].get('pruebas', []) or ['—'])}" for f in pl['hoy']))
     o += ['  Si la historia no deja hacer una prueba (p. ej. no hay clip para «audio real»), cámbiala por la siguiente menos probada del mismo grupo y anótalo.', '']
 
+    o += ['## Nicho de este video (JIS: 2 de 3 son de Ecuador; no cambia ninguna palanca de arriba)'] + ecuador.informe(HOY.isoformat(), k_video) + ['']
     o += ['## Hora de subida de hoy (3 franjas distintas, rotan para medir)']
     for i, fr in enumerate(franjas, 1):
         ya = next((f['nombre'] for f in hoy_ya if f['e'].get('franja') == fr), None)
@@ -282,6 +286,10 @@ def main():
         e['modo'] = pl['modo']
         e['dia'] = HOY.isoformat()   # el día en que sale (así los videos hechos con adelanto cuentan en su día)
         e['pruebas'] = probadas
+        if not e.get('nicho'):   # si ya se llenó a mano (p. ej. una noticia fuerte), se respeta
+            e['nicho'], cat = ecuador.reparto(HOY.isoformat(), k_video)
+            e['categoria_ec'] = ecuador.CATS[cat] if cat else 'no es de Ecuador'
+            if cat: e['region'] = 'latinoamérica'
         e['franja'] = e.get('franja') or franjas[min(k_video, len(franjas)) - 1]
         e['hora_sugerida'] = HORA_FRANJA[e['franja']]
         json.dump(e, open(p, 'w', encoding='utf8'), ensure_ascii=False, indent=1)

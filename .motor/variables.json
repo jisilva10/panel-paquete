@@ -11,6 +11,8 @@
   "epoca":           {"grupo": "H", "nombre": "Época", "opciones": ["esta semana", "últimos 10 años", "siglo XX", "antes de 1900", "2000-2015"]},
   "region":          {"grupo": "H", "nombre": "Dónde pasó", "opciones": ["latinoamérica", "EE. UU.", "Europa", "Asia", "África/Oceanía"]},
   "tono":            {"grupo": "H", "nombre": "Tono", "opciones": ["chistoso", "serio con respeto", "indignante", "suspenso", "tierno"]},
+  "nicho":           {"grupo": "H", "nombre": "Nicho", "auto": "lo reparte ecuador.py: desde el 29/12/2026, 2 de los 3 videos del día son de Ecuador", "opciones": ["mundo", "ecuador"]},
+  "categoria_ec":    {"grupo": "H", "nombre": "Categoría de Ecuador", "auto": "la rota ecuador.py", "opciones": ["no es de Ecuador", "noticias actuales", "comidas", "leyendas y misterios", "marcas y tiendas", "fiestas y costumbres", "política con historia", "personas", "lugares", "jerga y curiosidades", "historia", "cosas antiguas"]},
   "gancho":          {"grupo": "A", "nombre": "Tipo de gancho", "opciones": ["dato imposible", "pregunta", "en medio del lío", "frase del protagonista", "tú (segunda persona)", "cifra gigante", "final primero", "contradicción"]},
   "primera_palabra": {"grupo": "A", "nombre": "Primera palabra", "opciones": ["año o número", "este/esta", "el/la + cosa", "nombre propio", "verbo", "pregunta", "tú"]},
   "desarrollo":      {"grupo": "A", "nombre": "Cómo se desarrolla", "opciones": ["cronológico", "final primero y vuelta atrás", "lista de 3", "misterio que se revela al final", "cuenta regresiva", "dos versiones (lo que creían vs. lo que pasó)"]},

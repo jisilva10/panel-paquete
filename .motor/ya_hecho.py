@@ -5,7 +5,7 @@ Uso (desde la carpeta Titeres):
   python .motor\\ya_hecho.py --lista               → todos los videos hechos: tema, gancho y cierre
 
 Mira: 2 Funciones/*/ (guion, que-se-hizo, texto, etiquetas), 3 Publicado/registro.csv y notas.md,
-y lo tachado (~~ ~~) en 1 Historias/banco.md. Sin tildes ni mayúsculas.
+lo tachado (~~ ~~) en 1 Historias/banco.md y lo usado ([x]) en 1 Historias/ecuador.md. Sin tildes ni mayúsculas.
 Regla: si sale «YA SE HIZO», no se repite esa historia ni ese protagonista; los ganchos y cierres de --lista
 no se copian literal (se aprende la forma, no se repite la frase).
 """
@@ -49,6 +49,9 @@ def fuentes():
     tachado = '\n'.join(m for m in re.findall(r'~~(.+?)~~', banco))
     if tachado:
         yield '1 Historias/banco.md (tachado = ya salió)', tachado
+    usados = '\n'.join(l for l in leer(os.path.join(RAIZ, '1 Historias', 'ecuador.md')).splitlines() if l.startswith('- [x]'))
+    if usados:
+        yield '1 Historias/ecuador.md (usado)', usados
 
 
 def buscar(palabras):

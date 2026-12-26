@@ -47,6 +47,19 @@ Las pruebas de cada video (gancho, música, etc.) NO van aquí: van en `etiqueta
 
 ---
 
+## Prueba de contenido · Nicho Ecuador (pedida por JIS, 26/12/2026) · EN MEDICIÓN
+
+No es una mejora del flujo: corre a la vez que la mejora 2 y que la prueba de ganchos del 01/01.
+**Qué se cambió**: desde los videos del 29/12/2026, 2 de los 3 del día son de Ecuador, con las categorías rotando (`.motor/ecuador.py`, `1 Historias/ecuador.md`). El tercero sigue como siempre y su cupo rota entre 1, 2 y 3.
+**Cómo se mide**: `python .motor\ecuador.py --medir --guardar` → `3 Publicado/ecuador.md`. Medianas de vistas por red y % visto (Instagram, la única red que lo entrega), Ecuador contra lo demás **en las mismas fechas**, con 48 h. Hacen falta 12 de Ecuador y 6 de lo demás; diferencia de 20 % o más = gana; menos = parejo.
+**Referencia de antes** (26/12; otras fechas, solo orientación): Ecuador 3 videos, Instagram 1.382 y 39,8 % visto; lo demás 86 videos, 1.270 y 37,8 %.
+**Con la prueba de ganchos**: el nicho no cambia ninguna palanca. Cada gancho se usa en los dos nichos y se leen por separado (tabla «Por gancho y nicho»); si un gancho cayó solo en un nicho, no se concluye nada de él.
+**Con la mejora 2**: desde el 29/12 cambió también el nicho; para medirla, mirar aparte los videos `nicho=mundo`.
+**Se revisa**: el **19/01/2027**, y se le cuenta a JIS para que decida si sigue. Resultado: _(pendiente)_
+**Ojo**: con el almacén bloqueado los videos no salen y no hay nada que medir; la fecha se corre.
+
+---
+
 ## Arreglo técnico · El almacén de videos ya no se llena ni se gasta (14/12/2026) · HECHO (no es prueba de contenido)
 
 **Qué pasaba**: Vercel avisó el 13/12 que se usó el **75 % de la transferencia gratis de Vercel Blob** (10 GB al mes). Blob cobra lo que se **descarga**, y cada video se descarga entero una vez por red: Instagram (lo baja Meta), TikTok y YouTube (los baja el panel por trozos y los reenvía). Con 3 videos al día de ~25 MB (el render sale a ~6 Mbps) son ~225 MB diarios, ~7 GB al mes, más cada vez que alguien abre el video en el panel. Además los videos casi nunca se borraban: la limpieza esperaba a que TikTok dijera «publicado», y como JIS publica desde borradores (o no publica), se quedaban para siempre (había 11 videos, 284 MB).
