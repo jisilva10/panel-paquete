@@ -31,7 +31,7 @@ function pintar(t) {
   const ki = eBack(pr(t, S[2] + 0.35, S[2] + 0.95)); E.idea.setAttribute("transform", `translate(838 768) scale(${Math.max(0.001, ki).toFixed(3)}) translate(-838 -768)`); op(E.idea, ki > 0.01 && t < S[3] + 0.1 ? 1 : 0);
   { const k = pr(t, M.falso - 0.35, M.falso - 0.15); E.falso.setAttribute("transform", `translate(880 712) rotate(-13) scale(${(2 - eOut(k)).toFixed(3)})`); op(E.falso, k); }
   // el estudio
-  op(E.estudio, t < S[4] + 0.2 ? 1 : 0); op(E.mesa3, t >= S[4] + 0.2 && t < S[10] + 1 ? 1 : 0); op(E.butS, enFoto ? 1 : 0); meneo(t, E.butP, 236, 958, 0, 1);
+  op(E.estudio, t < S[4] + 0.2 ? 1 : 0); op(E.res3, t < S[8] - 0.4 ? 1 : 0); op(E.mesa3, t >= S[4] + 0.2 && t < S[10] + 1 ? 1 : 0); op(E.butS, enFoto ? 1 : 0); meneo(t, E.butP, 236, 958, 0, 1);
   { const k = eOut(pr(t, M.espuma - 0.15, M.espuma + 0.25)); tr(E.lata, lerp(700, 586, k), 880, (1 - k) * 20); op(E.lata, k > 0 ? 1 : 0); }
   const flip = (a, b, t0, t1, t2) => { op(a, ver(t, t0, t1 + 0.1, 0.12)); op(b, ver(t, t1, t2, 0.12)); };
   flip(E.t1, E.t2, S[3] + 0.1, M.espuma, S[4] + 0.1); flip(E.t3, E.t4, M.esto - 0.6, M.propio, S[4] + 0.1);
@@ -41,7 +41,7 @@ function pintar(t) {
   op(E.confeti, t > M.uno && t < S[8] + 0.6 ? 1 : 0); if (t > M.uno) cls("cf").forEach((c, i) => { const a = i * 2.4, q = t - M.uno, v = 260 + (i * 53) % 260; c.setAttribute("transform", `translate(${f1(SX + Math.cos(a) * v * eOut(pr(q, 0, 1.2)))} ${f1(TOPE - 120 + Math.sin(a) * v * 0.8 * eOut(pr(q, 0, 1.2)) - 90 + q * q * 60)}) rotate(${f1(q * 200 + i * 40)})`); });
   // amigos y reseñas
   op(E.amigos, t > S[3] && t < S[8] ? 1 : 0); E.ag.forEach((g, i) => { meneo(t, g, 1372 + i * 76, 1000, i * 1.4); parpadea(t, "am" + i, i); mira("am" + i, 0, 3); });
-  E.rs.forEach((g, i) => { const a = S[5] - 0.2 + i * 0.36, k = pr(t, a, a + 1.0), x0 = 1372 + (i % 3) * 76, ty = liftY(Math.min(t, a + 1)) - 60; op(g, k > 0 && k < 1 ? Math.min(1, k * 6) : 0); tr(g, lerp(x0, SX, eIO(k)), lerp(880, ty, eIO(k)) - Math.sin(k * Math.PI) * 90, Math.sin(i * 3) * 10, 0.85 + 0.3 * Math.sin(k * Math.PI)); });
+  E.rs.forEach((g, i) => { const a = S[5] - 0.2 + i * 0.36, k = pr(t, a, a + 1.0), x0 = 1372 + (i % 3) * 76, ty = liftY(Math.min(t, a + 1)) - 60; op(g, k > 0 && k < 1 ? Math.min(1, k * 6) : 0); tr(g, lerp(x0, SX, eIO(k)), lerp(822, ty, eIO(k)) - Math.sin(k * Math.PI) * 60, Math.sin(i * 3) * 10, 0.85 + 0.3 * Math.sin(k * Math.PI)); });
   // teléfono
   E.ll.forEach((g, i) => { const a = S[6] - 0.2 + i * 0.28; const k = eBack(pr(t, a, a + 0.25)); op(g, (k > 0 ? 1 : 0) * (1 - pr(t, S[7], S[7] + 0.4))); tr(g, Math.sin(t * 24 + i) * 0.9, 0); });
   { const k = eBack(pr(t, M.siempre - 0.35, M.siempre + 0.05)); tr(E.lleno, 800, 700 - (1 - k) * 40, Math.sin(t * 3) * 2); op(E.lleno, k > 0 && t < S[8] - 0.4 ? 1 : 0); }
@@ -55,7 +55,7 @@ function pintar(t) {
   E.ru.forEach((g, i) => { const a = S[10] + 0.1 + i * 0.35; op(g, t > a && t < S[11] - 0.1 ? 1 : 0); tr(g, Math.sin(t * 3 + i) * 5, -((t - a) * 26) % 46); });
   op(E.clienta, t > S[10] + 1 ? 1 : 0); tr(E.clp, 440, 1000, Math.sin(t * 2.4) * 2.4); parpadea(t, "cl", 0.4); mira("cl", 2.4, 0); tr(E.bC, 556, 1000, Math.sin(t * 1.5) * 1); { const k = eBack(pr(t, M.clienta + 0.1, M.clienta + 0.45)); E.globo.setAttribute("transform", `translate(440 800) scale(${Math.max(0.001, k).toFixed(3)}) translate(-440 -800)`); op(E.globo, k > 0 ? 1 : 0); }
   // cinco estrellas de cartón: se caen de a una
-  op(E.cinco, pr(t, S[12] + 0.2, S[12] + 0.5)); E.es.forEach((g, i) => { const a = M.cinco + 0.25 + [2, 0, 3, 1][i % 4] * 0.22 + (i === 4 ? 0.75 : 0), k = pr(t, a, a + 0.8); tr(g, 716 + i * 42, 738 + (i % 2) * -6 + k * k * 190, Math.sin(t * 2 + i) * 6 + k * 160); });
+  op(E.cinco, pr(t, S[12] - 0.6, S[12] - 0.5)); E.es.forEach((g, i) => { const a = M.cinco + 0.3 + [2, 0, 3, 1, 4][i] * 0.2, k = pr(t, a, a + 0.6); tr(g, 716 + i * 42, 738 + (i % 2) * -6 + k * k * 190, Math.sin(t * 2 + i) * 6 + k * 160); });
   cls("mo-cl").forEach((m) => m.setAttribute("transform", `translate(0 ${f1(-98 * (1 - (0.8 + 0.4 * Math.abs(Math.sin(t * 8)))))}) scale(1 ${(0.8 + 0.4 * Math.abs(Math.sin(t * 8))).toFixed(2)})`));
   E.gallina.setAttribute("transform", `translate(${f1(Math.sin(t * 1.3) * 6)} ${f1(-Math.abs(Math.sin(t * 5)) * 2)})`);
   E.notas.forEach((c, i) => { const [a, b] = M.notas[i]; op(c, pr(t, a, a + 0.35) * (1 - pr(t, b - 0.3, b))); });

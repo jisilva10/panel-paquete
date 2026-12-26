@@ -4,7 +4,7 @@
 # Datos con cuidado: esa noche no cobró (dijo que lo estaban grabando) y varias mesas eran actores. «Seis meses» = desde la ficha aprobada (en el documental dice siete desde que empezó). Nadie real habla: solo el narrador.
 # Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
 NARRADOR [asombro]: ¿El mejor restaurante de Londres? Un *cobertizo*... que nunca había servido un plato.
-NARRADOR [confidencial]: Ahí vive Oobah Butler. Escribía reseñas falsas, a diez *libras* cada una.
+NARRADOR [confidencial]: Ahí vive Oobah Butler. Escribía reseñas falsas, a diez *libras*.
 NARRADOR [misterio]: Y un día se pregunta... ¿y si el *restaurante* también es falso?
 NARRADOR [burla]: Saca fotos deliciosas. Pero la crema es espuma de *afeitar*... y esto, su propio *pie*.
 NARRADOR [tension]: Arranca último en TripAdvisor... puesto dieciocho mil ciento cuarenta y *nueve*.
@@ -14,5 +14,5 @@ NARRADOR [asombro]: Mientras más dice que no, más llaman. Y en seis meses... e
 NARRADOR [tension]: Ya solo queda una locura. *Abrirlo*.
 NARRADOR [confidencial]: Una noche recibe clientes con los ojos vendados... y les da comida de microondas, de una *libra*.
 NARRADOR [burla]: Un DJ pone ruido de restaurante... para que nadie oiga el *microondas*.
-NARRADOR [cierre]: ¿Lo descubrieron? Al irse, una clienta preguntó si ahora era más fácil *reservar*.
-NARRADOR [burla]: Síguenos... y desconfía de las cinco *estrellas*.
+NARRADOR [cierre]: ¿Lo descubrieron? Una clienta preguntó si ahora era más fácil *reservar*.
+NARRADOR [burla]: *Síguenos*.

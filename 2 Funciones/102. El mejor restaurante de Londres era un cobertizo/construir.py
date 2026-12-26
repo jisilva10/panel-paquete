@@ -35,7 +35,7 @@ voz = f'voz-{MOTOR}.wav'
 if not os.path.exists(voz):
     if MOTOR != 'ejemplo': raise SystemExit(f'falta {voz}')
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', str(dura), voz], check=True)
-CALLA = (W('meses') + .45, W('uno') - .02)   # silencio antes del giro
+CALLA = (W('meses') + .4, W('uno') - .02)   # silencio antes del giro
 ins = ['-i', voz, '-stream_loop', '-1', '-i', MUS]
 f = ['[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,asplit=2[voz][llave]',
      f'[1:a]aresample=48000,atrim=0:{dura},asetpts=N/SR/TB,volume=0.20,volume=0:enable=gte(t\\,{CALLA[0]})*lte(t\\,{CALLA[1]}),afade=t=out:st={dura-2}:d=2[m0]',

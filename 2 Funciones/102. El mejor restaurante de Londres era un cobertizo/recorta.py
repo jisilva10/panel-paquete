@@ -30,7 +30,7 @@ for l in T['lineas']:
 T['lineas']=[l for l in T['lineas'] if l['palabras']]
 fps=T['fps'];hop=sr//fps;N=int(len(y)/sr*fps)+1
 rm=np.array([np.sqrt((y[i*hop:(i+1)*hop]**2).mean()) if i*hop<len(y) else 0 for i in range(N)]);T['boca']=[round(float(v),2) for v in np.clip(rm/np.percentile(rm[rm>.01],90),0,1)]
-T['dura']=round(len(y)/sr+.7,3)
+T['dura']=round(len(y)/sr+.95,3)
 with wave.open('voz-qwen.wav','wb') as o: o.setnchannels(1);o.setsampwidth(2);o.setframerate(sr);o.writeframes((y*32767).astype(np.int16).tobytes())
 json.dump(T,open('tiempos-qwen.json','w',encoding='utf8'),ensure_ascii=False)
 print('dura',T['dura'],'cortes',len(cor));[print(l['ini'],l['fin'],' '.join(f"{p['p']}@{p['a']}" for p in l['palabras'])) for l in T['lineas']]

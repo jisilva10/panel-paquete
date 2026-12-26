@@ -138,7 +138,7 @@ function build() {
   h += mesa(-136, 1000, 118) + mesa(167, 1000, 118) + vela(-136, 926) + vela(167, 926);
   h += `<g id="comida" opacity="0">${[-168, -106, 136, 198].map((x) => plato(x, 928, 21, `<path d="M-13 -2Q-8 -13 0 -12Q9 -13 13 -2Z" fill="#e2a63c" stroke="${INK}" stroke-width="1"/><path d="M-2 -12q-5 -8 1 -9q6 1 1 9Z" fill="#5f8a45"/>`)).join("")}</g>`;
   h += `<g id="vacias" opacity="0">${[[-136, 878], [167, 878]].map(([x, y]) => `<g transform="translate(${x} ${y}) rotate(-4)"><rect x="-56" y="-19" width="112" height="36" rx="4" fill="#fbf7ee" stroke="${INK}" stroke-width="1.8"/>${txt(0, 8, 21, "RESERVADA", "#b23a2a", "Lilita")}</g>`).join("")}</g>`;
-  h += `<g id="mesa3" opacity="0">${silla(366, 1000, 1)}${silla(546, 1000, -1)}${mesa(456, 1000, 118)}${vela(456, 926)}<g transform="translate(456 878) rotate(3)"><rect x="-56" y="-19" width="112" height="36" rx="4" fill="#fbf7ee" stroke="${INK}" stroke-width="1.8"/>${txt(0, 8, 21, "RESERVADA", "#b23a2a", "Lilita")}</g></g>`;
+  h += `<g id="mesa3" opacity="0">${silla(366, 1000, 1)}${silla(546, 1000, -1)}${mesa(456, 1000, 118)}${vela(456, 926)}<g id="res3" transform="translate(456 878) rotate(3)"><rect x="-56" y="-19" width="112" height="36" rx="4" fill="#fbf7ee" stroke="${INK}" stroke-width="1.8"/>${txt(0, 8, 21, "RESERVADA", "#b23a2a", "Lilita")}</g></g>`;
   // el foto-estudio: espuma y pie
   h += `<g id="estudio"><path d="M318 884H590V896H318Z M334 896l-8 104h9l10 -104Z M574 896l8 104h-9l-10 -104Z" fill="#8a5f3c" stroke="${INK}" stroke-width="1.8"/>`;
   h += plato(530, 880, 44, `<path d="M-24 -3Q-31 -14 -17 -16Q-16 -28 -2 -24Q3 -36 13 -26Q27 -26 22 -13Q31 -5 22 -2Q0 4 -24 -3Z" fill="#fffefa" stroke="${INK}" stroke-width="1.4"/><path d="M-14 -11Q-4 -20 4 -11M2 -20Q10 -26 14 -17" fill="none" stroke="#b9c3c4" stroke-width="1.8"/><path d="M-3 -26q-8 -9 1 -12q9 3 2 12Z M6 -28q3 -10 10 -5q0 7 -8 8Z" fill="#5f8a45" stroke="${INK}" stroke-width=".9"/><circle cx="-27" cy="0" r="3" fill="#c0302a"/><circle cx="29" cy="1" r="2.6" fill="#c0302a"/><circle cx="33" cy="-2" r="2" fill="#c0302a"/>`);
@@ -175,7 +175,7 @@ function build() {
 // ================= 2. LOS MOMENTOS =================
 const M = {};
 function momentos() {
-  Object.assign(M, { cob: W("cobertizo", 1), nunca: W("nunca"), butler: W("butler"), libras: W("libras"), rest: W("restaurante", 2), falso: W("falso"), espuma: W("espuma"), esto: W("esto"), propio: W("propio"), puesto: W("puesto"), sube: W("cobertizo", 2), siempre: W("siempre"), lleno: W("lleno"), seis: W("seis"), uno: W("uno"), abrir: W("abrirlo"), da: W("da"), ruido: W("ruido"), oiga: W("oiga"), clienta: W("clienta"), facil: W("facil"), cinco: W("cinco"), locura: W("locura") });
+  Object.assign(M, { cob: W("cobertizo", 1), nunca: W("nunca"), butler: W("butler"), libras: W("libras"), rest: W("restaurante", 2), falso: W("falso"), espuma: W("espuma"), esto: W("esto"), propio: W("propio") - 0.4, puesto: W("puesto"), sube: W("cobertizo", 2), siempre: W("siempre"), lleno: W("lleno"), seis: W("seis"), uno: W("uno"), abrir: W("abrirlo"), da: W("da"), ruido: W("ruido"), oiga: W("oiga"), clienta: W("clienta"), facil: W("facil"), cinco: S[12] + 0.1, locura: W("locura") });
   M.notas = [[M.puesto - 0.2, S[5] - 0.5]];
 }
 const tramo = (t, ps) => { if (t <= ps[0][0]) return ps[0][1]; for (let i = 1; i < ps.length; i++) if (t < ps[i][0]) { const [a, u, ] = ps[i - 1], [b, v] = ps[i]; return lerp(u, v, eIO(pr(t, a, b))); } return ps[ps.length - 1][1]; };
@@ -201,5 +201,5 @@ const CAMS = [
   (t) => L3([filaX(t) - 90, 880, 430], [1130, 860, 370], eIO(pr(t, M.da - 0.2, M.da + 0.95))),
   (t) => L3([1436, 868, 260], [1262, 850, 560], eIO(pr(t, M.ruido + 0.2, M.oiga))),
   (t) => L3([10, 870, 640], [470, 826, 290], eIO(pr(t, M.clienta - 1.0, M.clienta + 0.15))),
-  (t) => L3([950, 760, 860], [802, 828, 215], eIO(pr(t, S[12] + 0.35, M.cinco - 0.1))),
+  (t) => L3([802, 836, 250], [802, 828, 200], eIO(pr(t, S[12], FIN))),
 ];
