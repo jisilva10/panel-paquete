@@ -1,0 +1,95 @@
+QUÉ SE HIZO · 100. La torre que un viento podía tumbar
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 100
+Título: La torre que un viento podía tumbar
+Nombre en el panel: 100. La torre que un viento podía tumbar
+Creado: 2026-12-26 (tarea 2 de la PC, arrancó a las 12:21 con las otras dos; el laboratorio le dio DIA 2026-12-28 VIDEO 1)
+Hora programada: SIN PROGRAMAR (almacén suspendido) · prevista 2026-12-28 15:36 (lunes, Ecuador), franja tarde
+Duración (s): 59.9
+Tipo: error de millones
+Tema en una frase: El Citicorp Center de Nueva York (59 pisos sobre cuatro patas al medio de cada lado) se estrena en 1977; en 1978 su ingeniero, William LeMessurier, descubre que las uniones que pidió soldadas llevan pernos y que una tormenta con apagón podría tumbarlo (1 posibilidad en 16 cada año); lo refuerzan de noche y sin avisar, se acerca el huracán Ella y se desvía, hay huelga de diarios y nadie lo sabe hasta 1995; décadas después el NIST rehace las cuentas y dice que el refuerzo quizás no hacía falta.
+Por qué debería enganchar: una frase real de alguien que sabe algo terrible que nadie más sabe, y un rascacielos lleno de gente que se puede caer.
+Fuentes: 1) Wikipedia «Citicorp Center engineering crisis»  2) The New Yorker, Joe Morgenstern, «The Fifty-Nine-Story Crisis» (29/05/1995). Apoyo: NIST, «Blown Away: Revisiting a Famous Engineering Case».
+Datos con cuidado: ver el encabezado del guion (pernos = tornillos; el estudiante no se nombra; «quizás»; nada de lo que él pensó sobre su vida).
+
+== TEXTO ==
+Primera palabra: Tenía (verbo; la base pedía pregunta, pero el gancho es la frase real)
+Gancho (primera frase, literal): «Tenía información que nadie más en el mundo tenía.»
+Tipo de gancho: frase del protagonista (PRUEBA) · original: «I had information that nobody else in the world had» (LeMessurier, The New Yorker)
+Estructura: la frase, él en su oficina de noche (0-2,8) · el ingeniero real por la ventana y la torre que se mece (3-7,9) · de 59 pisos a las patas y la vista desde abajo (8,2-12,5) · obra maestra / el estudiante y el viento (12,7-18,2) · las cuentas / los tornillos (18,4-24,9) · tormenta, apagón, se cae, 1 de 16 (25,1-31,1) · no avisan, «obras de rutina» (31,3-35,4) · de día oficinas, de noche soldadores (35,7-40,1) · la mitad y el huracán (40,3-43,3) · plan de evacuación, se desvía (43,5-47,4) · huelga y 17 años (47,7-52,8) · otros ingenieros, quizás ni hacía falta (53-58,7) · vuelve a la oficina (58,8-59,9)
+Desarrollo (cómo se cuenta): dos versiones (creían que era una obra maestra / llevaba tornillos y se podía caer)
+Giros (cuántos y cuáles): 3 o más · los tornillos · no avisan a nadie · el huracán se desvía · quizás ni hacía falta
+Narrador en: tercera persona (el gancho es la frase de él, dicha por el narrador)
+Personajes que hablan: solo narrador
+Cierre (estilo): ironía
+Frase de cierre (literal): «Décadas después, otros ingenieros rehacen las cuentas... y quizás ni hacía falta.»
+Palabras totales: 134
+Emociones usadas en la voz: misterio, confidencial, asombro, misterio, tension, alarma, indignado, confidencial, tension, alarma, asombro, cierre
+Ritmo de la voz: se grabó en dramatico, pero las pausas se recortaron a 0,34 s como máximo (0,55 antes del giro): cuenta como «medio»
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): Nueva York en corte, del metro al cielo: la torre abierta con 50 pisos y 9 de patas (59), sus ocho V de acero, el contrapeso de 400 t en el techo y dos salas grandes (oficina y unión de tornillos); a la izquierda, un edificio de ladrillo con el cuarto del estudiante, la oficina del ingeniero y la ventana del video; a la derecha, la sala del plan secreto y el laboratorio de décadas después; abajo, puesto de diarios, taxi, la hoja «vista desde abajo» y el metro.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar; 35 paradas; sale 0,75 s antes de cada frase
+Personajes dibujados (y a quién se parecen): William LeMessurier (calvo, pelo gris a los lados, barba corta, lentes, traje y corbata roja, como en su charla), estudiante, tres oficinistas, dos soldadores, policía y coordinadora, vendedor de diarios, dos ingenieros, cuatro peatones. De frente, con dos ojos que parpadean.
+Fotos reales (cuántas, de dónde, en qué segundo): ninguna
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · LeMessurier en su charla, National Academy of Engineering (YouTube um-7IlAdAtg, min 10:04), ~2 s (3-5 s), por la ventana al subir la persiana
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, y=1600
+Música (cuál y a qué volumen): suspenso, 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (la ventana), golpe seco (tornillos), cartón (cae), metal (soldadores), viento (viene), papel (dura)
+Audio original de los clips: no
+Silencios: sí, la música calla 0,55 s antes de «llevan tornillos»
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado y de arriba abajo; una parada cada ~1,7 s (PRUEBA)
+El primer segundo (qué se ve y qué se mueve): la cara del ingeniero de noche en su oficina, la cámara se aleja
+Letreros: contador de pisos (59 a la calle), calendario que corre (1978 → 1995 → 2019), 1 de 16
+Portada (escena y titular): la torre y su silueta roja cayéndose (27,9 s; recortada más cerca y un poco más clara) · «¿Y SI SOPLA» / «VIENTO FUERTE?» (solo pregunta, PRUEBA)
+Texto de la publicación: cifra (59 pisos, 4 patas, 17 años)
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: nuevo · Pruebas: portada_titular, gancho, cortes
+Historia: Tema: error de millones · Época: siglo XX · Dónde pasó: EE. UU. · Tono: suspenso
+Texto: ★ Tipo de gancho: frase del protagonista · Primera palabra: verbo · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: no
+Edición y sonido: Transición: viaje de lado · ★ Cada cuánto cambia la imagen: rápido (1-2 s) · Cámara: siempre en movimiento · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · ★ Titular de portada: solo pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: nuevo
+Lo que se repitió de los ganadores (y de cuál): el peligro escondido debajo de algo tranquilo y las dos versiones (088), el inventor y su error (009), contador que corre y cierre con ironía (071)
+Lo nuevo que se probó en este video:
+- Tipo de gancho: contradicción → frase del protagonista · solo 2 usos antes; aquí la frase real es un secreto
+- Cada cuánto cambia la imagen: tranquilo (4-5 s) → rápido (1-2 s) · dentro de cada frase la cámara salta a 2 o 3 detalles, sin cortar
+- Titular de portada: afirmación + pregunta → solo pregunta
+- Además (idea nueva): el mismo dibujo pasa de día a noche con la voz, y el final vuelve al primer cuadro
+Hipótesis (qué espero que pase): más retención por la cámara rápida y el secreto; si baja contra 088 y 099, el corte pide paradas tranquilas
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 100. La torre que un viento podía tumbar · Citicorp Center, Nueva York (EE. UU.), 1978
+# Fuentes: 1) Wikipedia (inglés), «Citicorp Center engineering crisis» (consultada 26/12/2026): 59 pisos sobre cuatro patas al centro de cada lado; uniones pensadas soldadas y hechas con pernos; con el amortiguador apagado (corte de luz), un viento capaz de tumbarla tenía 1 posibilidad en 16 cada año (1 en 55 con el amortiguador andando); arreglo de noche desde agosto de 1978; el huracán Ella se desvía al mar; se supo en 1995.
+# 2) The New Yorker, Joe Morgenstern, «The Fifty-Nine-Story Crisis» (29/05/1995): la frase del gancho es de LeMessurier («I had information that nobody else in the world had»); soldadores de 8 p. m. a 4 a. m.; plan de evacuación con policía y Cruz Roja; los grandes diarios en huelga.
+# Apoyo: NIST, Dat Duthinh, «Blown Away: Revisiting a Famous Engineering Case»: el viento de esquina no era el peor; el refuerzo habría sido innecesario si la torre estaba bien hecha para el viento de frente, y pide volver a revisarlo. Por eso «quizás».
+# Datos con cuidado: «tornillos» = pernos. Con la prensa hablaron de un refuerzo por datos nuevos del viento: por eso «dicen que es rutina». Qué estudiante preguntó está discutido (Diane Hartley o Lee DeCarolis): no se nombra a nadie. No se cuenta lo que él pensó sobre su vida. Año 1978 y 1995 en los calendarios del dibujo.
+# Nueva York y 1978 van escritos en el dibujo. Se grabó también «Síguenos... y revisa tus tornillos» y se quitó por el largo.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Tenía información que *nadie* más en el mundo tenía.
+NARRADOR [confidencial]: Lo dijo el ingeniero de esta torre. Y lo que sabía... es que se podía *caer*.
+NARRADOR [asombro]: Cincuenta y nueve pisos sobre cuatro patas... y ninguna en la *esquina*.
+NARRADOR [misterio]: Creían que era una obra maestra... hasta que un estudiante pregunta por el *viento*.
+NARRADOR [tension]: Él rehace las cuentas. Y las uniones, que pidió soldadas... llevan *tornillos*.
+NARRADOR [alarma]: Una tormenta y un apagón... y se cae. Una posibilidad en dieciséis, cada *año*.
+NARRADOR [indignado]: ¿Avisan a la gente? *No*. Dicen que es rutina.
+NARRADOR [confidencial]: De día, oficinas llenas. De noche, soldadores en *secreto*.
+NARRADOR [tension]: Van por la mitad... y viene un *huracán*.
+NARRADOR [alarma]: Preparan evacuar el barrio. Y el huracán... se *desvía*.
+NARRADOR [asombro]: Los diarios están en *huelga*. El secreto dura diecisiete años.
+NARRADOR [cierre]: Décadas después, otros ingenieros rehacen las cuentas... y quizás ni hacía *falta*.
+
+== CÓMO SE ARMÓ ==
+1. K=1: esta sesión eligió las 3 del 28/12 en hoy.md. 2. La voz (13 frases) dio 70,7 s: se cortaron «Nueva York.», la última frase («Síguenos... y revisa tus tornillos») y las pausas largas; por eso el llamado va en «no». 3. voces.py dejó tiempos-qwen.json en cp1252 y hubo que pasarlo a UTF-8. 4. Mundo nuevo sobre la plantilla «corte»; la lista CAMS lleva [segundo de llegada, lo que tarda, x, y, ancho] y cada viaje parte de donde esté la cámara: así caben varias paradas por frase sin saltos. 5. Se arregló en las muestras: lentes y ojos muy gruesos, pelo largo que parecía barba, el brazo de acero que se salía de la sala, la hoja 1 de 16 tapada por el subtítulo, el huracán que se iba antes de «desvía», «MAESTRA» que se salía de la medalla, y un letrero que decía PRINCETON (se salía y daba por cierto quién fue el estudiante).

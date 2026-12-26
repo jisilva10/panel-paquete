@@ -1,0 +1,19 @@
+# 100. La torre que un viento podía tumbar · Citicorp Center, Nueva York (EE. UU.), 1978
+# Fuentes: 1) Wikipedia (inglés), «Citicorp Center engineering crisis» (consultada 26/12/2026): 59 pisos sobre cuatro patas al centro de cada lado; uniones pensadas soldadas y hechas con pernos; con el amortiguador apagado (corte de luz), un viento capaz de tumbarla tenía 1 posibilidad en 16 cada año (1 en 55 con el amortiguador andando); arreglo de noche desde agosto de 1978; el huracán Ella se desvía al mar; se supo en 1995.
+# 2) The New Yorker, Joe Morgenstern, «The Fifty-Nine-Story Crisis» (29/05/1995): la frase del gancho es de LeMessurier («I had information that nobody else in the world had»); soldadores de 8 p. m. a 4 a. m.; plan de evacuación con policía y Cruz Roja; los grandes diarios en huelga.
+# Apoyo: NIST, Dat Duthinh, «Blown Away: Revisiting a Famous Engineering Case»: el viento de esquina no era el peor; el refuerzo habría sido innecesario si la torre estaba bien hecha para el viento de frente, y pide volver a revisarlo. Por eso «quizás».
+# Datos con cuidado: «tornillos» = pernos. Con la prensa hablaron de un refuerzo por datos nuevos del viento: por eso «dicen que es rutina». Qué estudiante preguntó está discutido (Diane Hartley o Lee DeCarolis): no se nombra a nadie. No se cuenta lo que él pensó sobre su vida. Año 1978 y 1995 en los calendarios del dibujo.
+# Nueva York y 1978 van escritos en el dibujo. Se grabó también «Síguenos... y revisa tus tornillos» y se quitó por el largo.
+# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [misterio]: Tenía información que *nadie* más en el mundo tenía.
+NARRADOR [confidencial]: Lo dijo el ingeniero de esta torre. Y lo que sabía... es que se podía *caer*.
+NARRADOR [asombro]: Cincuenta y nueve pisos sobre cuatro patas... y ninguna en la *esquina*.
+NARRADOR [misterio]: Creían que era una obra maestra... hasta que un estudiante pregunta por el *viento*.
+NARRADOR [tension]: Él rehace las cuentas. Y las uniones, que pidió soldadas... llevan *tornillos*.
+NARRADOR [alarma]: Una tormenta y un apagón... y se cae. Una posibilidad en dieciséis, cada *año*.
+NARRADOR [indignado]: ¿Avisan a la gente? *No*. Dicen que es rutina.
+NARRADOR [confidencial]: De día, oficinas llenas. De noche, soldadores en *secreto*.
+NARRADOR [tension]: Van por la mitad... y viene un *huracán*.
+NARRADOR [alarma]: Preparan evacuar el barrio. Y el huracán... se *desvía*.
+NARRADOR [asombro]: Los diarios están en *huelga*. El secreto dura diecisiete años.
+NARRADOR [cierre]: Décadas después, otros ingenieros rehacen las cuentas... y quizás ni hacía *falta*.

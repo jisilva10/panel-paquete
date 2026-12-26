@@ -4,7 +4,7 @@ Las 3 historias del día, de 3 temas distintos (error de millones · golpe/estaf
 La armó la tarea 2 el 26/12 a las 12:40 (la PC despertó tarde y las tres tareas arrancaron juntas; el laboratorio le dio DIA 2026-12-28 VIDEO 1). Franjas del laboratorio: video 1 tarde (~15:30), video 2 noche tarde (~21:45), video 3 noche (~19:00).
 Candidatas miradas: el rascacielos Citicorp (1978), The Shed at Dulwich (2017), los 33 mineros de Chile (2010), el engaño de la Luna de 1835, la mujer que dejó sin internet a Armenia (2011), el submarino U-1206, los túneles inundados de Chicago (1992), José Salvador Alvarenga (438 días en el mar: muy cerca del 087), tendencias del 26/12 en 6 países (casi todo fútbol inglés; Chile: fragata portuguesa y bonos; Perú: apagón): sin historia detrás.
 
-## #1 · VIDEO 1 · franja tarde (14-17, cerca de las 15:30) · El rascacielos que un viento podía tumbar, y nadie avisó · EN MARCHA (tarea 2)
+## #1 · VIDEO 1 · franja tarde (14-17, cerca de las 15:30) · El rascacielos que un viento podía tumbar, y nadie avisó · HECHO, SIN PROGRAMAR (100, prevista 15:36; almacén suspendido)
 - Tema: error de millones. Nueva York, 1978: el ingeniero William LeMessurier descubre que su torre de 59 pisos, recién estrenada, puede caerse con una tormenta; la arreglan de noche y en secreto mientras se acerca un huracán.
 - Fuentes: 1) Wikipedia «Citicorp Center engineering crisis»  2) The New Yorker, Joe Morgenstern, «The Fifty-Nine-Story Crisis» (1995) y NIST, «Blown Away». La frase «I had information that nobody else in the world had» es suya. Nada del suicidio.
 
