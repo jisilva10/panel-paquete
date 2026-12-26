@@ -108,6 +108,16 @@ export async function medios(token, cuantos = 40) {
 const METRICAS_REEL = ['views', 'reach', 'saved', 'shares', 'likes', 'comments', 'ig_reels_avg_watch_time'];
 const METRICAS_POST = ['views', 'reach', 'saved', 'shares', 'likes', 'comments'];
 
+// % de vistas que siguen a los 3 s = 100 − reels_skip_rate (solo reels; Meta la marca como estimada). null si no la da.
+export async function retencion3s(token, m) {
+  if (m.media_product_type !== 'REELS') return null;
+  try {
+    const j = await get(`/${m.id}/insights`, { metric: 'reels_skip_rate' }, token);
+    const d = j.data?.[0], v = d?.values?.[0]?.value ?? d?.total_value?.value;
+    return v == null ? null : Math.round((100 - Number(v)) * 10) / 10;
+  } catch { return null; }
+}
+
 export async function numerosDe(token, m) {
   const lista = m.media_product_type === 'REELS' ? METRICAS_REEL : METRICAS_POST;
   const fuera = {};

@@ -54,7 +54,7 @@ def informe(dia, k):
     nicho, cat = reparto(dia, k)
     if nicho == 'mundo':
         if dia < DESDE: return [f'  Ese día es anterior a la regla de Ecuador ({DESDE}): como siempre.']
-        return ['  **nicho=mundo**: es el video que sigue igual (la serie, si hay una en marcha; si no, la mejor historia de fuera de Ecuador).']
+        return ['  **nicho=mundo**: el video que no es de los 2 de Ecuador: desde el 01/01/2027, la serie «Latinoamérica increíble»; antes, la mejor historia de fuera de Ecuador.']
     ts = temas()
     o = [f'  **nicho=ecuador · categoria_ec={CATS[cat]}** ({cat})']
     ya = [t for t in ts if t['dia'] == dia and t['video'] == k]

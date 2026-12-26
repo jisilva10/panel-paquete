@@ -35,6 +35,13 @@ if (args.carpeta) {
     if (!/const CAMS\s*=/.test(s) || !/function camara\(/.test(s)) { console.error('✗ Este video no está en el formato «corte» (.motor/base/plantilla.html): rehazlo con esa plantilla antes de programar'); process.exit(1); }
   }
 }
+// La serie y la prueba de ganchos (JIS, desde el 01/01/2027): .motor/pruebas.py dice si el video cumple.
+if (args.carpeta) {
+  const raiz = path.resolve(import.meta.dirname, '..', '..');
+  const py = [path.join(raiz, '.motor', 'venv', 'Scripts', 'python.exe'), path.join(raiz, '.motor', 'venv', 'bin', 'python')].find((p) => fs.existsSync(p)) || 'python';
+  const r = spawnSync(py, [path.join(raiz, '.motor', 'pruebas.py'), '--revisar', path.resolve(args.carpeta)], { encoding: 'utf8' });
+  if (r.status !== 0) { console.error(`${r.stdout || ''}${r.stderr || ''}${r.error?.message || ''}`.trim() + '\n✗ No cumple las pruebas de enero (.motor/pruebas.py): arréglalo antes de programar'); process.exit(1); }
+}
 const enEcuador = (iso) => new Intl.DateTimeFormat('es-EC', { timeZone: 'America/Guayaquil', weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(iso));
 
 if (args.cola) {

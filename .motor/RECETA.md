@@ -16,7 +16,7 @@ La corren 3 tareas programadas en la PC con Windows, **una por video y cada una 
 - Los videos pueden quedar hechos y programados para días que vienen (una «central» los hace de uno en uno cuando sobran tokens). Por eso **cada video es para el primer día que todavía no tiene sus 3**, no siempre para hoy.
 - `python .motor\laboratorio.py --dia auto --reservar <quién>` → dice `DIA=AAAA-MM-DD VIDEO=K (reservado)` y anota ese lugar en `.motor\reservas.txt` (vale 3 h), así otra sesión que arranque a la vez no toma el mismo. Hazlo UNA sola vez por sesión, al empezar. Ese es TU día y TU número: úsalos en todo lo que sigue (`--dia DIA --video K` en cada llamada al laboratorio, `hoy.md` de ese día, la hora con esa fecha). Si la sesión ya trae día y número (la central los da), usa esos.
 - `hoy.md` es la lista **del día que se está llenando** (dice la fecha arriba): el VIDEO 1 de un día la escribe; los videos 2 y 3 la usan solo si su fecha es su DIA. Si no, eligen solos la mejor que no repita tema de su DIA.
-- `ganadores.py`, `laboratorio.py --guardar`, `ecuador.py --medir --guardar`, aprendizajes y estilo.md: una vez por día de verdad (la primera sesión del día que los encuentre sin hacer hoy).
+- `ganadores.py`, `laboratorio.py --guardar`, `ecuador.py --medir --guardar`, `pruebas.py --medir --guardar`, aprendizajes y estilo.md: una vez por día de verdad (la primera sesión del día que los encuentre sin hacer hoy).
 
 ## 1. Qué está ganando (LO HACEN LOS 3 VIDEOS, antes de elegir nada)
 JIS, 26/11/2026: «que cada video, antes de escoger la historia, abra el panel y vea cuáles están ganando, abra los ganadores en el txt y después edite siempre probando cosas nuevas, pero en la misma línea de los ganadores». Así, cada día salen 3 experimentos y cada semana 21: con el tiempo se llega al video perfecto.
@@ -38,7 +38,7 @@ JIS, 26/11/2026: «que cada video, antes de escoger la historia, abra el panel y
 
 ## 1b. ¿Ecuador o no? (JIS, 26/12/2026; videos que salen desde el 29/12/2026)
 De los 3 videos del día, **2 son de Ecuador y 1 sigue como siempre**. No lo decide la sesión: lo dice el laboratorio («Nicho de este video»), y sale también con `python .motor\ecuador.py --dia DIA --video K`. El cupo que no es de Ecuador rota (1, 2, 3) para que ni la hora ni el turno falseen la medición.
-- **`nicho=mundo`**: el video sigue igual que antes. Si hay una **serie** en marcha, va aquí con sus reglas; si no, la mejor historia de **fuera de Ecuador** (paso 2).
+- **`nicho=mundo`**: hasta el 31/12/2026, la mejor historia de **fuera de Ecuador** (paso 2). Desde el 01/01/2027, el episodio del día de la **serie** (paso 1c).
 - **`nicho=ecuador`**: la categoría la da la rotación. Se elige el mejor tema libre de esa categoría en `1 Historias\ecuador.md` (o uno mejor que se encuentre: `--agregar CAT "**Título** · por qué · fuentes"`).
   - Los temas del banco son **pistas sin verificar**: dos fuentes antes de escribir. Si no se sostiene, `--soltar ID` y otro.
   - Orden: `ya_hecho.py` → dos fuentes → `python .motor\ecuador.py --usar ID --dia DIA --video K` (queda registrado con su día) → push. Si ya sale marcado para TU día y TU video, es el tuyo: no es una repetición. Si el video al final no se hace, `--soltar ID`.
@@ -48,8 +48,23 @@ De los 3 videos del día, **2 son de Ecuador y 1 sigue como siempre**. No lo dec
   - **Leyendas y mitos**: «dicen», «la leyenda cuenta»; al final queda claro qué se sabe de verdad. Sin predicar ni burlarse de ninguna fe.
   - **Política**: hechos, fechas y las dos versiones cuando las hay; nada a favor ni en contra de nadie. **Marcas**: ni publicidad ni ataque.
   - Que lo entienda alguien de México o Argentina: la palabra o el plato ecuatoriano se explica en la misma frase.
-- **El gancho no se toca por ser de Ecuador.** Las palancas (gancho incluido) salen del plan del laboratorio igual que en los otros. Si hay una **prueba de ganchos** en marcha (la del 01/01), **manda ella**: cada video usa el gancho que esa prueba le asigne, sea de Ecuador o no, y cada gancho tiene que caer en los dos nichos. `3 Publicado\ecuador.md` cruza gancho × nicho para no confundir un efecto con el otro.
+- **El gancho no se toca por ser de Ecuador**: hasta el 31/12/2026 sale del plan del laboratorio; desde el 01/01/2027 lo fija la prueba de ganchos (paso 1c).
 - **Medición**: la primera sesión del día corre `python .motor\ecuador.py --medir --guardar` (junto a `ganadores.py`) y deja `3 Publicado\ecuador.md`: vistas por red y % visto, Ecuador contra lo demás.
+
+## 1c. La serie y la prueba de ganchos (decisiones de JIS; videos que salen desde el 01/01/2027)
+Lo dice el laboratorio («Serie y ganchos») o `python .motor\pruebas.py --dia DIA --video K`, y `laboratorio.py --carpeta` lo escribe solo en `etiquetas.json`. **Manda sobre la BASE y sobre las PRUEBAS.**
+- **Serie «Latinoamérica increíble»** (el video `nicho=mundo`): la mejor historia real e increíble de Latinoamérica, de un país que **no** sea Ecuador; `tipo` = latinoamérica. El número de episodio (`episodio`) sale de la fecha: no se cambia a mano. Si un día la serie no se hace, se agrega esa fecha a `SERIE_SIN_EPISODIO` en `pruebas.py` **antes** de hacer el siguiente, para que no quede un hueco.
+  - Título (primera línea de `texto.txt`): «<frase que intriga> · Latinoamérica increíble #N», máximo 100 caracteres. La carpeta va sin «#N».
+  - Portada: `$env:PORTADA_SERIE=N` antes de `portada.py`. Deja aire arriba en la escena: ahí va la placa.
+  - Placa de apertura: la dibuja sola la plantilla (`apertura()`) desde el primer cuadro, igual en todos. La cámara y la voz arrancan debajo, sin esperar. Que no tape una cara: en los primeros 2 s las caras van por debajo de y≈640.
+- **Ganchos** (los 2 de Ecuador; el turno cambia cada día):
+  - **«desenlace primero»**: el primer cuadro ya es el momento más sorprendente, en movimiento; después se cuenta cómo se llegó ahí. `texto_gancho` en `etiquetas.json` (3 a 7 palabras): la plantilla lo pone en el tercio superior los primeros 3 s. Frase hablada de menos de 10 palabras.
+  - **«frase identificable»**: una frase de menos de 10 palabras que une la historia con algo cotidiano de quien mira (la idea de JIS: «Si alguna vez mentiste para faltar al trabajo…»; no se copia, cada una es nueva). Sin `texto_gancho`.
+  - Entre los dos solo cambia la apertura: el resto de palancas sale del plan de siempre.
+- **En los 3 videos: nunca abrir con pregunta directa ni con una afirmación exagerada** (nada de «lo más increíble del mundo»; lo que se dice al abrir tiene que estar en las fuentes). Lo de la exageración no lo revisa el script: lo revisas tú.
+- **Antes de programar**: `python .motor\pruebas.py --revisar "2 Funciones\NNN. Título"`. `programar` también lo corre y no deja pasar un video que no cumpla.
+- **Medición** (la primera sesión del día, con `ecuador.py --medir`): `python .motor\pruebas.py --medir --guardar` → `3 Publicado\pruebas-enero.md`. Faltarán números que ninguna red entrega sola; están listados ahí. Se leen una vez, el mismo día, cuando haya 10 y 10, con JIS o en una sesión que él abra: **la rutina no inicia sesión en ningún lado ni los inventa**.
+- **Cuando la prueba de ganchos tenga ganador**: poner `GANCHO_FIJO` en `pruebas.py`, anotarlo en `mejoras.md`, `estilo.md` y `notas.md`, y avisar a JIS. Sin ganador, se sigue alternando. La serie sigue hasta que JIS decida.
 
 ## 2. La historia — las mejores, de 3 temas distintos
 (Para el video `nicho=mundo`. En los de Ecuador vale lo mismo, pero la historia sale del paso 1b.)

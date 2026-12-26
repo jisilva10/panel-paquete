@@ -35,8 +35,12 @@ FX = [('papel-despliega', 0.0, .6), ('whoosh-grave', W('hueco') + .2, .45),
 dura = T['dura']
 clips = {d: len([f for f in os.listdir(os.path.join('clips', d)) if f.endswith('.jpg')])
          for d in sorted(os.listdir('clips')) if os.path.isdir(os.path.join('clips', d))} if os.path.isdir('clips') else {}
+# Placa de la serie o texto del gancho (etiquetas.json: serie, episodio, texto_gancho): la dibuja apertura() en la plantilla
+try: _e = json.load(open('etiquetas.json', encoding='utf8'))
+except OSError: _e = {}
+APERTURA = {k: _e.get(k) for k in ('serie', 'episodio', 'texto_gancho')}
 h = (open('plantilla.html', encoding='utf8').read().replace('__TIEMPOS__', json.dumps(T, ensure_ascii=False))
-     .replace('__CLIPS__', json.dumps(clips)).replace('__DURA__', str(dura)))
+     .replace('__APERTURA__', json.dumps(APERTURA, ensure_ascii=False)).replace('__CLIPS__', json.dumps(clips)).replace('__DURA__', str(dura)))
 open('index.html', 'w', encoding='utf8').write(h)
 voz = f'voz-{MOTOR}.wav'
 if not os.path.exists(voz):

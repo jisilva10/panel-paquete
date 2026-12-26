@@ -26,4 +26,8 @@ def placa(txt, y, fondo, color, tam, rot):
 fin = placa(arriba, 1265, '#ffd23f', '#2b1e2e', 96, 3)
 # titular «cifra gigante» (palanca portada_titular): PORTADA_CIFRA=1 hace la placa de abajo enorme (la cifra)
 placa(abajo, fin - 30, '#2b1e2e', '#fff8ea', 280 if os.environ.get('PORTADA_CIFRA') else 120, -2)
+# Serie (JIS, desde el 01/01/2027): PORTADA_SERIE=N pone arriba la misma placa en todos los episodios, con su «#N»
+if os.environ.get('PORTADA_SERIE'):
+    y = placa('LATINOAMÉRICA INCREÍBLE', 250, '#ffd23f', '#2b1e2e', 72, -2)
+    placa('#' + os.environ['PORTADA_SERIE'].lstrip('#'), y - 40, '#2b1e2e', '#fff8ea', 120, 3)
 im.save(salida, quality=92); print(salida)

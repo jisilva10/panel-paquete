@@ -53,10 +53,31 @@ No es una mejora del flujo: corre a la vez que la mejora 2 y que la prueba de ga
 **Qué se cambió**: desde los videos del 29/12/2026, 2 de los 3 del día son de Ecuador, con las categorías rotando (`.motor/ecuador.py`, `1 Historias/ecuador.md`). El tercero sigue como siempre y su cupo rota entre 1, 2 y 3.
 **Cómo se mide**: `python .motor\ecuador.py --medir --guardar` → `3 Publicado/ecuador.md`. Medianas de vistas por red y % visto (Instagram, la única red que lo entrega), Ecuador contra lo demás **en las mismas fechas**, con 48 h. Hacen falta 12 de Ecuador y 6 de lo demás; diferencia de 20 % o más = gana; menos = parejo.
 **Referencia de antes** (26/12; otras fechas, solo orientación): Ecuador 3 videos, Instagram 1.382 y 39,8 % visto; lo demás 86 videos, 1.270 y 37,8 %.
-**Con la prueba de ganchos**: el nicho no cambia ninguna palanca. Cada gancho se usa en los dos nichos y se leen por separado (tabla «Por gancho y nicho»); si un gancho cayó solo en un nicho, no se concluye nada de él.
+**Con la prueba de ganchos**: se miden aparte. Los ganchos nuevos van solo en los videos de Ecuador, uno de cada uno por día, así que no cambian el reparto.
+**Con la serie**: desde el 01/01/2027 «lo demás» es la serie; la comparación pasa a ser Ecuador contra la serie. Decirlo así al leerla.
 **Con la mejora 2**: desde el 29/12 cambió también el nicho; para medirla, mirar aparte los videos `nicho=mundo`.
 **Se revisa**: el **19/01/2027**, y se le cuenta a JIS para que decida si sigue. Resultado: _(pendiente)_
 **Ojo**: con el almacén bloqueado los videos no salen y no hay nada que medir; la fecha se corre.
+
+---
+
+## Prueba de contenido · Serie «Latinoamérica increíble» (decisión de JIS) · EMPIEZA EL 01/01/2027
+
+**Por qué**: el tema latinoamérica ganó 8 de 8 en Instagram (dato de la rutina diaria de mejoras de JIS).
+**Qué cambia**: 1 de los 3 videos diarios, el que no es de Ecuador, con «#N» en título y portada y la misma placa de apertura.
+**Cómo se mide**: `python .motor\pruebas.py --medir --guardar` → `3 Publicado/pruebas-enero.md`. Seguidores ganados por video (IG + YT) y vistas medias, 10 episodios contra los no-serie de esos días (2 al día, promedio por video).
+**Éxito**: 1,5 veces o más seguidores por video. **Ojo**: la cuenta suma ~1 seguidor al día entre IG y YT (26/12: 46 y 85); con menos de 30 en total el resultado puede ser azar, y el informe lo avisa.
+**Se revisa**: cuando los 10 primeros tengan 48 h (si salen a diario, el **13/01/2027**). Resultado: _(pendiente)_
+
+---
+
+## Prueba de contenido · Ganchos: «desenlace primero» contra «frase identificable» (decisión de JIS) · EMPIEZA EL 01/01/2027
+
+**Qué cambia**: los 2 videos de Ecuador, uno con cada gancho, alternando cada día. En ninguno de los 3 videos se abre con pregunta directa ni afirmación exagerada.
+**Cómo se mide**: mismo informe. «Vistos vs deslizados» de YouTube y retención a 3 s de Instagram, 10 contra 10.
+**Gana** el que saque 5 puntos o más en una de las dos sin perder 5 o más en la otra; queda por defecto (`GANCHO_FIJO` en `.motor/pruebas.py`). Sin eso, no hay ganador y se le cuenta a JIS.
+**Se revisa**: igual que la serie, el **13/01/2027**. Resultado: _(pendiente)_
+**Números que no llegan solos**: seguidores por reel de IG (la API no los da para reels), suscriptores por video de YT (piden otro permiso) y «Vistos vs deslizados» (solo en YouTube Studio). Se leen a mano una vez, al final. La retención a 3 s de IG sí puede llegar sola: el código del panel está listo, **sin desplegar**; falta el visto bueno de JIS para correr `panel/supabase/retencion3s.sql` y desplegar.
 
 ---
 

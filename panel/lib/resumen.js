@@ -35,7 +35,7 @@ export async function resumen() {
     p[f.red] = {
       vistas: f.n.vistas ?? null, alcance: f.n.alcance ?? null, me_gusta: f.n.me_gusta ?? null, comentarios: f.n.comentarios ?? null,
       guardados: f.n.guardados ?? null, compartidos: f.n.compartidos ?? null, seguidores: f.n.seguidores_ganados ?? null,
-      tiempo: f.n.tiempo_promedio_s ?? null, permalink: f.permalink, fecha: f.publicado_en, leido: f.n.fecha ?? null,
+      tiempo: f.n.tiempo_promedio_s ?? null, retencion3s: f.n.retencion_3s ?? null, permalink: f.permalink, fecha: f.publicado_en, leido: f.n.fecha ?? null,
     };
     if (!p.duracion && f.duracion) p.duracion = f.duracion;
     if (f.publicado_en && new Date(f.publicado_en) < new Date(p.fecha)) p.fecha = f.publicado_en;

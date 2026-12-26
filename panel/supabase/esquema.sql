@@ -82,6 +82,7 @@ create table if not exists metricas (
   seguidores_ganados bigint,
   tiempo_promedio_s  numeric,
   leido_en           timestamptz not null default now(),
+  retencion_3s       numeric,                        -- IG: % que sigue a los 3 s (ver retencion3s.sql)
   primary key (red, media_id, fecha),
   foreign key (red, media_id) references medios(red, media_id) on delete cascade
 );

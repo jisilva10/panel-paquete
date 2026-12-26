@@ -18,6 +18,7 @@ Uso:
 import datetime, hashlib, json, os, re, sys, urllib.request
 import puntaje   # .motor/puntaje.py: la fórmula del puntaje
 import ecuador   # .motor/ecuador.py: 2 de los 3 videos del día son de Ecuador (cupos, categorías y registro)
+import pruebas as enero   # .motor/pruebas.py: la serie y la prueba de ganchos (desde el 01/01/2027)
 try: sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # la consola de Windows no siempre es UTF-8
 except Exception: pass
 
@@ -147,21 +148,30 @@ def plan(fs, est, maduras, k_video):
     if HOY < SEMANA_4 or maduras < 30: modo = 'explorar'
     else: modo = {0: 'nuevo', 3: 'rival', 6: 'rival'}.get(num % 10, 'ganador')
     n_pruebas = {'explorar': 3, 'nuevo': 3, 'rival': 2, 'ganador': 1}[modo]
-    ya_hoy = {p for f in hoy for p in f['e'].get('pruebas', [])}
+    fijas = {k: o for k, o in enero.reparto(HOY.isoformat(), k_video).items() if k in VARS}   # lo que fijan la serie y los ganchos
+    ya_hoy = {p for f in hoy for p in f['e'].get('pruebas', [])} | set(fijas)                  # y eso no se vuelve a probar encima
+    veto = {k: enero.vetadas(HOY.isoformat(), k) for k in VARS}
+    if 'gancho' in fijas: ya_hoy.add('primera_palabra')   # en la prueba de ganchos, la primera palabra la decide el gancho
+    base = {}
+    for k, v in VARS.items():
+        base[k] = est[k]['base']
+        if base[k] in veto[k]:   # la siguiente mejor que sí se pueda usar
+            base[k] = sorted([f for f in est[k]['filas'] if f['op'] not in veto[k] and f['op'] not in v.get('retiradas', [])],
+                             key=lambda f: (f['nm'] < 3, -(f['prom'] or 0), -f['n']))[0]['op']
     def azar(*x): return int(hashlib.md5('|'.join(map(str, (num,) + x)).encode()).hexdigest(), 16) % 1000
     def candidatas(grupo):
         c = []
         for k, v in VARS.items():
             if v['grupo'] != grupo or k in ya_hoy: continue
             for f in est[k]['filas']:
-                if f['op'] == est[k]['base'] or f['op'] in v.get('retiradas', []): continue
+                if f['op'] in (est[k]['base'], base[k]) or f['op'] in v.get('retiradas', []) or f['op'] in veto[k]: continue
                 # lo nunca probado primero, luego lo poco probado; las palancas sin decidir antes que las decididas
                 c.append(((f['n'], est[k]['estado'] != 'explorando', azar(k, f['op'])), k, f['op'], 'nunca probado' if not f['n'] else f"probado {f['n']} vez/veces"))
         return sorted(c)
     pruebas = []
     if modo == 'rival':
         for k in sorted(VARS, key=lambda k: azar(k)):
-            if est[k]['rival'] and est[k]['cerca'] and k not in ya_hoy and VARS[k]['grupo'] in 'ABC':
+            if est[k]['rival'] and est[k]['rival'] != base[k] and est[k]['rival'] not in veto[k] and est[k]['cerca'] and k not in ya_hoy and VARS[k]['grupo'] in 'ABC':
                 pruebas.append((k, est[k]['rival'], 'la rival más cercana'))
             if len(pruebas) == n_pruebas: break
     grupos = ['A', 'B', 'C']
@@ -171,9 +181,10 @@ def plan(fs, est, maduras, k_video):
         if any(VARS[p[0]]['grupo'] == g for p in pruebas): continue
         c = candidatas(g)
         if c: pruebas.append((c[0][1], c[0][2], c[0][3]))
-    etiq = {k: est[k]['base'] for k, v in VARS.items() if v['grupo'] in 'ABC'}
+    etiq = {k: base[k] for k, v in VARS.items() if v['grupo'] in 'ABC'}
     for k, o, _ in pruebas: etiq[k] = o
-    return dict(num=num, modo=modo, pruebas=pruebas, etiquetas=etiq, hoy=hoy)
+    etiq.update({k: o for k, o in fijas.items() if VARS[k]['grupo'] in 'ABC'})
+    return dict(num=num, modo=modo, pruebas=pruebas, etiquetas=etiq, hoy=hoy, base=base, fijas=fijas)
 
 def franjas_del_dia(fs):
     """Las 3 horas de hoy: las que ya tomaron los videos de hoy + las menos usadas (sin repetir las de ayer)."""
@@ -235,12 +246,13 @@ def main():
           'BASE (copiar, es lo que va ganando o lo de siempre mientras no haya datos):']
     o += ['  ' + ' · '.join(f'{k}={pl["etiquetas"][k]}' for k in pl['etiquetas'] if k not in [p[0] for p in pl['pruebas']])]
     o += ['', 'PRUEBAS (cambiar a propósito y anotarlas en «pruebas» de etiquetas.json):']
-    o += [f'  - {VARS[k]["nombre"]} ({k}): {est[k]["base"]} → **{op}**  ({por})' for k, op, por in pl['pruebas']] or ['  - (ninguna: todas ya se prueban hoy; inventa una opción nueva y agrégala a variables.json)']
+    o += [f'  - {VARS[k]["nombre"]} ({k}): {pl["base"][k]} → **{op}**  ({por})' for k, op, por in pl['pruebas']] or ['  - (ninguna: todas ya se prueban hoy; inventa una opción nueva y agrégala a variables.json)']
     if pl['modo'] == 'nuevo': o.append('  - Además: una idea que NUNCA se hizo (opción nueva en variables.json o algo de edición que no está en la lista).')
     if pl['hoy']: o.append('  Ya se prueba hoy en otros videos: ' + '; '.join(f"{f['nombre']}: {', '.join(f['e'].get('pruebas', []) or ['—'])}" for f in pl['hoy']))
     o += ['  Si la historia no deja hacer una prueba (p. ej. no hay clip para «audio real»), cámbiala por la siguiente menos probada del mismo grupo y anótalo.', '']
 
     o += ['## Nicho de este video (JIS: 2 de 3 son de Ecuador; no cambia ninguna palanca de arriba)'] + ecuador.informe(HOY.isoformat(), k_video) + ['']
+    o += ['## Serie y ganchos (JIS: desde el 01/01/2027; mandan sobre la BASE)'] + enero.informe(HOY.isoformat(), k_video) + ['']
     o += ['## Hora de subida de hoy (3 franjas distintas, rotan para medir)']
     for i, fr in enumerate(franjas, 1):
         ya = next((f['nombre'] for f in hoy_ya if f['e'].get('franja') == fr), None)
@@ -282,7 +294,7 @@ def main():
         except Exception: e = {}
         probadas = [k for k, _, _ in pl['pruebas']]
         for k, v in pl['etiquetas'].items():
-            if not e.get(k) or k in probadas: e[k] = v   # lo que se prueba siempre manda
+            if not e.get(k) or k in probadas or k in pl['fijas']: e[k] = v   # lo que se prueba o fija la prueba de enero siempre manda
         e['modo'] = pl['modo']
         e['dia'] = HOY.isoformat()   # el día en que sale (así los videos hechos con adelanto cuentan en su día)
         e['pruebas'] = probadas
@@ -290,6 +302,8 @@ def main():
             e['nicho'], cat = ecuador.reparto(HOY.isoformat(), k_video)
             e['categoria_ec'] = ecuador.CATS[cat] if cat else 'no es de Ecuador'
             if cat: e['region'] = 'latinoamérica'
+        e.update(enero.reparto(HOY.isoformat(), k_video))   # serie + episodio, o el gancho que toca
+        if e.get('gancho') == enero.DESENLACE: e.setdefault('texto_gancho', '')   # 3 a 7 palabras: las escribe la sesión
         e['franja'] = e.get('franja') or franjas[min(k_video, len(franjas)) - 1]
         e['hora_sugerida'] = HORA_FRANJA[e['franja']]
         json.dump(e, open(p, 'w', encoding='utf8'), ensure_ascii=False, indent=1)

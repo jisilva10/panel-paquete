@@ -1,4 +1,4 @@
-# Ecuador contra lo demás · 2026-12-26 14:58
+# Ecuador contra lo demás · 2026-12-26 15:29
 
 Videos con día de salida desde el 2026-12-29 y 48 h o más publicados. Medianas; entre paréntesis, cuántos videos tienen ese dato.
 Las vistas son las acumuladas al leer el panel (no congeladas a las 48 h); por eso solo se comparan videos de las mismas fechas.

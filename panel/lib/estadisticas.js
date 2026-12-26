@@ -44,6 +44,9 @@ async function leerInstagram() {
     if (Date.now() - new Date(m.timestamp).getTime() > 60 * DIA) continue;
     const n = await ig.numerosDe(t, m);
     await db().from('metricas').upsert({ red: 'instagram', media_id: m.id, fecha, ...n, leido_en: new Date().toISOString() });
+    // Aparte y sin tumbar lo demás: si falta la columna (supabase/retencion3s.sql), solo no se guarda.
+    const r3 = await ig.retencion3s(t, m);
+    if (r3 != null) await db().from('metricas').update({ retencion_3s: r3 }).eq('red', 'instagram').eq('media_id', m.id).eq('fecha', fecha);
     await vincular('instagram', m.id, m.timestamp);
   }
   return `${lista.length} piezas`;

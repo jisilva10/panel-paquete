@@ -40,6 +40,7 @@
           <g id="cam"><g id="world"></g></g>
           <rect width="1080" height="1920" fill="url(#vig)"/>
           <text id="sub" x="540" y="1600" text-anchor="middle" font-family="Lilita" font-size="84" stroke="#1f1622" stroke-width="16" stroke-linejoin="round" paint-order="stroke"></text>
+          <g id="apertura"></g>
         </svg>
         <div id="grano"></div>
       </div>
@@ -67,6 +68,7 @@
    No se toca: utilidades, títeres, subtítulos, grano, reloj de Hyperframes.
    ===================================================================================== */
 const T = __TIEMPOS__;
+const APERTURA = __APERTURA__;      // {serie, episodio, texto_gancho} de etiquetas.json (lo pone construir.py)
 const CLIPS = __CLIPS__;            // {"remolino": 75, ...} = cuántos fotogramas hay en clips/<nombre>/ (lo pone construir.py)
 const $ = (id) => document.getElementById(id);
 
@@ -285,7 +287,25 @@ GRUPOS.forEach((g) => (g.a = Math.max(0, g.ws[0].a)));
 GRUPOS.forEach((g, i) => { const nx = GRUPOS[i + 1]; g.b = nx && nx.li === g.li ? nx.a : T.lineas[g.li].fin + 0.2; });
 const limpia = (p) => p.replace(/\.\.\.|…|:/g, "").replace(/[*,.;]+$/g, "");
 let grupoActual = null, spans = [];
+// ================= apertura (no tocar): la placa de la serie «Latinoamérica increíble #N», igual en todos los episodios,
+// o el texto del gancho «desenlace primero» (3 a 7 palabras). Van en el tercio superior, se ven desde el cuadro 0 y no paran la cámara.
+const APE = (() => {
+  const g = $("apertura"), { serie, episodio, texto_gancho } = APERTURA, esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  if (serie && episodio) {
+    const [a, ...b] = serie.toUpperCase().split(" ");
+    g.innerHTML = `<g transform="rotate(-2 540 380)"><rect x="150" y="262" width="780" height="236" rx="30" fill="#1f1622" opacity=".25" transform="translate(8 12)"/><rect x="150" y="262" width="780" height="236" rx="30" fill="#ffd23f" stroke="#fff8ea" stroke-width="10"/><text x="540" y="368" text-anchor="middle" font-family="Bagel" font-size="84" fill="#1f1622" textLength="700" lengthAdjust="spacingAndGlyphs">${esc(a)}</text><text x="540" y="462" text-anchor="middle" font-family="Bagel" font-size="84" fill="#1f1622">${esc(b.join(" "))}</text></g><g transform="rotate(3 540 560)"><rect x="430" y="490" width="220" height="130" rx="26" fill="#1f1622" stroke="#fff8ea" stroke-width="10"/><text x="540" y="588" text-anchor="middle" font-family="Bagel" font-size="92" fill="#fff8ea">#${esc(episodio)}</text></g>`;
+    return { g, fin: 1.8 };
+  }
+  if (!texto_gancho) return null;
+  const ps = texto_gancho.trim().split(/\s+/), lineas = [""];
+  ps.forEach((p) => { const l = lineas.length - 1; if (lineas[l] && (lineas[l] + " " + p).length > 15) lineas.push(p); else lineas[l] = (lineas[l] + " " + p).trim(); });
+  const fs = Math.min(112, 1500 / Math.max(...lineas.map((l) => l.length)), 380 / lineas.length), y0 = 400 - ((lineas.length - 1) * fs * 1.12) / 2 + fs * 0.35;
+  g.innerHTML = lineas.map((l, i) => `<text x="540" y="${f1(y0 + i * fs * 1.12)}" text-anchor="middle" font-family="Lilita" font-size="${f1(fs)}" fill="#fffaf0" stroke="#1f1622" stroke-width="${f1(fs * 0.19)}" stroke-linejoin="round" paint-order="stroke">${esc(l)}</text>`).join("");
+  return { g, fin: 3 };
+})();
+function apertura(t) { if (!APE) return; const k = pr(t, APE.fin - 0.35, APE.fin); APE.g.setAttribute("opacity", f1((1 - k) * 100) / 100); APE.g.setAttribute("transform", `translate(0 ${f1(-160 * eIO(k))})`); }
 function subs(t) {
+  apertura(t);
   const SUB = $("sub"); const gr = GRUPOS.find((x) => t >= x.a && t < x.b) || null;
   if (gr !== grupoActual) { grupoActual = gr; SUB.textContent = ""; spans = []; SUB.removeAttribute("transform"); if (gr) gr.ws.forEach((w, i) => { const s = document.createElementNS("http://www.w3.org/2000/svg", "tspan"); s.textContent = (i ? " " : "") + limpia(w.p); SUB.appendChild(s); spans.push(s); }); }
   if (!gr) return;
@@ -367,7 +387,7 @@ window.__timelines["main"] = tl; window.__hfTimelinesBuilding = true; window.pin
 pintar(0);
 const cargar = (im) => new Promise((r) => (im.complete ? r() : ((im.onload = r), (im.onerror = r))));
 Promise.all([...Object.values(IMG), ...Object.values(CUADROS).flat()].map(cargar))
-  .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel", "60px Caveat"].map((f) => document.fonts.load(f))))
+  .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel", "60px Caveat", "112px Lilita"].map((f) => document.fonts.load(f))))
   .then(() => { window.__listo = true; grupoActual = null; pintar(window.__ultimoT || 0); window.__hfTimelinesBuilding = false; window.dispatchEvent(new Event("hf-timelines-built")); });
     </script>
   </body>
