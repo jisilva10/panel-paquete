@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-27 (día 35 · tarea 1, que hizo el video 1 del 29/12)
+- Siguen 89 videos con 48 h, los mismos de ayer: con el almacén suspendido nada nuevo sale (del 091 al 096 dieron error 403). Ninguna palanca cambió de estado y no hay nada nuevo que leer.
+- Empieza el nicho Ecuador (0 y 0 videos medidos). Referencia de antes, con solo 3: Ecuador 39,8 % visto en Instagram contra 37,8 % de lo demás. No dice nada todavía.
+- De las noticias se eligió la que no caduca: no las cifras de El Niño (cambian cada día), sino por qué el agua sube por la alcantarilla. Así aguanta aunque salga tarde.
+- La mejora 2 se revisa el 10/01/2027: si el almacén sigue bloqueado, no habrá videos que medir y la fecha se corre.
+
 ## 2026-12-26 (día 34 · 89 videos con 48 h · lo escribió la tarea 1, que hace el video 2 del 28/12)
 - Entra arriba 088 (Centralia, los 175 dólares) con 0,94, puesto 2: 54 % de retención y 32 s de tiempo medio. Es el primer «corte» entre los mejores: el infierno debajo del pueblo se ve desde el segundo 2.
 - El formato «corte» retiene: 082, 084, 086, 087 y 088 van de 48 a 55 % (lo normal era 38 %). Los siete últimos (083-089) tienen 28,9 s de tiempo medio contra 19,6 s de los de antes.

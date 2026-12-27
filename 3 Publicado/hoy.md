@@ -1,3 +1,26 @@
+# Hoy · 29/12/2026
+
+Primer día del nicho Ecuador: 2 de Ecuador (noticias actuales · comidas) y 1 de fuera. Tres temas distintos (noticia/tendencia · latinoamérica · persona increíble).
+La armó la tarea 1 el 27/12 a las 3:15 (el laboratorio le dio DIA 2026-12-29 VIDEO 1). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 mañana (~8:30), video 3 tarde (~15:30).
+Candidatas miradas: la marea que inunda Guayaquil, cifras de El Niño (cambian cada día), la reforma al seguro social (seca), el encebollado, la salchipapa (nació en Lima: no), Leonid Rogozov, Barry Marshall (YA SE HIZO: 027), la mujer que dejó sin internet a Armenia, el engaño de la Luna de 1835.
+
+## #1 · VIDEO 1 · ECUADOR (noticias actuales, NOT-02) · franja mediodía (11-13, cerca de las 12:00) · La calle que se inunda sin que llueva
+- Tema: noticia/tendencia. Guayaquil, diciembre de 2026: con la marea alta (aguaje) el agua del estero sube por las alcantarillas y sale a la calle aunque no llueva. Se cuenta por qué pasa, que no caduca.
+- Fuentes: 1) El Comercio «¿Por qué las mareas altas provocan inundaciones en Guayaquil incluso cuando no llueve?»  2) Teleamazonas «¿Por qué Guayaquil puede inundarse aunque las alcantarillas estén limpias?». Apoyo: Primicias (2023, el agua sube por los sumideros), El Universo (27/10/2026, vecina: no llovía), Extra (mareas del Inocar). Sin culpar a nadie.
+
+## #2 · VIDEO 2 · ECUADOR (comidas, COM-01) · franja mañana (7-10, cerca de las 8:30) · El encebollado: de sopa de balde a entre las mejores del mundo
+- Tema: latinoamérica. La sopa de pescado con yuca que comían los marineros y obreros de los astilleros de Guayaquil, mal vista, y que hoy es el desayuno contra el chuchaqui (la resaca) y sale arriba en los rankings.
+- Fuentes: 1) Primicias «El encebollado, del balde a estrella culinaria»  2) El Comercio «El encebollado es un joven platillo ecuatoriano». Ojo: el origen se discute (barcos a vapor, astilleros; unos 70 años como plato): decir «creen». Lo de Valdivia no tiene respaldo. Comprobar el puesto de Taste Atlas y su fecha. En corte: el barco a vapor, la cocina abajo, la picantería.
+
+## #3 · VIDEO 3 · FUERA DE ECUADOR · franja tarde (14-17, cerca de las 15:30) · El médico que tuvo que operarse a sí mismo
+- Tema: persona increíble. Antártida, 1/5/1961: Leonid Rogozov, 27 años, único médico de 13 personas, tiene apendicitis; la base más cercana está a 1.600 km y hay ventisca. Se opera solo casi dos horas, con un chofer y un meteorólogo pasándole las cosas y un espejo. Hay fotos reales.
+- Fuentes: 1) Wikipedia «Leonid Rogozov»  2) BBC News Magazine «The man who cut out his own appendix» (2015). Sin sangre ni detalle desagradable. En corte: la base bajo la nieve.
+
+## Reservas
+- ECUADOR · jerga (JER-06) · El sombrero de Panamá es de Ecuador · Unesco + BBC Mundo.
+- FUERA · historia absurda · La mujer que dejó sin internet a un país con una pala (Georgia/Armenia, 2011) · Wikipedia + The Guardian (la acusada dijo que no sabía qué era internet).
+
+---
 # Hoy · 28/12/2026
 
 Las 3 historias del día, de 3 temas distintos (error de millones · golpe/estafa · latinoamérica). Tres lugares distintos (EE. UU. 1978, Inglaterra 2017, Chile 2010).

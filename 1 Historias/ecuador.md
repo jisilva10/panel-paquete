@@ -9,7 +9,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 ## NOT · noticias actuales
 (cada día se buscan las de hoy; estas son las que siguen vivas. Una noticia nueva se agrega con `--agregar NOT "…"`)
 - [ ] NOT-01 · **El Niño 2026: qué está pasando** · lluvias e inundaciones en la Costa; explicar por qué un mar más caliente inunda una ciudad. Las cifras cambian cada día: usar el último informe de Gestión de Riesgos, con su fecha · Inamhi, SNGR, Primicias, Ecuavisa
-- [ ] NOT-02 · **El Niño y la marea alta en Guayaquil** · por qué la ciudad se inunda aunque deje de llover · Inamhi, Inocar, El Universo
+- [x] NOT-02 · **El Niño y la marea alta en Guayaquil** · por qué la ciudad se inunda aunque deje de llover · Inamhi, Inocar, El Universo → 2026-12-29 video 1
 - [ ] NOT-03 · **Lo que El Niño le hace al cacao, el banano y el camarón** · del campo al precio en la tienda · Primicias, Expreso, gremios
 - [ ] NOT-04 · **La refinería de Esmeraldas bajo el agua** · ¿qué pasó y qué se detuvo? · Petroecuador, Primicias
 - [ ] NOT-05 · **La vía Alóag-Santo Domingo** · por qué la carretera que une Sierra y Costa se cierra tanto · MTOP, El Comercio
@@ -18,7 +18,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] NOT-08 · **Cómo cambió el narcotráfico al Ecuador en pocos años** · puertos, rutas y cifras oficiales; sin nombrar a nadie no condenado · Ministerio del Interior, Insight Crime, Primicias
 
 ## COM · comidas típicas y de la infancia
-- [ ] COM-01 · **El encebollado** · ¿cómo un plato de pescadores se volvió el cura-chuchaquis nacional? · El Universo, El Comercio
+- [x] COM-01 · **El encebollado** · ¿cómo un plato de pescadores se volvió el cura-chuchaquis nacional? · El Universo, El Comercio → 2026-12-29 video 2
 - [ ] COM-02 · **La guatita** · del menudo barato al plato bandera · El Universo, recetarios
 - [ ] COM-03 · **La colada morada y las guaguas de pan** · una bebida que se toma un solo día al año · INPC, El Comercio
 - [ ] COM-04 · **La fanesca** · la sopa de los muchos granos; contar el plato, no la religión · INPC, El Comercio

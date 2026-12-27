@@ -1,4 +1,4 @@
-# Ganadores · 2026-12-26 12:22
+# Ganadores · 2026-12-27 03:11
 
 89 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
