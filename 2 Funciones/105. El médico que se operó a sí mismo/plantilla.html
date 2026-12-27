@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Lilita"; src: url("fuentes/LilitaOne-Regular.ttf"); }
+      @font-face { font-family: "Rye"; src: url("fuentes/Rye-Regular.ttf"); }
+      @font-face { font-family: "Bagel"; src: url("fuentes/BagelFatOne-Regular.ttf"); }
+      @font-face { font-family: "Caveat"; src: url("fuentes/CaveatBrush-Regular.ttf"); }
+      html, body { margin: 0; background: #d3dccf; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #d3dccf; }
+      #escena, #escena svg { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #grano { position: absolute; inset: 0; pointer-events: none; }
+      .pre { position: absolute; left: -999px; font-size: 10px; }
+      /* títeres de papel: sombra, borde blanco y el dibujo encima (cada títere se dibuja 3 veces) */
+      .shd { opacity: .22 } .shd * { fill: #2a1a0e !important; stroke: #2a1a0e !important; stroke-width: 7px }
+      .brd * { fill: #fffaf0 !important; stroke: #fffaf0 !important; stroke-width: 8px; stroke-linejoin: round }
+      .top * { stroke: #2b1d14; stroke-width: 1.3px }
+    </style>
+  </head>
+  <body>
+    <div class="pre" style="font-family: Lilita">a</div><div class="pre" style="font-family: Rye">a</div><div class="pre" style="font-family: Bagel">a</div><div class="pre" style="font-family: Caveat">a</div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="__DURA__" data-width="1080" data-height="1920">
+      <div id="escena" class="clip" data-start="0" data-duration="__DURA__" data-track-index="1">
+        <svg id="sv" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="noche" gradientUnits="userSpaceOnUse" x1="0" y1="-900" x2="0" y2="1000"><stop offset="0" stop-color="#4c6474"/><stop offset=".6" stop-color="#8da5ae"/><stop offset="1" stop-color="#c9d3cc"/></linearGradient><linearGradient id="mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f98a3"/><stop offset="1" stop-color="#35525f"/></linearGradient><linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="-1500" x2="0" y2="1000"><stop offset="0" stop-color="#9db8c2"/><stop offset=".62" stop-color="#d3dccf"/><stop offset="1" stop-color="#efe3c2"/></linearGradient>
+            <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86a9ae"/><stop offset="1" stop-color="#4b7280"/></linearGradient>
+            <linearGradient id="salt" gradientUnits="userSpaceOnUse" x1="0" y1="1400" x2="0" y2="3400"><stop offset="0" stop-color="#f4f0e5"/><stop offset="1" stop-color="#d9d0bb"/></linearGradient>
+            <linearGradient id="sep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdb894"/><stop offset="1" stop-color="#8f7556"/></linearGradient>
+            <radialGradient id="glow"><stop offset="0" stop-color="#ffe7a0" stop-opacity=".75"/><stop offset="1" stop-color="#ffe7a0" stop-opacity="0"/></radialGradient>
+            <radialGradient id="vig" cx=".5" cy=".46" r=".75"><stop offset=".62" stop-color="#2a1d15" stop-opacity="0"/><stop offset="1" stop-color="#2a1d15" stop-opacity=".28"/></radialGradient>
+            <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="1.4" fill="#6e4f2e" opacity=".35"/><circle cx="18" cy="17" r="1.1" fill="#6e4f2e" opacity=".3"/><circle cx="20" cy="4" r=".8" fill="#fff" opacity=".35"/></pattern>
+            <pattern id="xtal" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M6 10l8 -4M28 30l9 3M20 18l-3 8M36 8l4 6M8 34l6 2" stroke="#b9ae95" stroke-width="1.3" fill="none" opacity=".7"/></pattern>
+            <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v6" stroke="#5b4636" stroke-width=".8" opacity=".35"/></pattern>
+          </defs>
+          <rect width="1080" height="1920" fill="#d3dccf"/>
+          <g id="cam"><g id="world"></g></g>
+          <rect width="1080" height="1920" fill="url(#vig)"/>
+          <text id="sub" x="540" y="1600" text-anchor="middle" font-family="Lilita" font-size="84" stroke="#1f1622" stroke-width="16" stroke-linejoin="round" paint-order="stroke"></text>
+          <g id="apertura"></g>
+        </svg>
+        <div id="grano"></div>
+      </div>
+      <audio id="mezcla" src="mezcla.wav" data-start="0" data-duration="__DURA__" data-track-index="30" data-volume="1"></audio>
+    </div>
+    <script>
+/* =====================================================================================
+   PLANTILLA «CORTE» (desde el 21/12/2026, JIS: «hagamos desde ahora de esa manera»)
+   Un SOLO dibujo grande en corte (como un libro de cortes transversales) y la cámara nunca corta:
+   viaja y se acerca a cada parte. Una frase del guion = una parada de la cámara.
+   105. El médico que se operó a sí mismo.
+
+   PARA OTRA HISTORIA se cambia:
+     1. EL MUNDO  (build): el corte de esa historia, de arriba abajo o de lado a lado, con capas y detalle.
+     2. LOS MOMENTOS (momentos): cada cosa atada a una PALABRA del guion con W("palabra", n).
+     3. LAS PARADAS (CAMS): una por frase. [x, y, ancho visible] en coordenadas del mundo.
+     4. LO QUE SE MUEVE (pintar): el estado de cada cosa en el segundo t.
+     5. LO REAL (REALES): fotos en fotos/ y clips (fotogramas) en clips/<nombre>/, dentro del mundo.
+   REGLAS DE LAS PARADAS (21/12/2026, tras el 087):
+     - CARAS GRANDES: al menos 3 paradas de cerca a un títere, con ancho visible ≈ 190-260 × su escala (la cara ocupa 1/8 del cuadro o más).
+     - Los 3 primeros segundos se mueven: abre cerca de alguien o de algo que pasa, y de ahí se aleja. Nunca un plano quieto.
+     - La cámara sale 0,75 s ANTES de la frase y llega 0,5 s después (ANTES / DESPUES): cuando la voz dice «Abajo…», ya se ve abajo.
+     - Ninguna zona grande vacía: cada parada tiene algo que mirar arriba y abajo. Detrás de los subtítulos (y≈1600 de 1920), dibujo tranquilo.
+     - Notas ≈ 5 % del ancho visible. Si la voz dice un número (11 barcazas), se dibuja ese número.
+   No se toca: utilidades, títeres, subtítulos, grano, reloj de Hyperframes.
+   ===================================================================================== */
+const T = __TIEMPOS__;
+const APERTURA = __APERTURA__;      // {serie, episodio, texto_gancho} de etiquetas.json (lo pone construir.py)
+const CLIPS = __CLIPS__;            // {"remolino": 75, ...} = cuántos fotogramas hay en clips/<nombre>/ (lo pone construir.py)
+const $ = (id) => document.getElementById(id);
+
+// ================= utilidades (no tocar) =================
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const pr = (t, a, b) => cl((t - a) / (b - a));
+const eIO = (x) => (x < 0.5 ? 4 * x * x * x : 1 - ((-2 * x + 2) ** 3) / 2);
+const eOut = (x) => 1 - (1 - x) ** 3;
+const eBack = (x) => { const c = 1.7; return x <= 0 ? 0 : 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; };
+const lerp = (a, b, k) => a + (b - a) * k;
+const f1 = (n) => Math.round(n * 10) / 10;
+let sd = 11; const rn = () => (sd = (sd * 16807) % 2147483647) / 2147483647;   // azar con semilla: igual en cada trabajador del render
+const INK = "#3a2a20";
+// trazo a mano: puntos → curva con un temblor leve
+function sm(p, close) { let d = `M${f1(p[0][0])} ${f1(p[0][1])}`; for (let i = 1; i < p.length - 1; i++) { const m = [(p[i][0] + p[i + 1][0]) / 2, (p[i][1] + p[i + 1][1]) / 2]; d += `Q${f1(p[i][0])} ${f1(p[i][1])} ${f1(m[0])} ${f1(m[1])}`; } const q = p[p.length - 1]; d += `L${f1(q[0])} ${f1(q[1])}`; return d + (close ? "Z" : ""); }
+function rough(p, close, a = 2.4, step = 34) { const o = []; const pts = close ? [...p, p[0]] : p; for (let i = 0; i < pts.length - 1; i++) { const [x0, y0] = pts[i], [x1, y1] = pts[i + 1]; const n = Math.max(1, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / step)); for (let j = 0; j < n; j++) { const k = j / n; o.push([x0 + (x1 - x0) * k + (rn() - 0.5) * a, y0 + (y1 - y0) * k + (rn() - 0.5) * a]); } } if (!close) o.push(pts[pts.length - 1]); return sm(o, close); }
+const P = (pts, fill, sw = 2, a = 2.4, step = 34) => `<path d="${rough(pts, true, a, step)}" fill="${fill}" stroke="${INK}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+// cada cosa se ata a una PALABRA del guion, no a un segundo: sirve igual con cualquier voz
+const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+const PAL = T.lineas.flatMap((l) => l.palabras.map((w) => ({ ...w, n: norm(w.p) })));
+function W(p, k = 1) { const n = norm(p); let c = 0; for (const w of PAL) if (w.n === n && ++c === k) return w.a; throw new Error("falta la palabra " + p + " #" + k); }
+const LINEA = (q, k = 1) => T.lineas.filter((l) => l.quien === q)[k - 1];
+const boca = (t, q) => { const l = T.lineas.find((l) => t >= l.ini && t <= l.fin); return l && l.quien === q ? T.boca[Math.min(T.boca.length - 1, Math.round(t * T.fps))] || 0 : 0; };
+const S = T.lineas.map((l) => l.ini);   // S[i] = cuándo empieza la frase i = cuándo llega la cámara a la parada i
+const FIN = T.dura;
+
+// ================= títeres de papel (no tocar la forma; sí la ropa, el pelo y el sombrero) =================
+function cuerpo(o) {
+  const s = o.skin || "#e6b58c", sh = o.shirt, pa = o.pants || "#3d4a5c";
+  let h = o.stick === 0 ? "" : `<rect x="-3.5" y="-8" width="7" height="${o.stick ?? 46}" rx="3" fill="#8a5a32"/>`;
+  h += `<path d="M-11 -40 L-12 -2 L-4 -2 L-2 -38Z M2 -38 L4 -2 L12 -2 L11 -40Z" fill="${pa}"/><path d="M-13 -2 h10 v4 h-12Z M4 -2 h10 l3 4 h-13Z" fill="#3a2a20"/>`;
+  h += `<path d="M-14 -38 Q-17 -58 -11 -70 Q0 -75 11 -70 Q17 -58 14 -38Z" fill="${sh}"/>`;
+  if (o.pick) h += `<path d="M20 -62 L27 -36 L24 -35 L17 -61Z" fill="#7a5a3a"/><path d="M10 -63 Q22 -71 34 -61 L31 -58 Q22 -66 13 -60Z" fill="#9a9a96"/>`;
+  h += `<path d="M8 -68 Q20 -60 24 -48 L19 -46 Q15 -56 6 -60Z" fill="${sh}"/><circle cx="22" cy="-47" r="3.8" fill="${s}"/>`;
+  h += `<rect x="-3.5" y="-77" width="7" height="8" fill="${s}"/><path d="M-12 -88 Q-12 -102 0 -102 Q13 -102 13 -88 Q13 -76 0 -75 Q-12 -76 -12 -88Z" fill="${s}"/><path d="M12 -91 q5 3 0 6Z" fill="${s}"/>`;
+  if (o.hair) h += o.hair;
+  h += `<circle cx="6" cy="-91" r="1.8" fill="#1f1622"/><circle cx="2" cy="-84" r="2.6" fill="#e0866e" opacity=".55"/><ellipse class="mo mo-${o.id}" cx="7" cy="-81" rx="3.3" ry="0.9" fill="#6b2323"/>`;
+  if (o.hat) h += o.hat;
+  return h;
+}
+// sin fill="none" dentro de un títere: el borde blanco lo rellenaría
+const titere = (o, x, y, sc, flip, id) => { const b = cuerpo(o); return `<g ${id ? `id="${id}"` : ""} transform="translate(${x} ${y})"><g transform="scale(${sc * (flip ? -1 : 1)} ${sc})"><g class="shd" transform="translate(3 4)">${b}</g><g class="brd">${b}</g><g class="top">${b}</g></g></g>`; };
+// la boca se abre con la voz: bocas("SUSAN","susan") en pintar()
+const BOCAS = {};
+function bocas(t, quien, id) { const v = boca(t, quien); (BOCAS[id] ||= [...document.querySelectorAll(".mo-" + id)]).forEach((m) => m.setAttribute("ry", f1(0.9 + 4.6 * v))); }
+
+// nota escrita a mano con su flecha (como en los libros de cortes); fs ≈ 5 % del ancho visible de la parada
+function nota(id, x, y, ax, ay, txt, fs) { const mx = (x + ax) / 2 + (ay - y) * 0.15, my = (y + ay) / 2; return `<g id="${id}" opacity="0"><path d="M${x + fs * 0.2} ${y + fs * 0.25}Q${f1(mx)} ${f1(my)} ${ax} ${ay}" fill="none" stroke="${INK}" stroke-width="${f1(fs * 0.06)}" stroke-linecap="round"/><circle cx="${ax}" cy="${ay}" r="${f1(fs * 0.12)}" fill="${INK}"/><text x="${x}" y="${y}" font-family="Caveat" font-size="${fs}" fill="${INK}" stroke="#f6eedb" stroke-width="${f1(fs * 0.22)}" paint-order="stroke" stroke-linejoin="round">${txt}</text></g>`; }
+
+// ================= LO REAL: fotos y clips dentro del mundo, con la fuente chiquita =================
+// Si el archivo no está, sale un papel rayado que dice qué va ahí (así la plantilla se ve sin material).
+const FOTOS = { cama: "fotos/cama.jpg" };
+const IMG = {}; Object.entries(FOTOS).forEach(([k, src]) => { const im = new Image(); im.src = src; IMG[k] = im; });
+const CUADROS = {}; Object.entries(CLIPS).forEach(([k, n]) => { CUADROS[k] = []; for (let i = 1; i <= n; i++) { const im = new Image(); im.src = `clips/${k}/${String(i).padStart(3, "0")}.jpg`; CUADROS[k].push(im); } });
+// una hoja de papel con lo real adentro; w×h del hueco; la fuente va abajo, chiquita
+function hojaReal(id, w, h, pie, fuente) {
+  return `<g id="${id}" opacity="0"><g transform="rotate(-3) translate(0 ${f1(-h * 0.3)})"><rect x="${-w / 2 - 9}" y="${-h - 40}" width="${w + 18}" height="${f1(h * 1.3 + 40)}" fill="#fbf7ee" stroke="${INK}" stroke-width="1.4"/>` +
+    `<rect x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#sep)"/><rect id="${id}-vacio" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#hatch)"/>` +
+    `<image id="${id}-img" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>` +
+    `<text x="${-w / 2}" y="${f1(h * 0.13 - 24)}" font-family="Caveat" font-size="${f1(h * 0.16)}" fill="${INK}">${pie}</text><text x="${-w / 2}" y="${f1(h * 0.25 - 22)}" font-family="Lilita" font-size="${f1(h * 0.085)}" fill="${INK}" opacity=".7">${fuente}</text>` +
+    `<rect x="-22" y="${-h - 48}" width="44" height="14" fill="#dccb9e" opacity=".9" transform="rotate(3)"/></g></g>`;
+}
+function ponerFoto(id, k) { const im = IMG[k]; const ok = im && im.complete && im.naturalWidth > 0; const el = $(id + "-img"); if (ok && !el.getAttribute("href")) el.setAttribute("href", im.src); $(id + "-vacio").setAttribute("opacity", ok ? 0 : 1); }
+function ponerClip(id, k, t, desde) { const fr = CUADROS[k] || []; const el = $(id + "-img"); if (!fr.length) { $(id + "-vacio").setAttribute("opacity", 1); return; } const im = fr[Math.min(fr.length - 1, Math.max(0, Math.floor((t - desde) * 30)))]; if (el.getAttribute("href") !== im.src) el.setAttribute("href", im.src); $(id + "-vacio").setAttribute("opacity", 0); }
+
+// ================= 1. EL MUNDO: la base Novolazarevskaya en corte (comedor · cuarto del médico · sala) y, tras el mar, una base australiana de hoy =================
+const papel = (b) => `<g class="shd" transform="translate(3 4)">${b}</g><g class="brd">${b}</g><g class="top">${b}</g>`;
+const PELO = "#3b2a20", PIEL = "#e9bd97";
+// Rogozov: pelo ondulado, bigote y barba de chivo, como en las fotos de 1961. Mira a la derecha.
+function cabezaLeo() {
+  return `<path d="M-13 -3 q-4 2 -1 6 l3 0Z" fill="${PIEL}"/><path d="M-12 0 Q-12 -15 0 -15 Q13 -15 13 0 Q13 13 1 14 Q-12 12 -12 0Z" fill="${PIEL}"/>` +
+    `<path d="M-3 9 Q1 6 7 9.6 Q11 9 12 6 Q12.5 15 4 17.5 Q-3 17 -3 9Z" fill="${PELO}"/><path d="M0 5.4 Q4 1.8 7 3.6 Q10 2 13 5 Q10 6.6 7 5.4 Q4 7 0 5.4Z" fill="${PELO}"/>` +
+    `<g class="l-sonrisa"><path d="M2 7 Q7 7.4 11.4 6.2 Q9 11 6.4 10.6 Q3 10 2 7Z" fill="#fff8ee"/></g><g class="l-dolor" opacity="0"><path d="M4 8.4 Q7 6.4 10.4 8 L10 9.4 Q7 8 4.4 9.6Z" fill="#6b2323"/></g>` +
+    `<path d="M7.4 -4 Q12.4 0.6 10 2.4 L6.8 1.8Z" fill="#dda27a"/>` +
+    `<g class="l-abiertos"><ellipse cx="3" cy="-3.4" rx="2.5" ry="2.1" fill="#fffaf0"/><circle class="l-pu" cx="3.8" cy="-3.2" r="1.25" fill="#1f1622"/><ellipse cx="10.2" cy="-3.4" rx="2" ry="2" fill="#fffaf0"/><circle class="l-pu" cx="10.8" cy="-3.2" r="1.2" fill="#1f1622"/></g>` +
+    `<g class="l-cerrados" opacity="0"><path d="M0.6 -3.4 Q3 -1.4 5.6 -3.2 L5.4 -2.4 Q3 -0.4 0.8 -2.6Z" fill="#1f1622"/><path d="M8.4 -3.4 Q10.2 -1.6 12.2 -3.4 L12 -2.4 Q10.2 -0.8 8.6 -2.6Z" fill="#1f1622"/></g>` +
+    `<g class="l-c1"><path d="M0 -7.4 Q3 -9.6 6 -7.6 L6 -6.6 Q3 -8 0 -6.2Z" fill="${PELO}"/><path d="M8.4 -7.6 Q10.6 -9.2 13 -7.2 L12.8 -6.2 Q10.6 -7.8 8.4 -6.6Z" fill="${PELO}"/></g>` +
+    `<g class="l-c2" opacity="0"><path d="M0 -6 L6 -8.8 L6 -7.4 L0.4 -4.8Z" fill="${PELO}"/><path d="M8.4 -8.8 L13 -6 L12.6 -4.8 L8.4 -7.4Z" fill="${PELO}"/></g>` +
+    `<path d="M-13 1 Q-17 -13 -8 -18 Q-1 -23 6 -20 Q15 -19 14 -10 Q10 -14 5 -12.5 Q0 -10 -4 -11 Q-9 -10 -9.6 1Z" fill="${PELO}"/><path d="M-8 -14 Q-1 -20 7 -17 Q0 -16 -5 -11.6Z" fill="#6b4c38"/>`;
+}
+// Rogozov de pie (el cuerpo de siempre con su cabeza); bata = blanco de médico
+function leoPie(bata) {
+  const sh = bata ? "#f3f0e6" : "#7d8f5c", pa = "#3d4a5c";
+  return `<rect x="-3.5" y="-8" width="7" height="30" rx="3" fill="#8a5a32"/><path d="M-11 -40 L-12 -2 L-4 -2 L-2 -38Z M2 -38 L4 -2 L12 -2 L11 -40Z" fill="${pa}"/><path d="M-13 -2 h10 v4 h-12Z M4 -2 h10 l3 4 h-13Z" fill="#3a2a20"/>` +
+    `<path d="M-14 ${bata ? -26 : -38} Q-17 -58 -11 -70 Q0 -75 11 -70 Q17 -58 14 ${bata ? -26 : -38}Z" fill="${sh}"/>` + (bata ? `<path d="M-6 -71 L1 -54 L7 -71 L4 -72 L1 -62 L-3 -72Z" fill="#5d86b8"/>` : `<path d="M-13 -46 h27 v3 h-27Z M-14 -54 h29 v3 h-29Z" fill="#5f7043"/>`) +
+    `<rect x="-3.5" y="-78" width="7" height="8" fill="${PIEL}"/>` +
+    (bata ? `<path d="M8 -68 Q20 -60 26 -52 L22 -48 Q15 -56 6 -60Z" fill="${sh}"/><circle cx="25" cy="-50" r="3.8" fill="${PIEL}"/>` : `<path d="M10 -68 Q21 -58 14 -47 L2 -44 L1 -49 L9 -53 Q10 -57 5 -61Z" fill="${sh}"/><circle cx="0" cy="-46" r="4" fill="${PIEL}"/>`) +
+    `<g transform="translate(0 -88)">${cabezaLeo()}</g>`;
+}
+const pelo = (c) => `<path d="M-13 -88 Q-15 -104 0 -105 Q14 -104 13 -92 Q8 -99 0 -98 Q-9 -97 -10 -87Z" fill="${c}"/>`;
+const barba = (c) => `<path d="M-11 -86 Q-9 -72 1 -72 Q12 -73 13 -87 Q9 -83 7 -84 Q0 -83 -4 -80 Q-8 -81 -11 -86Z" fill="${c}"/><ellipse cx="7" cy="-80.6" rx="3" ry="1.2" fill="#6b2323"/>`;
+const gorro = (c, c2) => `<path d="M-14 -92 Q-14 -108 0 -109 Q14 -108 14 -93Z" fill="${c}"/><rect x="-15" y="-96" width="30" height="6" rx="3" fill="${c2}"/><circle cx="0" cy="-110" r="4" fill="${c2}"/>`;
+const ushanka = `<path d="M-14 -92 Q-14 -108 0 -108 Q14 -108 14 -93Z" fill="#6f553f"/><path d="M-16 -98 h32 v8 h-32Z" fill="#8b6d52"/><path d="M-16 -94 h7 v16 q-6 2 -7 -4Z" fill="#8b6d52"/>`;
+const cofia = `<path d="M-14 -92 Q-16 -106 0 -107 Q15 -106 14 -93Z" fill="#fbf8ef"/><rect x="-14" y="-96" width="28" height="5" rx="2" fill="#dfe6e0"/>`;
+// los otros once
+const ONCE = [["#a8553c", pelo("#6b4a2f"), ushanka], ["#4f6d7a", pelo("#2f2620") + barba("#2f2620")], ["#c29a4a", pelo("#a5793f")], ["#6d5a7a", barba("#7a5434"), gorro("#b8452e", "#f1e4c8")], ["#8a6a48", pelo("#8a8378")], ["#3f6457", pelo("#4a3526")],
+  ["#b06a4a", barba("#453226"), gorro("#4b6f86", "#e8dcc0")], ["#5b6f94", pelo("#7b4a2a")], ["#9a8a5a", pelo("#33281f"), ushanka], ["#7a4438", pelo("#b98d52") + barba("#b98d52")], ["#4f5a4a", pelo("#5a4030")]];
+const HX = (i) => 200 + i * 79;            // doce puestos en la mesa; Rogozov es el de i = 6
+const LX = HX(6);
+const CASA = { t: 600, f: 1000 };
+const ENF = { id: "ar", shirt: "#f6f3ea", pants: "#e3e1d4", stick: 30 };
+const pingu = `<ellipse cx="-8" cy="0" rx="9" ry="3.5" fill="#e0932f"/><ellipse cx="9" cy="0" rx="9" ry="3.5" fill="#e0932f"/><path d="M-24 -4 Q-30 -46 -16 -66 Q0 -84 16 -66 Q30 -46 24 -4 Q0 4 -24 -4Z" fill="#2c3440"/><path d="M-15 -5 Q-20 -36 -9 -50 Q0 -58 9 -50 Q20 -36 15 -5 Q0 1 -15 -5Z" fill="#faf5e8"/><path d="M-26 -44 Q-40 -28 -32 -14 L-24 -24Z" fill="#2c3440"/><circle cx="-8" cy="-63" r="3.4" fill="#fffaf0"/><circle cx="-9" cy="-63" r="1.7" fill="#1f1622"/><circle cx="6" cy="-63" r="3.4" fill="#fffaf0"/><circle cx="5" cy="-63" r="1.7" fill="#1f1622"/><path d="M-7 -58 L-1 -50 L5 -58Z" fill="#e0932f"/>`;
+const reloj = `<circle r="42" fill="#7a4a30" stroke="${INK}" stroke-width="2"/><circle r="35" fill="#fbf5e4" stroke="${INK}" stroke-width="1.4"/>` + [...Array(12)].map((_, i) => `<path d="M0 -33 V${i % 3 ? -29 : -26}" stroke="${INK}" stroke-width="${i % 3 ? 1.2 : 2.4}" transform="rotate(${i * 30})"/>`).join("") + `<text y="-15" text-anchor="middle" font-family="Rye" font-size="11" fill="${INK}">12</text><text x="19" y="4" text-anchor="middle" font-family="Rye" font-size="11" fill="${INK}">3</text><text y="24" text-anchor="middle" font-family="Rye" font-size="11" fill="${INK}">6</text><text x="-19" y="4" text-anchor="middle" font-family="Rye" font-size="11" fill="${INK}">9</text>`;
+const NIEVE = [...Array(700)].map(() => [rn() * 5400 - 1200, rn() * 1700 - 700, 0.6 + rn() * 0.9, 24 + rn() * 34]);
+const mano = (f) => `<path d="M-16 -8 Q-20 -14 -12 -16 L2 -17 Q16 -20 20 -14 Q22 -9 12 -9 L24 -7 Q29 -3 22 -1 L12 -2 L23 2 Q26 7 19 7 L9 4 L16 9 Q17 14 10 13 Q-6 12 -14 6Z" fill="${f}"/>`;
+
+function build() {
+  let h = "";
+  // cielo de noche polar, montañas pálidas
+  h += `<rect x="-1500" y="-1500" width="6200" height="2700" fill="url(#noche)"/><circle cx="1180" cy="60" r="62" fill="#f3ecd0" opacity=".55"/>`;
+  for (const [y, c, a, s0] of [[850, "#8fa6b0", 210, 0.0031], [930, "#a9bcc0", 130, 0.0047]]) { const p = [[-1500, 1100]]; for (let x = -1500; x <= 4700; x += 70) p.push([x, y - Math.abs(Math.sin(x * s0 + y)) * a - Math.abs(Math.sin(x * 0.013)) * 40]); p.push([4700, 1100]); h += `<path d="${rough(p, true, 5, 50)}" fill="${c}" stroke="#6f8791" stroke-width="1.6"/>`; }
+  h += `<g opacity=".55">` + [[300, 120, 1.5], [900, -120, 1.9], [1600, 60, 1.4], [2300, 160, 1.7], [2900, -60, 1.6], [-300, 200, 1.5]].map(([x, y, k]) => `<path transform="translate(${x} ${y}) scale(${k})" d="M-190 20 Q-170 -30 -90 -20 Q-60 -70 20 -45 Q80 -75 120 -25 Q200 -30 200 20Z" fill="#7d939e"/>`).join("") + `</g>`;
+  h += `<g id="nv1"></g>`;
+  // la avioneta que no puede llegar
+  h += `<g id="avion"><g transform="scale(1.35)"><path d="M-120 -4 L-138 -46 L-112 -44 L-84 -14Z" fill="#c9562f" stroke="${INK}" stroke-width="2"/><path d="M-122 -6 Q-110 -20 -60 -24 L60 -30 Q104 -26 110 -4 Q104 14 60 16 L-90 8Z" fill="#e9dfc6" stroke="${INK}" stroke-width="2.2"/><path d="M-116 -3 L108 -8 L108 0 L-110 4Z" fill="#c9562f"/><path d="M52 -29 L74 -12 L98 -12 Q92 -25 66 -30Z" fill="#bcd3d8" stroke="${INK}" stroke-width="1.6"/>${[-60, -36, -12, 12].map((x) => `<circle cx="${x}" cy="-14" r="5" fill="#bcd3d8" stroke="${INK}" stroke-width="1.4"/>`).join("")}<path d="M-44 -62 L70 -62 L74 -54 L-44 -54Z" fill="#d6c9a8" stroke="${INK}" stroke-width="2"/><path d="M-44 10 L70 10 L74 18 L-44 18Z" fill="#d6c9a8" stroke="${INK}" stroke-width="2"/><path d="M-26 -54 V10 M52 -54 V10" stroke="${INK}" stroke-width="2.4"/><path d="M-20 34 H72 Q84 34 88 26" stroke="${INK}" stroke-width="5" fill="none"/><path d="M4 16 V34 M44 16 V34" stroke="${INK}" stroke-width="3"/><g transform="translate(114 -8)"><ellipse id="helice" rx="5" ry="42" fill="#5b4636" opacity=".6"/><circle r="6" fill="#5b4636"/></g></g></g>`;
+  // el mar helado y el barco
+  h += `<path d="${rough([[2560, 1010], [3010, 1010], [3010, 1500], [2560, 1500]], true, 3, 40)}" fill="url(#mar)"/>`;
+  h += `<g id="barco">` + P([[-120, -14], [128, -14], [98, 44], [-100, 44]], "#8a3b2c", 2.2, 1.6, 26) + P([[-84, -14], [-84, -60], [44, -60], [44, -14]], "#f0e7d0", 2, 1.4, 24) + P([[-56, -60], [-56, -92], [14, -92], [14, -60]], "#f0e7d0", 2, 1.4, 24) + `<path d="M-40 -92 V-126 H-14 V-92Z" fill="#2f3a44" stroke="${INK}" stroke-width="2"/><path d="M-40 -116 H-14 V-108 H-40Z" fill="#c9562f"/>${[-70, -48, -26, -4, 18].map((x) => `<circle cx="${x}" cy="-37" r="6" fill="#f7d987" stroke="${INK}" stroke-width="1.4"/>`).join("")}<path d="M76 -14 V-100 M76 -96 L44 -60 M76 -96 L112 -16" stroke="${INK}" stroke-width="2.4"/><path d="M-116 2 L118 2" stroke="#f0e7d0" stroke-width="4"/><g id="humoB">${[0, 1, 2].map((i) => `<circle cx="${-30 - i * 24}" cy="${-142 - i * 14}" r="${12 + i * 5}" fill="#6d7a80" opacity=".5"/>`).join("")}</g></g>`;
+  h += `<path d="M2560 1010 H3010 V1240 H2560Z" fill="#5e8793" opacity=".45"/>` + [[2600, 60], [2690, 84], [2800, 70], [2890, 80], [2960, 46]].map(([x, w], i) => P([[x, 1004 + (i % 2) * 14], [x + w, 1002 + (i % 2) * 14], [x + w - 8, 1026 + (i % 2) * 14], [x + 10, 1028 + (i % 2) * 14]], "#eef2ec", 1.6, 2, 22)).join("");
+  // el calendario del barco: de mayo de 1961 a mayo de 1962
+  h += `<g id="calB" opacity="0"><g transform="rotate(-4)"><rect x="-74" y="-66" width="148" height="140" fill="#2a1a0e" opacity=".2" transform="translate(5 7)"/>${P([[-74, -66], [74, -66], [74, 74], [-74, 74]], "#fbf6e8", 2, 1.4, 26)}<rect x="-73" y="-65" width="146" height="42" fill="#c9562f"/><text id="calA" x="0" y="-33" text-anchor="middle" font-family="Rye" font-size="32" fill="#fff8ea">1961</text><text id="calM" x="0" y="36" text-anchor="middle" font-family="Bagel" font-size="40" fill="${INK}">MAYO</text></g></g>`;
+  // el suelo en corte: nieve, roca y vetas
+  const suelo = (x0, x1, id) => { const p = []; for (let x = x0; x <= x1; x += 40) p.push([x, 1046 + Math.sin(x * 0.011) * 9]); return `<clipPath id="${id}"><path d="${sm(p)}L${x1} 3400L${x0} 3400Z"/></clipPath><g clip-path="url(#${id})"><rect x="${x0}" y="1000" width="${x1 - x0}" height="2400" fill="#a08a70"/><path d="${rough([[x0, 1290], [x0 + (x1 - x0) * 0.3, 1330], [x0 + (x1 - x0) * 0.65, 1270], [x1, 1320], [x1, 3400], [x0, 3400]], true, 7, 60)}" fill="#8c7660"/><path d="${rough([[x0, 1640], [x0 + (x1 - x0) * 0.4, 1590], [x0 + (x1 - x0) * 0.7, 1680], [x1, 1620], [x1, 3400], [x0, 3400]], true, 7, 60)}" fill="#776450"/><path d="${rough([[x0, 2080], [x1, 2030], [x1, 3400], [x0, 3400]], true, 7, 60)}" fill="#655444"/><rect x="${x0}" y="1000" width="${x1 - x0}" height="2400" fill="url(#dots)"/>` +
+      [...Array(Math.round((x1 - x0) / 90))].map((_, i) => { const x = x0 + 50 + i * 90 + rn() * 40, y = 1180 + rn() * 900, w = 26 + rn() * 46; return P([[x, y], [x + w, y - 9], [x + w + 12, y + 15], [x + w * 0.5, y + 27], [x - 8, y + 17]], ["#b3a088", "#94806a", "#7f6b57"][i % 3], 1.4, 3, 20); }).join("") +
+      `<path d="${sm(p.map(([x, y]) => [x, y + 26]))}" fill="none" stroke="#f2f4ee" stroke-width="58"/><path d="${sm(p.map(([x, y]) => [x, y + 54]))}" fill="none" stroke="#cfdcdc" stroke-width="9"/></g><path d="${sm(p)}" fill="none" stroke="${INK}" stroke-width="2"/>`; };
+  h += suelo(-1500, 2590, "g1") + suelo(2980, 4700, "g2");
+  // la despensa bajo la nieve
+  h += P([[330, 1180], [860, 1180], [860, 1410], [330, 1410]], "#5a4a3d", 3, 2.4, 30) + `<rect x="340" y="1190" width="510" height="70" fill="#6f5c4c"/><path d="M345 1300 H845 M345 1404 H845" stroke="#b08a5a" stroke-width="9"/>` + [...Array(11)].map((_, i) => `<g transform="translate(${368 + i * 44} 1296)"><rect x="-14" y="-34" width="28" height="34" rx="3" fill="${["#b8452e", "#6f8f86", "#d1a24a"][i % 3]}" stroke="${INK}" stroke-width="1.5"/><rect x="-14" y="-25" width="28" height="13" fill="#f3e9d0"/></g>`).join("") + [...Array(6)].map((_, i) => `<g transform="translate(${385 + i * 82} 1400)">${P([[-32, -62], [32, -62], [32, 0], [-32, 0]], "#b58c5c", 1.6, 1.4, 20)}<path d="M-32 -31 H32 M-32 -62 L32 0" stroke="${INK}" stroke-width="1.2" opacity=".6"/></g>`).join("") + `<circle cx="595" cy="1212" r="60" fill="url(#glow)"/><circle cx="595" cy="1204" r="7" fill="#ffe7a0" stroke="${INK}" stroke-width="1.4"/><path d="M880 1060 V1405 M912 1060 V1405" stroke="#7a5a3a" stroke-width="5"/>` + [...Array(10)].map((_, i) => `<path d="M880 ${1090 + i * 34} H912" stroke="#7a5a3a" stroke-width="4"/>`).join("");
+  // la base: pilotes, muros y techo con nieve
+  h += [170, 420, 700, 980, 1240, 1500, 1760, 2020, 2260, 2480].map((x) => `<rect x="${x - 9}" y="1020" width="18" height="46" fill="#5b4636" stroke="${INK}" stroke-width="1.6"/>`).join("");
+  h += P([[110, 566], [2536, 566], [2536, 1034], [110, 1034]], "#8a5a3c", 3, 2, 40);
+  h += `<path d="${rough([[92, 570], [92, 540], [600, 524], [1300, 536], [2000, 520], [2554, 542], [2554, 572]], true, 4, 46)}" fill="#f2f4ee" stroke="${INK}" stroke-width="2.4"/>`;
+  h += `<path d="M1090 536 V250 M1090 260 L1010 530 M1090 260 L1170 530" stroke="${INK}" stroke-width="4" fill="none"/><path id="bandera" d="" fill="#c9562f" stroke="${INK}" stroke-width="2"/><g transform="translate(420 530)"><rect x="-22" y="-74" width="44" height="78" fill="#6d5a4c" stroke="${INK}" stroke-width="2"/><rect x="-28" y="-84" width="56" height="13" fill="#4b3d33" stroke="${INK}" stroke-width="2"/></g><g id="humo">${[0, 1, 2, 3].map(() => `<circle r="20" fill="#dfe3dc" opacity=".6"/>`).join("")}</g>`;
+  const cuarto = (x0, x1, c, c2) => `<rect x="${x0}" y="600" width="${x1 - x0}" height="400" fill="${c}" stroke="${INK}" stroke-width="2.4"/><rect x="${x0}" y="870" width="${x1 - x0}" height="130" fill="${c2}"/><path d="M${x0} 870 H${x1}" stroke="${INK}" stroke-width="2"/>` + [...Array(Math.floor((x1 - x0) / 44))].map((_, i) => `<path d="M${x0 + 30 + i * 44} 874 V996" stroke="${INK}" stroke-width="1" opacity=".3"/>`).join("") + `<rect x="${x0}" y="990" width="${x1 - x0}" height="14" fill="#6d4a32" stroke="${INK}" stroke-width="1.6"/>`;
+  h += cuarto(140, 1140, "#e7c98f", "#b98a56") + cuarto(1172, 2006, "#dfe0c4", "#9db09a") + cuarto(2038, 2506, "#e9d3a6", "#a98c63");
+  // --- el comedor ---
+  h += `<circle cx="640" cy="720" r="330" fill="url(#glow)"/>` + [330, 640, 950].map((x) => `<path d="M${x} 602 V650" stroke="${INK}" stroke-width="2"/><path d="M${x - 34} 676 Q${x} 634 ${x + 34} 676Z" fill="#c9562f" stroke="${INK}" stroke-width="2"/><circle cx="${x}" cy="680" r="9" fill="#ffe7a0" stroke="${INK}" stroke-width="1.4"/>`).join("");
+  h += `<path d="M160 640 Q400 690 640 640 T1120 640" fill="none" stroke="${INK}" stroke-width="1.6"/>` + [...Array(22)].map((_, i) => { const x = 178 + i * 43, y = 641 + 24 * Math.sin(((x - 160) / 480) * Math.PI) * (x < 640 ? 1 : -1) * 1; return `<path d="M${x - 11} ${f1(y)} h22 l-11 24Z" fill="${["#c9562f", "#f0e2bd", "#5e8793"][i % 3]}" stroke="${INK}" stroke-width="1.2"/>`; }).join("");
+  h += `<g>` + ONCE.map(([sh, hair, hat], i) => { const k = i < 6 ? i : i + 1; return `<g id="h${i}">${titere({ id: "x" + i, shirt: sh, hair, hat, skin: ["#e6b58c", "#efc7a2", "#dba77f"][i % 3], stick: 0 }, HX(k), 1000 + (i % 3) * 3, 2 + (i % 4) * 0.05, k > 6)}</g>`; }).join("") + `<g id="leo1" transform="translate(${LX} 1000) scale(2.08)">${papel(leoPie(false))}</g></g>`;
+  h += `<g id="dolor" opacity="0">${[34, 23, 12].map((r, i) => `<circle r="${r}" fill="#d9412b" opacity="${0.16 + i * 0.14}"/>`).join("")}</g>`;
+  h += P([[156, 936], [1124, 936], [1124, 956], [156, 956]], "#a5713f", 2.2, 1.6, 40) + [180, 480, 800, 1096].map((x) => `<rect x="${x}" y="956" width="14" height="38" fill="#80552e" stroke="${INK}" stroke-width="1.6"/>`).join("");
+  h += [...Array(11)].map((_, i) => { const x = 236 + i * 79; return i % 2 ? `<g transform="translate(${x} 936)"><rect x="-10" y="-20" width="18" height="20" rx="2" fill="#f4ecd6" stroke="${INK}" stroke-width="1.4"/><path d="M8 -15 q9 4 0 10" fill="none" stroke="${INK}" stroke-width="1.8"/></g>` : `<g transform="translate(${x} 936)"><ellipse cy="-3" rx="24" ry="5" fill="#f4ecd6" stroke="${INK}" stroke-width="1.4"/><path d="M-14 -5 Q0 -20 14 -5Z" fill="#c78b45" stroke="${INK}" stroke-width="1.2"/></g>`; }).join("");
+  h += `<g id="cruz" opacity="0"><circle r="25" fill="#fffaf0" stroke="${INK}" stroke-width="2"/><path d="M-5 -16 h10 v11 h11 v10 h-11 v11 h-10 v-11 h-11 v-10 h11Z" fill="#d9412b"/></g>`;
+  // --- el cuarto del médico ---
+  h += `<path d="M1690 640 L1470 1000 H1930Z" fill="#fff3bf" opacity=".34"/><path d="M1690 602 V628" stroke="${INK}" stroke-width="3"/><path d="M1650 652 Q1690 606 1730 652Z" fill="#5e8793" stroke="${INK}" stroke-width="2"/><ellipse cx="1690" cy="654" rx="26" ry="7" fill="#fff0b0" stroke="${INK}" stroke-width="1.4"/>`;
+  h += `<g transform="translate(1835 640)">${P([[-56, -19], [56, -19], [56, 19], [-56, 19]], "#f7efd8", 1.8, 1, 24)}<text y="10" text-anchor="middle" font-family="Rye" font-size="26" fill="${INK}">MÉDICO</text></g>`;
+  h += P([[1196, 706], [1200, 660], [1330, 660], [1330, 1000], [1196, 1000]], "#a67c52", 2.4, 1.4, 34) + `<rect x="1212" y="676" width="102" height="130" fill="#b98f62" stroke="${INK}" stroke-width="1.4"/><rect x="1212" y="826" width="102" height="150" fill="#b98f62" stroke="${INK}" stroke-width="1.4"/><circle cx="1318" cy="838" r="6" fill="#e0c060" stroke="${INK}" stroke-width="1.4"/>`;
+  // la bata colgada (en el gancho: el cirujano es él)
+  h += `<g id="bata" transform="translate(1590 662)"><circle r="5" fill="#7a4a30"/><g class="g"><path d="M-10 4 Q0 -4 10 4 L36 22 L40 120 L26 122 L25 60 L25 168 L-25 168 L-25 60 L-26 122 L-40 120 L-36 22Z" fill="#fbf8ef" stroke="${INK}" stroke-width="2"/><path d="M0 8 V166 M-10 4 L0 34 L10 4" stroke="${INK}" stroke-width="1.4" fill="none"/><rect x="7" y="90" width="15" height="19" fill="#eee7d4" stroke="${INK}" stroke-width="1.2"/><path d="M-13 6 Q-20 60 0 72 Q18 60 13 6" fill="none" stroke="#3a4650" stroke-width="4"/><circle cx="0" cy="78" r="8" fill="#aeb6b6" stroke="${INK}" stroke-width="1.6"/></g></g>`;
+  h += `<g id="guantes" transform="translate(1738 690)"><circle r="4" fill="#7a4a30"/>${[-13, 13].map((x) => `<path d="M${x - 9} 4 h18 l2 26 q8 -4 6 6 l-6 12 l0 14 q-3 4 -5 0 l-1 -12 l-1 15 q-4 4 -5 0 l-1 -15 l-2 11 q-4 3 -5 -1Z" fill="#e08a4a" stroke="${INK}" stroke-width="1.5"/>`).join("")}<g id="equis" opacity="0"><path d="M-26 2 L26 62 M26 2 L-26 62" stroke="#d9412b" stroke-width="8" stroke-linecap="round"/></g></g>`;
+  h += `<g transform="translate(1950 700)">${reloj}<g id="rh"><path d="M-2 5 L-1.6 -17 L0 -21 L1.6 -17 L2 5Z" fill="${INK}"/></g><g id="rm"><path d="M-1.4 6 L-1 -28 L0 -31 L1 -28 L1.4 6Z" fill="#c9562f"/></g><circle r="3" fill="${INK}"/></g>`;
+  // el que pasa los instrumentos y el que sostiene el espejo (detrás de la cama), y el de reserva
+  h += `<g id="ger">${titere({ ...ENF, id: "ge", shirt: "#6f7f63", pants: "#4a5048", hair: pelo("#8a8378") }, 0, 0, 2.05, false)}<path d="M20 -128 L52 -150" stroke="none"/></g>`;
+  h += `<g id="art">${titere({ ...ENF, id: "ar", hat: cofia, hair: pelo("#7b4a2a"), skin: "#e9cfae" }, 0, 0, 2.05, false)}<g transform="translate(47 -98)"><path d="M0 0 L26 -20 M4 4 L31 -13" stroke="#8d979a" stroke-width="3.4" stroke-linecap="round"/><circle cx="-4" cy="4" r="6" fill="none" stroke="#8d979a" stroke-width="3"/><circle cx="4" cy="10" r="6" fill="none" stroke="#8d979a" stroke-width="3"/></g></g>`;
+  h += `<g id="tep">${titere({ ...ENF, id: "te", hat: cofia, hair: pelo("#2f2620"), skin: "#e9cfae" }, 0, 0, 2.05, false)}</g>`;
+  // la cama
+  h += `<path d="M1500 1000 V850 Q1500 836 1514 836 M1896 1000 V770 Q1896 752 1880 752" fill="none" stroke="#66737a" stroke-width="9" stroke-linecap="round"/><path d="M1500 880 H1514 M1880 790 H1896 M1880 830 H1896" stroke="#66737a" stroke-width="5"/>` + P([[1504, 908], [1892, 908], [1892, 946], [1504, 946]], "#d8cdb0", 2, 1.4, 30) + `<rect x="1500" y="946" width="396" height="10" fill="#66737a" stroke="${INK}" stroke-width="1.6"/>`;
+  h += `<g transform="rotate(-24 1820 850)">${P([[1758, 812], [1886, 806], [1892, 872], [1762, 878]], "#fbf7ea", 2, 5, 22)}</g>` + P([[1792, 868], [1890, 862], [1892, 910], [1780, 910]], "#eee6d0", 2, 4, 22);
+  h += `<g id="leo2"><path d="M1772 822 L1812 846 L1800 900 L1660 908 L1636 880Z" fill="#fffaf0" stroke="#fffaf0" stroke-width="16" stroke-linejoin="round"/><path d="${rough([[1770, 822], [1812, 846], [1802, 900], [1660, 908], [1634, 882], [1700, 846]], true, 2, 26)}" fill="#a9bac0" stroke="${INK}" stroke-width="2"/><path d="M1776 812 L1802 820 L1796 846 L1772 836Z" fill="${PIEL}" stroke="${INK}" stroke-width="1.6"/><g id="leoC"><g transform="scale(-2.5 2.5)">${papel(cabezaLeo())}<g class="sudor">${[[-7, -7], [15.5, 1], [-4, 3]].map(([x, y]) => `<path class="gota" d="M${x} ${y} q-2.4 3.8 0 5 q2.6 -1 0 -5Z" fill="#8cc3d6" stroke="${INK}" stroke-width=".5"/>`).join("")}</g></g></g></g>`;
+  h += `<path d="${rough([[1510, 862], [1560, 846], [1600, 862], [1650, 850], [1700, 872], [1716, 912], [1700, 930], [1506, 930]], true, 3, 26)}" fill="#fbf8ef" stroke="${INK}" stroke-width="2.2"/><path d="M1530 866 Q1540 900 1528 926 M1580 858 Q1590 890 1582 926 M1630 860 Q1644 890 1636 926 M1680 872 Q1690 900 1684 926" fill="none" stroke="#b9bfae" stroke-width="2.4"/>`;
+  h += `<g id="paño"><path d="${rough([[1606, 872], [1620, 846], [1646, 838], [1672, 846], [1690, 880]], true, 2, 20)}" fill="#a9c7bd" stroke="${INK}" stroke-width="2"/><path d="M1626 850 L1620 872 M1648 842 L1648 876 M1668 850 L1676 876" stroke="#7fa397" stroke-width="2"/></g>`;
+  h += `<path id="b1" d="" fill="none" stroke="${INK}" stroke-width="27" stroke-linecap="round"/><path id="b1b" d="" fill="none" stroke="#a9bac0" stroke-width="22" stroke-linecap="round"/><g id="m1">${mano(PIEL).replace("/>", ` stroke="${INK}" stroke-width="1.8"/>`)}</g><path id="b2" d="" fill="none" stroke="${INK}" stroke-width="27" stroke-linecap="round"/><path id="b2b" d="" fill="none" stroke="#b7c6cb" stroke-width="22" stroke-linecap="round"/><g id="m2">${mano("#efc7a2").replace("/>", ` stroke="${INK}" stroke-width="1.8"/>`)}</g>`;
+  // el espejo: adentro, todo al revés
+  h += `<g id="espejo"><path d="M-46 122 L-6 98" stroke="${INK}" stroke-width="27" stroke-linecap="round"/><path d="M-46 122 L-6 98" stroke="#f6f3ea" stroke-width="22" stroke-linecap="round"/><rect x="-6" y="50" width="12" height="44" rx="5" fill="#8a5a32" stroke="${INK}" stroke-width="1.8"/><circle cy="96" r="10" fill="#e9cfae" stroke="${INK}" stroke-width="1.6"/><ellipse rx="50" ry="57" fill="#c7a24a" stroke="${INK}" stroke-width="2"/><clipPath id="cEsp"><ellipse rx="43" ry="50"/></clipPath><g clip-path="url(#cEsp)"><rect x="-50" y="-60" width="100" height="120" fill="#cfdccb"/><rect x="-50" y="18" width="100" height="44" fill="#9db09a"/><g transform="translate(2 -34) scale(-1 1)"><rect x="-33" y="-9" width="66" height="18" fill="#f7efd8" stroke="${INK}" stroke-width="1"/><text y="5.4" text-anchor="middle" font-family="Rye" font-size="14.5" fill="${INK}">MÉDICO</text></g><path d="M-30 52 Q-24 28 0 28 Q26 28 32 52Z" fill="#a9bac0" stroke="${INK}" stroke-width="1.2"/><g transform="translate(0 10) scale(1.35)">${papel(cabezaLeo())}</g></g><path d="M-30 -20 Q-24 -40 -8 -46 M-34 -6 L-33 -12" stroke="#fff" stroke-width="4" fill="none" opacity=".75" stroke-linecap="round"/></g>`;
+  // la mesa de los instrumentos
+  h += P([[1346, 900], [1500, 900], [1500, 916], [1346, 916]], "#d9d2ba", 2, 1.2, 26) + `<path d="M1358 916 V994 M1488 916 V994" stroke="#66737a" stroke-width="6"/><rect x="1360" y="890" width="126" height="10" rx="4" fill="#b9c3c4" stroke="${INK}" stroke-width="1.6"/>` + [0, 1, 2, 3, 4].map((i) => `<path d="M${1370 + i * 23} 888 l16 -7" stroke="#7e898c" stroke-width="3.4" stroke-linecap="round"/>`).join("");
+  // la mesita: el diario y, después, la bandeja
+  h += P([[1908, 890], [1996, 890], [1996, 902], [1908, 902]], "#a5713f", 2, 1, 24) + `<path d="M1916 902 V994 M1988 902 V994" stroke="#80552e" stroke-width="7"/><rect x="1916" y="916" width="72" height="30" fill="#b98f62" stroke="${INK}" stroke-width="1.6"/><circle cx="1952" cy="931" r="3.6" fill="#e0c060" stroke="${INK}" stroke-width="1"/>`;
+  h += `<g id="diario" transform="translate(1950 846)"><path d="M-46 40 L-40 -36 Q-20 -46 0 -36 Q20 -46 40 -36 L46 40 Q22 32 0 42 Q-22 32 -46 40Z" fill="#7a3b2c" stroke="${INK}" stroke-width="2"/><path d="M-41 34 L-36 -34 Q-18 -42 0 -33 L0 36 Q-20 28 -41 34Z" fill="#fbf6e6" stroke="${INK}" stroke-width="1"/><path d="M41 34 L36 -34 Q18 -42 0 -33 L0 36 Q20 28 41 34Z" fill="#f4edd8" stroke="${INK}" stroke-width="1"/><text x="-33" y="-22" font-family="Caveat" font-size="8" fill="#b23a2a">29 de abril</text>${[-12, -4, 4, 12, 20].map((y, i) => `<path d="M-34 ${y} q4 -3 8 0 t8 0 t8 0 ${i % 2 ? "" : "t6 0"}" fill="none" stroke="#4a5a78" stroke-width="1" opacity=".8"/>`).join("")}<text id="d1" x="4" y="-16" font-family="Caveat" font-size="9.5" fill="#2c3c60"></text><text id="d2" x="4" y="-4" font-family="Caveat" font-size="9.5" fill="#2c3c60"></text><text id="d3" x="4" y="9" font-family="Caveat" font-size="8.4" fill="#b23a2a"></text><path id="d4" d="M4 13 q8 -3 16 0 t15 -1" fill="none" stroke="#b23a2a" stroke-width="1.4" stroke-dasharray="40" stroke-dashoffset="40"/><g id="pluma"><path d="M0 0 L5 -9 L22 -30 L27 -26 L9 -5Z" fill="#3f5a6b" stroke="${INK}" stroke-width="1"/></g></g>`;
+  h += `<g id="bandeja" opacity="0" transform="translate(1950 868)"><g id="pum" opacity="0"><path d="M0 -66 L10 -40 L34 -56 L28 -30 L56 -28 L34 -10 L-34 -10 L-56 -28 L-28 -30 L-34 -56 L-10 -40Z" fill="#d9412b" stroke="${INK}" stroke-width="2"/><path d="M0 -50 L7 -32 L22 -40 L20 -22 L-20 -22 L-22 -40 L-7 -32Z" fill="#ffd23f"/></g><g id="apen"><path d="M-17 2 Q-22 -14 -8 -17 Q4 -19 6 -30 Q8 -38 15 -35 Q22 -31 17 -20 Q12 -6 -2 -5 Q-7 -4 -6 2Z" fill="#e79a86" stroke="${INK}" stroke-width="1.8"/><path d="M-15 0 Q-17 -9 -10 -12 Q-5 -10 -7 1Z" fill="#6d3a3a"/><circle cx="9" cy="-28" r="2" fill="#1f1622"/><circle cx="15" cy="-27" r="2" fill="#1f1622"/><path d="M9 -21 Q12 -24 15 -20" stroke="#1f1622" stroke-width="1.6" fill="none"/></g><path d="M-42 0 H42 L34 21 H-34Z" fill="#e8edea" stroke="${INK}" stroke-width="2"/><path d="M-42 0 H42" stroke="#4b6f86" stroke-width="4"/></g>`;
+  // el contador de segundos de descanso
+  h += `<g id="seg" opacity="0"><rect x="-47" y="-24" width="94" height="46" rx="7" fill="#1f1622"/><rect x="-43" y="-20" width="86" height="38" rx="5" fill="#fbf6e8"/><text id="segT" y="11" text-anchor="middle" font-family="Bagel" font-size="31" fill="#c9462f">20 s</text></g>`;
+  h += `<g id="mareo" opacity="0">${[0, 1, 2].map((i) => `<path d="M0 0 m-7 0 a7 7 0 1 1 7 7 a4 4 0 1 1 -3 -6" fill="none" stroke="#6d5a7a" stroke-width="3" stroke-linecap="round"/>`).join("")}</g>`;
+  // --- la sala: dos semanas después; la foto real en la ventana ---
+  h += `<circle cx="2272" cy="720" r="230" fill="url(#glow)"/><g transform="translate(2272 742) scale(.84)"><rect x="-166" y="-112" width="332" height="220" fill="#7a4a30" stroke="${INK}" stroke-width="2.4"/><rect x="-152" y="-98" width="304" height="196" fill="#cfd8d4"/><image id="fotoV" x="-152" y="-98" width="304" height="196" preserveAspectRatio="xMidYMid slice"/><rect x="-152" y="-98" width="304" height="196" fill="none" stroke="${INK}" stroke-width="2"/><rect x="-176" y="104" width="352" height="14" fill="#8a5a3c" stroke="${INK}" stroke-width="2"/><path d="M-176 -112 Q-150 -122 -100 -113 T20 -114 T176 -112 L176 -104 H-176Z" fill="#f2f4ee" stroke="${INK}" stroke-width="1.4"/></g><g text-anchor="middle" font-family="Lilita" font-size="12.5" fill="${INK}" stroke="#f6eedb" stroke-width="3.2" paint-order="stroke"><text x="2272" y="859">Rogozov tras la operación, 1961</text><text x="2272" y="875">Foto: archivo V. Rogozov / BMJ</text></g>`;
+  h += `<g transform="translate(2272 938)">${P([[-46, -46], [46, -46], [46, 48], [-46, 48]], "#fbf6e8", 1.8, 1.2, 24)}<rect x="-45" y="-45" width="90" height="25" fill="#c9562f"/><text y="-26" text-anchor="middle" font-family="Rye" font-size="18" fill="#fff8ea">MAYO</text><text id="dia" y="33" text-anchor="middle" font-family="Bagel" font-size="50" fill="${INK}">1</text></g>`;
+  h += `<g id="leo3" transform="translate(2090 1000) scale(2.15)">${papel(leoPie(true))}</g><g id="pac">${titere({ id: "pa", shirt: "#c29a4a", hair: pelo("#a5793f"), stick: 30 }, 2454, 1000, 2.1, true)}</g>`;
+  // --- la base australiana, hoy ---
+  h += P([[3080, 640], [3800, 640], [3800, 1000], [3080, 1000]], "#c4482f", 3, 2, 40) + `<path d="${rough([[3060, 644], [3066, 612], [3400, 600], [3816, 614], [3820, 644]], true, 3, 40)}" fill="#f2f4ee" stroke="${INK}" stroke-width="2.4"/>` + [...Array(16)].map((_, i) => `<path d="M${3110 + i * 44} 648 V996" stroke="#8f2f1e" stroke-width="2" opacity=".55"/>`).join("") + [[3120, 700], [3690, 700]].map(([x, y]) => `<rect x="${x}" y="${y}" width="84" height="66" rx="8" fill="#f7dc93" stroke="${INK}" stroke-width="3"/><path d="M${x + 42} ${y} v66" stroke="${INK}" stroke-width="2.4"/>`).join("") + `<rect x="3080" y="1000" width="720" height="26" fill="#6d5a4c" stroke="${INK}" stroke-width="2"/>` + [3110, 3350, 3590, 3770].map((x) => `<rect x="${x - 8}" y="1024" width="16" height="42" fill="#5b4636"/>`).join("");
+  h += `<g transform="translate(3400 566)">${P([[-190, -40], [190, -40], [190, 26], [-190, 26]], "#f7efd8", 2.4, 1.6, 34)}<text y="8" text-anchor="middle" font-family="Rye" font-size="28" fill="${INK}">BASE AUSTRALIANA, HOY</text><path d="M-150 26 V44 M150 26 V44" stroke="${INK}" stroke-width="5"/></g>`;
+  h += `<g transform="translate(3520 790) rotate(2)"><rect x="-108" y="-128" width="216" height="252" fill="#2a1a0e" opacity=".22" transform="translate(6 8)"/>${P([[-108, -128], [108, -128], [108, 124], [-108, 124]], "#fbf6e8", 2.2, 1.6, 34)}<rect x="-26" y="-140" width="52" height="20" fill="#dccb9e"/><text y="-84" text-anchor="middle" font-family="Rye" font-size="27" fill="#b23a2a">EL MÉDICO</text>${["abrigo", "botas", "apéndice"].map((s, i) => `<g transform="translate(-86 ${-30 + i * 56})"><rect y="-26" width="28" height="28" fill="none" stroke="${INK}" stroke-width="2.6"/><text x="42" y="0" font-family="Caveat" font-size="40" fill="${INK}">${s}</text>${i < 2 ? `<path d="M4 -12 L12 -2 L32 -34" fill="none" stroke="#4d7a4a" stroke-width="5" stroke-linecap="round"/>` : ""}</g>`).join("")}<g transform="translate(-86 82)"><path id="tacha" d="M4 -22 L24 -2 M24 -22 L4 -2 M42 -12 L182 -16" fill="none" stroke="#d9412b" stroke-width="6" stroke-linecap="round"/></g></g>`;
+  h += `<g id="doc">${titere({ id: "do", shirt: "#e6b33a", pants: "#2f4a5c", hair: `<path d="M-13 -84 Q-17 -106 0 -106 Q15 -105 13 -92 Q6 -99 -2 -97 Q-8 -94 -9 -84 Q-10 -74 -14 -72 Q-17 -78 -13 -84Z" fill="#7b4a2a"/>`, stick: 24 }, 3280, 1000, 2.35, false)}<g transform="translate(3275 868)"><path d="M-7 -22 h14 v15 h15 v14 h-15 v15 h-14 v-15 h-15 v-14 h15Z" fill="#fffaf0" stroke="${INK}" stroke-width="1.6" transform="scale(.62)"/></g></g><g id="bufanda" opacity="0"><path d="M3246 826 Q3282 846 3316 826 L3320 842 Q3282 862 3244 842Z" fill="#c9462f" stroke="${INK}" stroke-width="2"/><path d="M3252 842 L3244 896 L3264 898 L3270 848Z" fill="#c9462f" stroke="${INK}" stroke-width="2"/><path d="M3247 878 L3267 880" stroke="#fff8ea" stroke-width="4"/></g>`;
+  h += `<g transform="translate(3205 1000)">${P([[-34, -62], [34, -62], [34, 0], [-34, 0]], "#5e8793", 2, 1.4, 22)}<path d="M-12 -62 v-12 h24 v12" fill="none" stroke="${INK}" stroke-width="4"/><path d="M-6 -46 h12 v9 h9 v12 h-9 v9 h-12 v-9 h-9 v-12 h9Z" fill="#fffaf0"/></g><g id="pin"><g transform="scale(1.5)">${papel(pingu)}</g><g id="taza"><rect x="-13" y="-22" width="24" height="24" rx="3" fill="#fbf6e8" stroke="${INK}" stroke-width="1.8"/><path d="M-13 -16 q-11 5 0 13" fill="none" stroke="${INK}" stroke-width="2.4"/><path id="vapor" d="" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></g></g>`;
+  // notas a mano
+  h += nota("c0", LX - 192, 716, LX - 28, 742, "el único médico", 25) + nota("c1", 1560, 365, 1640, 263, "¡no se puede bajar!", 40) + nota("c2", 1828, 712, 1818, 752, "él mismo", 24) + nota("c3", 1206, 722, 1252, 782, "el de reserva", 17);
+  return h;
+}
+
+// ================= 2. LOS MOMENTOS =================
+const M = {};
+function momentos() {
+  M.medico = W("médico", 1); M.sonr = W("sonreír"); M.escribe = W("escribe"); M.parece = W("parece"); M.apend = W("apendicitis"); M.barco = W("barco"); M.vuelve = W("vuelve");
+  M.dos = S[5]; M.recuesta = W("recuesta"); M.opera = W("opera", 2); M.otro = W("Otro"); M.otros = W("otros"); M.desm = W("desmayan"); M.reves = W("revés"); M.trabaja = W("Trabaja", 1); M.guantes = W("guantes");
+  M.marea = W("marea"); M.desc = W("Descansa"); M.sigue = W("sigue"); M.por = W("Por"); M.afuera = W("afuera"); M.rev = W("reventaba"); M.semanas = W("semanas"); M.trab = W("trabajando"); M.va = W("va"); M.sin = W("sin", 2); M.cuida = W("cuida");
+  M.notas = [[M.medico - 0.1, S[2] - 0.2], [W("ningún"), M.barco - 0.1], [M.opera + 0.1, S[6] - 0.3], [W("tercero") + 0.2, M.otros - 0.3]];
+}
+
+// ================= 3. LAS PARADAS =================
+const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp(Math.log(A[2]), Math.log(B[2]), k))];
+const CAMS = [
+  (t) => L3([1790, 790, 175], [1700, 830, 560], eIO(pr(t, 0.25, 2.5))),                               // la cara del médico → él en la cama y su bata colgada
+  (t) => L3([590, 800, 1180], [LX, 850, 430], eIO(pr(t, W("un", 1) - 0.7, M.medico))),                 // la base y los doce → el único médico
+  (t) => [LX + 10, 846, 250],                                                                          // su cara: sonríe
+  (t) => L3([1950, 850, 200], [1958, 850, 104], eIO(pr(t, S[3] + 0.3, M.parece))),                      // entra en el diario
+  (t) => L3([1690, 215, 640], [2770, 890, 600], eIO(pr(t, M.barco - 0.95, M.barco + 0.3))),            // la avioneta → el barco
+  (t) => L3([1950, 716, 190], [1690, 830, 620], eIO(pr(t, M.recuesta - 0.6, M.recuesta + 0.7))),       // las dos → la cama
+  (t) => L3([1440, 822, 330], [1625, 800, 330], eIO(pr(t, M.otro - 0.5, M.otro + 0.5))),               // el de los instrumentos → el del espejo
+  (t) => L3([1262, 838, 250], [1510, 830, 420], eIO(pr(t, M.otros - 0.7, M.otros + 0.4))),             // el de reserva → los otros dos
+  (t) => L3([1640, 738, 128], [1672, 812, 330], eIO(pr(t, M.trabaja - 0.45, M.trabaja + 0.5))),        // entra en el espejo → las manos
+  (t) => [1788 + Math.sin(t * 2.1) * 5 * (1 - pr(t, M.sigue - 0.3, M.sigue)), 790, 225],               // su cara, mareado
+  (t) => L3([1950, 716, 190], [1950, 842, 176], eIO(pr(t, M.por - 0.4, M.por + 0.5))),                 // las cuatro → la bandeja
+  (t) => [2272, 840, 500],                                                                             // la foto en la ventana
+  (t) => L3([3400, 760, 640], [3400, 800, 520], eIO(pr(t, W("australianas"), M.va))),                   // la base australiana, hoy
+  (t) => [3322, 838, 300],                                                                             // el pingüino la cuida
+];
+const ANTES = 0.75, DESPUES = 0.5;   // sale antes de la frase y llega con ella
+function camara(t) {
+  let i = 0; for (let j = 0; j < S.length; j++) if (t >= S[j] - ANTES) i = j;
+  const nx = i + 1 < S.length ? S[i + 1] : FIN; const cur = CAMS[i](t); cur[2] *= 1 - 0.05 * pr(t, S[i], nx);
+  if (i === 0) return cur;
+  const k = eIO(pr(t, S[i] - ANTES, S[i] + DESPUES)); if (k >= 1) return cur;
+  const pv = CAMS[i - 1](t); pv[2] *= 1 - 0.05 * pr(t, S[i - 1], S[i]); return L3(pv, cur, k);
+}
+
+// ================= subtítulos: hasta 3 palabras, la que suena en amarillo (no tocar) =================
+// cortan en la puntuación; sin «...» ni «:» ni coma o punto final
+const GRUPOS = [];
+T.lineas.forEach((l, li) => { let cur = []; l.palabras.forEach((w, wi) => { cur.push(w); if (cur.length === 3 || /[.,:;!?…]$/.test(w.p) || wi === l.palabras.length - 1) { GRUPOS.push({ ws: cur, li }); cur = []; } }); });
+GRUPOS.forEach((g) => (g.a = Math.max(0, g.ws[0].a)));
+GRUPOS.forEach((g, i) => { const nx = GRUPOS[i + 1]; g.b = nx && nx.li === g.li ? nx.a : T.lineas[g.li].fin + 0.2; });
+const limpia = (p) => p.replace(/\.\.\.|…|:/g, "").replace(/[*,.;]+$/g, "");
+let grupoActual = null, spans = [];
+// ================= apertura (no tocar): la placa de la serie «Latinoamérica increíble #N», igual en todos los episodios,
+// o el texto del gancho «desenlace primero» (3 a 7 palabras). Van en el tercio superior, se ven desde el cuadro 0 y no paran la cámara.
+const APE = (() => {
+  const g = $("apertura"), { serie, episodio, texto_gancho } = APERTURA, esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  if (serie && episodio) {
+    const [a, ...b] = serie.toUpperCase().split(" ");
+    g.innerHTML = `<g transform="rotate(-2 540 380)"><rect x="150" y="262" width="780" height="236" rx="30" fill="#1f1622" opacity=".25" transform="translate(8 12)"/><rect x="150" y="262" width="780" height="236" rx="30" fill="#ffd23f" stroke="#fff8ea" stroke-width="10"/><text x="540" y="368" text-anchor="middle" font-family="Bagel" font-size="84" fill="#1f1622" textLength="700" lengthAdjust="spacingAndGlyphs">${esc(a)}</text><text x="540" y="462" text-anchor="middle" font-family="Bagel" font-size="84" fill="#1f1622">${esc(b.join(" "))}</text></g><g transform="rotate(3 540 560)"><rect x="430" y="490" width="220" height="130" rx="26" fill="#1f1622" stroke="#fff8ea" stroke-width="10"/><text x="540" y="588" text-anchor="middle" font-family="Bagel" font-size="92" fill="#fff8ea">#${esc(episodio)}</text></g>`;
+    return { g, fin: 1.8 };
+  }
+  if (!texto_gancho) return null;
+  const ps = texto_gancho.trim().split(/\s+/), lineas = [""];
+  ps.forEach((p) => { const l = lineas.length - 1; if (lineas[l] && (lineas[l] + " " + p).length > 15) lineas.push(p); else lineas[l] = (lineas[l] + " " + p).trim(); });
+  const fs = Math.min(112, 1500 / Math.max(...lineas.map((l) => l.length)), 380 / lineas.length), y0 = 400 - ((lineas.length - 1) * fs * 1.12) / 2 + fs * 0.35;
+  g.innerHTML = lineas.map((l, i) => `<text x="540" y="${f1(y0 + i * fs * 1.12)}" text-anchor="middle" font-family="Lilita" font-size="${f1(fs)}" fill="#fffaf0" stroke="#1f1622" stroke-width="${f1(fs * 0.19)}" stroke-linejoin="round" paint-order="stroke">${esc(l)}</text>`).join("");
+  return { g, fin: 3 };
+})();
+function apertura(t) { if (!APE) return; const k = pr(t, APE.fin - 0.35, APE.fin); APE.g.setAttribute("opacity", f1((1 - k) * 100) / 100); APE.g.setAttribute("transform", `translate(0 ${f1(-160 * eIO(k))})`); }
+function subs(t) {
+  apertura(t);
+  const SUB = $("sub"); const gr = GRUPOS.find((x) => t >= x.a && t < x.b) || null;
+  if (gr !== grupoActual) { grupoActual = gr; SUB.textContent = ""; spans = []; SUB.removeAttribute("transform"); if (gr) gr.ws.forEach((w, i) => { const s = document.createElementNS("http://www.w3.org/2000/svg", "tspan"); s.textContent = (i ? " " : "") + limpia(w.p); SUB.appendChild(s); spans.push(s); }); }
+  if (!gr) return;
+  const fit = Math.min(1, 940 / Math.max(1, SUB.getComputedTextLength())); const pop = eBack(pr(t, gr.a, gr.a + 0.16)); const sc = fit * (0.86 + 0.14 * pop);
+  SUB.setAttribute("transform", `translate(540 1600) scale(${sc.toFixed(3)}) translate(-540 -1600)`);
+  gr.ws.forEach((w, i) => spans[i].setAttribute("fill", t >= w.a && t < (w.f ?? w.a + 0.3) + 0.06 ? "#ffd23f" : "#fffaf0"));
+}
+
+// ================= 4. LO QUE SE MUEVE =================
+const tr = (el, x, y, r = 0, s = 1, sy) => el.setAttribute("transform", `translate(${f1(x)} ${f1(y)}) rotate(${f1(r)}) scale(${s} ${sy ?? s})`);
+const op = (el, v) => el.setAttribute("opacity", f1(cl(v) * 100) / 100);
+const txt = (el, s) => { if (el.textContent !== s) el.textContent = s; };
+const escribe = (s, k) => s.slice(0, Math.round(s.length * cl(k)));
+let E = {}; const G = (c) => (E["." + c] ||= [...document.querySelectorAll(c)]);
+const MESES = ["MAYO", "JUNIO", "JULIO", "AGO", "SEPT", "OCT", "NOV", "DIC", "ENERO", "FEB", "MARZO", "ABRIL", "MAYO"];
+function cara(t, raiz, { sonrie, cerrados, mira = 0 }) {
+  const q = (c) => (E[raiz + c] ||= [...document.querySelectorAll("#" + raiz + " " + c)]);
+  q(".l-sonrisa").forEach((e) => op(e, sonrie ? 1 : 0)); q(".l-dolor").forEach((e) => op(e, sonrie ? 0 : 1)); q(".l-c1").forEach((e) => op(e, sonrie ? 1 : 0)); q(".l-c2").forEach((e) => op(e, sonrie ? 0 : 1));
+  q(".l-abiertos").forEach((e) => op(e, cerrados ? 0 : 1)); q(".l-cerrados").forEach((e) => op(e, cerrados ? 1 : 0)); q(".l-pu").forEach((e) => e.setAttribute("transform", `translate(${f1(mira)} 0)`));
+}
+const parpadeo = (t) => (t + 0.7) % 2.7 < 0.12;
+function pintar(t) {
+  const [cx, cy, vw] = camara(t), s = 1080 / vw; let ox = 0, oy = 0;
+  const sk = pr(t, M.rev, M.rev + 0.5); if (sk > 0 && sk < 1) { ox = Math.sin(t * 95) * 9 * (1 - sk); oy = Math.cos(t * 81) * 7 * (1 - sk); }
+  E.cam.setAttribute("transform", `translate(${f1(540 - cx * s + ox)} ${f1(960 - cy * s + oy)}) scale(${s.toFixed(4)})`);
+  const enOp = t > M.barco + 0.35, cama0 = t < S[1] + 0.35;           // el cuarto cambia cuando la cámara no lo mira
+  // la tormenta
+  { let d = ""; for (const [x0, y0, v, l] of NIEVE) { const x = -1200 + ((((x0 + 1200 - t * 900 * v) % 5400) + 5400) % 5400), y = -700 + ((((y0 + 700 + t * 260 * v) % 1740) + 1740) % 1740); if (Math.abs(x - cx) < vw && Math.abs(y - cy) < vw * 1.2) d += `M${f1(x)} ${f1(y)}l${f1(l)} ${f1(-l * 0.3)}`; } E.nv.setAttribute("d", d); }
+  { const p = [], q = []; for (let i = 0; i <= 6; i++) { const y = Math.sin(t * 11 - i * 0.9) * (2 + i * 1.6); p.push([1090 - i * 15, 262 + y + i * 1.5]); q.push([1090 - i * 15, 306 + y + i * 1.5]); } E.bandera.setAttribute("d", sm([...p, ...q.reverse()], true)); }
+  [...E.humo.children].forEach((c, i) => { const k = (t * 0.45 + i / 4) % 1; c.setAttribute("cx", f1(420 - k * 210)); c.setAttribute("cy", f1(436 - k * 70)); c.setAttribute("r", f1(12 + k * 30)); op(c, 0.6 * (1 - k)); });
+  // la avioneta lucha y se da la vuelta
+  { const k = eIO(pr(t, W("llega") - 0.3, W("llega") + 1.1)); tr(E.avion, 1720 - 20 * pr(t, S[4] - 0.7, S[4] + 1) - k * 260, 207 + Math.sin(t * 5.3) * 11 - k * 60, Math.sin(t * 4.1) * 6 - k * 14, 1); E.helice.setAttribute("ry", f1(10 + 32 * Math.abs(Math.sin(t * 40)))); }
+  // el barco se aleja y pasa un año
+  tr(E.barco, 2790 + pr(t, M.barco - 0.6, S[5]) * 34, 968 + Math.sin(t * 1.8) * 4, Math.sin(t * 1.5) * 1.6, 1);
+  { const k = eBack(pr(t, M.barco + 0.25, M.barco + 0.6)); tr(E.calB, 2745, 720, 0, Math.max(0.001, k)); op(E.calB, k > 0.01 && t < S[6] ? 1 : 0); const m = Math.min(12, Math.floor(13 * pr(t, M.vuelve - 0.1, W("año") + 0.25))); txt(E.calM, MESES[m]); txt(E.calA, m >= 8 ? "1962" : "1961"); }
+  // el comedor: once y él
+  E.h.forEach((g, i) => { const b = Math.sin(t * 3 + i * 1.7) * 2.2 - Math.abs(Math.sin(t * 4.3 + i)) * 1.6; g.setAttribute("transform", `translate(0 ${f1(b)}) rotate(${f1(Math.sin(t * 1.9 + i * 2) * 1.2)} ${HX(i < 6 ? i : i + 1)} 1000)`); });
+  { const du = t > M.sonr + 0.45; tr(E.leo1, LX, 1000 + Math.sin(t * 2.4) * 1.2, Math.sin(t * 1.7) * 0.9, 2.08); cara(t, "leo1", { sonrie: true, cerrados: parpadeo(t), mira: du ? -0.7 : 0.2 }); const k = pr(t, W("ven") - 0.1, W("ven") + 0.4); tr(E.dolor, LX - 2, 905, 0, 0.75 + 0.3 * Math.abs(Math.sin(t * 5))); op(E.dolor, k); }
+  { const k = eBack(pr(t, M.medico - 0.15, M.medico + 0.2)); tr(E.cruz, LX, 738, 0, Math.max(0.001, k)); op(E.cruz, k > 0.01 ? 1 : 0); }
+  // el diario se escribe
+  op(E.diario, enOp ? 0 : 1);
+  { const a = escribe("Parece", pr(t, M.escribe - 0.2, M.escribe + 0.3)), b = escribe("que tengo", pr(t, M.escribe + 0.3, M.parece - 0.05)), c = escribe("apendicitis", pr(t, M.parece - 0.05, M.apend + 0.05)); txt(E.d1, a); txt(E.d2, b); txt(E.d3, c); E.d4.setAttribute("stroke-dashoffset", f1(40 * (1 - pr(t, M.apend + 0.05, M.apend + 0.35)))); const [n, y] = c ? [c.length * 3.1, 9] : b ? [b.length * 3.5, -4] : [a.length * 3.8, -16]; tr(E.pluma, 5 + n, y + Math.sin(t * 26) * 0.8, 0, 0.7); }
+  // el cuarto
+  op(E.bata, enOp ? 0 : 1); E.bataG.setAttribute("transform", `rotate(${f1(Math.sin(t * 1.6) * 1.6)})`); op(E.guantes, enOp ? 1 : 0); op(E.equis, eOut(pr(t, W("sin", 1), M.guantes + 0.1)));
+  const hora = t < S[5] + 0.6 ? 2 : 2 + 2 * eIO(pr(t, M.opera, S[10] + 0.5)); E.rh.setAttribute("transform", `rotate(${f1(hora * 30)})`); E.rm.setAttribute("transform", `rotate(${f1((hora % 1) * 360)})`);
+  const verLeo = cama0 || enOp; op(E.leo2, verLeo ? 1 : 0); ["b1", "b1b", "m1", "b2", "b2b", "m2"].forEach((k) => op(E[k], verLeo ? 1 : 0)); op(E["paño"], enOp ? 1 : 0);
+  ["ger", "art", "tep", "espejo"].forEach((k) => op(E[k], enOp ? 1 : 0));
+  const mar = pr(t, M.marea - 0.2, M.marea + 0.3) * (1 - pr(t, M.sigue - 0.15, M.sigue + 0.15)), fin = t > M.afuera;
+  const des = pr(t, M.desc, M.desc + 0.4) * (1 - pr(t, M.sigue - 0.15, M.sigue + 0.1));
+  tr(E.leoC, 1790, 778 + Math.sin(t * 2.2) * 1.6 + des * 6, -8 + Math.sin(t * 2.6) * (2 + 7 * mar) + des * 10, 1);
+  cara(t, "leo2", { sonrie: false, cerrados: des > 0.5 || (t > 0.4 && parpadeo(t)), mira: t < S[1] ? Math.sin(t * 2.4) * 0.7 : 0.4 });
+  cara(t, "espejo", { sonrie: false, cerrados: false, mira: 0.4 });
+  G(".gota").forEach((g, i) => { const k = (t * 0.55 + i * 0.37) % 1; g.setAttribute("transform", `translate(0 ${f1(k * 7)})`); op(g, k < 0.8 ? 1 : (1 - k) * 5); });
+  // las manos: quietas en el gancho; trabajan al tacto detrás del paño; descansan
+  { const w = enOp ? (fin ? 0 : 1 - des) : 0, a = [enOp ? 1702 + Math.sin(t * 3.4) * 9 * w : 1694, enOp ? 862 + Math.cos(t * 4.1) * 6 * w + des * 14 : 872 + Math.sin(t * 2) * 1.5], b = [enOp ? 1680 + Math.sin(t * 2.9 + 1.6) * 9 * w : 1668, enOp ? 884 + Math.cos(t * 3.7 + 1) * 6 * w + des * 12 : 890 + Math.sin(t * 2) * 1.5];
+    const brazo = (x0, y0, [x, y], q) => `M${x0} ${y0}Q${f1((x0 + x) / 2 + 4)} ${f1((y0 + y) / 2 + q)} ${f1(x + 16)} ${f1(y)}`;
+    const d1 = brazo(1772, 842, a, 14), d2 = brazo(1786, 868, b, 20); E.b1.setAttribute("d", d1); E.b1b.setAttribute("d", d1); E.b2.setAttribute("d", d2); E.b2b.setAttribute("d", d2);
+    E.m1.setAttribute("transform", `translate(${f1(a[0])} ${f1(a[1])}) scale(-1.05 1.05) rotate(${f1(Math.sin(t * 3.1) * 9 * w)})`); E.m2.setAttribute("transform", `translate(${f1(b[0])} ${f1(b[1])}) scale(-1.05 1.05) rotate(${f1(Math.sin(t * 2.7) * 9 * w)})`); }
+  // los tres ayudantes
+  const ma = pr(t, M.otros - 0.3, M.desm) * (1 - pr(t, S[8] - 0.75, S[8] - 0.35));
+  tr(E.ger, 1262, 1000 - Math.abs(Math.sin(t * 6)) * 1.5, Math.sin(t * 2.3) * 1.2, 1);
+  { const k = eOut(pr(t, W("pasa") - 0.2, W("instrumentos"))) * (1 - pr(t, M.otro, M.otro + 0.6)); tr(E.art, 1418 + k * 16, 1000, k * 4 + Math.sin(t * 1.8) * 0.8 + ma * Math.sin(t * 3.2) * 8, 1); }
+  tr(E.tep, 1590, 1000, Math.sin(t * 1.6 + 1) * 0.7 - ma * Math.sin(t * 3 + 0.6) * 8, 1);
+  tr(E.espejo, 1640 + Math.sin(t * 1.3) * 1.2, 738 + Math.sin(t * 1.9) * 1.4, Math.sin(t * 1.5) * 1.6, 1);
+  { const v = Math.max(ma, 0); op(E.mareo, v); [...E.mareo.children].forEach((g, i) => { const an = t * 3 + i * 2.1, [x, y] = i === 2 ? [1590, 782] : [1418, 782]; g.setAttribute("transform", `translate(${f1((i === 2 ? 1590 : 1418) + Math.cos(an) * 34)} ${f1(770 + Math.sin(an) * 9)}) scale(1.6)`); }); }
+  // veinte segundos de descanso
+  { const k = eBack(pr(t, W("veinte") - 0.15, W("veinte") + 0.15)) * (1 - pr(t, M.sigue + 0.35, M.sigue + 0.6)); tr(E.seg, 1772, 690, -2, Math.max(0.001, k)); op(E.seg, k > 0.01 ? 1 : 0); txt(E.segT, Math.max(0, Math.round(20 * (1 - pr(t, W("veinte") + 0.4, M.sigue)))) + " s"); }
+  // la bandeja
+  op(E.bandeja, enOp ? 1 : 0);
+  { const k = pr(t, M.afuera - 0.25, M.afuera + 0.15), v = eOut(pr(t, W("Un", 1), M.rev)), p = pr(t, M.rev, M.rev + 0.18); op(E.apen, k > 0 ? 1 : 0); tr(E.apen, 0, -90 * (1 - k * k), (1 - k) * 60 + Math.sin(t * 16) * 4 * v, 1 + 0.35 * v + 0.12 * Math.sin(t * 12) * v); const e = eBack(p) * (1 + 0.05 * Math.sin(t * 20)); tr(E.pum, 0, 4, 0, Math.max(0.001, e * 1.05)); op(E.pum, p > 0 ? 1 : 0); }
+  // dos semanas después
+  if (!E.fotoV.getAttribute("href") && IMG.cama.complete && IMG.cama.naturalWidth) E.fotoV.setAttribute("href", IMG.cama.src);
+  txt(E.dia, String(1 + Math.round(14 * pr(t, S[11] - 0.1, M.semanas + 0.9)))); tr(E.leo3, 2090, 1000 + Math.sin(t * 2.5) * 1.3, 1 + Math.sin(t * 2) * 1.2, 2.15); cara(t, "leo3", { sonrie: true, cerrados: parpadeo(t), mira: 0.3 }); E.pac.setAttribute("transform", `rotate(${f1(Math.sin(t * 1.8) * 1)} 2454 1000)`);
+  // hoy
+  E.tacha.setAttribute("stroke-dasharray", "210"); E.tacha.setAttribute("stroke-dashoffset", f1(210 * (1 - pr(t, M.sin - 0.05, M.sin + 0.35)))); op(E.tacha, t > M.sin - 0.05 ? 1 : 0);
+  E.doc.setAttribute("transform", `translate(0 ${f1(Math.sin(t * 2.4) * 1.4)}) rotate(${f1(Math.sin(t * 1.6) * 0.8)} 3280 1000)`); op(E.bufanda, pr(t, S[13] - 0.1, S[13] + 0.25));
+  { const k = eOut(pr(t, S[12] + 1.6, S[13] + 0.4)); tr(E.pin, 3640 - 252 * k, 1000 - Math.abs(Math.sin(t * 7)) * 6 * (k < 1 && k > 0 ? 1 : 0.15), Math.sin(t * 7) * (k < 1 && k > 0 ? 5 : 1), 1); tr(E.taza, -36, -62 - 12 * eOut(pr(t, S[13], M.cuida)), 0, 1); const v = Math.sin(t * 4) * 4; E.vapor.setAttribute("d", `M-6 -28q${f1(v)} -8 0 -15M4 -28q${f1(-v)} -8 0 -15`); }
+  E.notas.forEach((c, i) => { const [a, b] = M.notas[i]; op(c, pr(t, a, a + 0.35) * (1 - pr(t, b - 0.3, b))); });
+  subs(t);
+}
+
+// ================= grano de papel (con semilla: igual en todos los trabajadores) =================
+{ const c = document.createElement("canvas"); c.width = c.height = 220; const g = c.getContext("2d"), im = g.createImageData(220, 220); let z = 7; const r = () => (z = (z * 16807) % 2147483647) / 2147483647; for (let i = 0; i < im.data.length; i += 4) { im.data[i] = 90; im.data[i + 1] = 62; im.data[i + 2] = 34; im.data[i + 3] = r() < 0.55 ? r() * 30 : 0; } g.putImageData(im, 0, 0); $("grano").style.backgroundImage = `url(${c.toDataURL()})`; }
+
+// ================= reloj de Hyperframes (no tocar) =================
+// Pinta SIEMPRE, aunque falte cargar una foto o un clip (si no, salen cuadros vacíos: el «destello celeste» del 25/11/2026).
+$("world").innerHTML = build();
+momentos();
+["cam", "avion", "helice", "barco", "calB", "calA", "calM", "bandera", "humo", "leo1", "dolor", "cruz", "diario", "d1", "d2", "d3", "d4", "pluma", "bata", "guantes", "equis", "rh", "rm", "leo2", "leoC", "b1", "b1b", "b2", "b2b", "m1", "m2", "paño", "ger", "art", "tep", "espejo", "mareo", "seg", "segT", "bandeja", "apen", "pum", "fotoV", "dia", "leo3", "pac", "tacha", "doc", "bufanda", "pin", "taza", "vapor"].forEach((k) => (E[k] = $(k)));
+E.bataG = document.querySelector("#bata .g"); E.h = ONCE.map((_, i) => $("h" + i)); E.notas = M.notas.map((_, i) => $("c" + i));
+{ const p = document.createElementNS("http://www.w3.org/2000/svg", "path"); p.setAttribute("stroke", "#f7faf6"); p.setAttribute("stroke-width", "4.5"); p.setAttribute("stroke-linecap", "round"); p.setAttribute("opacity", ".8"); p.setAttribute("fill", "none"); $("nv1").appendChild(p); E.nv = p; }
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true }); const rel = { t: 0 }; window.__ultimoT = 0;
+tl.to(rel, { t: T.dura, duration: T.dura, ease: "none", onUpdate: () => { window.__ultimoT = rel.t; pintar(rel.t); } }, 0);
+window.__timelines["main"] = tl; window.__hfTimelinesBuilding = true; window.pintar = pintar; window.M = M;
+pintar(0);
+const cargar = (im) => new Promise((r) => (im.complete ? r() : ((im.onload = r), (im.onerror = r))));
+Promise.all([...Object.values(IMG), ...Object.values(CUADROS).flat()].map(cargar))
+  .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel", "60px Caveat", "112px Lilita"].map((f) => document.fonts.load(f))))
+  .then(() => { window.__listo = true; grupoActual = null; pintar(window.__ultimoT || 0); window.__hfTimelinesBuilding = false; window.dispatchEvent(new Event("hf-timelines-built")); });
+    </script>
+  </body>
+</html>

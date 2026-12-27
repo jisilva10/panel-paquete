@@ -1,0 +1,20 @@
+# 105. El médico que se operó a sí mismo · base Novolazarevskaya, Antártida, 29 de abril a 1 de mayo de 1961
+# Fuentes: 1) BMJ, Vladislav Rogozov (su hijo) y Neil Bermel, «Auto-appendectomy in the Antarctic: case report» (2009; 339:b4965): 27 años, doce personas en la base, el barco no volvía en un año, sin vuelos por la tormenta; diario: «parece que tengo apendicitis. Me lo callo, hasta sonrío»; Artemev pasa los instrumentos, Teplinsky sostiene el espejo y la lámpara, Gerbovich de reserva por si los otros se marean; sin guantes, al tacto, porque el espejo «muestra las cosas al revés»; descansa 20-25 segundos cada 4-5 minutos; «un día más y habría reventado»; de 2 a 4 de la mañana; en dos semanas vuelve a sus tareas.
+# 2) Wikipedia (inglés), «Leonid Rogozov»: 2:00 a 4:00 del 1/5/1961, Mirny a más de 1.600 km, espejo, anestesia local, dos semanas.
+# El cierre: Programa Antártico Australiano (antarctica.gov.au, «Do you need your appendix removed before you go?»): los médicos que pasan el invierno en sus bases tienen que ir sin apéndice. La regla es de los años 50, por un caso en la isla Heard: NO nació por Rogozov, y la voz no dice que sí.
+# Datos con cuidado: Wikipedia dice «trece investigadores»; BMJ, doce habitantes: va doce. Sin sangre ni herida a la vista. Nadie real habla; lo del diario es suyo.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Quién opera al cirujano... cuando el enfermo es el *cirujano*?
+NARRADOR [confidencial]: Antártida, mil novecientos sesenta y uno. Doce hombres... y un solo *médico*.
+NARRADOR [misterio]: Leonid Rogozov, veintisiete años. Sus compañeros lo ven *sonreír*.
+NARRADOR [tension]: Pero en su diario escribe... parece *apendicitis*.
+NARRADOR [alarma]: Con esta tormenta, ningún avión llega. Y el barco vuelve... en un *año*.
+NARRADOR [misterio]: Dos de la mañana. Se recuesta en su cama... y se opera él *mismo*.
+NARRADOR [confidencial]: Uno le pasa los instrumentos. Otro sostiene un *espejo*.
+NARRADOR [burla]: Y un tercero espera... por si los otros dos se *desmayan*.
+NARRADOR [tension]: Pero el espejo muestra todo al *revés*. Trabaja al tacto, sin guantes.
+NARRADOR [alarma]: Se marea. Descansa veinte segundos... y *sigue*.
+NARRADOR [asombro]: Cuatro de la mañana. Por fin, afuera. Un día más... y *reventaba*.
+NARRADOR [solemne]: Dos semanas después, ya estaba *trabajando*.
+NARRADOR [cierre]: ¿Y hoy? En las bases australianas, el médico del invierno... va sin *apéndice*.
+NARRADOR [confidencial]: Síguenos... y cuida a tu *médico*.
