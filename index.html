@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lago Peigneur en un solo mundo</title>
+<meta name="claude:search" content="Ejemplo de video vertical de títeres de papel contado como un corte ilustrado: un solo dibujo de arriba abajo con cielo, lago, tierra, sal y una mina, y una cámara que viaja y se acerca a cada parte mientras corren los subtítulos. Se puede reproducir, pausar, adelantar y saltar a cada parada de la cámara. Parecido a un libro de cortes transversales o a una animación de explicación.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Lilita+One&family=Rye&family=Patrick+Hand&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e8dcc2;--ink:#2a1d15;--ink2:#5b4636;--line:#b8a27f;--yel:#ffd23f;--card:#f5efe2}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+main{display:grid;grid-template-columns:auto minmax(0,440px);gap:clamp(24px,4vw,56px);justify-content:center;align-items:start;padding:clamp(16px,3vw,36px) max(16px,4vw)}
+.stage{position:relative;height:min(92vh,1000px);aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#dfe4d8;box-shadow:0 2px 0 rgba(42,29,21,.25),0 24px 48px -20px rgba(42,29,21,.55)}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+#grain{position:absolute;inset:0;pointer-events:none;opacity:.9}
+h1{font:400 clamp(32px,4vw,46px)/1.05 "Bagel Fat One",Nunito,sans-serif;margin:4px 0 12px}
+.lede{margin:0 0 6px;color:var(--ink2);font-size:17px}
+.note{margin:0 0 18px;font:17px/1.3 "Patrick Hand",cursive;color:#7a5a3c}
+.ctl{display:flex;gap:10px;align-items:center;margin-bottom:16px}
+.ctl button{flex:none;height:44px;min-width:96px;padding:0 16px;border:2px solid var(--ink);border-radius:10px;background:var(--yel);color:var(--ink);font:400 18px "Lilita One",sans-serif;cursor:pointer}
+.ctl input{flex:1;accent-color:var(--ink);height:44px}
+#clock{font:700 14px Nunito;font-variant-numeric:tabular-nums;color:var(--ink2);width:76px;text-align:right}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+ol{list-style:none;margin:0 0 24px;padding:0;display:flex;flex-direction:column;gap:4px}
+ol button{display:grid;grid-template-columns:44px 1fr;gap:2px 10px;width:100%;text-align:left;padding:8px 10px;border:0;border-radius:10px;background:transparent;color:inherit;font:inherit;cursor:pointer;min-height:44px}
+ol button:hover{background:rgba(255,250,236,.55)}
+ol button.on{background:var(--card);box-shadow:0 0 0 2px var(--ink)}
+ol .tm{grid-row:span 2;font:700 13px Nunito;color:#7a5a3c;padding-top:3px;font-variant-numeric:tabular-nums}
+ol .q{font-size:15.5px;line-height:1.35}
+ol .c{font:16px/1.2 "Patrick Hand",cursive;color:#7a5a3c}
+h2{font:400 26px/1.1 "Lilita One",sans-serif;margin:0 0 10px}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
+ul b{font-weight:700}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}.stage{height:auto;width:min(100%,480px);margin:0 auto}}
+</style>
+</head>
+<body>
+<main>
+  <div class="stage" id="stage">
+    <svg id="sv" viewBox="0 0 1080 1920" role="img" aria-label="El corte del lago Peigneur con la cámara viajando por él">
+      <defs>
+        <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="-1500" x2="0" y2="1000"><stop offset="0" stop-color="#9db8c2"/><stop offset=".62" stop-color="#d3dccf"/><stop offset="1" stop-color="#efe3c2"/></linearGradient>
+        <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86a9ae"/><stop offset="1" stop-color="#4b7280"/></linearGradient>
+        <linearGradient id="salt" gradientUnits="userSpaceOnUse" x1="0" y1="1400" x2="0" y2="3400"><stop offset="0" stop-color="#f4f0e5"/><stop offset="1" stop-color="#d9d0bb"/></linearGradient>
+        <linearGradient id="sep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdb894"/><stop offset="1" stop-color="#8f7556"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#ffe7a0" stop-opacity=".75"/><stop offset="1" stop-color="#ffe7a0" stop-opacity="0"/></radialGradient>
+        <radialGradient id="vig" cx=".5" cy=".46" r=".75"><stop offset=".62" stop-color="#2a1d15" stop-opacity="0"/><stop offset="1" stop-color="#2a1d15" stop-opacity=".28"/></radialGradient>
+        <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="1.4" fill="#6e4f2e" opacity=".35"/><circle cx="18" cy="17" r="1.1" fill="#6e4f2e" opacity=".3"/><circle cx="20" cy="4" r=".8" fill="#fff" opacity=".35"/></pattern>
+        <pattern id="xtal" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M6 10l8 -4M28 30l9 3M20 18l-3 8M36 8l4 6M8 34l6 2" stroke="#b9ae95" stroke-width="1.3" fill="none" opacity=".7"/></pattern>
+        <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v6" stroke="#5b4636" stroke-width=".8" opacity=".35"/></pattern>
+      </defs>
+      <rect width="1080" height="1920" fill="#d3dccf"/>
+      <g id="cam"><g id="world"></g></g>
+      <rect width="1080" height="1920" fill="url(#vig)" pointer-events="none"/>
+      <text id="sub" x="540" y="1650" text-anchor="middle"></text>
+      <text x="540" y="1880" text-anchor="middle" font-family="Nunito, sans-serif" font-size="25" fill="#2a1d15" opacity=".55">Fuentes: Wikipedia «Lake Peigneur» · UPI, 21/11/1980</text>
+    </svg>
+    <div id="grain"></div>
+  </div>
+
+  <section>
+    <h1>Un solo mundo, la cámara entra</h1>
+    <p class="lede">El 064 (el lago que se fue por un hueco) contado como un corte ilustrado: un único dibujo de arriba abajo, con cielo, lago, tierra, sal y mina. La cámara nunca corta: viaja y se acerca a cada parte mientras la voz la va guiando.</p>
+    <p class="note">Sin voz: el texto es nuevo y los tiempos son de prueba. En la PC lo dice Qwen y la boca sigue su audio.</p>
+    <div class="ctl">
+      <button id="play" type="button">Pausa</button>
+      <input id="scr" type="range" min="0" max="40" step="0.01" value="0" aria-label="Momento del video">
+      <span id="clock">0:00</span>
+    </div>
+    <ol id="stops"></ol>
+    <h2>Qué cambia frente al 064</h2>
+    <ul>
+      <li><b>Un solo dibujo, sin cortes ni iris.</b> Doce paradas de cámara; cada una sale de la anterior, así nunca se pierde dónde estamos.</li>
+      <li><b>Dibujo de corte.</b> Tinta sepia, acuarela plana, capas de tierra y sal con textura y luz desde la izquierda. Los títeres viven dentro del corte, con su borde blanco y su palito.</li>
+      <li><b>Una frase, una parada.</b> Cada frase arranca donde llega la cámara («Arriba…», «Pero abajo…», «Abajo…»): la voz lleva la mirada y la narración fluye sola.</li>
+      <li><b>Notas a mano en vez de letreros.</b> 3 metros, 400 metros, 11 barcazas, 50 metros: como las anotaciones de un libro de cortes.</li>
+      <li><b>Lo de siempre se queda.</b> Subtítulos Lilita de hasta 3 palabras con la que suena en amarillo, y la foto real se levanta dentro del mundo con su fuente.</li>
+    </ul>
+  </section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const pr=(t,a,b)=>cl((t-a)/(b-a));
+const eIO=x=>x<.5?4*x*x*x:1-((-2*x+2)**3)/2;
+const eOut=x=>1-(1-x)**3;
+const eBack=x=>{const c=1.7;return x<=0?0:1+(c+1)*(x-1)**3+c*(x-1)**2};
+const lerp=(a,b,k)=>a+(b-a)*k;
+const f1=n=>Math.round(n*10)/10;
+let sd=11;const rn=()=>(sd=sd*16807%2147483647)/2147483647;
+const INK="#3a2a20";
+
+// ---------- trazos a mano ----------
+function sm(p,close){let d=`M${f1(p[0][0])} ${f1(p[0][1])}`;for(let i=1;i<p.length-1;i++){const m=[(p[i][0]+p[i+1][0])/2,(p[i][1]+p[i+1][1])/2];d+=`Q${f1(p[i][0])} ${f1(p[i][1])} ${f1(m[0])} ${f1(m[1])}`}const q=p[p.length-1];d+=`L${f1(q[0])} ${f1(q[1])}`;return d+(close?"Z":"")}
+function rough(p,close,a=2.4,step=34){const o=[];const pts=close?[...p,p[0]]:p;for(let i=0;i<pts.length-1;i++){const[x0,y0]=pts[i],[x1,y1]=pts[i+1];const n=Math.max(1,Math.ceil(Math.hypot(x1-x0,y1-y0)/step));for(let j=0;j<n;j++){const k=j/n;o.push([x0+(x1-x0)*k+(rn()-.5)*a,y0+(y1-y0)*k+(rn()-.5)*a])}}if(!close)o.push(pts[pts.length-1]);return sm(o,close)}
+const P=(pts,fill,sw=2,a=2.4,step=34)=>`<path d="${rough(pts,true,a,step)}" fill="${fill}" stroke="${INK}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+
+// ---------- el guion: una frase = una parada de cámara ----------
+const SCRIPT=[
+ ["N","Este lago de Luisiana tenía tres metros de agua... y en unas horas se fue entero por un *hueco*.","El lago, y la cámara se abre: debajo está la mina"],
+ ["N","Noviembre de mil novecientos ochenta. Arriba, una plataforma de Texaco busca petróleo.","Entra a la plataforma y se levanta la foto real"],
+ ["N","El taladro baja... y baja... y baja.","Baja pegada a la punta del taladro"],
+ ["N","Pero abajo, a cuatrocientos metros, había una mina de sal. Con mineros adentro.","Llega a la mina: los mineros trabajando"],
+ ["N","Y el taladro le rompe el *techo*.","Se acerca al techo: el golpe"],
+ ["N","El agua entra, derrite la sal... y arriba se abre un remolino.","Sube con el agua hasta el remolino"],
+ ["N","Se traga la plataforma, once barcazas, un remolcador y un pedazo de isla.","Se abre al lago: todo se va por el hueco"],
+ ["N","Abajo, los mineros corren al ascensor. Salen todos vivos.","Vuelve a la mina y sube con el ascensor"],
+ ["N","El canal que iba al mar se da vuelta... y cae en una cascada de cincuenta metros.","Viaja a la orilla: la cascada"],
+ ["N","Una periodista lo sobrevuela, y dice:","Sube al cielo con la avioneta"],
+ ["S","Parecen de *juguete*.","Entra por la ventana: la frase real de Susan White"],
+ ["N","Días después, nueve de esas barcazas salieron solas a flote.","Se aleja: el mundo entero, otra vez lleno"],
+];
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"");
+let tt=.5;
+const LN=SCRIPT.map(([q,txt,cam])=>{const ws=txt.split(/\s+/).map(raw=>{const clean=raw.replace(/[*.,:]/g,"");const strong=raw.includes("*");const a=tt;tt+=.1+.046*clean.length+(strong?.14:0);const e=tt;const end=raw.replace(/\*/g,"");let br=false;if(/\.\.\.$/.test(end)){tt+=.42;br=true}else if(/[.:]$/.test(end)){tt+=.3;br=true}else if(/,$/.test(end)){tt+=.15;br=true}return{p:clean,n:norm(clean),a,e,br}});tt+=.22;return{q,txt,cam,ws,ini:ws[0].a,fin:ws[ws.length-1].e}});
+const S=LN.map(l=>l.ini),END=tt+1.6;
+const ALL=LN.flatMap(l=>l.ws);
+function W(p,k=1){const n=norm(p);let c=0;for(const w of ALL)if(w.n===n&&++c===k)return w.a;throw Error("falta "+p)}
+
+// momentos clave, atados a palabras
+const tb=W("rompe"),tRem=W("remolino"),tRig=W("plataforma",2),tBar=W("barcazas"),tTug=W("remolcador"),tIsla=W("pedazo"),tAsc=W("corren"),tFlote=W("nueve");
+const b1=W("baja",1),b2=W("baja",2),b3=W("baja",3);
+
+// ---------- el mundo ----------
+const bed0=x=>x<=520||x>=1480?1000:1000+118*Math.sin(Math.PI*(x-520)/960)**.75;
+const ss=x=>{x=cl(x);return x*x*(3-2*x)};
+const surf=x=>x<=1480?bed0(x):1000-72*ss((x-1480)/190);
+const level=t=>{const dr=eIO(pr(t,S[5]+.4,S[8]+1.2)),re=eIO(pr(t,S[11]-.8,S[11]+2.4));return lerp(lerp(1000,1114,dr),1000,re)};
+const dip=t=>130*eOut(pr(t,tb+.6,S[6]));
+const bedT=(x,t)=>bed0(x)+dip(t)*Math.exp(-(((x-1000)/85)**2));
+const tip=t=>1300+300*(eOut(pr(t,b1-.1,b1+.7))+eOut(pr(t,b2-.1,b2+.7))+eOut(pr(t,b3-.1,b3+.7)))+145*eIO(pr(t,tb-.5,tb));
+const cageY=t=>lerp(2460,975,eIO(pr(t,tAsc+1.7,tAsc+4.6)));
+const px=t=>-260+Math.max(0,t-(S[8]+.3))*60;
+const py=t=>380+Math.sin(t*1.3)*5;
+
+function cloud(x,y,s){const b=[[-60,0,38],[-20,-22,46],[30,-14,40],[66,4,30],[0,6,40]];return `<g transform="translate(${x} ${y}) scale(${s})">`+b.map(([a,c,r])=>`<ellipse cx="${a+4}" cy="${c+10}" rx="${r*1.15}" ry="${r*.8}" fill="#cfd3c6"/>`).join("")+b.map(([a,c,r])=>`<ellipse cx="${a}" cy="${c}" rx="${r*1.15}" ry="${r*.8}" fill="#f8f2e1"/>`).join("")+`</g>`}
+function oak(x,y,s){const bl=[[-40,-95,34],[0,-116,40],[38,-96,34],[-20,-132,30],[22,-134,30],[0,-90,36]];return `<g transform="translate(${x} ${y}) scale(${s})">`+P([[-8,0],[-6,-50],[-24,-82],[-15,-84],[0,-62],[12,-88],[21,-84],[7,-50],[9,0]],"#6a4a30",1.6,1.4,14)+bl.map(([a,c,r])=>`<circle cx="${a+6}" cy="${c+7}" r="${r}" fill="#55673f"/>`).join("")+bl.map(([a,c,r])=>`<circle cx="${a}" cy="${c}" r="${r}" fill="#7f9057"/>`).join("")+bl.slice(0,5).map(([a,c,r])=>`<circle cx="${a-r*.32}" cy="${c-r*.36}" r="${r*.42}" fill="#a2b06e"/>`).join("")+`</g>`}
+
+// títere de papel: sombra, borde blanco y dibujo, en palito
+function body(o){const s=o.skin||"#e6b58c",sh=o.shirt,pa=o.pants||"#3d4a5c";let h=`<rect x="-3.5" y="-8" width="7" height="${o.stick??46}" rx="3" fill="#8a5a32"/>`;
+ h+=`<path d="M-11 -40 L-12 -2 L-4 -2 L-2 -38Z M2 -38 L4 -2 L12 -2 L11 -40Z" fill="${pa}"/><path d="M-13 -2 h10 v4 h-12Z M4 -2 h10 l3 4 h-13Z" fill="#3a2a20"/>`;
+ h+=`<path d="M-14 -38 Q-17 -58 -11 -70 Q0 -75 11 -70 Q17 -58 14 -38Z" fill="${sh}"/>`;
+ if(o.pick)h+=`<path d="M20 -62 L27 -36 L24 -35 L17 -61Z" fill="#7a5a3a"/><path d="M10 -63 Q22 -71 34 -61 L31 -58 Q22 -66 13 -60Z" fill="#9a9a96"/>`;
+ h+=`<path d="M8 -68 Q20 -60 24 -48 L19 -46 Q15 -56 6 -60Z" fill="${sh}"/><circle cx="22" cy="-47" r="3.8" fill="${s}"/>`;
+ h+=`<rect x="-3.5" y="-77" width="7" height="8" fill="${s}"/><path d="M-12 -88 Q-12 -102 0 -102 Q13 -102 13 -88 Q13 -76 0 -75 Q-12 -76 -12 -88Z" fill="${s}"/><path d="M12 -91 q5 3 0 6Z" fill="${s}"/>`;
+ if(o.hair)h+=o.hair;
+ h+=`<circle cx="6" cy="-91" r="1.8" fill="#1f1622"/><circle cx="2" cy="-84" r="2.6" fill="#e0866e" opacity=".55"/><ellipse class="mo mo-${o.id}" cx="7" cy="-81" rx="3.3" ry="0.9" fill="#6b2323"/>`;
+ if(o.hat)h+=o.hat;return h}
+const puppet=(o,x,y,sc,flip,id)=>{const b=body(o);return `<g ${id?`id="${id}"`:""} transform="translate(${x} ${y})"><g transform="scale(${sc*(flip?-1:1)} ${sc})"><g class="shd" transform="translate(3 4)">${b}</g><g class="brd">${b}</g><g class="top">${b}</g></g></g>`};
+const HELMET=`<path d="M-14 -92 Q-13 -109 1 -109 Q15 -109 15 -92Z" fill="#f2c230"/><rect x="-16" y="-94" width="34" height="4" rx="2" fill="#e0ad1f"/><circle cx="14" cy="-100" r="3.6" fill="#fff4bf"/>`;
+const WHITEHAT=`<path d="M-14 -92 Q-13 -109 1 -109 Q15 -109 15 -92Z" fill="#f3efe3"/><rect x="-16" y="-94" width="34" height="4" rx="2" fill="#d8d2c2"/>`;
+const CAP=`<path d="M-13 -92 Q-12 -106 1 -106 Q13 -106 13 -94Z" fill="#4f6b3a"/><path d="M10 -95 L25 -92 L13 -90Z" fill="#4f6b3a"/><path d="M5 -85 q4 -3 9 0 q-5 2 -9 0Z" fill="#4a3426"/>`;
+const BOB=`<path d="M-15 -82 Q-19 -105 0 -106 Q17 -105 15 -92 L12 -93 Q4 -98 -2 -92 Q-6 -89 -8 -84 Q-8 -76 -15 -72Z" fill="#7a4a2a"/><path d="M-11 -95 Q0 -114 13 -95 L11 -95 Q0 -110 -9 -95Z" fill="#2b2b2b"/><rect x="-15" y="-94" width="8" height="11" rx="3" fill="#2b2b2b"/>`;
+const miner=(i)=>({id:"m"+i,shirt:["#d9772f","#c9662a","#e08a3a"][i],pants:"#46505c",hat:HELMET,pick:i!==1,stick:30});
+
+function rig(){let h="";
+ h+=P([[-95,-12],[95,-12],[84,22],[-84,22]],"#8d6e52",2);
+ h+=`<path d="M10 -12 L95 -12 L84 22 L10 22Z" fill="#6f553f" opacity=".55"/>`;
+ h+=`<rect x="-92" y="-20" width="184" height="9" fill="#a08566" stroke="${INK}" stroke-width="1.6"/>`;
+ const lg=[],top=-250;for(let y=-20;y>top+10;y-=26){const k=(y+20)/(top+20),xl=lerp(-42,-7,k),xr=lerp(42,7,k),k2=(y-26+20)/(top+20),xl2=lerp(-42,-7,k2),xr2=lerp(42,7,k2);lg.push(`M${f1(xl)} ${y}L${f1(xr)} ${y}M${f1(xl)} ${y}L${f1(xr2)} ${y-26}M${f1(xr)} ${y}L${f1(xl2)} ${y-26}`)}
+ h+=`<path d="M-42 -20 L-7 ${top} L7 ${top} L42 -20Z" fill="#d6c6a2" opacity=".45"/><path d="${lg.join("")}" stroke="${INK}" stroke-width="1.3" fill="none"/><path d="M-42 -20 L-7 ${top} M42 -20 L7 ${top}" stroke="${INK}" stroke-width="3"/><rect x="-12" y="${top-14}" width="24" height="16" fill="#8d6e52" stroke="${INK}" stroke-width="1.6"/>`;
+ h+=`<rect x="-88" y="-52" width="40" height="32" fill="#c7b08a" stroke="${INK}" stroke-width="1.6"/><rect x="-80" y="-45" width="12" height="10" fill="#5b7480"/>`;
+ h+=`<rect x="28" y="-58" width="66" height="22" rx="2" fill="#f3ead6" stroke="${INK}" stroke-width="1.5"/><text x="61" y="-42" text-anchor="middle" font-family="Rye" font-size="13" fill="#b23a2a">TEXACO</text>`;
+ h+=puppet({id:"dr",shirt:"#5d7a8c",pants:"#3a3f48",hat:WHITEHAT,stick:24},-30,-20,.5,false);
+ return h}
+function barge(){return P([[-48,-10],[48,-10],[42,11],[-42,11]],"#a0603c",1.8,1.2,22)+`<path d="M0 -10 L48 -10 L42 11 L0 11Z" fill="#6d3a22" opacity=".35"/><rect x="-44" y="-17" width="88" height="7" fill="#7a4a30" stroke="${INK}" stroke-width="1.2"/>`}
+function tug(){return P([[-36,-8],[40,-8],[30,10],[-30,10]],"#3f5a6b",1.8,1.2,20)+P([[-20,-8],[-20,-34],[8,-34],[8,-8]],"#efe6d2",1.5,1,20)+`<rect x="-14" y="-29" width="18" height="8" fill="#5b7480"/><rect x="12" y="-30" width="8" height="22" fill="#b23a2a" stroke="${INK}" stroke-width="1.2"/>`}
+function plane(){return `<path d="M-120 -6 L-130 -50 L-110 -48 L-86 -16Z" fill="#efe8d8" stroke="${INK}" stroke-width="1.6"/><path d="M-128 -42 L-112 -40 L-108 -30 L-124 -32Z" fill="#b8452e"/>`+
+ `<path d="M-122 -6 Q-118 -17 -95 -18 L40 -27 Q86 -29 106 -14 Q119 -6 113 4 Q80 15 20 15 L-95 6 Q-120 4 -122 -6Z" fill="#f4efe2" stroke="${INK}" stroke-width="1.8"/>`+
+ `<path d="M-110 -1 L104 -5 L108 1 L-108 4Z" fill="#b8452e"/><path d="M-95 6 L20 15 Q80 15 113 4 L110 8 Q80 19 20 19 L-95 9Z" fill="#cfc6b2"/>`+
+ `<rect x="12" y="-22" width="52" height="25" rx="6" fill="#cfe0e2"/><clipPath id="win"><rect x="12" y="-22" width="52" height="25" rx="6"/></clipPath><g clip-path="url(#win)">${puppet({id:"susan",shirt:"#5d86b8",skin:"#efc19c",hair:BOB,stick:0},38,30,.56,false)}</g><rect x="12" y="-22" width="52" height="25" rx="6" fill="none" stroke="${INK}" stroke-width="2"/>`+
+ `<path d="M-30 -31 L72 -31 L74 -25 L-32 -25Z" fill="#ddd4bf" stroke="${INK}" stroke-width="1.5"/><path d="M-18 -25 L0 12" stroke="${INK}" stroke-width="2"/><circle cx="2" cy="22" r="7" fill="#3a3a3a"/><circle cx="-62" cy="14" r="5" fill="#3a3a3a"/><rect x="113" y="-22" width="4" height="40" rx="2" fill="#555" opacity=".7"/>`}
+function callout(id,x,y,ax,ay,txt,fs,anchor="start"){const mx=(x+ax)/2+(ay-y)*.15,my=(y+ay)/2;return `<g id="${id}" opacity="0"><path d="M${x+(anchor==="end"?-fs*.2:fs*.2)} ${y+fs*.25}Q${f1(mx)} ${f1(my)} ${ax} ${ay}" fill="none" stroke="${INK}" stroke-width="${f1(fs*.06)}" stroke-linecap="round"/><circle cx="${ax}" cy="${ay}" r="${f1(fs*.12)}" fill="${INK}"/><text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Patrick Hand, cursive" font-size="${fs}" fill="${INK}" stroke="#f6eedb" stroke-width="${f1(fs*.22)}" paint-order="stroke" stroke-linejoin="round">${txt}</text></g>`}
+
+const ROOMS_A=[0,1,2,3,4,5].map(i=>[880+i*190,2340,140,120]);
+const ROOMS_B=[0,1,2,3,4].map(i=>[985+i*195,2600,140,105]);
+
+function build(){let h="";
+ // cielo y lejos
+ h+=`<rect x="-700" y="-1500" width="3400" height="2600" fill="url(#sky)"/><circle cx="260" cy="180" r="70" fill="#f7ecc6" opacity=".9"/>`;
+ h+=cloud(380,300,1.2)+cloud(1280,170,1)+cloud(1850,430,.8)+cloud(-150,540,.9)+cloud(860,590,.7);
+ h+=`<path d="M1100 250 q8 -7 16 0 q8 -7 16 0 M1180 290 q6 -5 12 0 q6 -5 12 0" fill="none" stroke="${INK}" stroke-width="1.8"/>`;
+ {const p=[[-700,1000]];for(let x=-700;x<=2700;x+=60)p.push([x,975-Math.abs(Math.sin(x*.013))*26-Math.abs(Math.sin(x*.031))*12]);p.push([2700,1000]);h+=`<path d="${rough(p,true,3,40)}" fill="#b8bfa2"/>`}
+ // árboles, letrero, casa y castillete
+ h+=oak(40,1002,1.15)+oak(200,1002,.95)+oak(330,1002,1.05)+oak(2100,932,1.1)+oak(2260,932,.9);
+ h+=`<g transform="translate(468 1000)"><rect x="-5" y="-110" width="10" height="110" fill="#6a4a30" stroke="${INK}" stroke-width="1.5"/><path d="${rough([[-95,-160],[95,-160],[95,-96],[-95,-96]],true,1.6,24)}" fill="#efe3c4" stroke="${INK}" stroke-width="2.2"/><text x="0" y="-130" text-anchor="middle" font-family="Rye" font-size="30" fill="${INK}">LUISIANA</text><text x="0" y="-104" text-anchor="middle" font-family="Rye" font-size="20" fill="#b23a2a">1980</text></g>`;
+ h+=`<g transform="translate(1950 930)">`+P([[-112,0],[-112,-82],[112,-82],[112,0]],"#efe6d2",2,1.5,30)+`<path d="M45 -80 H110 V-2 H45Z" fill="#cbbd9f" opacity=".55"/>`+P([[-128,-82],[0,-130],[128,-82]],"#7b5a44",2,1.5,30)+[-92,-62,-32,-2,28,58,88].map(x=>`<rect x="${x}" y="-78" width="7" height="76" fill="#fbf6ea" stroke="${INK}" stroke-width="1"/>`).join("")+[-78,-48,14,44,74].map(x=>`<rect x="${x}" y="-60" width="13" height="20" fill="#5b6e74"/>`).join("")+`<path d="M-112 -42 H112" stroke="${INK}" stroke-width="1.6"/></g>`;
+ h+=`<g><path d="M1680 932 L1706 795 M1752 932 L1726 795 M1685 905 L1745 865 M1692 865 L1740 830 M1745 905 L1688 865" stroke="${INK}" stroke-width="4" fill="none"/><circle cx="1716" cy="795" r="17" fill="#efe3c4" stroke="${INK}" stroke-width="3"/><circle cx="1716" cy="795" r="4" fill="${INK}"/></g>`;
+ // la tierra en corte
+ const sp=[];for(let x=-700;x<=2700;x+=20)sp.push([x,surf(x)]);
+ const gp=sm(sp,false)+`L2700 3800L-700 3800Z`;
+ h+=`<clipPath id="gc"><path d="${gp}"/></clipPath><path d="${gp}" fill="#c9a66b"/><g clip-path="url(#gc)">`;
+ h+=`<path d="${rough([[-700,1380],[300,1420],[900,1360],[1500,1450],[2700,1390],[2700,3800],[-700,3800]],true,6,60)}" fill="#b99558"/>`;
+ h+=`<path d="${rough([[-700,1820],[400,1780],[1100,1880],[1800,1800],[2700,1860],[2700,3800],[-700,3800]],true,6,60)}" fill="#a8854f"/>`;
+ h+=`<path d="${rough([[-700,2350],[500,2300],[2700,2380],[2700,3800],[-700,3800]],true,6,60)}" fill="#977548"/>`;
+ h+=`<rect x="-700" y="900" width="3400" height="2900" fill="url(#dots)"/>`;
+ h+=`<path d="${sm(sp.map(([x,y])=>[x,y+20]),false)}" fill="none" stroke="#6e5236" stroke-width="40"/>`;
+ h+=`<path d="${sm(sp.map(([x,y])=>[x,y+2]),false)}" fill="none" stroke="#7f8a55" stroke-width="7"/>`;
+ h+=`<path d="${sm(sp.filter(([x])=>x>520&&x<1480).map(([x,y])=>[x,y+3]),false)}" fill="none" stroke="#6b5a45" stroke-width="9"/>`;
+ const dome=[[620,3800],[690,2700],[800,2050],[980,1700],[1240,1480],[1560,1420],[1820,1500],[2020,1730],[2180,2250],[2280,3800]];
+ const dp=rough(dome,true,4,40);h+=`<clipPath id="dc"><path d="${dp}"/></clipPath><path d="${dp}" fill="url(#salt)" stroke="${INK}" stroke-width="2.6"/><path d="${dp}" fill="url(#xtal)"/><g clip-path="url(#dc)">`;
+ h+=[0,1,2,3,4,5,6].map(i=>{const y=1620+i*230;return `<path d="${rough([[700,y+120],[1000,y-30+i*6],[1400,y-60],[1800,y-20],[2250,y+140]],false,5,60)}" fill="none" stroke="#c9bea4" stroke-width="${3+i%2*3}" opacity=".7"/>`}).join("");h+=`</g>`;
+ h+=`<path d="${rough([[1000,1700],[1240,1484],[1560,1424]],false,1.5,40)}" fill="none" stroke="#fff" stroke-width="5" opacity=".7"/>`;
+ // la mina
+ const room=([x,y,w,hh],i,lv)=>P([[x,y],[x+w,y],[x+w,y+hh],[x,y+hh]],"#43342b",2,1.6,24)+`<rect x="${x+4}" y="${y+4}" width="${w-8}" height="${hh*.55}" fill="#574437"/><rect x="${x}" y="${y+hh-8}" width="${w}" height="8" fill="#2f241e"/><circle cx="${x+w/2}" cy="${y+18}" r="34" fill="url(#glow)"/><circle cx="${x+w/2}" cy="${y+14}" r="4" fill="#ffe08a" stroke="${INK}" stroke-width="1"/>`;
+ h+=ROOMS_A.map((r,i)=>room(r,i,"A")).join("")+ROOMS_B.map((r,i)=>room(r,i,"B")).join("");
+ h+=`<path d="M880 2454 H2010" stroke="#8a8478" stroke-width="2" stroke-dasharray="10 6"/>`;
+ h+=`<g transform="translate(1330 2452)">`+P([[-26,-26],[26,-26],[20,0],[-20,0]],"#6d6a62",1.5,1,16)+`<path d="M-22 -26 Q0 -40 22 -26Z" fill="#eae4d4"/><circle cx="-12" cy="2" r="5" fill="#2f2f2f"/><circle cx="12" cy="2" r="5" fill="#2f2f2f"/></g>`;
+ h+=`</g>`;
+ h+=`<path d="${gp}" fill="none" stroke="${INK}" stroke-width="2.6"/>`;
+ // pozo y ascensor
+ h+=`<rect x="1690" y="930" width="52" height="1790" fill="#2f2520" stroke="${INK}" stroke-width="2"/><path d="M1716 940 V2715" stroke="#5b4a3e" stroke-width="2" stroke-dasharray="14 10"/>`;
+ h+=`<line id="cab" x1="1716" y1="795" x2="1716" y2="2400" stroke="#1f1612" stroke-width="2"/>`;
+ h+=`<g id="cage"><rect x="-22" y="-66" width="44" height="66" fill="#7d6c5e" stroke="${INK}" stroke-width="2"/><path d="M-11 -66 V0 M0 -66 V0 M11 -66 V0" stroke="${INK}" stroke-width="1.2"/><g id="cageH" opacity="0">${[-12,0,12].map(x=>`<path d="M${x-7} -44 Q${x} -56 ${x+7} -44Z" fill="#f2c230" stroke="${INK}" stroke-width="1"/>`).join("")}</g></g>`;
+ // mineros
+ h+=[0,1,2].map(i=>puppet(miner(i),[1475,1525,1570][i],2458,.82,i===1,"mn"+i)).join("");
+ // agua en la mina
+ h+=ROOMS_A.map(([x,y,w,hh],i)=>`<rect id="wa${i}" x="${x+2}" y="${y+hh}" width="${w-4}" height="0" fill="#5f8fa0" opacity=".88"/>`).join("")+ROOMS_B.map(([x,y,w,hh],i)=>`<rect id="wb${i}" x="${x+2}" y="${y+hh}" width="${w-4}" height="0" fill="#5f8fa0" opacity=".88"/>`).join("");
+ // el pedazo de isla: la cicatriz queda debajo
+ h+=`<path d="M1482 1001 L1600 ${f1(surf(1600))} L1560 1110 L1490 1090Z" fill="#3d2f28"/>`;
+ // canal del lado izquierdo
+ h+=`<rect x="-700" y="992" width="1218" height="10" fill="#7fa3ab" stroke="${INK}" stroke-width="1.2"/>`;
+ // el hueco
+ h+=`<path id="hole" d="" fill="#2e2520" stroke="${INK}" stroke-width="2"/><g id="hw" opacity="0"><path id="hwf" d="" fill="#5f8fa0"/><path id="hwl" d="" fill="none" stroke="#d7e6e4" stroke-width="3" stroke-dasharray="26 34"/></g>`;
+ h+=`<line id="drill" x1="1000" y1="1000" x2="1000" y2="1300" stroke="#4b3a30" stroke-width="4"/><path id="bit" d="M-7 0 L7 0 L0 14Z" fill="#9a9a96" stroke="${INK}" stroke-width="1.4"/>`;
+ // lago
+ h+=`<path id="lake" d="" fill="url(#wat)"/><path id="lakeT" d="" stroke="#e3eeea" stroke-width="3" fill="none"/>`;
+ h+=`<g id="fall" opacity="0"><path id="fallF" d="" fill="none" stroke="#6f9aa3" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path id="fallL" d="" fill="none" stroke="#eef5f2" stroke-width="3" stroke-dasharray="18 22" stroke-linecap="round"/></g>`;
+ h+=`<g id="vort" opacity="0">${[150,108,68,34].map((r,i)=>`<ellipse cx="0" cy="${i*4}" rx="${r}" ry="${r*.2}" fill="none" stroke="#eef5f2" stroke-width="${3.4-i*.5}" stroke-dasharray="${r*.7} ${r*.35}"/>`).join("")}</g>`;
+ // barcos
+ h+=`<g id="rig">${rig()}</g>`;
+ h+=[0,1,2,3,4].map(i=>`<g id="bg${i}">${barge()}</g>`).join("");
+ h+=`<g id="tug">${tug()}</g>`;
+ h+=`<g id="boat">${puppet({id:"fi",shirt:"#b8452e",pants:"#4b5a6a",hat:CAP,stick:0},-6,2,.55,false)}<path d="M6 -26 L70 -84" stroke="#5a4030" stroke-width="2.4"/><path d="M70 -84 Q74 -40 78 4" stroke="#3a2a20" stroke-width=".9" fill="none"/>`+P([[-46,-8],[46,-8],[38,10],[-40,10]],"#aab6ba",1.8,1,20)+`<path d="M0 -8 H46 L38 10 H0Z" fill="#7f8c91" opacity=".5"/></g>`;
+ h+=`<path id="lakeF" d="" fill="#6f969e" opacity=".42"/>`;
+ // pedazo de isla que se cae
+ h+=`<g id="chunk"><path d="M1482 1001 L1600 ${f1(surf(1600))} L1560 1110 L1490 1090Z" fill="#b99558" stroke="${INK}" stroke-width="2"/><path d="M1482 1003 L1600 ${f1(surf(1600)+2)}" stroke="#7f8a55" stroke-width="7"/>${oak(1530,surf(1530),.7)}</g>`;
+ // la foto real se levanta del agua
+ h+=`<g id="photo" opacity="0"><g transform="rotate(-4)"><rect x="-80" y="-136" width="160" height="128" fill="#fbf7ee" stroke="${INK}" stroke-width="1.4"/><rect x="-72" y="-128" width="144" height="92" fill="url(#sep)"/><rect x="-72" y="-128" width="144" height="92" fill="url(#hatch)"/><path d="M-72 -58 H72 V-36 H-72Z" fill="#6f5a44" opacity=".6"/><path d="M-12 -58 L-2 -118 L4 -118 L14 -58 M-9 -78 H11 M-6 -98 H8" stroke="#3f2f24" stroke-width="2" fill="none"/><text x="-72" y="-20" font-family="Patrick Hand, cursive" font-size="14" fill="${INK}">foto real del lago, 1980</text><text x="-72" y="-10" font-family="Nunito, sans-serif" font-size="9" fill="${INK}" opacity=".75">Foto: archivo (aquí va la de verdad)</text><rect x="-22" y="-144" width="44" height="14" fill="#dccb9e" opacity=".9" transform="rotate(3)"/></g></g>`;
+ // mineros afuera
+ h+=`<g id="out" opacity="0">${[0,1,2].map(i=>puppet(miner(i),0,0,.82,false,"ot"+i)).join("")}</g>`;
+ // avioneta
+ h+=`<g id="plane">${plane()}</g>`;
+ // notas a mano
+ h+=callout("c0",560,1260,820,1070,"3 metros de agua",72,"start");
+ h+=callout("c1",280,2260,890,2390,"una mina de sal",72,"start");
+ h+=callout("c2",1040,2200,1003,2336,"400 metros bajo el lago",36,"start");
+ h+=callout("c3",1300,2555,1480,2440,"mineros trabajando",34,"start");
+ h+=callout("c4",900,860,1180,985,"11 barcazas y un remolcador",46,"start");
+ h+=callout("c5",560,1330,968,1250,"cascada de 50 metros",40,"start");
+ h+=callout("c6",1040,820,1120,980,"9 volvieron a flotar",74,"start");
+ return h}
+$("world").innerHTML=build();
+const E={};["cam","hole","hw","hwf","hwl","drill","bit","lake","lakeT","lakeF","fall","fallF","fallL","vort","rig","tug","boat","chunk","photo","out","plane","cage","cageH","cab","sub","clock","scr","play","stops"].forEach(k=>E[k]=$(k));
+const BG=[0,1,2,3,4].map(i=>$("bg"+i)),MN=[0,1,2].map(i=>$("mn"+i)),OT=[0,1,2].map(i=>$("ot"+i)),WA=ROOMS_A.map((_,i)=>$("wa"+i)),WB=ROOMS_B.map((_,i)=>$("wb"+i));
+const CO=[0,1,2,3,4,5,6].map(i=>$("c"+i));
+const MOUTH=[...document.querySelectorAll(".mo-susan")];
+const CWIN=[[W("hueco")+.3,S[1]+.3],[W("hueco")+.5,S[1]+.3],[S[3]+.4,S[4]-.1],[W("mineros",1)+.2,S[4]-.1],[tBar,S[7]-.2],[W("cascada")-.2,S[9]+.2],[tFlote+.6,END]];
+
+// ---------- la cámara: una parada por frase ----------
+const L3=(A,B,k)=>[lerp(A[0],B[0],k),lerp(A[1],B[1],k),Math.exp(lerp(Math.log(A[2]),Math.log(B[2]),k))];
+const CAMS=[
+ t=>L3([760,1010,720],[1060,1720,2250],eIO(pr(t,W("entero")-.2,W("hueco")+1))),
+ t=>[1070,900,660],
+ t=>[1000,tip(t)-110,600],
+ t=>[1330,2380,900],
+ t=>[1000,2330,520],
+ t=>L3([1000,2240,860],[1000,1110,1100],eIO(pr(t,S[5]+.5,tRem+.2))),
+ t=>[1070,1050,1320],
+ t=>t<tAsc+1.6?[1580,2410,660]:L3([1580,2410,660],[1716,Math.min(2410,cageY(t)-30),660],eIO(pr(t,tAsc+1.6,tAsc+2.6))),
+ t=>[790,1110,860],
+ t=>[px(t)+30,py(t)+20,640],
+ t=>[px(t)+40,py(t)-8,138],
+ t=>L3([px(t)+40,py(t),620],[1060,1720,2250],eIO(pr(t,S[11]-.1,S[11]+2.4))),
+];
+function camAt(t){let i=0;for(let j=0;j<S.length;j++)if(t>=S[j]-.35)i=j;const nx=i+1<S.length?S[i+1]:END;const cur=CAMS[i](t);cur[2]*=1-.05*pr(t,S[i],nx);if(i===0)return cur;const k=eIO(pr(t,S[i]-.35,S[i]+1.15));return k>=1?cur:L3(CAMS[i-1](t),cur,k)}
+
+// ---------- subtítulos: hasta 3 palabras ----------
+const CH=[];LN.forEach((l,li)=>{let cur=[];l.ws.forEach((w,wi)=>{cur.push(w);if(cur.length===3||w.br||wi===l.ws.length-1){CH.push({ws:cur,li});cur=[]}})});
+CH.forEach(c=>c.a=c.ws[0].a);CH.forEach((c,i)=>{const nx=CH[i+1];c.e=nx&&nx.li===c.li?nx.a:LN[c.li].fin+.25});
+const SUB=E.sub;SUB.setAttribute("font-family","Lilita One, sans-serif");SUB.setAttribute("font-size","84");SUB.setAttribute("stroke","#1f1622");SUB.setAttribute("stroke-width","16");SUB.setAttribute("stroke-linejoin","round");SUB.setAttribute("paint-order","stroke");
+let curCh=null,spans=[];
+function subs(t){const c=CH.find(c=>t>=c.a&&t<c.e)||null;if(c!==curCh){curCh=c;SUB.textContent="";spans=[];if(c)c.ws.forEach((w,i)=>{const s=document.createElementNS("http://www.w3.org/2000/svg","tspan");s.textContent=(i?" ":"")+w.p;SUB.appendChild(s);spans.push(s)})}
+ if(c)c.ws.forEach((w,i)=>{const nx=c.ws[i+1];spans[i].setAttribute("fill",t>=w.a&&t<(nx?nx.a:c.e)?"#ffd23f":"#fffaf0")})}
+
+// ---------- dibujar un momento ----------
+const tr=(el,x,y,r=0,s=1,sy)=>el.setAttribute("transform",`translate(${f1(x)} ${f1(y)}) rotate(${f1(r)}) scale(${s} ${sy??s})`);
+const op=(el,v)=>el.setAttribute("opacity",f1(cl(v)*100)/100);
+const BX=[725,835,1175,1295,1395],BX2=[700,840,1150,1290,1380];
+function render(t){
+ const[cx,cy,vw]=camAt(t);const s=1080/vw;let ox=0,oy=0;const sk=pr(t,tb,tb+.8);if(sk>0&&sk<1){ox=Math.sin(t*95)*10*(1-sk);oy=Math.cos(t*81)*8*(1-sk)}
+ E.cam.setAttribute("transform",`translate(${f1(540-cx*s+ox)} ${f1(960-cy*s+oy)}) scale(${s.toFixed(4)})`);
+ const L=level(t);
+ // lago
+ const pts=[];for(let x=520;x<=1480;x+=8){const b=bedT(x,t);if(b>L+.5)pts.push([x,b])}
+ let d="",dt="";if(pts.length>1){d=`M${pts[0][0]} ${f1(L)}L${pts[pts.length-1][0]} ${f1(L)}`+pts.slice().reverse().map(p=>`L${p[0]} ${f1(p[1])}`).join("")+"Z";dt=`M${pts[0][0]} ${f1(L)}L${pts[pts.length-1][0]} ${f1(L)}`}
+ E.lake.setAttribute("d",d);E.lakeT.setAttribute("d",dt);E.lakeF.setAttribute("d",d);
+ // taladro y hueco
+ const ty=tip(t),gone=t>tRig+.6;E.drill.setAttribute("y1",f1(L));E.drill.setAttribute("y2",f1(ty));tr(E.bit,1000,ty);op(E.drill,gone?0:1);op(E.bit,gone?0:1);
+ const ho=eOut(pr(t,tb,S[6]+1.5)),wt=12+230*ho,wb=6+70*ho;
+ if(t>tb){const yt=1105;E.hole.setAttribute("d",`M${f1(1000-wt/2)} ${yt}Q${f1(1000-wt*.22)} ${yt+300} ${f1(1000-wb/2)} 2340L${f1(1000+wb/2)} 2340Q${f1(1000+wt*.2)} ${yt+320} ${f1(1000+wt/2)} ${yt}Z`);
+  const w2=wt*.55,w3=wb*.7;E.hwf.setAttribute("d",`M${f1(1000-w2/2)} ${yt}Q${f1(1000-w2*.2)} ${yt+300} ${f1(1000-w3/2)} 2340L${f1(1000+w3/2)} 2340Q${f1(1000+w2*.2)} ${yt+320} ${f1(1000+w2/2)} ${yt}Z`);
+  E.hwl.setAttribute("d",`M${f1(1000-w2*.2)} ${yt}L${f1(1000-w3*.2)} 2340M${f1(1000+w2*.15)} ${yt}L${f1(1000+w3*.15)} 2340`);E.hwl.setAttribute("stroke-dashoffset",f1(-t*420));op(E.hw,pr(t,tb+.2,tb+.8)*(1-pr(t,S[11]+1.5,S[11]+2.5)))}else{E.hole.setAttribute("d","");op(E.hw,0)}
+ // agua en la mina
+ ROOMS_A.forEach(([x,y,w,hh],i)=>{const dl=Math.abs(x+w/2-1000)*.012,f=eIO(pr(t,tb+.5+dl,tb+10+dl));WA[i].setAttribute("y",f1(y+hh-hh*f));WA[i].setAttribute("height",f1(hh*f))});
+ ROOMS_B.forEach(([x,y,w,hh],i)=>{const dl=4+Math.abs(x+w/2-1000)*.01,f=eIO(pr(t,tb+.5+dl,tb+11+dl));WB[i].setAttribute("y",f1(y+hh-hh*f));WB[i].setAttribute("height",f1(hh*f))});
+ // remolino
+ tr(E.vort,1000,L+2,0,.6+.4*eOut(pr(t,tRem-.3,tRem+.6)));op(E.vort,pr(t,tRem-.4,tRem+.3)*(1-pr(t,S[8]+1,S[8]+2)));
+ [...E.vort.children].forEach((e,i)=>e.setAttribute("stroke-dashoffset",f1(t*(90+i*40))));
+ // plataforma
+ const kr=eIO(pr(t,tRig-.2,tRig+1.6));tr(E.rig,lerp(1000,1000,kr),L+kr*70,-kr*30,1-kr*.85);op(E.rig,1-pr(t,tRig+1.1,tRig+1.7));
+ // barcazas: se van por el hueco; después, nueve vuelven a flotar
+ BG.forEach((g,i)=>{if(t<tFlote-.3){const k=eIO(pr(t,tBar+i*.16,tBar+1.6+i*.16)),pull=eIO(pr(t,S[5]+.6,tBar))*.25;const x=lerp(lerp(BX[i],1000,pull),1000,k);tr(g,x,Math.min(L,bedT(x,t)-8)+k*60+Math.sin(t*2+i)*1.5,(i<2?1:-1)*k*35,1-k*.85);op(g,1-pr(k,.75,1))}else{const k=eBack(pr(t,tFlote+i*.22,tFlote+.9+i*.22));tr(g,BX2[i],L+(1-k)*60+Math.sin(t*2+i)*2,(1-k)*20,1);op(g,pr(t,tFlote+i*.22,tFlote+.3+i*.22))}});
+ const kt=eIO(pr(t,tTug,tTug+1.4));tr(E.tug,lerp(1430,1000,kt),Math.min(L,bedT(lerp(1430,1000,kt),t)-6)+kt*60,kt*30,1-kt*.85);op(E.tug,(1-pr(kt,.75,1))*(t<tFlote?1:0));
+ // bote del pescador
+ const bb=bed0(605),by=Math.min(L,bb-6);tr(E.boat,605,by+Math.sin(t*2.2)*1.6,7*pr(L,bb-14,bb-4)+Math.sin(t*1.7)*1.5);
+ // pedazo de isla
+ const ki=eIO(pr(t,tIsla-.1,tIsla+1.3));E.chunk.setAttribute("transform",`translate(${f1(-ki*170)} ${f1(ki*150)}) rotate(${f1(-ki*38)} 1482 1001)`);op(E.chunk,1-pr(t,tIsla+.9,tIsla+1.4));
+ // foto real
+ const kp=eBack(pr(t,S[1]+.6,S[1]+1.4))*(1-eIO(pr(t,S[2]+.2,S[2]+.8)));tr(E.photo,1215,1000,0,1,Math.max(.001,kp));op(E.photo,kp>0.01?1:0);
+ // mineros: trabajan, corren, suben, salen
+ MN.forEach((m,i)=>{const k=eIO(pr(t,tAsc+i*.12,tAsc+1.4+i*.12));const x=lerp([1475,1525,1570][i],1716,k);const bob=t<tAsc?-Math.abs(Math.sin(t*5+i*1.3))*3:-Math.abs(Math.sin(t*14+i))*6*(k<1?1:0);tr(m,x,2458+bob);op(m,1-pr(t,tAsc+1.5+i*.08,tAsc+1.7+i*.08))});
+ const cyv=cageY(t);tr(E.cage,1716,cyv);E.cab.setAttribute("y2",f1(cyv-66));op(E.cageH,pr(t,tAsc+1.5,tAsc+1.7)*(1-pr(t,tAsc+4.6,tAsc+4.8)));
+ op(E.out,pr(t,tAsc+4.6,tAsc+4.8));OT.forEach((m,i)=>{const j=pr(t,tAsc+4.7+i*.15,tAsc+5.3+i*.15);tr(m,1775+i*48,936-Math.sin(j*Math.PI)*36)});
+ // cascada
+ const fo=pr(L,1012,1060)*(1-pr(t,S[11]-.4,S[11]+.8));
+ if(fo>0){const fp=[[470,997]];for(let x=520;x<=930;x+=20)fp.push([x,bed0(x)-5]);fp.push([958,1122],[972,1260],[978,1420]);const fd=sm(fp,false);E.fallF.setAttribute("d",fd);E.fallL.setAttribute("d",fd);E.fallL.setAttribute("stroke-dashoffset",f1(-t*170))}
+ op(E.fall,fo);
+ // avioneta y Susan
+ tr(E.plane,px(t),py(t));
+ const sl=LN[10],on=t>=sl.ini&&t<=sl.fin+.05,wo=on?.45+.55*Math.abs(Math.sin(t*21)):0;MOUTH.forEach(m=>m.setAttribute("ry",f1(.9+4.6*wo)));
+ // notas
+ CO.forEach((c,i)=>{const[a,b]=CWIN[i];op(c,pr(t,a,a+.35)*(1-pr(t,b-.3,b)))});
+ subs(t);
+}
+
+// ---------- reproductor ----------
+const fmt=x=>`${Math.floor(x/60)}:${String(Math.floor(x%60)).padStart(2,"0")}`;
+E.scr.max=END.toFixed(2);
+E.stops.innerHTML=LN.map((l,i)=>`<li><button type="button" data-i="${i}"><span class="tm">${fmt(l.ini)}</span><span class="q">${(l.q==="S"?"Susan White: ":"")+l.txt.replace(/\*/g,"")}</span><span class="c">${l.cam}</span></button></li>`).join("");
+const SB=[...E.stops.querySelectorAll("button")];
+let t=0,play=!matchMedia("(prefers-reduced-motion: reduce)").matches,last=performance.now(),dirty=true,act=-1;
+function sync(){E.scr.value=t.toFixed(2);E.clock.textContent=`${fmt(t)} / ${fmt(END)}`;E.play.textContent=play?"Pausa":"Ver";let a=0;S.forEach((s,i)=>{if(t>=s-.35)a=i});if(a!==act){act=a;SB.forEach((b,i)=>b.classList.toggle("on",i===a))}}
+E.play.addEventListener("click",()=>{play=!play;if(play&&t>=END-.05)t=0});
+E.scr.addEventListener("input",()=>{t=+E.scr.value;dirty=true});
+E.stops.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;t=Math.max(0,S[+b.dataset.i]-.4);play=true;dirty=true});
+addEventListener("keydown",e=>{if(e.code==="Space"&&e.target===document.body){e.preventDefault();play=!play}});
+function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(play){t+=dt;if(t>END){t=0}dirty=true}if(dirty){render(t);sync();dirty=false}requestAnimationFrame(loop)}
+render(play?0:S[6]+1.2);if(!play){t=S[6]+1.2}
+window.verEn=x=>{t=x;play=false;dirty=true;return {S,END}};
+requestAnimationFrame(loop);
+document.fonts&&document.fonts.ready.then(()=>{dirty=true});
+
+// grano de papel
+{const c=document.createElement("canvas");c.width=c.height=220;const g=c.getContext("2d"),im=g.createImageData(220,220);for(let i=0;i<im.data.length;i+=4){im.data[i]=90;im.data[i+1]=62;im.data[i+2]=34;im.data[i+3]=Math.random()<.55?Math.random()*30:0}g.putImageData(im,0,0);$("grain").style.backgroundImage=`url(${c.toDataURL()})`}
+}
+</script>
+<style>
+.shd{opacity:.22}.shd *{fill:#2a1a0e!important;stroke:#2a1a0e!important;stroke-width:7px}
+.brd *{fill:#fffaf0!important;stroke:#fffaf0!important;stroke-width:8px;stroke-linejoin:round}
+.top *{stroke:#2b1d14;stroke-width:1.3px}
+</style>
+</body>
+</html>
