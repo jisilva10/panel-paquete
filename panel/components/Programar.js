@@ -1,6 +1,5 @@
 'use client';
 import { useMemo, useRef, useState } from 'react';
-import { upload } from '@vercel/blob/client';
 import { Estados } from './Estado';
 import Vistazo from './Vistazo';
 
@@ -15,6 +14,23 @@ function enPalabras(valor) {
 }
 const cuando = (iso) => new Intl.DateTimeFormat('es-EC', { timeZone: ZONA, weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(iso));
 const MB = (b) => `${(b / 1048576).toFixed(0)} MB`;
+
+// Pide al panel una dirección firmada y sube el MP4 directo al almacén (Cloudflare R2), con su avance.
+async function subirAlAlmacen(archivo, avance) {
+  const r = await fetch('/api/subida', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ nombre: archivo.name, tipo: 'video' }) });
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || 'No pude preparar la subida');
+  await new Promise((listo, mal) => {
+    const x = new XMLHttpRequest();
+    x.open('PUT', j.subir);
+    x.setRequestHeader('Content-Type', archivo.type || 'video/mp4');
+    x.upload.onprogress = (e) => e.lengthComputable && avance((e.loaded / e.total) * 100);
+    x.onload = () => (x.status >= 200 && x.status < 300 ? listo() : mal(new Error(`El almacén no aceptó el video (${x.status})`)));
+    x.onerror = () => mal(new Error('Se cortó la subida al almacén'));
+    x.send(archivo);
+  });
+  return { url: j.url };
+}
 
 function nombreDe(archivo) {
   return archivo.name.replace(/\.(mp4|mov)$/i, '').replace(/\s*-\s*(final|v\d+)$/i, '').trim();
@@ -54,11 +70,7 @@ export default function Programar({ cola, cuentas, ttDirecto = false, ytSolo = f
     if (!archivo || !hora || !pieza || !elegidas.length) return;
     try {
       setProgreso(0); setMensaje(null);
-      const limpio = archivo.name.normalize('NFD').replace(/[^\w.\-]+/g, '-');
-      const blob = await upload(`videos/${limpio}`, archivo, {
-        access: 'public', handleUploadUrl: '/api/subida', multipart: true, contentType: archivo.type,
-        onUploadProgress: (e) => setProgreso(e.percentage),
-      });
+      const blob = await subirAlAlmacen(archivo, setProgreso);
       const r = await fetch('/api/publicaciones', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ pieza, texto, programada_para: new Date(`${hora}:00-05:00`).toISOString(), redes: elegidas, video_url: blob.url, video_bytes: archivo.size, duracion }),

@@ -1,4 +1,4 @@
-import { del } from '@vercel/blob';
+import { borrar } from './almacen';
 import { db, anotar } from './db';
 import { tokenDe } from './cuentas';
 import * as ig from './instagram';
@@ -147,8 +147,8 @@ async function cerrar(id) {
   await cambiar(p.id, { estado: huboError ? 'con_error' : 'hecha' });
 }
 
-// El almacén (Vercel Blob) cobra por lo que se DESCARGA (10 GB gratis al mes) y cada red se baja el video una vez.
-// Así que el video se borra apenas cada red tiene su copia (JIS, 14/12/2026):
+// El almacén (Cloudflare R2 desde el 27/12/2026; antes Vercel Blob, que cobraba la descarga) es gratis hasta 10 GB
+// guardados. El video se sigue borrando apenas cada red tiene su copia (JIS, 14/12/2026), para quedar muy lejos de eso:
 // · Instagram y YouTube: publicados (o no van). · TikTok: ya en la bandeja de borradores (o publicado / no va).
 // En borradores se espera 12 h por si hay que «reenviar» (pasó con el 008 y el 009); guardarlo no gasta descarga.
 // Con error, se guarda 7 días para «reintentar»; después se borra igual (el video.mp4 sigue en la carpeta de la PC).
@@ -183,7 +183,7 @@ export async function limpiar() {
     const urls = Object.keys(cambio).map((k) => p[k]);
     if (!urls.length) continue;
     try {
-      await del(urls);
+      await borrar(urls);
       await cambiar(p.id, cambio);
       borrados.push(`${p.pieza} (${Object.keys(cambio).map((k) => k.replace('_url', '')).join(' + ')})`);
     } catch (e) {

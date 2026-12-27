@@ -3,16 +3,29 @@
 //   (o a mano: --video <mp4> --pieza "001. Título" --texto-archivo texto.txt --portada <jpg> --etiquetas <json>)
 //   opciones: --portada portada.jpg  --etiquetas etiquetas.json  --texto "…"  --solo instagram|tiktok|youtube
 //             --probar (revisa sin subir)  --cola (muestra la cola)  --sin-comprimir (sube el MP4 tal cual)
+//             --reemplazar (la pieza ya está en el panel, p. ej. con error: sube el video de nuevo, le pone la hora nueva
+//                           y vuelve a intentar las redes donde no salió; lo que ya salió no se toca)
+// El almacén es Cloudflare R2 (desde el 27/12/2026). La PC no tiene sus llaves: pide al panel una dirección firmada
+// (/api/subida) y sube ahí con un PUT.
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync, spawnSync } from 'node:child_process';
-import { put } from '@vercel/blob';
-import { panel } from './panel.mjs';
+import { panel, PANEL } from './panel.mjs';
 
-// El token del almacén de videos sí se puede bajar (vercel env pull → .env.local).
-const env = Object.fromEntries(fs.readFileSync(new URL('../.env.local', import.meta.url), 'utf8').split('\n')
-  .map((l) => l.match(/^([A-Z0-9_]+)="?(.*?)"?$/)).filter(Boolean).map((m) => [m[1], m[2]]));
+// Sube un archivo al almacén con la dirección firmada que da el panel. Devuelve la dirección pública.
+async function alAlmacen(archivo, nombre, tipo, contentType) {
+  const { subir, url } = await panel('/api/subida', { method: 'POST', body: { nombre, tipo } });
+  const cuerpo = fs.readFileSync(archivo);
+  let r;
+  for (let intento = 0; intento < 3; intento++) {
+    r = await fetch(subir, { method: 'PUT', headers: { 'Content-Type': contentType, 'Content-Length': String(cuerpo.length) }, body: cuerpo }).catch((e) => ({ status: 0, e }));
+    if (r.status >= 200 && r.status < 300) return url;
+    if (r.status && r.status < 500) break;
+    await new Promise((ok) => setTimeout(ok, 3000 * (intento + 1)));
+  }
+  throw new Error(`El almacén no aceptó ${path.basename(archivo)} (${r.status || r.e?.message})`);
+}
 const args = Object.fromEntries(process.argv.slice(2).reduce((a, x, i, all) => {
   if (x.startsWith('--')) a.push([x.slice(2), all[i + 1] && !all[i + 1].startsWith('--') ? all[i + 1] : true]);
   return a;
@@ -92,16 +105,23 @@ for (const x of avisos) console.log(`⚠ ${x}`);
 if (fallas.length) { console.error('✗ ' + fallas.join('\n✗ ')); process.exit(1); }
 if (args.probar) { console.log('✓ Revisado. No se subió nada (--probar).'); process.exit(0); }
 
+// --reemplazar: la pieza tiene que existir ya en el panel.
+let existente = null;
+if (args.reemplazar) {
+  existente = (await panel(`/api/publicaciones?pieza=${encodeURIComponent(args.pieza)}`))[0];
+  if (!existente) { console.error(`✗ «${args.pieza}» no está en el panel: prográmalo sin --reemplazar`); process.exit(1); }
+  console.log(`Reemplaza  el video de «${existente.pieza}» (${existente.estado} · IG ${existente.ig_estado} · TT ${existente.tt_estado} · YT ${existente.yt_estado})`);
+}
 // La misma hora no se repite entre piezas.
 const otras = (await panel('/api/publicaciones')).filter((o) => ['programada', 'en_curso'].includes(o.estado));
 for (const o of otras) {
-  if (o.pieza === args.pieza) { console.error(`✗ «${o.pieza}» ya está en la cola`); process.exit(1); }
+  if (o.pieza === args.pieza) { if (existente) continue; console.error(`✗ «${o.pieza}» ya está en la cola`); process.exit(1); }
   if (new Date(o.programada_para).toISOString().slice(11, 16) === cuando.toISOString().slice(11, 16)) console.log(`⚠ «${o.pieza}» también sale a esa hora otro día`);
 }
 
 // ── Versión liviana para el almacén (JIS, 14/12/2026) ──
-// Vercel Blob cobra lo que se descarga (10 GB gratis al mes) y Instagram, TikTok y YouTube se bajan el video cada una.
-// El render sale a ~6 Mbps; las tres redes lo vuelven a comprimir a menos que eso. A CRF 21 con tope de 4 Mbps pesa
+// Se pensó para Vercel Blob, que cobraba la descarga; con R2 la descarga es gratis, pero subir menos sigue ayudando
+// (TikTok y YouTube los pasa el panel por trozos). El render sale a ~6 Mbps; las tres redes lo vuelven a comprimir a menos que eso. A CRF 21 con tope de 4 Mbps pesa
 // ~55 % menos y se ve igual (SSIM 0,996 con el 065). El video.mp4 de la carpeta no se toca.
 let subir = video, bytesSubir = bytes;
 const tasa = (bytes * 8) / duracion;
@@ -123,22 +143,25 @@ if (!args['sin-comprimir'] && v.codec_name === 'h264' && tasa > 4.5e6) {
   } catch (e) { console.log(`no se pudo (${String(e.message).split('\n')[0]}), va el original`); }
 }
 
-const nombre = path.basename(video).normalize('NFD').replace(/[^\w.\-]+/g, '-');
+// En el almacén va con el nombre de la pieza (el video.mp4 de cada carpeta se llama igual).
+const nombre = `${args.pieza}.mp4`;
 process.stdout.write('Subiendo… ');
-const blob = await put(`videos/${nombre}`, fs.createReadStream(subir), {
-  access: 'public', multipart: true, addRandomSuffix: true, contentType: 'video/mp4', token: env.BLOB_READ_WRITE_TOKEN,
-});
-let portadaUrl = null;
-if (portada) {
-  const p = await put(`portadas/${path.basename(portada).normalize('NFD').replace(/[^\w.\-]+/g, '-')}`, fs.createReadStream(portada), { access: 'public', addRandomSuffix: true, contentType: 'image/jpeg', token: env.BLOB_READ_WRITE_TOKEN });
-  portadaUrl = p.url;
-}
+let videoUrl, portadaUrl = null;
+try {
+  videoUrl = await alAlmacen(subir, nombre, 'video', 'video/mp4');
+  if (portada) portadaUrl = await alAlmacen(portada, `${args.pieza}.jpg`, 'portada', 'image/jpeg');
+} catch (e) { console.error(`\n✗ ${e.message} (panel: ${PANEL})`); process.exit(1); }
+finally { if (subir !== video) fs.rmSync(subir, { force: true }); }
 console.log('listo');
-if (subir !== video) fs.rmSync(subir, { force: true });
 let data;
 try {
-  data = await panel('/api/publicaciones', { method: 'POST', body: {
-    pieza: args.pieza, texto, programada_para: cuando.toISOString(), redes, video_url: blob.url, video_bytes: bytesSubir,
+  if (existente) {
+    data = await panel('/api/publicaciones', { method: 'PATCH', body: {
+      id: existente.id, accion: 'nuevo_video', video_url: videoUrl, video_bytes: bytesSubir, portada_url: portadaUrl,
+      programada_para: cuando.toISOString(), duracion: Math.round(duracion * 100) / 100,
+    } });
+  } else data = await panel('/api/publicaciones', { method: 'POST', body: {
+    pieza: args.pieza, texto, programada_para: cuando.toISOString(), redes, video_url: videoUrl, video_bytes: bytesSubir,
     duracion: Math.round(duracion * 100) / 100, portada_url: portadaUrl, etiquetas,
   } });
 } catch (e) { console.error('✗ ' + e.message); process.exit(1); }

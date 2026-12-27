@@ -1,6 +1,6 @@
 # Panel de Noerion
 
-https://panel.noerionconsulting.com · proyecto Vercel `noerion-panel` (jisilva10s-projects) · datos en Supabase · videos en Vercel Blob `noerion-videos`.
+https://panel.noerionconsulting.com · proyecto Vercel `noerion-panel` (jisilva10s-projects) · datos en Supabase · videos en Cloudflare R2 (desde el 27/12/2026; antes Vercel Blob, que se pausó por pasarse de los 10 GB gratis de descarga).
 
 ## Qué hace
 - **Cómo va** (`/`): seguidores y vistas de la semana por red, vistas por pieza, lo que viene y la tabla pieza por pieza. IG y TikTok nunca se suman.
@@ -18,7 +18,9 @@ Supabase (pg_cron + pg_net) llama a `/api/cron/publicar` cada 5 min y a `/api/cr
 | Variable | Quién la pone |
 |---|---|
 | SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, POSTGRES_URL… | la integración de Supabase |
-| BLOB_READ_WRITE_TOKEN | el almacén de Blob |
+| R2_ACCOUNT_ID, R2_BUCKET, R2_PUBLIC_URL | Claude (el almacén de videos en Cloudflare R2; no son llaves) |
+| R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY | **JIS** (Cloudflare → R2 → Manage API tokens → token «Object Read & Write» solo para ese balde) |
+| BLOB_READ_WRITE_TOKEN | el almacén viejo (Vercel Blob): solo para borrar lo que quedó ahí |
 | CRON_SECRET, PANEL_URL, IG_APP_ID | Claude (no son llaves de nadie) |
 | PANEL_CLAVE | **JIS** (la clave para entrar al panel) |
 | PANEL_TOKEN_MAC | Claude (la llave de la Mac; copia en `.secretos/mac.txt`) |
@@ -31,10 +33,10 @@ Supabase (pg_cron + pg_net) llama a `/api/cron/publicar` cada 5 min y a `/api/cr
 
 ## Comandos (los corro yo)
 Las llaves de Supabase son secretas en Vercel y no bajan a la Mac: la Mac entra al panel con su propia llave (`.secretos/mac.txt` = `PANEL_TOKEN_MAC`) y el servidor hace el trabajo de base.
-- `npm run programar -- --video "<mp4>" --pieza "NN. Título" --hora "AAAA-MM-DD HH:MM" --texto-archivo copy.txt` → revisa el MP4, lo sube y lo pone en la cola. Con `--probar` solo revisa; `--solo instagram|tiktok` para una red.
+- `npm run programar -- --video "<mp4>" --pieza "NN. Título" --hora "AAAA-MM-DD HH:MM" --texto-archivo copy.txt` → revisa el MP4, lo sube y lo pone en la cola. Con `--probar` solo revisa; `--solo instagram|tiktok` para una red; `--reemplazar` si la pieza ya está en el panel (sube el video otra vez, le pone la hora nueva y reintenta las redes donde no salió).
 - `npm run cola` → lo que viene · `npm run estado` → conteos, cuentas y últimas llamadas del reloj.
 - `npm run db` → tablas + reloj + Excel (lo corre el servidor; se puede repetir) · `npm run importar` → vuelve a leer `RESULTADOS.xlsx`.
-- `npx vercel deploy --prod` → publica cambios. `npx vercel env pull .env.local --environment production` → baja lo que no es secreto (el token del almacén de videos).
+- `npx vercel deploy --prod` → publica cambios. La PC ya no necesita `.env.local`: para subir, `programar` pide al panel una dirección firmada de R2 (`/api/subida`).
 - Vista de prueba sin base: servidor `panel-demo` del launch.json (`.env.development.local` con PANEL_DEMO=1).
 
 ## Publicar solas (25/11/2026)

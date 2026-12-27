@@ -32,7 +32,6 @@ for f in ['base/plantilla.html', 'base/construir.py', 'base/hyperframes.json', '
 ok(os.path.isdir(os.path.join(RAIZ, '.claude', 'skills', 'hyperframes-core')), 'Guías de Hyperframes (.claude/skills)', 'git pull')
 ok(corre(['npx', '--yes', 'hyperframes@0.8.33', '--version']), 'Hyperframes 0.8.33', 'npx --yes hyperframes@0.8.33 --version (necesita Chrome)')
 ok(os.path.isdir(os.path.join(RAIZ, 'panel', 'node_modules')), 'panel: npm install', 'cd panel && npm install')
-ok(os.path.exists(os.path.join(RAIZ, 'panel', '.env.local')), 'panel: .env.local (token de videos)', 'npx vercel env pull .env.local --environment production')
 ok(os.path.exists(os.path.join(RAIZ, 'panel', '.secretos', 'mac.txt')), 'panel: llave de esta compu', 'ver MUDANZA.md paso 3')
 ok(corre(['git', '-C', RAIZ, 'ls-remote', '--exit-code', 'origin', 'main']), 'GitHub accesible (pull/push)', 'gh auth login --web')
 
