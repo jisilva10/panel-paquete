@@ -6,52 +6,61 @@ Número: 103
 Título: La calle que se inunda sin que llueva
 Nombre en el panel: 103. La calle que se inunda sin que llueva
 Creado: 2026-12-27
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: SIN PROGRAMAR (almacén suspendido); prevista 2026-12-29 12:04 (martes) · franja mediodía
+Duración (s): 58.8
+Tipo: noticia/tendencia (nicho Ecuador · noticias actuales · NOT-02)
+Tema en una frase: en los barrios bajos de Guayaquil, con la marea alta el agua del estero entra por el tubo del drenaje y sale por la alcantarilla, aunque no llueva.
+Por qué debería enganchar: la alcantarilla hace lo contrario de lo que debe, se ve en el primer segundo, y hay video real de una calle inundada a pleno sol. Primer video del nicho Ecuador.
+Fuentes: 1) El Comercio «¿Por qué las mareas altas provocan inundaciones en Guayaquil incluso cuando no llueve?»  2) Teleamazonas «¿Por qué Guayaquil puede inundarse aunque las alcantarillas estén limpias?». Apoyo: Primicias (22/03/2023), El Universo (27/10/2026), Extra (25/12/2026, mareas del Inocar), El Comercio (23/09/2026, estudio de CAF), Expreso (2016). Ojo: 4,68 m es pronóstico y altura de marea, no agua en la calle.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: La (el/la + cosa) (PRUEBA)
+Gancho (primera frase, literal): «La alcantarilla que debía sacar el agua de esta calle... la está metiendo.»
+Tipo de gancho: contradicción
+Estructura: gancho, de la cara de la vecina a todo el corte (0-4,8) · la terraza, todos miran al cielo (4,9-9,9) · el visor con el video real a pleno sol (10-15,2) · el tubo y la lluvia que baja al estero (15,4-21,8) · la marea sube dos veces al día (22-25,5) · la luna y el aguaje (25,6-29) · 26 de diciembre, 4,68 m (29,1-33) · el agua vuelve por el tubo a la calle (33,3-37,5) · el estero enterrado bajo las casas (37,8-41,7) · la tapa (41,9-46,7) · de noche llueve y la tapa no deja salir la lluvia (47-53) · llamado, la vecina y la luna (53,3-58,8)
+Desarrollo (cómo se cuenta): dos versiones (creen que es la lluvia / es la marea que entra por abajo)
+Giros (cuántos y cuáles): 3 · hay sol y hay agua · el tubo trabaja al revés · el remedio tampoco deja salir la lluvia
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «Pero si esa noche llueve... la tapa que no deja entrar al mar, tampoco deja salir la lluvia.» + «Síguenos... y cuando mires al cielo, mira la luna.»
+Palabras totales: 143
+Emociones usadas en la voz: asombro, confidencial, misterio, confidencial, tension, misterio, asombro, tension, confidencial, misterio, cierre, confidencial
+Ritmo de la voz: dramatico (con los silencios recortados a 0,36 s, menos el del giro)
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): Guayaquil en CORTE, de izquierda a derecha: casas de cemento con terraza, tienda, taxi, casa de caña sobre pilotes; la calle un poco hundida con su alcantarilla; muro de piedra y el estero con regla de metros, canoa y ciudad lejana. Debajo: relleno con piedras y escombros, y más abajo el estero viejo con mangles, canoa y cangrejos. Un solo número (la marea en metros) mueve todas las aguas.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase; en la tercera se mete en el visor de una cámara
+Personajes dibujados (y a quién se parecen): vecina, vecino, señor mayor, niño, camarógrafo, pescador y técnica con casco. Nadie real, ninguno se nombra ni habla.
+Fotos reales (cuántas, de dónde, en qué segundo): 0
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · Diario Extra (YouTube od14qrkxUaM, 28/11/2026, 0:57-1:02), carros en el Malecón inundado con sol, unos 5 s (10-15,2 s), en el visor de una cámara con trípode (PRUEBA); recortado sin el logo y con la fuente debajo
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, la palabra que suena en amarillo
+Música (cuál y a qué volumen): suspenso, 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh al abrir a todo el corte («metiendo») · whoosh al entrar al visor · cartón en «ocho» · whoosh grave en «sube» · papel en «antes» · metal en «cierra»
+Audio original de los clips: no
+Silencios: sí: todo calla entre «tubo» y «y el agua sube»
+Transiciones y cámara (cómo cambia y cada cuánto): 12 paradas (unos 4,9 s), viajes de lado y verticales, sin cortes
+El primer segundo (qué se ve y qué se mueve): la cara de la vecina con el agua a las rodillas y la alcantarilla burbujeando; la cámara ya se aleja
+Portada (escena y titular): el objeto clave (1,6 s): la alcantarilla burbujeando y el tubo lleno · «SE INUNDA SIN LLUVIA» / «¿POR DÓNDE ENTRA?»
+Texto de la publicación: cifra · «Esperaban 4,68 metros de marea. Por eso esta calle de Guayaquil se inunda sin que llueva.»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: clip_entra, primera_palabra
+Historia: Tema: noticia/tendencia · Época: esta semana · Dónde pasó: latinoamérica · Tono: serio con respeto · Nicho: ecuador · Categoría de Ecuador: noticias actuales
+Texto: Tipo de gancho: contradicción · ★ Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · ★ Cómo entra lo real: visor de cámara · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mediodía (11-13)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): el corte que se entiende sin explicación y el contador que corre (088, 009); el agua que sube y baja en un mismo lugar (071); las dos versiones (088)
+Lo nuevo que se probó en este video:
+- clip_entra · de ventana a visor de cámara · la rival más cercana (0,64 con 5): el video real se ve en la cámara de alguien que está en la escena
+- primera_palabra · de pregunta a el/la + cosa · la rival más cercana (0,59 con 11): empezar nombrando el objeto que falla
+- (cambio de la base) transicion · «viaje de lado» en vez de «cámara entra por un objeto»: solo una de las 12 paradas entra por un objeto (el visor)
+Hipótesis (qué espero que pase): retención de 50 % o más por ver el agua ir al revés, y comentarios de gente de Guayaquil diciendo qué calle se les inunda. Es el primer dato de Ecuador contra lo demás.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +68,24 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 103. La calle que se inunda sin que llueva · Guayaquil (Ecuador), diciembre de 2026
+# Fuentes: 1) El Comercio (Ecuador), «¿Por qué las mareas altas provocan inundaciones en Guayaquil incluso cuando no llueve?» (consultada 27/12/2026): dos mareas altas y dos bajas al día; con el río y el estero altos el agua no sale por gravedad y puede retornar por las alcantarillas aunque no llueva; sectores junto al Estero Salado y al río Guayas.
+# 2) Teleamazonas, «¿Por qué Guayaquil puede inundarse aunque las alcantarillas estén limpias?» (nov. 2026): gran parte del drenaje funciona por gravedad y termina en el río o el estero; hay válvulas antirretorno que, al cerrarse con la marea, tampoco dejan salir la lluvia («efecto tapón»).
+# Apoyo: Primicias (22/03/2023): el agua del río y los esteros subió por los sumideros; el aguaje llega con luna nueva y luna llena. El Universo (27/10/2026): una vecina del Suburbio dice que no estaba lloviendo. Extra (25/12/2026): el Inocar preveía 4,68 m para el 26/12 a las 21:21. El Comercio (23/09/2026, cita a CAF): gran parte de la ciudad creció sobre planicies de inundación, manglar y estero. Expreso (21/09/2016): barrios rellenados.
+# Datos con cuidado: 4,68 m es un PRONÓSTICO de altura de marea sobre un nivel de referencia, no la profundidad del agua en la calle: la voz dice «esperaban» y el dibujo lo pone en la regla del estero. No toda la ciudad se inunda así: son los sectores bajos. También influyen la basura y la lluvia. Nadie real habla y no se culpa a nadie. No se dan cifras de víctimas de El Niño.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La alcantarilla que debía sacar el agua de esta calle... la está *metiendo*.
+NARRADOR [confidencial]: Guayaquil, Ecuador. Es diciembre... y todos miran al *cielo*.
+NARRADOR [misterio]: Pero mira este día. Hay sol... y hay *agua*.
+NARRADOR [confidencial]: Debajo hay un tubo. La lluvia entra... y baja sola al *estero*, un brazo de mar.
+NARRADOR [tension]: Pero el estero sube con la marea... dos veces al *día*.
+NARRADOR [misterio]: Y con luna llena o nueva... sube *más*.
+NARRADOR [asombro]: Para el veintiséis de diciembre esperaban cuatro metros sesenta y *ocho*.
+NARRADOR [tension]: El estero queda más alto que el tubo... y el agua sube a la *calle*.
+NARRADOR [confidencial]: ¿Por qué aquí? Parte de la ciudad creció donde antes había *estero*.
+NARRADOR [misterio]: El remedio es una tapa... que se cierra cuando sube la *marea*.
+NARRADOR [cierre]: Pero si esa noche llueve... la tapa que no deja entrar al mar, tampoco deja salir la *lluvia*.
+NARRADOR [confidencial]: Síguenos... y cuando mires al cielo, mira la *luna*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia #1 de hoy.md del 29/12, de noticias actuales: se eligió el porqué, que no caduca, y no las cifras de El Niño. 2. Mundo nuevo escrito mientras se grababa la voz. 3. La voz dio 63 s con 143 palabras: se recortaron los silencios a 0,36 s (58,8 s) y los tiempos de las palabras se ajustaron a las pausas reales, porque Whisper ponía las palabras antes de la pausa. 4. Corregido en las muestras: la marea no bajaba por dos tiempos cruzados (ahora la función avisa), notas encima del pescador, el borde de la noche visible, agua fuera del lecho y el visor que se quedaba en la calle. 5. Dos renders de unos 2 min (--crf 23, 36 MB): en el primero se cortaban el calendario y la cifra al final.

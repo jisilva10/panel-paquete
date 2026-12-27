@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
+ "tipo": "noticia/tendencia",
+ "epoca": "esta semana",
  "region": "latinoamérica",
- "tono": "",
+ "tono": "serio con respeto",
  "nicho": "ecuador",
  "categoria_ec": "noticias actuales",
  "gancho": "contradicción",
@@ -13,7 +13,7 @@
  "voces": "solo narrador",
  "cierre": "ironía",
  "llamado": "pide seguir",
- "transicion": "cámara entra por un objeto",
+ "transicion": "viaje de lado",
  "cortes": "tranquilo (4-5 s)",
  "camara": "paneo suave",
  "reales": "0-1",
@@ -39,8 +39,9 @@
   "clip_entra",
   "primera_palabra"
  ],
- "novedad": "",
- "edicion": "corte",
+ "novedad": "el nivel del agua es el protagonista: una sola marea mueve el estero, el tubo y la calle",
+ "edicion": "corte: calle baja y casas, alcantarilla y tubo, muro y estero; debajo, el estero viejo enterrado",
  "dia": "2026-12-29",
- "hora_sugerida": "12:00"
+ "hora_sugerida": "12:00",
+ "portada_ms": 1600
 }

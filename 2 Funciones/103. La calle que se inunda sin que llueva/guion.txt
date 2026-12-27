@@ -1,5 +1,18 @@
-# 103. La calle que se inunda sin que llueva
-# Fuentes: 1) …  2) …
-# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
-# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
-NARRADOR [misterio]: …
+# 103. La calle que se inunda sin que llueva · Guayaquil (Ecuador), diciembre de 2026
+# Fuentes: 1) El Comercio (Ecuador), «¿Por qué las mareas altas provocan inundaciones en Guayaquil incluso cuando no llueve?» (consultada 27/12/2026): dos mareas altas y dos bajas al día; con el río y el estero altos el agua no sale por gravedad y puede retornar por las alcantarillas aunque no llueva; sectores junto al Estero Salado y al río Guayas.
+# 2) Teleamazonas, «¿Por qué Guayaquil puede inundarse aunque las alcantarillas estén limpias?» (nov. 2026): gran parte del drenaje funciona por gravedad y termina en el río o el estero; hay válvulas antirretorno que, al cerrarse con la marea, tampoco dejan salir la lluvia («efecto tapón»).
+# Apoyo: Primicias (22/03/2023): el agua del río y los esteros subió por los sumideros; el aguaje llega con luna nueva y luna llena. El Universo (27/10/2026): una vecina del Suburbio dice que no estaba lloviendo. Extra (25/12/2026): el Inocar preveía 4,68 m para el 26/12 a las 21:21. El Comercio (23/09/2026, cita a CAF): gran parte de la ciudad creció sobre planicies de inundación, manglar y estero. Expreso (21/09/2016): barrios rellenados.
+# Datos con cuidado: 4,68 m es un PRONÓSTICO de altura de marea sobre un nivel de referencia, no la profundidad del agua en la calle: la voz dice «esperaban» y el dibujo lo pone en la regla del estero. No toda la ciudad se inunda así: son los sectores bajos. También influyen la basura y la lluvia. Nadie real habla y no se culpa a nadie. No se dan cifras de víctimas de El Niño.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La alcantarilla que debía sacar el agua de esta calle... la está *metiendo*.
+NARRADOR [confidencial]: Guayaquil, Ecuador. Es diciembre... y todos miran al *cielo*.
+NARRADOR [misterio]: Pero mira este día. Hay sol... y hay *agua*.
+NARRADOR [confidencial]: Debajo hay un tubo. La lluvia entra... y baja sola al *estero*, un brazo de mar.
+NARRADOR [tension]: Pero el estero sube con la marea... dos veces al *día*.
+NARRADOR [misterio]: Y con luna llena o nueva... sube *más*.
+NARRADOR [asombro]: Para el veintiséis de diciembre esperaban cuatro metros sesenta y *ocho*.
+NARRADOR [tension]: El estero queda más alto que el tubo... y el agua sube a la *calle*.
+NARRADOR [confidencial]: ¿Por qué aquí? Parte de la ciudad creció donde antes había *estero*.
+NARRADOR [misterio]: El remedio es una tapa... que se cierra cuando sube la *marea*.
+NARRADOR [cierre]: Pero si esa noche llueve... la tapa que no deja entrar al mar, tampoco deja salir la *lluvia*.
+NARRADOR [confidencial]: Síguenos... y cuando mires al cielo, mira la *luna*.
