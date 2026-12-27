@@ -8,7 +8,7 @@ Candidatas miradas: la marea que inunda Guayaquil, cifras de El Niño (cambian c
 - Tema: noticia/tendencia. Guayaquil, diciembre de 2026: con la marea alta (aguaje) el agua del estero sube por las alcantarillas y sale a la calle aunque no llueva. Se cuenta por qué pasa, que no caduca.
 - Fuentes: 1) El Comercio «¿Por qué las mareas altas provocan inundaciones en Guayaquil incluso cuando no llueve?»  2) Teleamazonas «¿Por qué Guayaquil puede inundarse aunque las alcantarillas estén limpias?». Apoyo: Primicias (2023, el agua sube por los sumideros), El Universo (27/10/2026, vecina: no llovía), Extra (mareas del Inocar). Sin culpar a nadie.
 
-## #2 · VIDEO 2 · ECUADOR (comidas, COM-01) · franja mañana (7-10, cerca de las 8:30) · El encebollado: de sopa de balde a entre las mejores del mundo
+## #2 · VIDEO 2 · ECUADOR (comidas, COM-01) · franja mañana (7-10, cerca de las 8:30) · El encebollado: de sopa de balde a entre las mejores del mundo · HECHO, SIN PROGRAMAR (104, prevista 08:26; almacén suspendido)
 - Tema: latinoamérica. La sopa de pescado con yuca que comían los marineros y obreros de los astilleros de Guayaquil, mal vista, y que hoy es el desayuno contra el chuchaqui (la resaca) y sale arriba en los rankings.
 - Fuentes: 1) Primicias «El encebollado, del balde a estrella culinaria»  2) El Comercio «El encebollado es un joven platillo ecuatoriano». Ojo: el origen se discute (barcos a vapor, astilleros; unos 70 años como plato): decir «creen». Lo de Valdivia no tiene respaldo. Comprobar el puesto de Taste Atlas y su fecha. En corte: el barco a vapor, la cocina abajo, la picantería.
 

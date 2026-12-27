@@ -1,0 +1,93 @@
+QUÉ SE HIZO · 104. La sopa a la que llamaban muerte lenta
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 104
+Título: La sopa a la que llamaban muerte lenta
+Nombre en el panel: 104. La sopa a la que llamaban muerte lenta
+Creado: 2026-12-27
+Hora programada: SIN PROGRAMAR (almacén suspendido); prevista 2026-12-29 08:26 (martes) · franja mañana
+Duración (s): 59.8
+Tipo: latinoamérica (nicho Ecuador · comidas · COM-01)
+Tema en una frase: el encebollado pasó de sopa de balde para obreros y marineros, apodada «muerte lenta» por los pocillos mal lavados, a número 2 del ranking de sopas de pescado de Taste Atlas (2023) y patrimonio del Ecuador (2024).
+Por qué debería enganchar: el apodo contradice lo que la gente pide hoy (revivir de la resaca) y el porqué da un asco gracioso: todos comían del mismo pocillo.
+Fuentes: 1) Primicias «El encebollado, del balde a estrella culinaria» (oct. 2023)  2) El Universo «Historia y sabor: el encebollado» (07/10/2018). Apoyo: Expreso (Á. E. Hidalgo), El Comercio (28/06/2023), Primicias (25/07/2024, patrimonio; 29/05/2025, puesto 9 en sopas de mariscos). Ojo: el origen se discute («creen») y el puesto 2 es de 2023.
+
+== TEXTO ==
+Primera palabra: ¿Por qué (pregunta)
+Gancho (primera frase, literal): «¿Por qué a esta sopa le decían «muerte lenta»... si hoy la piden para revivir?»
+Tipo de gancho: contradicción
+Estructura: gancho, de la cara de un obrero al balde y la fila (0-5) · el vapor en corte, 1840-1940 (5-8) · arriba el restaurante, abajo la cocina (8-14) · años cincuenta, el balde sale a la calle (14-18) · obreros y marineros, la señora del balcón (18-22,5) · los pocillos (22,5-25) · el mismo pocillo para tres, la misma agua (25-30) · la picantería y la foto real (30-32,5) · la cebolla (32,5-36) · el chuchaqui, «levanta muertos» (36-42,3) · el tablero 2023 (42,4-46,5) · Finlandia primera, el balde segundo (46,7-51,3) · 2024, patrimonio (51,4-56,5) · llamado, quien lava el plato (56,6-59,8)
+Desarrollo (cómo se cuenta): dos versiones (mal vista y peligrosa / premiada y curativa)
+Giros (cuántos y cuáles): 3 · la «muerte lenta» era por el agua de los pocillos · ahora es «levanta muertos» · segunda del mundo y patrimonio
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «Un año después... la «muerte lenta» es patrimonio del Ecuador.» + «Síguenos... y lava bien el plato.»
+Palabras totales: 132
+Emociones usadas en la voz: asombro, confidencial, misterio, confidencial, burla, tension, indignado, confidencial, asombro, burla, tension, misterio, cierre, confidencial
+Ritmo de la voz: dramatico (silencios recortados a 0,22 s, menos el del giro)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): Guayaquil en CORTE, de izquierda a derecha: vapor de dos cubiertas en el río Guayas (caldera, cocina y bodega abajo; restaurante arriba; calendario en el techo), muelle, casco en costillas del astillero, casa de soportales con balcón, y picantería de dos pisos con azotea (cocina, cuarto del chuchaqui, tablero y podio). Detrás, el cerro con casas y faro.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase (en varias, dos encuadres)
+Personajes dibujados (y a quién se parecen): vendedor con sombrero, tres comensales, señora del balcón, pasajeros, mozo, cocinero, dos tripulantes, carpintero, quien tiene chuchaqui, quien le trae la sopa, cliente, quien lava, dos vecinos. Nadie real.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · plato de encebollado, Maryte Peralta, CC BY-SA 4.0 (Wikimedia), en la ventana de la picantería (31-33,5 s), con la fuente debajo
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600, la palabra que suena en amarillo
+Música (cuál y a qué volumen): SIN MÚSICA (PRUEBA): solo voz y 6 efectos; la palanca de volumen queda como estaba en el plan, no se usa
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (llega el vapor) · whoosh corto («Abajo») · metal («enjuagaban») · papel que aletea (cae la cebolla) · pop («levanta») · cartón (cae el balde en el 2)
+Audio original de los clips: no hay clip
+Silencios: sí: unos 0,5 s de silencio total entre «Segunda» y «la del balde»
+Transiciones y cámara (cómo cambia y cada cuánto): 14 paradas (unos 4,3 s), viajes de lado y verticales, sin cortes
+El primer segundo (qué se ve y qué se mueve): la cara de un obrero con su pocillo; la cámara ya se aleja
+Portada (escena y titular): el objeto clave (23,2 s): el pocillo, la batea y el balde · «SOPA «MUERTE LENTA»» / «¿Y LA PIDEN?»
+Texto de la publicación: cifra · «Le decían «muerte lenta»... y en 2023 fue la sopa de pescado número 2 del mundo»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: musica
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso · Nicho: ecuador · Categoría de Ecuador: comidas
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · ★ Música: sin música · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): el corte que se entiende sin explicación y el contador que corre (088), las dos versiones y la desproporción (088), gancho de contradicción
+Lo nuevo que se probó en este video: 
+- musica · de suspenso a sin música · la pidió el laboratorio (2 usos antes): ver si la voz sola y los efectos retienen igual con el formato corte
+- (cambio de la base) transicion · «viaje de lado» en vez de «cámara entra por un objeto»: ninguna parada entra por un objeto
+- (no es palanca) un contador de comensales, 1-2-3, sobre el mismo pocillo
+Hipótesis (qué espero que pase): comentarios de Ecuador sobre con qué se come (chifle, pan, canguil) y dónde es el mejor; retención cerca de la media de los de corte si la falta de música no pesa.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 104. La sopa a la que llamaban muerte lenta · Guayaquil (Ecuador), años 50 → 2024
+# Fuentes: 1) Primicias (octubre de 2023), «El encebollado, del 'balde' a estrella culinaria»: los historiadores creen que empezó en los barcos a vapor del río Guayas (1840-1940) o en los propios astilleros; no era para los pasajeros, que tenían su restaurante, sino para la tripulación; en los años 50 se vendía en balde por las veredas; plato mal visto, de obreros, «borrachos y amanecidos»; segunda mejor sopa de pescado del mundo según Taste Atlas.
+# 2) El Universo (07/10/2018), «Historia y sabor: el encebollado»: le decían «muerte lenta» porque se servía en pocillos que se enjuagaban solo con agua antes de que comiera otro; ahora le dicen «levanta muertos»; de «picante» viene «picantería».
+# Apoyo: Expreso (Ángel Emilio Hidalgo: años 40 y 50, marineros y estibadores, en la vereda); El Comercio (28/06/2023: segunda, detrás del lohikeitto de Finlandia; y Edgar León: no más de 70 años, «cebiche de balde»); Primicias (25/07/2024: declarado patrimonio inmaterial del Ecuador).
+# Datos con cuidado: el origen se discute (vapores, astilleros, cholos de la costa; Manabí también lo reclama): la voz dice «creen». El puesto 2 es de junio de 2023; en mayo de 2025 fue noveno entre las sopas de mariscos: por eso se dice el año. No se afirma que cure la resaca. Nadie real habla ni se nombra.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Por qué a esta sopa le decían «muerte lenta»... si hoy la piden para *revivir*?
+NARRADOR [confidencial]: Guayaquil, Ecuador. Creen que nació en los barcos de *vapor*.
+NARRADOR [misterio]: Arriba, los pasajeros tenían restaurante. Abajo... la tripulación comía pescado con *yuca*.
+NARRADOR [confidencial]: Años cincuenta. Sale a la calle... en un *balde*.
+NARRADOR [burla]: La comían obreros y marineros. Estaba muy mal *vista*.
+NARRADOR [tension]: ¿Muerte lenta? Mira los *pocillos*.
+NARRADOR [indignado]: Comía uno... los enjuagaban solo con agua... y comía el *siguiente*.
+NARRADOR [confidencial]: Un día encontró casa... la *picantería*.
+NARRADOR [asombro]: Encima, un montón de cebolla... por eso, *encebollado*.
+NARRADOR [burla]: Hoy la desayunan contra el chuchaqui... la resaca. Y le dicen «levanta *muertos*».
+NARRADOR [tension]: Dos mil veintitrés. Un ranking mundial de sopas de *pescado*.
+NARRADOR [misterio]: Primera, una de Finlandia. Segunda... la del *balde*.
+NARRADOR [cierre]: Un año después... la «muerte lenta» es patrimonio del *Ecuador*.
+NARRADOR [confidencial]: Síguenos... y lava bien el *plato*.
+
+== CÓMO SE ARMÓ ==
+1. Historia #2 de hoy.md (COM-01), con las fuentes leídas enteras: el dato de los pocillos salió de El Universo y pasó a ser el centro. 2. La voz dio 75,6 s con el primer texto: se recortó a 132 palabras y los silencios a 0,22 s (59,8 s), con los tiempos de las palabras atados a las pausas reales. 3. Mundo nuevo entero. 4. Corregido en las muestras: el agua tapaba la cocina del vapor, las piernas se salían de la cama, subtítulos sobre caras (la azotea subió 170 y quedó una franja de ladrillo detrás), letreros cortados y la foto real, que se veía menos de 1 s. 5. Dos renders de 2 min 22 s (--crf 23, 43 MB): en el segundo, el tablero final entero, y el plato que ya no flota.

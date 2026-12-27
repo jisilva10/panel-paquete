@@ -1,0 +1,20 @@
+# 104. La sopa a la que llamaban muerte lenta · Guayaquil (Ecuador), años 50 → 2024
+# Fuentes: 1) Primicias (octubre de 2023), «El encebollado, del 'balde' a estrella culinaria»: los historiadores creen que empezó en los barcos a vapor del río Guayas (1840-1940) o en los propios astilleros; no era para los pasajeros, que tenían su restaurante, sino para la tripulación; en los años 50 se vendía en balde por las veredas; plato mal visto, de obreros, «borrachos y amanecidos»; segunda mejor sopa de pescado del mundo según Taste Atlas.
+# 2) El Universo (07/10/2018), «Historia y sabor: el encebollado»: le decían «muerte lenta» porque se servía en pocillos que se enjuagaban solo con agua antes de que comiera otro; ahora le dicen «levanta muertos»; de «picante» viene «picantería».
+# Apoyo: Expreso (Ángel Emilio Hidalgo: años 40 y 50, marineros y estibadores, en la vereda); El Comercio (28/06/2023: segunda, detrás del lohikeitto de Finlandia; y Edgar León: no más de 70 años, «cebiche de balde»); Primicias (25/07/2024: declarado patrimonio inmaterial del Ecuador).
+# Datos con cuidado: el origen se discute (vapores, astilleros, cholos de la costa; Manabí también lo reclama): la voz dice «creen». El puesto 2 es de junio de 2023; en mayo de 2025 fue noveno entre las sopas de mariscos: por eso se dice el año. No se afirma que cure la resaca. Nadie real habla ni se nombra.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Por qué a esta sopa le decían «muerte lenta»... si hoy la piden para *revivir*?
+NARRADOR [confidencial]: Guayaquil, Ecuador. Creen que nació en los barcos de *vapor*.
+NARRADOR [misterio]: Arriba, los pasajeros tenían restaurante. Abajo... la tripulación comía pescado con *yuca*.
+NARRADOR [confidencial]: Años cincuenta. Sale a la calle... en un *balde*.
+NARRADOR [burla]: La comían obreros y marineros. Estaba muy mal *vista*.
+NARRADOR [tension]: ¿Muerte lenta? Mira los *pocillos*.
+NARRADOR [indignado]: Comía uno... los enjuagaban solo con agua... y comía el *siguiente*.
+NARRADOR [confidencial]: Un día encontró casa... la *picantería*.
+NARRADOR [asombro]: Encima, un montón de cebolla... por eso, *encebollado*.
+NARRADOR [burla]: Hoy la desayunan contra el chuchaqui... la resaca. Y le dicen «levanta *muertos*».
+NARRADOR [tension]: Dos mil veintitrés. Un ranking mundial de sopas de *pescado*.
+NARRADOR [misterio]: Primera, una de Finlandia. Segunda... la del *balde*.
+NARRADOR [cierre]: Un año después... la «muerte lenta» es patrimonio del *Ecuador*.
+NARRADOR [confidencial]: Síguenos... y lava bien el *plato*.
