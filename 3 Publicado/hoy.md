@@ -12,7 +12,7 @@ Candidatas miradas: la marea que inunda Guayaquil, cifras de El Niño (cambian c
 - Tema: latinoamérica. La sopa de pescado con yuca que comían los marineros y obreros de los astilleros de Guayaquil, mal vista, y que hoy es el desayuno contra el chuchaqui (la resaca) y sale arriba en los rankings.
 - Fuentes: 1) Primicias «El encebollado, del balde a estrella culinaria»  2) El Comercio «El encebollado es un joven platillo ecuatoriano». Ojo: el origen se discute (barcos a vapor, astilleros; unos 70 años como plato): decir «creen». Lo de Valdivia no tiene respaldo. Comprobar el puesto de Taste Atlas y su fecha. En corte: el barco a vapor, la cocina abajo, la picantería.
 
-## #3 · VIDEO 3 · FUERA DE ECUADOR · franja tarde (14-17, cerca de las 15:30) · El médico que tuvo que operarse a sí mismo
+## #3 · VIDEO 3 · FUERA DE ECUADOR · franja tarde (14-17, cerca de las 15:30) · El médico que tuvo que operarse a sí mismo · HECHO, SIN PROGRAMAR (105, prevista 15:38; almacén suspendido)
 - Tema: persona increíble. Antártida, 1/5/1961: Leonid Rogozov, 27 años, único médico de 13 personas, tiene apendicitis; la base más cercana está a 1.600 km y hay ventisca. Se opera solo casi dos horas, con un chofer y un meteorólogo pasándole las cosas y un espejo. Hay fotos reales.
 - Fuentes: 1) Wikipedia «Leonid Rogozov»  2) BBC News Magazine «The man who cut out his own appendix» (2015). Sin sangre ni detalle desagradable. En corte: la base bajo la nieve.
 

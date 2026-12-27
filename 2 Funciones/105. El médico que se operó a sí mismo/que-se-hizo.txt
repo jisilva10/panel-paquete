@@ -6,8 +6,8 @@ Número: 105
 Título: El médico que se operó a sí mismo
 Nombre en el panel: 105. El médico que se operó a sí mismo
 Creado: 2026-12-27
-Hora programada: @@HORA@@
-Duración (s): 59.3
+Hora programada: SIN PROGRAMAR; prevista 2026-12-29 15:38 (martes) · franja tarde
+Duración (s): 59.7
 Tipo: persona increíble (nicho mundo)
 Tema en una frase: Antártida, 1961: Leonid Rogozov, único médico de una base de doce hombres, tiene apendicitis y se opera él mismo casi dos horas, con dos compañeros que le pasan las cosas y un tercero por si esos dos se desmayan.
 Por qué debería enganchar: el problema se entiende en la primera frase (el cirujano es el enfermo) y cada parada cierra una salida: ni avión, ni barco, ni espejo que sirva.
@@ -17,7 +17,7 @@ Fuentes: 1) BMJ, V. Rogozov y N. Bermel, «Auto-appendectomy in the Antarctic: c
 Primera palabra: ¿Quién (pregunta)
 Gancho (primera frase, literal): «¿Quién opera al cirujano... cuando el enfermo es el cirujano?»
 Tipo de gancho: contradicción
-Estructura: gancho, de su cara a la cama y la bata colgada (0-3,3) · la base y los doce, el único médico (3,5-8,8) · su cara, sonríe con la mano en la panza (9-14,3) · entra en el diario (14,5-17,4) · la avioneta y el barco, el calendario corre hasta mayo de 1962 (17,7-22,3) · las dos, la cama (22,4-26,9) · los instrumentos y el espejo (27-30,1) · el de reserva, los otros se tambalean (30,3-33,8) · dentro del espejo, las manos sin guantes (34,1-38,5) · se marea, 20 segundos (38,7-42,8) · las cuatro, la bandeja, «reventaba» (43-48,2) · dos semanas, la foto real (48,4-51,1) · hoy, la base australiana (51,3-56,7) · llamado, el pingüino con el té (57-59,3)
+Estructura: gancho, de su cara a la cama y la bata colgada (0-3,3) · la base y los doce, el único médico (3,5-8,8) · su cara, sonríe con la mano en la panza (9-14,3) · entra en el diario (14,5-17,4) · la avioneta y el barco, el calendario corre hasta mayo de 1962 (17,7-22,3) · las dos, la cama (22,4-26,9) · los instrumentos y el espejo (27-30,1) · el de reserva, los otros se tambalean (30,3-33,8) · dentro del espejo, las manos sin guantes (34,1-38,5) · se marea, 20 segundos (38,7-42,8) · las cuatro, la bandeja, «reventaba» (43-48,2) · dos semanas, la foto real (48,8-51,5) · hoy, la base australiana (51,7-57,1) · llamado, el pingüino con el té (57,4-59,7)
 Desarrollo (cómo se cuenta): dos versiones (lo que ven sus compañeros: sonríe / lo que escribe en su diario: apendicitis)
 Giros (cuántos y cuáles): 3 · un tercero espera por si los ayudantes se desmayan · el espejo muestra todo al revés y sigue al tacto · le quedaba un día
 Narrador en: tercera persona
@@ -33,7 +33,7 @@ Velocidad de la voz: 1.00
 Mundo (lugar de papel): la base Novolazarevskaya en CORTE, de izquierda a derecha: comedor con los doce en fila y banderines, cuarto del médico (cama, reloj, letrero MÉDICO, mesita) y sala con ventana; techo con nieve, antena y chimenea; debajo, nieve, roca y una despensa; a la derecha, el mar helado con el barco y, al otro lado, una base australiana roja de hoy. Noche con ventisca.
 Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase (en varias, dos encuadres); entra en el diario y en el espejo
 Personajes dibujados (y a quién se parecen): Leonid Rogozov (pelo ondulado, bigote y barba de chivo, como en sus fotos de 1961), once compañeros, dos ayudantes de blanco, el de reserva, una médica de hoy, un pingüino y el apéndice
-Fotos reales (cuántas, de dónde, en qué segundo): 1 · Rogozov en la cama con un compañero, tras la operación (archivo V. Rogozov / BMJ), en la ventana de la sala (48,5-51 s), con la fuente debajo. No se usó la foto de la operación: se ve sangre.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Rogozov en la cama con un compañero, tras la operación (archivo V. Rogozov / BMJ), en la ventana de la sala (48,9-51,4 s), con la fuente debajo. No se usó la foto de la operación: se ve sangre.
 Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
 Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600, la palabra que suena en amarillo
 Música (cuál y a qué volumen): suspenso, al 20 %
@@ -45,7 +45,13 @@ El primer segundo (qué se ve y qué se mueve): la cara sudada de Rogozov en la 
 Portada (escena y titular): el objeto clave (37,3 s): el espejo con su cara al revés · «SE OPERÓ SOLO» / «¿CON UN ESPEJO?»
 Texto de la publicación: cifra · «1 hora y 45 minutos: eso tardó en operarse a sí mismo el único médico de la base (Antártida, 1961)»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: cierre
+Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso · Nicho: mundo · Categoría de Ecuador: no es de Ecuador
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · ★ Frase final: cómo está hoy · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: tarde (14-17)
 
 == QUÉ SE PROBÓ ==
 Modo del laboratorio: ganador
@@ -84,4 +90,4 @@ NARRADOR [cierre]: ¿Y hoy? En las bases australianas, el médico del invierno..
 NARRADOR [confidencial]: Síguenos... y cuida a tu *médico*.
 
 == CÓMO SE ARMÓ ==
-1. Historia #3 de hoy.md. El informe del BMJ, escrito por su hijo, se leyó entero: de ahí salen el tercero de reserva, el espejo que confunde y los descansos de 20 segundos. 2. La voz dio 74,6 s con 155 palabras y 68,1 con 141: se recortaron los silencios a 0,30 s y los tiempos de las palabras se ataron a las pausas reales (59,3 s). 3. Mundo nuevo entero; Rogozov tiene cabeza propia con cejas, ojos que se cierran y sudor. 4. Corregido en las muestras: una nota cortada, la fuente de la foto tapada por los títeres, los ayudantes que se veían antes de tiempo, quién sostiene el espejo, y una palabra mal contada que congelaba el final. @@FIN@@
+1. Historia #3 de hoy.md. El informe del BMJ, escrito por su hijo, se leyó entero: de ahí salen el tercero de reserva, el espejo que confunde y los descansos de 20 segundos. 2. La voz dio 74,6 s con 155 palabras y 68,1 con 141: se recortaron los silencios a 0,30 s y los tiempos de las palabras se ataron a las pausas reales, más 0,4 s después de «reventaba» para que se vea (59,7 s). 3. Mundo nuevo entero; Rogozov tiene cabeza propia con cejas, ojos que se cierran y sudor. 4. Corregido en las muestras: una nota cortada, la fuente de la foto tapada por los títeres, los ayudantes que se veían antes de tiempo, quién sostiene el espejo, y una palabra mal contada que congelaba el final. 5. Dos renders de unos 2 min 30 s (--crf 23, 47 MB): en el segundo, «apendicitis» se escribe antes de que la cámara salga del diario y el «reventaba» dura más.
