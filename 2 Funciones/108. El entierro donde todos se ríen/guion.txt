@@ -1,0 +1,17 @@
+# 108. El entierro donde todos se ríen · los años viejos de Ecuador · Guayaquil, 31/12/1897 (y 1842, 1896, hoy)
+# Fuentes: 1) Primicias (31/12/2025), «La primera referencia a la quema de un monigote en Ecuador incluye un cortejo fúnebre con enmascarados»: el historiador Ángel Emilio Hidalgo; diario de Enrico Festa, naturalista italiano, 31/12/1897: enmascarados cargan un «fantoche» de viruta, aserrín, paja, madera y ropa vieja, desfile que parodia un funeral, quema a medianoche con petardos; un año después del Gran Incendio de 1896; lo de la fiebre amarilla de 1842 «no puede afirmarse de manera concluyente».
+# 2) Extra, «La tradición de quemar años viejos se originó por una epidemia» (Héctor Molina): la versión de la fiebre amarilla, la ropa quemada; Festa 1897 y las viudas (hombres vestidos de mujer que piden dinero).
+# Apoyo: Primicias (diciembre de 2026), monigotes gigantes del Suburbio y El Guante, 1912; Wikipedia, «Gran Incendio de Guayaquil» (5-8/10/1896) y «Enrico Festa»; Expreso y Extra: unas 90 manzanas quemadas.
+# Ojo: el origen se discute: la voz dice «cuentan que» y «nadie lo puede probar». Cuánto se quemó en 1896 no coincide (92 de 458 manzanas, «la mitad», 70 %): la voz dice «buena parte». El Festa y el historiador no hablan. Fuera: la «quema del judío» (religioso).
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Por qué se ríen todos... en este *entierro*?
+NARRADOR [confidencial]: Guayaquil, Ecuador, mil ochocientos noventa y siete. Van con máscaras... y cargan un *muerto*.
+NARRADOR [burla]: Es de paja y ropa vieja. El muerto es el *año*... y a medianoche lo queman.
+NARRADOR [misterio]: Cuentan que nació con la fiebre amarilla, en mil ochocientos cuarenta y *dos*.
+NARRADOR [tension]: Quemaban la ropa de los *muertos*.
+NARRADOR [confidencial]: Pero un historiador buscó en los papeles... y nadie lo puede *probar*.
+NARRADOR [burla]: Lo más viejo que halló es el diario de un italiano... que estudiaba *animales*.
+NARRADOR [asombro]: Él vio ese entierro. Y buena parte de la ciudad... se había *quemado* el año anterior.
+NARRADOR [asombro]: Hoy los quema todo Ecuador... y algunos son *gigantes*.
+NARRADOR [cierre]: ¿Y quién llora al muerto? Unas viudas... con *bigote*.
+NARRADOR [burla]: Síguenos... y no llores por este año.
