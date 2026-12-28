@@ -1,5 +1,19 @@
-# 106. La ciudad que se tragó el hielo
-# Fuentes: 1) …  2) …
-# Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
-# Emociones: misterio, indignado, solemne, confidencial, burla, tension, asombro, resignado, cierre, alarma, admiracion
-NARRADOR [misterio]: …
+# 106. La ciudad que se tragó el hielo · Camp Century, Groenlandia, 1959 → 2024
+# Fuentes: 1) Wikipedia (inglés), «Camp Century» y «Project Iceworm» (consultadas 28/12/2026): base del ejército de EE. UU. bajo la nieve, 1959-1967; 21 túneles, 3 km en total; hospital, tienda, teatro; primer reactor nuclear portátil (PM-2A); se presentó como base científica; el plan secreto (Iceworm) era de 4.000 km de túneles y hasta 600 misiles que alcanzaran la URSS; nunca se puso ninguno y nunca se obtuvo (ni se planteó) el permiso de Dinamarca para ponerlos; el hielo se movía: a mediados de 1962 hubo que levantar 5 pies (1,5 m) el techo del cuarto del reactor; se fueron y la nieve la enterró y la aplastó.
+# 2) NASA Earth Observatory, «New View of the "City Under the Ice"» (25/11/2024): abril de 2024, el radar UAVSAR la detecta sin buscarla; está al menos a 30 m de hondo. Frase real de Alex Gardner (JPL): «We were looking for the bed of the ice and out pops Camp Century. We didn't know what it was at first.»
+# Apoyo: National Geographic (los misiles irían en rieles por los túneles); documentos desclasificados en Dinamarca (1995-1997).
+# Ojo: el permiso de la BASE se discute (Wikipedia da las dos versiones): aquí solo se dice que no se lo pidieron para los MISILES. La NASA ya sabía que existía; lo que fue por casualidad es la imagen. Nada de «hubo misiles».
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Una base científica bajo el hielo... con un plan para seiscientos *misiles*?
+NARRADOR [confidencial]: Groenlandia, mil novecientos cincuenta y nueve. Estados Unidos cava una ciudad bajo la *nieve*.
+NARRADOR [asombro]: Veintiún túneles, con hospital, teatro... y un reactor *nuclear*.
+NARRADOR [burla]: En las películas del ejército, todo es *ciencia*.
+NARRADOR [misterio]: El plan secreto: cuatro mil kilómetros de túneles... y misiles en *tren*, contra la Unión Soviética.
+NARRADOR [indignado]: Groenlandia era danesa. Y para los misiles, a Dinamarca ni le pidieron *permiso*.
+NARRADOR [tension]: El hielo... se *mueve*.
+NARRADOR [alarma]: Las paredes se cierran, y el techo del reactor se *hunde*.
+NARRADOR [resignado]: No llegó ni un misil. Se fueron... y la nieve lo tapó *todo*.
+NARRADOR [misterio]: En dos mil veinticuatro, un radar de la NASA se la topa *sin querer*.
+GARDNER [asombro]: Al principio, no supimos qué *era*.
+NARRADOR [cierre]: Sigue ahí, a treinta metros... aplastada por su propio *escondite*.
+NARRADOR [burla]: Síguenos... y no caves en el hielo.

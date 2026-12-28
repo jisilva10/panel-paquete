@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
- "region": "",
- "tono": "",
+ "tipo": "inventos y ciencia",
+ "epoca": "siglo XX",
+ "region": "Europa",
+ "tono": "suspenso",
  "nicho": "mundo",
  "categoria_ec": "no es de Ecuador",
  "gancho": "contradicción",
@@ -13,7 +13,7 @@
  "voces": "narrador + frase real",
  "cierre": "ironía",
  "llamado": "pide seguir",
- "transicion": "cámara entra por un objeto",
+ "transicion": "viaje de lado",
  "cortes": "tranquilo (4-5 s)",
  "camara": "siempre en movimiento",
  "reales": "0-1",
@@ -39,8 +39,9 @@
   "camara",
   "voces"
  ],
- "novedad": "",
+ "novedad": "600 misiles dibujados uno por uno (5 filas de 120) debajo de la base · la nieve sube y entierra el letrero mientras el año corre de 1967 a 2024 · una regla baja 30 m",
  "edicion": "corte",
  "dia": "2026-12-30",
- "hora_sugerida": "19:00"
+ "hora_sugerida": "19:08",
+ "portada_ms": 24500
 }

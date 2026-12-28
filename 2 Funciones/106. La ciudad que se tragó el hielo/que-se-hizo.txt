@@ -6,52 +6,62 @@ Número: 106
 Título: La ciudad que se tragó el hielo
 Nombre en el panel: 106. La ciudad que se tragó el hielo
 Creado: 2026-12-28
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: SIN PROGRAMAR; prevista 2026-12-30 19:08 (miércoles) · franja noche
+Duración (s): 59.2
+Tipo: inventos y ciencia (nicho mundo)
+Tema en una frase: Camp Century, Groenlandia, 1959-1967: el ejército de EE. UU. muestra al mundo una base «científica» bajo la nieve, con reactor nuclear; en secreto servía para probar el Proyecto Iceworm (600 misiles en 4.000 km de túneles, que nunca se hizo). El hielo se movió, la aplastó y en 2024 un radar de la NASA se la topó sin buscarla.
+Por qué debería enganchar: una ciudad debajo del hielo y, más abajo, 600 misiles: se entiende con el dibujo, sin explicación, desde el segundo 3.
+Fuentes: 1) Wikipedia (inglés) «Camp Century» y «Project Iceworm»  2) NASA Earth Observatory «New View of the "City Under the Ice"» (25/11/2024). Apoyo: National Geographic (los misiles en rieles). Ojo: el permiso de la base se discute (el del plan de misiles nunca se pidió: eso es lo que dice la voz); la NASA sabía que la base existía, lo casual fue la imagen; nunca hubo misiles.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: ¿Una (pregunta)
+Gancho (primera frase, literal): «¿Una base científica bajo el hielo... con un plan para seiscientos misiles?»
+Tipo de gancho: contradicción
+Estructura: gancho, de la cara del soldado a los 600 misiles (0-4,2) · 1959, la máquina cava la ciudad (4,3-10,7) · 21 túneles uno por uno, hospital, teatro, reactor (10,8-16,5) · la película del ejército por la ventana (16,6-20) · el plan secreto, 4.000 km y el tren de misiles (20,2-27,8) · Dinamarca y el permiso que nadie le pidió (27,9-34) · silencio, «se mueve» (34,2-35,9) · el cuarto del reactor se cierra, 1962 (36-39,6) · se van y la nieve sube, 1967 a 2024 (39,7-43,9) · el avión y su radar (44,1-47,7) · Alex Gardner frente a la pantalla (47,8-51,1) · la regla baja 30 m hasta la base aplastada (51,3-55,6) · llamado, quien cava (55,7-58,8)
+Desarrollo (cómo se cuenta): dos versiones (lo que mostraban: ciencia / lo que planeaban: misiles)
+Giros (cuántos y cuáles): 3 · el plan secreto de los misiles · el hielo se mueve · la NASA la encuentra sin querer
+Narrador en: tercera persona
+Personajes que hablan: narrador + Alex Gardner, de la NASA (frase real: «We didn't know what it was at first»), PRUEBA
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «Sigue ahí, a treinta metros... aplastada por su propio escondite.» + «Síguenos... y no caves en el hielo.»
+Palabras totales: 137
+Emociones usadas en la voz: asombro, confidencial, asombro, burla, misterio, indignado, tension, alarma, resignado, misterio, asombro (Gardner), cierre, burla
+Ritmo de la voz: dramatico (silencios recortados a 0,22 s, menos el del giro)
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): Groenlandia en CORTE, de arriba abajo: cielo pálido, nieve con el letrero CAMP CENTURY 1959, pozo con escalera, cuatro cuartos en arco (hospital, teatro, reactor, cabaña con ventana), 17 túneles más, el plan secreto en tinta clara (vía con trenes de misiles y 5 filas de 120 misiles), hielo cada vez más azul y roca. A la derecha, la bandera danesa y, en 2024, la oficina de la NASA.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase (en varias, dos o tres encuadres)
+Personajes dibujados (y a quién se parecen): Alex Gardner (pelo castaño corto, barba de días y camisa celeste, como en el video de la NASA de 2020), un soldado con capucha, un enfermero, un soldado con guitarra y su público, el técnico del reactor, un general con el plan enrollado, un funcionario danés de sombrero, y quien cava al final
+Fotos reales (cuántas, de dónde, en qué segundo): 0
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 1 · la película del ejército de EE. UU. sobre Camp Century (dominio público, minuto 16:42; hombres con un taladro y el pozo de hielo), 3,6 s, por la ventana de una cabaña (16,6-20 s), con la fuente debajo
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600, la palabra que suena en amarillo
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · whoosh grave («plan») · papel («El plan secreto») · cartón («permiso») · golpe seco («mueve») · metal («hunde») · whoosh («la nieve»)
+Audio original de los clips: no
+Silencios: sí: unos 0,5 s de silencio total antes de «se mueve»
+Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas (unos 4,5 s), sin cortes; siempre en movimiento (PRUEBA): vaivén lento encima de cada parada
+El primer segundo (qué se ve y qué se mueve): la cara del soldado con capucha junto al letrero; respira, nieva y la cámara ya se aleja
+Portada (escena y titular): el objeto clave (24,5 s, sin subtítulo ni la placa de los km): el tren de misiles debajo de los cuartos · «UNA BASE CIENTÍFICA» / «¿PARA 600 MISILES?»
+Texto de la publicación: cifra · «600 misiles bajo el hielo: el plan secreto detrás de esta base «científica» (Groenlandia, 1959)»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: camara, voces
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: Europa · Tono: suspenso · Nicho: mundo · Categoría de Ecuador: no es de Ecuador
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · ★ Quién habla: narrador + frase real · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · ★ Cámara: siempre en movimiento · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche (18-20)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): el corte donde lo de abajo sorprende solo y el contador que corre (088), las dos versiones, el gancho de contradicción
+Lo nuevo que se probó en este video:
+- cámara · de paneo suave a «siempre en movimiento» · la rival más cercana (0,52 contra 0,53): vaivén continuo sobre cada parada
+- quién habla · de solo narrador a «narrador + frase real» · la pidió el laboratorio como rival: Alex Gardner dice en una frase lo que dijo de verdad
+- (no es prueba) transición: la base pedía «cámara entra por un objeto»; quedó «viaje de lado» porque la historia es un solo corte
+- (nota) region = Europa porque Groenlandia es del Reino de Dinamarca: no hay opción mejor
+Hipótesis (qué espero que pase): retención alta por ver los misiles antes del segundo 4; la frase real a los 48 s debería sostener el final.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +69,25 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 106. La ciudad que se tragó el hielo · Camp Century, Groenlandia, 1959 → 2024
+# Fuentes: 1) Wikipedia (inglés), «Camp Century» y «Project Iceworm» (consultadas 28/12/2026): base del ejército de EE. UU. bajo la nieve, 1959-1967; 21 túneles, 3 km en total; hospital, tienda, teatro; primer reactor nuclear portátil (PM-2A); se presentó como base científica; el plan secreto (Iceworm) era de 4.000 km de túneles y hasta 600 misiles que alcanzaran la URSS; nunca se puso ninguno y nunca se obtuvo (ni se planteó) el permiso de Dinamarca para ponerlos; el hielo se movía: a mediados de 1962 hubo que levantar 5 pies (1,5 m) el techo del cuarto del reactor; se fueron y la nieve la enterró y la aplastó.
+# 2) NASA Earth Observatory, «New View of the "City Under the Ice"» (25/11/2024): abril de 2024, el radar UAVSAR la detecta sin buscarla; está al menos a 30 m de hondo. Frase real de Alex Gardner (JPL): «We were looking for the bed of the ice and out pops Camp Century. We didn't know what it was at first.»
+# Apoyo: National Geographic (los misiles irían en rieles por los túneles); documentos desclasificados en Dinamarca (1995-1997).
+# Ojo: el permiso de la BASE se discute (Wikipedia da las dos versiones): aquí solo se dice que no se lo pidieron para los MISILES. La NASA ya sabía que existía; lo que fue por casualidad es la imagen. Nada de «hubo misiles».
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Una base científica bajo el hielo... con un plan para seiscientos *misiles*?
+NARRADOR [confidencial]: Groenlandia, mil novecientos cincuenta y nueve. Estados Unidos cava una ciudad bajo la *nieve*.
+NARRADOR [asombro]: Veintiún túneles, con hospital, teatro... y un reactor *nuclear*.
+NARRADOR [burla]: En las películas del ejército, todo es *ciencia*.
+NARRADOR [misterio]: El plan secreto: cuatro mil kilómetros de túneles... y misiles en *tren*, contra la Unión Soviética.
+NARRADOR [indignado]: Groenlandia era danesa. Y para los misiles, a Dinamarca ni le pidieron *permiso*.
+NARRADOR [tension]: El hielo... se *mueve*.
+NARRADOR [alarma]: Las paredes se cierran, y el techo del reactor se *hunde*.
+NARRADOR [resignado]: No llegó ni un misil. Se fueron... y la nieve lo tapó *todo*.
+NARRADOR [misterio]: En dos mil veinticuatro, un radar de la NASA se la topa *sin querer*.
+GARDNER [asombro]: Al principio, no supimos qué *era*.
+NARRADOR [cierre]: Sigue ahí, a treinta metros... aplastada por su propio *escondite*.
+NARRADOR [burla]: Síguenos... y no caves en el hielo.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: laboratorio --dia auto --reservar tarea1 → DIA 2026-12-30 VIDEO 1; se armó hoy.md (#2 Tía, #3 los años viejos) y se hizo la #1. 2. Voz: voces.py qwen dramatico 1.00 dio 69 s con 141 palabras; se quitó «Pero hay un problema» y se recortaron los silencios a 0,22 s: 59,2 s. Los tiempos de cada palabra se corrigieron con Whisper y las pausas reales. 3. Se agregó la voz GARDNER a voces.py. 4. Mundo nuevo sobre la plantilla «corte»; la nieve de 1967 a 2024 es un recorte que sube. 5. Corregido mirando cuadros sueltos: la placa «600 misiles» no cabía, la nota del plan salía cortada, el 2024 tapaba el avión, el enfermo se quedaba en la cama cuando todos se iban, el papel tapaba la cara del danés y los subtítulos caían sobre los cuartos. 6. Segundo render: el humo de la máquina tapaba el letrero, la placa de los 600 salía cortada en el segundo 2, la película seguía encendida en 2024 y el techo se hundía tarde.
