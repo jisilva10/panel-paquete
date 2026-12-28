@@ -1,0 +1,19 @@
+# 107. Los dos señores detrás de la Tía · Almacenes Tía, Praga, años 20 → Bogotá, 1940 → Guayaquil, 1960
+# Fuentes: 1) El Universo, «Almacenes Tía celebra sus 64 años…» (2024, contenido patrocinado: es la versión de la empresa): 258 locales en 113 ciudades; el nombre viene de «Te-Ta», tía en checo; los fundadores querían que se la viera como la tía querida y consentidora. La Revista de El Universo (56 años): Deutsch y Steuer llegan a Sudamérica en 1940 escapando de la guerra; en Europa tenían los almacenes Teta (Checoslovaquia, Yugoslavia, Rumania); Luque y Chimborazo, 1960; la tía que llega con obsequios.
+# 2) Drbna historička / Budějcká drbna (historiador Jan Schinko, archivo de České Budějovice): los almacenes Te-Ta los fundaron los comerciantes Teweles y Taussig; por orden alfabético tocaba TA-TE y lo voltearon con gracia a TE-TA. Wikimedia Commons y Wikipedia también dan «Te-Ta (Teweles-Taussig)».
+# Apoyo: La Nación (7/11/2020): la familia escapó del nazismo, volvió al negocio en Colombia «traduciendo la marca»; oficialmente era la sigla de Tiendas Industriales Asociadas. Revista Gestión: 29/11/1960, Chimborazo y Luque, el edificio sigue. Wikipedia: Bogotá, 14/10/1940; cierre en Colombia, 2017.
+# Ojo: Wikipedia dice que Te-Ta la fundaron Deutsch y Steuer; las fuentes checas, que Teweles y Taussig: por eso la voz dice «dos hombres de esa cadena». La Nación da otra versión (empezó en la casa de una tía). La voz dice «la empresa dice» para la versión oficial. Ni publicidad ni ataque.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿La tía de medio Ecuador... eran dos *señores*?
+NARRADOR [confidencial]: Tía es una cadena de tiendas: arroz, jabón, cuadernos. Más de doscientas en *Ecuador*.
+NARRADOR [tierno]: La empresa dice que es por la tía buena... la de los *regalos*.
+NARRADOR [misterio]: Pero el nombre nació lejos... en *Praga*, hace unos cien años.
+NARRADOR [asombro]: Dos comerciantes, Teweles y Taussig, juntan sus apellidos: Te... *Ta*.
+NARRADOR [burla]: Por abecedario tocaba al revés. Lo voltearon... y en checo, eso significa *tía*.
+NARRADOR [tension]: Llega la guerra. Steuer y Deutsch, dos hombres de esa cadena... cruzan el *mar*.
+NARRADOR [asombro]: Bogotá, mil novecientos cuarenta. Abren de nuevo... con el letrero *traducido*.
+NARRADOR [burla]: ¿Y en los papeles? Tiendas Industriales *Asociadas*.
+NARRADOR [confidencial]: En mil novecientos sesenta, la Tía llega a esta esquina de *Guayaquil*.
+NARRADOR [resignado]: En Colombia cerró en dos mil *diecisiete*. Aquí... sigue.
+NARRADOR [cierre]: Todos van donde la Tía... y nadie pregunta por los *tíos*.
+NARRADOR [burla]: Síguenos... y llama a tu tía.

@@ -8,7 +8,7 @@ Candidatas miradas: Camp Century (Groenlandia), la inundación de los túneles d
 - Tema: inventos y ciencia (el que hace más que no sale). Camp Century, Groenlandia, 1959-1967: una base «científica» con reactor nuclear, bajo la nieve; era la tapadera del Proyecto Iceworm (600 misiles en 4.000 km de túneles, nunca se hizo). El hielo se movió y la aplastó. En abril de 2024 un radar de la NASA se la topó sin querer.
 - Fuentes: 1) Wikipedia (inglés) «Camp Century» y «Project Iceworm»  2) NASA Earth Observatory «New View of the "City Under the Ice"» (25/11/2024). Ojo: a Dinamarca no le pidieron permiso para los MISILES; el de la base se discute. No decir que hubo misiles.
 
-## #2 · VIDEO 2 · ECUADOR (marcas y tiendas, MAR-03) · franja noche tarde (21-23, cerca de las 21:45) · Los dos checos de la tienda Tía
+## #2 · VIDEO 2 · ECUADOR (marcas y tiendas, MAR-03) · franja noche tarde (21-23, cerca de las 21:45) · Los dos checos de la tienda Tía · HECHO, SIN PROGRAMAR (107, prevista 21:42; almacén suspendido)
 - Tema: persona increíble. Dos inmigrantes checoslovacos, Federico Deutsch y Karel (Kerel) Steuer, abren tiendas de precios bajos en Sudamérica; Bogotá en 1940 y Guayaquil el 29/11/1960 (Chimborazo y Luque). En Colombia cerraron en 2017; en Ecuador sigue.
 - Fuentes: 1) El Universo (aniversario, 2024)  2) Las2orillas y Wikipedia. Por verificar antes del guion: por qué salieron de Europa, la cadena Te-Ta de Praga y de dónde sale el nombre. Ni publicidad ni ataque.
 

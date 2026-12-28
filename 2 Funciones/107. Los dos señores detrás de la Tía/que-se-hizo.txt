@@ -1,0 +1,91 @@
+QUÉ SE HIZO · 107. Los dos señores detrás de la Tía
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 107
+Título: Los dos señores detrás de la Tía
+Nombre en el panel: 107. Los dos señores detrás de la Tía
+Creado: 2026-12-28
+Hora programada: SIN PROGRAMAR; prevista 2026-12-30 21:42 (miércoles) · franja noche tarde
+Duración (s): 59.3
+Tipo: persona increíble (nicho Ecuador · marcas y tiendas · MAR-03)
+Tema en una frase: la cadena ecuatoriana Tía se llama así por Te-Ta, los almacenes checos de dos comerciantes, Teweles y Taussig; «teta» es tía en checo; dos hombres de la cadena, Steuer y Deutsch, escapan de la guerra, abren en Bogotá (1940) con el nombre traducido y llegan a Guayaquil en 1960.
+Por qué debería enganchar: en Ecuador todos conocen la tienda y casi nadie sabe que el nombre son dos apellidos; de afuera se entiende como un chiste: la tía eran dos señores.
+Fuentes: 1) El Universo (2024, patrocinado) y La Revista de El Universo (versión de la empresa)  2) Drbna historička, České Budějovice (Teweles y Taussig, TA-TE volteado). Apoyo: La Nación (7/11/2020), Revista Gestión, Wikipedia. Ojo: Wikipedia da a Deutsch y Steuer como fundadores de Te-Ta; las fuentes checas, a Teweles y Taussig: la voz dice «dos hombres de esa cadena». La Nación da otra versión del nombre (empezó en la casa de una tía). 258 locales es de 2024: por eso «más de doscientas».
+
+== TEXTO ==
+Primera palabra: ¿La (pregunta)
+Gancho (primera frase, literal): «¿La tía de medio Ecuador... eran dos señores?»
+Tipo de gancho: contradicción
+Estructura: gancho, de la cara de la tía al sótano con los dos señores (0-2,9) · qué es Tía: arroz, jabón, cuadernos y el mapa con 210 puntos (3,1-8,7) · la versión de la empresa, la tía de los regalos (8,9-12,3) · el hilo rojo hasta Praga y la foto real (12,5-16,8) · Teweles, Taussig, Te y Ta (17-21,5) · las letras se voltean, silencio, «tía» en checo (21,7-28,1) · la guerra y el barco (28,3-33,6) · Bogotá, 1940, el letrero se traduce (33,8-39,6) · los papeles, T I A (39,8-42,8) · Guayaquil, 1960, la esquina (43-48) · Colombia cierra en 2017, aquí sigue (48,2-52,1) · los tíos en el sótano (52,3-55,7) · llamado, la tía con el teléfono (55,9-59)
+Desarrollo (cómo se cuenta): dos versiones (la que cuenta la empresa / lo que cuentan en Chequia)
+Giros (cuántos y cuáles): 3 · son dos apellidos · volteado significa tía · el letrero se traduce al español
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «Todos van donde la Tía... y nadie pregunta por los tíos.» + «Síguenos... y llama a tu tía.»
+Palabras totales: 125
+Emociones usadas en la voz: asombro, confidencial, tierno, misterio, asombro, burla, tension, asombro, burla, confidencial, resignado, cierre, burla
+Ritmo de la voz: dramatico (silencios recortados a 0,14 s, menos el del giro)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): un corte de lado a lado: Praga (casa con ventana, la tienda Te-Ta con el letrero en el techo, torres pálidas), el mar con su fondo, Bogotá en lo alto (tienda, sótano con los papeles, cerros) y Guayaquil (tienda, sótano con los dos señores, esquina, valla con el mapa). Por debajo de todo, un hilo rojo une los dos letreros.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase; a Praga llega siguiendo el hilo por debajo del mar
+Personajes dibujados (y a quién se parecen): la tía (canas, moño, lentes, vestido rojo), Teweles (bombín y bigote), Taussig (calvo, barba, lentes), Steuer (sombrero gris) y Deutsch (pelo negro, lentes), un notario, clientes y dos sobrinos. No se encontró foto de ninguno de los cuatro: son dibujos libres de época.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · el letrero Te-Ta que sigue en Praga (Jklamo, Wikimedia Commons, CC BY-SA 3.0), por una ventana que abre las cortinas en «Praga» (14,3-17 s), con la fuente debajo
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600, con COLOR POR PERSONAJE (PRUEBA): coral #ff9d8a la tía, verde #7be495 Teweles, Taussig y los señores, celeste #6fc3ff Steuer y Deutsch, amarillo el resto
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · metal («señores», la luz) · papel («Praga», las cortinas) · cartón («Te») · cartón («Ta») · papel («traducido») · metal («cerró», la persiana)
+Audio original de los clips: no
+Silencios: sí: 0,55 s de silencio total antes de «y en checo»
+Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas (unos 4,5 s), sin cortes, paneo suave; la más larga es la del hilo (2 s de Guayaquil a Praga)
+El primer segundo (qué se ve y qué se mueve): la cara de la tía en la esquina; se mece y la cámara ya se aleja
+Portada (escena y titular): el objeto clave (27,8 s, sin subtítulo): el letrero Te Ta con los dos señores y «en checo ¡tía!» · «LA TÍA DE ECUADOR» / «¿ERAN DOS SEÑORES?»
+Texto de la publicación: cifra · «Más de 200 tiendas en Ecuador se llaman Tía... por los apellidos de dos señores de Praga»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: subtitulos
+Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso · Nicho: ecuador · Categoría de Ecuador: marcas y tiendas
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · ★ Subtítulos: color por personaje · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): lo escondido debajo que se ve en los primeros 3 segundos y el contador que corre (088), las dos versiones, el gancho de contradicción
+Lo nuevo que se probó en este video:
+- subtítulos · de «Lilita 84 px abajo» a «color por personaje» · lo pidió el laboratorio (solo 2 videos lo tenían): con cinco nombres raros, el color dice de quién se habla
+- (no es prueba) transición: la base pedía «cámara entra por un objeto»; quedó «viaje de lado» porque la historia es un solo corte de lado a lado
+Hipótesis (qué espero que pase): en Ecuador, muchos compartidos por la tienda que todos conocen; fuera, que el chiste de los dos señores sostenga hasta «en checo, eso significa tía».
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 107. Los dos señores detrás de la Tía · Almacenes Tía, Praga, años 20 → Bogotá, 1940 → Guayaquil, 1960
+# Fuentes: 1) El Universo, «Almacenes Tía celebra sus 64 años…» (2024, contenido patrocinado: es la versión de la empresa): 258 locales en 113 ciudades; el nombre viene de «Te-Ta», tía en checo; los fundadores querían que se la viera como la tía querida y consentidora. La Revista de El Universo (56 años): Deutsch y Steuer llegan a Sudamérica en 1940 escapando de la guerra; en Europa tenían los almacenes Teta (Checoslovaquia, Yugoslavia, Rumania); Luque y Chimborazo, 1960; la tía que llega con obsequios.
+# 2) Drbna historička / Budějcká drbna (historiador Jan Schinko, archivo de České Budějovice): los almacenes Te-Ta los fundaron los comerciantes Teweles y Taussig; por orden alfabético tocaba TA-TE y lo voltearon con gracia a TE-TA. Wikimedia Commons y Wikipedia también dan «Te-Ta (Teweles-Taussig)».
+# Apoyo: La Nación (7/11/2020): la familia escapó del nazismo, volvió al negocio en Colombia «traduciendo la marca»; oficialmente era la sigla de Tiendas Industriales Asociadas. Revista Gestión: 29/11/1960, Chimborazo y Luque, el edificio sigue. Wikipedia: Bogotá, 14/10/1940; cierre en Colombia, 2017.
+# Ojo: Wikipedia dice que Te-Ta la fundaron Deutsch y Steuer; las fuentes checas, que Teweles y Taussig: por eso la voz dice «dos hombres de esa cadena». La Nación da otra versión (empezó en la casa de una tía). La voz dice «la empresa dice» para la versión oficial. Ni publicidad ni ataque.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿La tía de medio Ecuador... eran dos *señores*?
+NARRADOR [confidencial]: Tía es una cadena de tiendas: arroz, jabón, cuadernos. Más de doscientas en *Ecuador*.
+NARRADOR [tierno]: La empresa dice que es por la tía buena... la de los *regalos*.
+NARRADOR [misterio]: Pero el nombre nació lejos... en *Praga*, hace unos cien años.
+NARRADOR [asombro]: Dos comerciantes, Teweles y Taussig, juntan sus apellidos: Te... *Ta*.
+NARRADOR [burla]: Por abecedario tocaba al revés. Lo voltearon... y en checo, eso significa *tía*.
+NARRADOR [tension]: Llega la guerra. Steuer y Deutsch, dos hombres de esa cadena... cruzan el *mar*.
+NARRADOR [asombro]: Bogotá, mil novecientos cuarenta. Abren de nuevo... con el letrero *traducido*.
+NARRADOR [burla]: ¿Y en los papeles? Tiendas Industriales *Asociadas*.
+NARRADOR [confidencial]: En mil novecientos sesenta, la Tía llega a esta esquina de *Guayaquil*.
+NARRADOR [resignado]: En Colombia cerró en dos mil *diecisiete*. Aquí... sigue.
+NARRADOR [cierre]: Todos van donde la Tía... y nadie pregunta por los *tíos*.
+NARRADOR [burla]: Síguenos... y llama a tu tía.
+
+== CÓMO SE ARMÓ ==
+1. Historia: laboratorio --dia auto --reservar tarea2 → DIA 2026-12-30 VIDEO 2; la #2 de hoy.md. Al verificar apareció lo mejor: las fuentes checas dicen que Te-Ta son dos apellidos. 2. Voz: los nombres checos se le dieron a la voz como suenan (Téveles, Táusig, Shtóier, Dóich) y en pantalla van bien escritos. Qwen dramatico 1.00 dio 71,8 s con 125 palabras; se recortaron los silencios a 0,14 s: 59,3 s. Tiempos con Whisper y enganchados a las pausas reales. 3. Mundo nuevo sobre la plantilla «corte». 4. Corregido mirando cuadros sueltos: el ala del bombín tapaba los ojos, los productos tapaban a los clientes, el calendario salía cortado, las nubes de la guerra tapaban a Taussig, el barco chocaba con la costa, «INDUSTRIALES» se salía del papel y los subtítulos caían sobre las caras del sótano (ahora se apaga la luz).
