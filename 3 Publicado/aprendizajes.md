@@ -2,6 +2,11 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-28 (día 36 · tarea 1, que hizo el video 1 del 30/12)
+- Siguen los mismos 89 videos con 48 h: el almacén no se ha reactivado y desde el 24/12 no sale nada (097 a 105 hechos y sin subir; 090 a 096 con error). Ninguna palanca cambió de estado.
+- Lo que más retiene sigue siendo el corte donde lo de abajo sorprende sin explicación (088, 54 %): por eso hoy va una ciudad debajo del hielo.
+- Se hace «inventos y ciencia», el tema que más días llevaba sin salir. Ecuador contra lo demás y ganchos: 0 y 0, sin datos.
+
 ## 2026-12-27 (día 35 · tarea 1, que hizo el video 1 del 29/12)
 - Siguen 89 videos con 48 h, los mismos de ayer: con el almacén suspendido nada nuevo sale (del 091 al 096 dieron error 403). Ninguna palanca cambió de estado y no hay nada nuevo que leer.
 - Empieza el nicho Ecuador (0 y 0 videos medidos). Referencia de antes, con solo 3: Ecuador 39,8 % visto en Instagram contra 37,8 % de lo demás. No dice nada todavía.

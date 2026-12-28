@@ -1,9 +1,9 @@
-# Ecuador contra lo demás · 2026-12-27 03:11
+# Ecuador contra lo demás · 2026-12-28 03:11
 
 Videos con día de salida desde el 2026-12-29 y 48 h o más publicados. Medianas; entre paréntesis, cuántos videos tienen ese dato.
 Las vistas son las acumuladas al leer el panel (no congeladas a las 48 h); por eso solo se comparan videos de las mismas fechas.
 El % visto es tiempo medio / duración en Instagram: TikTok y YouTube no lo entregan al panel.
-Hechos: 0 de Ecuador y 0 de lo demás; con 48 h: 0 y 0.
+Hechos: 2 de Ecuador y 1 de lo demás; con 48 h: 0 y 0.
 
 ## Desde la prueba
 

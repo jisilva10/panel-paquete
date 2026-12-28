@@ -66,7 +66,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 (ni publicidad ni ataque: fechas y hechos; nada de rumores sobre la empresa o sus dueños)
 - [ ] MAR-01 · **Güitig** · el agua que ya sale con gas de la tierra · Vistazo, Ekos
 - [ ] MAR-02 · **Pingüino** · el helado que se volvió palabra del país · El Universo, Unilever
-- [ ] MAR-03 · **Tía** · ¿qué tienen que ver dos checos con la tienda del barrio? · tia.com.ec, El Universo
+- [x] MAR-03 · **Tía** · ¿qué tienen que ver dos checos con la tienda del barrio? · tia.com.ec, El Universo → 2026-12-30 video 2
 - [ ] MAR-04 · **Pycca** · de cero a la tienda de todo el mundo · El Universo, pycca.com
 - [ ] MAR-05 · **La Universal: Manicho y Huevitos** · la fábrica que cerró y volvió · Expreso, El Universo
 - [ ] MAR-06 · **Pilsener** · la cerveza y su nombre europeo · Cervecería Nacional, El Universo
@@ -86,7 +86,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] MAR-20 · **KFC en Ecuador y su menestra** · la cadena que cambió su menú aquí · Ekos, El Universo
 
 ## FIE · fiestas y costumbres
-- [ ] FIE-01 · **Los años viejos** · por qué Ecuador quema muñecos cada 31 de diciembre (para el 29-31/12) · INPC, El Universo
+- [x] FIE-01 · **Los años viejos** · por qué Ecuador quema muñecos cada 31 de diciembre (para el 29-31/12) · INPC, El Universo → 2026-12-30 video 3
 - [ ] FIE-02 · **Las viudas del 31** · hombres vestidos de viudas pidiendo monedas en la calle (para el 30-31/12) · El Universo, El Comercio
 - [ ] FIE-03 · **Los monigotes gigantes de Guayaquil** · la ruta del Suburbio (para el 28/12-02/01) · El Universo, Municipio
 - [ ] FIE-04 · **La Diablada de Píllaro** · un pueblo entero de diablos del 1 al 6 de enero (sin lo religioso) · INPC, El Comercio

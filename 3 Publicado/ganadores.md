@@ -1,4 +1,4 @@
-# Ganadores · 2026-12-27 03:11
+# Ganadores · 2026-12-28 03:11
 
 89 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
@@ -46,7 +46,7 @@
 - Mundo (lugar de papel): Centralia en CORTE: arriba, de izquierda a derecha, cartel del pueblo, basurero, casas, gasolinera con su tanque enterrado, patio con cerca y última casa; abajo, capas de tierra y tres vetas de carbón con galerías de madera que se van encendiendo desde el hueco.
 - Portada (escena y titular): el objeto clave (4,9 s): el fuego del basurero bajando por el hueco al carbón · «APAGARLO: 175 DÓLARES» / «¿Y NO APAGARLO?»
 
-### 071. La laguna que vaciaron para sacar El Dorado · puntaje 0.93
+### 071. La laguna que vaciaron para sacar El Dorado · puntaje 0.927
 - Palancas:
   Modo: ganador · Pruebas: clip_entra
   Historia: Tema: latinoamérica · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso
@@ -139,9 +139,9 @@
 - error de millones: 10 piezas · mejor «088. El incendio que se apagaba con 175 dólares» (0.944) · peor «060. El buque que se hundió en su estreno» (0.118)
 - golpe/estafa: 13 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.864) · peor «067. Los billetes falsos que eran de verdad» (0.343)
 - política: 11 piezas · mejor «075. El país que cabe en una plataforma» (0.864) · peor «017. El hombre que fue presidente 45 minutos» (0.348)
-- crimen: 10 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.706) · peor «089. Los rehenes que defendieron al ladrón» (0.163)
+- crimen: 10 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.708) · peor «089. Los rehenes que defendieron al ladrón» (0.163)
 - inventos y ciencia: 9 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.959) · peor «054. Las palomas que iban a guiar bombas» (0.025)
-- latinoamérica: 10 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.93) · peor «085. La isla donde desapareció una emperatriz» (0.202)
+- latinoamérica: 10 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.927) · peor «085. La isla donde desapareció una emperatriz» (0.202)
 - otro: sin piezas todavía
 
 ## Qué probar ahora

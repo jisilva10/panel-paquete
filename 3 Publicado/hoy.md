@@ -1,3 +1,26 @@
+# Hoy · 30/12/2026
+
+2 de Ecuador (marcas y tiendas · fiestas y costumbres) y 1 de fuera. Tres temas distintos (inventos y ciencia · persona increíble · latinoamérica).
+La armó la tarea 1 el 28/12 a las 3:30 (el laboratorio le dio DIA 2026-12-30 VIDEO 1). Franjas del laboratorio: video 1 noche (~19:00), video 2 noche tarde (~21:45), video 3 mañana (~8:30).
+Candidatas miradas: Camp Century (Groenlandia), la inundación de los túneles de Chicago (1992), el submarino U-1206, la mujer que dejó sin internet a Armenia, Tía, Güitig, los años viejos, las viudas del 31, las 12 uvas, virales de Latinoamérica (sin nada fechado ni con historia detrás).
+
+## #1 · VIDEO 1 · FUERA DE ECUADOR · franja noche (18-20, cerca de las 19:00) · La ciudad bajo el hielo que escondía un plan de misiles
+- Tema: inventos y ciencia (el que hace más que no sale). Camp Century, Groenlandia, 1959-1967: una base «científica» con reactor nuclear, bajo la nieve; era la tapadera del Proyecto Iceworm (600 misiles en 4.000 km de túneles, nunca se hizo). El hielo se movió y la aplastó. En abril de 2024 un radar de la NASA se la topó sin querer.
+- Fuentes: 1) Wikipedia (inglés) «Camp Century» y «Project Iceworm»  2) NASA Earth Observatory «New View of the "City Under the Ice"» (25/11/2024). Ojo: a Dinamarca no le pidieron permiso para los MISILES; el de la base se discute. No decir que hubo misiles.
+
+## #2 · VIDEO 2 · ECUADOR (marcas y tiendas, MAR-03) · franja noche tarde (21-23, cerca de las 21:45) · Los dos checos de la tienda Tía
+- Tema: persona increíble. Dos inmigrantes checoslovacos, Federico Deutsch y Karel (Kerel) Steuer, abren tiendas de precios bajos en Sudamérica; Bogotá en 1940 y Guayaquil el 29/11/1960 (Chimborazo y Luque). En Colombia cerraron en 2017; en Ecuador sigue.
+- Fuentes: 1) El Universo (aniversario, 2024)  2) Las2orillas y Wikipedia. Por verificar antes del guion: por qué salieron de Europa, la cadena Te-Ta de Praga y de dónde sale el nombre. Ni publicidad ni ataque.
+
+## #3 · VIDEO 3 · ECUADOR (fiestas y costumbres, FIE-01) · franja mañana (7-10, cerca de las 8:30) · Por qué Ecuador quema muñecos el 31 de diciembre
+- Tema: latinoamérica. Llega a tiempo: sale la víspera. Se suele contar que nació en Guayaquil con la fiebre amarilla de 1842, cuando se quemaba la ropa de los muertos; el historiador Ángel Emilio Hidalgo dice que las primeras referencias escritas son de finales del siglo XIX.
+- Fuentes: 1) Primicias (primera referencia de la quema, cortejo de enmascarados)  2) Extra o El Universo; apoyo, Flacso «Años viejos». El origen se discute: decir «cuentan que». Nada de la «quema del judío».
+
+## Reservas
+- ECUADOR · marcas (MAR-01) · Güitig, el agua que ya sale con gas de la tierra · Vistazo + Ekos.
+- FUERA · error de millones · El pilote que inundó los sótanos de Chicago (1992) · Wikipedia + Chicago Tribune.
+
+---
 # Hoy · 29/12/2026
 
 Primer día del nicho Ecuador: 2 de Ecuador (noticias actuales · comidas) y 1 de fuera. Tres temas distintos (noticia/tendencia · latinoamérica · persona increíble).
