@@ -12,7 +12,7 @@ Candidatas miradas: Camp Century (Groenlandia), la inundación de los túneles d
 - Tema: persona increíble. Dos inmigrantes checoslovacos, Federico Deutsch y Karel (Kerel) Steuer, abren tiendas de precios bajos en Sudamérica; Bogotá en 1940 y Guayaquil el 29/11/1960 (Chimborazo y Luque). En Colombia cerraron en 2017; en Ecuador sigue.
 - Fuentes: 1) El Universo (aniversario, 2024)  2) Las2orillas y Wikipedia. Por verificar antes del guion: por qué salieron de Europa, la cadena Te-Ta de Praga y de dónde sale el nombre. Ni publicidad ni ataque.
 
-## #3 · VIDEO 3 · ECUADOR (fiestas y costumbres, FIE-01) · franja mañana (7-10, cerca de las 8:30) · Por qué Ecuador quema muñecos el 31 de diciembre
+## #3 · VIDEO 3 · ECUADOR (fiestas y costumbres, FIE-01) · franja mañana (7-10, cerca de las 8:30) · Por qué Ecuador quema muñecos el 31 de diciembre · HECHO, SIN PROGRAMAR (108, prevista 08:34; almacén suspendido)
 - Tema: latinoamérica. Llega a tiempo: sale la víspera. Se suele contar que nació en Guayaquil con la fiebre amarilla de 1842, cuando se quemaba la ropa de los muertos; el historiador Ángel Emilio Hidalgo dice que las primeras referencias escritas son de finales del siglo XIX.
 - Fuentes: 1) Primicias (primera referencia de la quema, cortejo de enmascarados)  2) Extra o El Universo; apoyo, Flacso «Años viejos». El origen se discute: decir «cuentan que». Nada de la «quema del judío».
 
