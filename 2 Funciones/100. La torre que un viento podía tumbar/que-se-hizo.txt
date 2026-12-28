@@ -6,7 +6,7 @@ Número: 100
 Título: La torre que un viento podía tumbar
 Nombre en el panel: 100. La torre que un viento podía tumbar
 Creado: 2026-12-26 (tarea 2 de la PC, arrancó a las 12:21 con las otras dos; el laboratorio le dio DIA 2026-12-28 VIDEO 1)
-Hora programada: SIN PROGRAMAR (almacén suspendido) · prevista 2026-12-28 15:36 (lunes, Ecuador), franja tarde
+Hora programada: 2026-12-28 15:36 (Ecuador · lunes) · Instagram, TikTok y YouTube · reprogramado el 28/12/2026 al mudar el almacén a R2 (antes: 2026-12-28 15:36)
 Duración (s): 59.9
 Tipo: error de millones
 Tema en una frase: El Citicorp Center de Nueva York (59 pisos sobre cuatro patas al medio de cada lado) se estrena en 1977; en 1978 su ingeniero, William LeMessurier, descubre que las uniones que pidió soldadas llevan pernos y que una tormenta con apagón podría tumbarlo (1 posibilidad en 16 cada año); lo refuerzan de noche y sin avisar, se acerca el huracán Ella y se desvía, hay huelga de diarios y nadie lo sabe hasta 1995; décadas después el NIST rehace las cuentas y dice que el refuerzo quizás no hacía falta.

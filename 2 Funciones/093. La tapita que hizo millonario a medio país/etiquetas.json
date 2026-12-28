@@ -30,7 +30,7 @@
  "portada_escena": "el objeto clave",
  "portada_titular": "afirmación + pregunta",
  "texto_pub": "cifra",
- "franja": "mañana (7-10)",
+ "franja": "noche tarde (21-23)",
  "voz": "qwen",
  "modo": "rival",
  "pruebas": [
@@ -39,7 +39,7 @@
  ],
  "novedad": "contador que corre tres veces (0 → 1.000.000, 0 → 800.000, 1992 → 2006) y un depósito que se llena de tapas bajo la fábrica",
  "edicion": "corte",
- "dia": "2026-12-25",
+ "dia": "2026-12-29",
  "hora_sugerida": "08:30",
  "portada_ms": 100
 }

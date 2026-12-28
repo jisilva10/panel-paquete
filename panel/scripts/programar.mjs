@@ -95,8 +95,10 @@ const h = Number(args.hora.slice(11, 13));
 if (h < 7) avisos.push(`Sale a las ${args.hora.slice(11)} DE LA MADRUGADA`);
 if (cuando < new Date()) avisos.push('Esa hora ya pasó: sale en los próximos 5 minutos');
 if (!texto) avisos.push('Va sin texto');
-const redes = args.solo ? String(args.solo).split(',') : ['instagram', 'tiktok', 'youtube'];
 const etiquetas = args.etiquetas ? JSON.parse(fs.readFileSync(args.etiquetas, 'utf8')) : {};
+// Sin --solo mandan las «redes» de etiquetas.json: los videos 4 y 5 del día van solo a Instagram y YouTube (JIS, 28/12/2026).
+const solo = args.solo || etiquetas.redes;
+const redes = solo ? String(solo).split(',') : ['instagram', 'tiktok', 'youtube'];
 const portada = args.portada && path.resolve(args.portada);
 if (portada && !fs.existsSync(portada)) fallas.push('No encuentro la portada (--portada)');
 

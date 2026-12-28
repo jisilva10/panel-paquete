@@ -1,6 +1,6 @@
 # Banco de Ecuador (nicho en prueba desde el 29/12/2026)
 
-2 de los 3 videos de cada día salen de aquí. Lo lee y lo marca `.motor/ecuador.py` (no cambies el formato de las líneas).
+4 de los 5 videos de cada día salen de aquí. Lo lee y lo marca `.motor/ecuador.py` (no cambies el formato de las líneas).
 `[ ]` = libre · `[x]` = usado, con el día y el video al final. Este archivo **es el registro** de lo usado.
 
 **Son pistas, no datos verificados.** Lo que dice cada línea se comprueba con dos fuentes antes del guion; si no se sostiene, se suelta el tema y se toma otro.

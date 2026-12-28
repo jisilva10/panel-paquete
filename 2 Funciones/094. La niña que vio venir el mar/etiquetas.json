@@ -30,7 +30,7 @@
  "portada_escena": "el objeto clave",
  "portada_titular": "cifra gigante",
  "texto_pub": "cifra",
- "franja": "mediodía (11-13)",
+ "franja": "mañana (7-10)",
  "voz": "qwen",
  "modo": "ganador",
  "pruebas": [
@@ -38,7 +38,7 @@
  ],
  "novedad": "100 personas dibujadas una por una que corren y suben un contador «a salvo»; dos países en el mismo corte (Tailandia e Inglaterra); ola de papel que cruza el mundo",
  "edicion": "corte",
- "dia": "2026-12-26",
+ "dia": "2026-12-31",
  "hora_sugerida": "12:00",
  "portada_ms": 2200
 }

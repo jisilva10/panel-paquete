@@ -6,7 +6,7 @@ Número: 096
 Título: El hoyo de 12 kilómetros que cabe en un plato
 Nombre en el panel: 096. El hoyo de 12 kilómetros que cabe en un plato
 Creado: 2026-12-24 (tarea «video 3» de la PC; con adelanto: el laboratorio le dio DIA 2026-12-26 VIDEO 3; historia #3 de hoy.md)
-Hora programada: 2026-12-26 21:52 (Ecuador · sábado) · franja noche tarde (21-23), sugerida 21:45 (el 25/12 fue 21:47: se cambió la hora exacta)
+Hora programada: 2026-12-31 15:33 (Ecuador · jueves) · Instagram, TikTok y YouTube · reprogramado el 28/12/2026 al mudar el almacén a R2 (antes: 2026-12-26 21:52)
 Duración (s): 29.6
 Tipo: inventos y ciencia
 Tema en una frase: El pozo superprofundo de Kola (SG-3), en la URSS, empezado el 24/5/1970: 23 cm de ancho y 12.262 m de hondo (el punto más hondo hecho por la gente). Hallaron agua donde se creía que la roca estaba seca, fósiles microscópicos de plancton a 6 km y granito donde esperaban basalto (7 km); en 1992 pararon por 180 °C, casi el doble de lo esperado. Hoy lo cierra una tapa oxidada y solo llegaron a un tercio de la corteza.

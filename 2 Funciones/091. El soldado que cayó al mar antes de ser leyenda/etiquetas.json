@@ -30,7 +30,7 @@
  "portada_escena": "el objeto clave",
  "portada_titular": "afirmación + pregunta",
  "texto_pub": "pregunta",
- "franja": "noche (18-20)",
+ "franja": "tarde (14-17)",
  "voz": "qwen",
  "modo": "ganador",
  "pruebas": [
@@ -38,7 +38,7 @@
  ],
  "novedad": "calendario colgado que corre 2026 → 1951 y 1951 → 2026; personas de frente con dos ojos y brazos que se mueven; atardecer que se hace noche sin cortar",
  "edicion": "corte",
- "dia": "2026-12-25",
+ "dia": "2026-12-28",
  "hora_sugerida": "19:00",
  "portada_ms": 20500
 }

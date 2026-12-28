@@ -1,23 +1,23 @@
 """El laboratorio: qué gana en cada palanca y qué probar en el próximo video.
-Lo corre CADA video (los 3 del día) ANTES de elegir la historia (JIS, 26/11/2026: «que cada video abra el panel, vea
+Lo corre CADA video (los 5 del día) ANTES de elegir la historia (JIS, 26/11/2026: «que cada video abra el panel, vea
 qué gana, abra los ganadores en el txt y después edite siempre probando cosas nuevas en la misma línea de los ganadores»).
 
 1. Lee los números del panel (/api/resumen) y el etiquetas.json + que-se-hizo.txt de cada función.
 2. Por cada palanca de .motor/variables.json: cuántos videos usó cada opción y cómo les fue (solo los de 48 h o más).
 3. Arma el PLAN del próximo video: la BASE (lo que va ganando, o lo de siempre si aún no hay datos) + las PRUEBAS
    (lo que se cambia a propósito: lo menos probado primero, sin repetir lo que ya prueba otro video de hoy).
-4. Reparte la hora de subida del día (3 franjas distintas, rotando) y dice qué temas faltan.
+4. Reparte la hora de subida del día (5 franjas distintas, rotando) y dice qué temas faltan.
 
 Uso:
   python .motor/laboratorio.py                       → imprime el informe y el plan del próximo video
   python .motor/laboratorio.py --guardar             → además lo deja en «3 Publicado/laboratorio.md» (video 1)
   python .motor/laboratorio.py --carpeta "2 Funciones/NNN. Título"
         → escribe el plan dentro del etiquetas.json de esa función (base + pruebas + modo); después se ajusta a la historia
-  --video K   (1, 2 o 3) qué video del día es (si no, se cuenta solo)
+  --video K   (1 a 5) qué video del día es (si no, se cuenta solo)
 """
 import datetime, hashlib, json, os, re, sys, urllib.request
 import puntaje   # .motor/puntaje.py: la fórmula del puntaje
-import ecuador   # .motor/ecuador.py: 2 de los 3 videos del día son de Ecuador (cupos, categorías y registro)
+import ecuador   # .motor/ecuador.py: 4 de los 5 videos del día son de Ecuador (cupos, categorías y registro)
 import pruebas as enero   # .motor/pruebas.py: la serie y la prueba de ganchos (desde el 01/01/2027)
 try: sys.stdout.reconfigure(encoding='utf-8', errors='replace')  # la consola de Windows no siempre es UTF-8
 except Exception: pass
@@ -36,7 +36,8 @@ def arg(nombre, defecto=None):
     return args[args.index(nombre) + 1] if nombre in args and args.index(nombre) + 1 < len(args) else defecto
 HOY = datetime.date.today()
 # --dia AAAA-MM-DD: el día en que SALE el video (se pueden hacer con días de adelanto).
-# --dia auto: el primer día desde hoy que todavía no tiene sus 3 videos.
+# --dia auto: el primer día desde hoy que todavía no tiene todos sus videos (POR_DIA).
+POR_DIA = 5   # JIS, 28/12/2026: 5 videos al día (antes 3)
 DIA_ARG = arg('--dia')
 if DIA_ARG and DIA_ARG != 'auto': HOY = datetime.date.fromisoformat(DIA_ARG)
 
@@ -187,13 +188,13 @@ def plan(fs, est, maduras, k_video):
     return dict(num=num, modo=modo, pruebas=pruebas, etiquetas=etiq, hoy=hoy, base=base, fijas=fijas)
 
 def franjas_del_dia(fs):
-    """Las 3 horas de hoy: las que ya tomaron los videos de hoy + las menos usadas (sin repetir las de ayer)."""
+    """Las horas de hoy (una franja por video): las que ya tomaron los videos de hoy + las menos usadas (sin repetir las de ayer)."""
     usos = {o: sum(1 for f in fs if f['e'].get('franja') == o) for o in VARS['franja']['opciones']}
     ayer = {f['e'].get('franja') for f in fs if f['creado'] == (HOY - datetime.timedelta(days=1)).isoformat()}
-    tomadas = [f['e']['franja'] for f in fs if f['creado'] == HOY.isoformat() and f['e'].get('franja')][:3]
+    tomadas = [f['e']['franja'] for f in fs if f['creado'] == HOY.isoformat() and f['e'].get('franja')][:POR_DIA]
     libres = sorted([o for o in usos if o not in tomadas],
                     key=lambda o: (usos[o], o in ayer, (HOY.toordinal() + VARS['franja']['opciones'].index(o)) % 5))
-    return tomadas + libres[:3 - len(tomadas)], usos
+    return tomadas + libres[:POR_DIA - len(tomadas)], usos
 
 def temas(fs):
     def hace(t):
@@ -223,7 +224,7 @@ def main():
     def ocupados(d):
         return max([sum(1 for f in fs if f['creado'] == d)] + [k for dd, k in res if dd == d])
     if DIA_ARG == 'auto':
-        while ocupados(HOY.isoformat()) >= 3: HOY += datetime.timedelta(days=1)
+        while ocupados(HOY.isoformat()) >= POR_DIA: HOY += datetime.timedelta(days=1)
         if '--reservar' in args:
             k = ocupados(HOY.isoformat()) + 1
             open(RES, 'a', encoding='utf8').write(f"{HOY.isoformat()} {k} {arg('--reservar', 'sesion')} {ahora.isoformat(timespec='seconds')}\n")
@@ -251,15 +252,15 @@ def main():
     if pl['hoy']: o.append('  Ya se prueba hoy en otros videos: ' + '; '.join(f"{f['nombre']}: {', '.join(f['e'].get('pruebas', []) or ['—'])}" for f in pl['hoy']))
     o += ['  Si la historia no deja hacer una prueba (p. ej. no hay clip para «audio real»), cámbiala por la siguiente menos probada del mismo grupo y anótalo.', '']
 
-    o += ['## Nicho de este video (JIS: 2 de 3 son de Ecuador; no cambia ninguna palanca de arriba)'] + ecuador.informe(HOY.isoformat(), k_video) + ['']
+    o += ['## Nicho de este video (JIS: 4 de 5 son de Ecuador; no cambia ninguna palanca de arriba)'] + ecuador.informe(HOY.isoformat(), k_video) + ['']
     o += ['## Serie y ganchos (JIS: desde el 01/01/2027; mandan sobre la BASE)'] + enero.informe(HOY.isoformat(), k_video) + ['']
-    o += ['## Hora de subida de hoy (3 franjas distintas, rotan para medir)']
+    o += ['## Hora de subida de hoy (una franja por video, rotan para medir)']
     for i, fr in enumerate(franjas, 1):
         ya = next((f['nombre'] for f in hoy_ya if f['e'].get('franja') == fr), None)
         o.append(f'  video {i}: {fr} → cerca de las {HORA_FRANJA[fr]} (±20 min)' + (f' · ya la tomó {ya}' if ya else '  ← libre'))
     o.append('  Si una noticia es muy fresca, puede ir en la franja libre más temprana (y se anota).')
     o.append('  Usos hasta hoy: ' + ' · '.join(f'{k} {v}' for k, v in usos.items()))
-    o += ['', '## Temas (los 3 del día, de 3 temas distintos; en la semana pasan todos)']
+    o += ['', '## Temas (los del día, de temas distintos; en la semana pasan todos)']
     hoy_tipos = {f['e'].get('tipo') for f in hoy_ya}
     for t, n7, ult in sorted(temas(fs), key=lambda x: (x[1], x[2])):
         o.append(f'  - {t}: {n7} en 7 días · último {ult or "nunca"}' + ('  ← ya salió HOY' if t in hoy_tipos else ''))
@@ -304,6 +305,7 @@ def main():
             if cat: e['region'] = 'latinoamérica'
         e.update(enero.reparto(HOY.isoformat(), k_video))   # serie + episodio, o el gancho que toca
         if e.get('gancho') == enero.DESENLACE: e.setdefault('texto_gancho', '')   # 3 a 7 palabras: las escribe la sesión
+        if k_video in ecuador.SOLO_IG_YT: e['redes'] = 'instagram,youtube'   # sin TikTok: tope de 5 borradores en 24 h (programar.mjs lo lee)
         e['franja'] = e.get('franja') or franjas[min(k_video, len(franjas)) - 1]
         e['hora_sugerida'] = HORA_FRANJA[e['franja']]
         json.dump(e, open(p, 'w', encoding='utf8'), ensure_ascii=False, indent=1)

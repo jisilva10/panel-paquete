@@ -6,7 +6,7 @@ Número: 105
 Título: El médico que se operó a sí mismo
 Nombre en el panel: 105. El médico que se operó a sí mismo
 Creado: 2026-12-27
-Hora programada: SIN PROGRAMAR; prevista 2026-12-29 15:38 (martes) · franja tarde
+Hora programada: 2026-12-29 15:38 (Ecuador · martes) · Instagram y YouTube · reprogramado el 28/12/2026 al mudar el almacén a R2 (antes: 2026-12-29 15:38)
 Duración (s): 59.7
 Tipo: persona increíble (nicho mundo)
 Tema en una frase: Antártida, 1961: Leonid Rogozov, único médico de una base de doce hombres, tiene apendicitis y se opera él mismo casi dos horas, con dos compañeros que le pasan las cosas y un tercero por si esos dos se desmayan.

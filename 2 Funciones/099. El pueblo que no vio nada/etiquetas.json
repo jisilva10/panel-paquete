@@ -30,7 +30,7 @@
  "portada_escena": "el objeto clave",
  "portada_titular": "afirmación + pregunta",
  "texto_pub": "cifra",
- "franja": "mediodía (11-13)",
+ "franja": "noche (18-20)",
  "voz": "qwen",
  "modo": "ganador",
  "pruebas": [
@@ -38,7 +38,8 @@
  ],
  "novedad": "32 vecinos distintos dibujados uno por uno que se tapan los ojos en el gancho y la boca en el cierre; personas de frente; el expediente enterrado debajo del pueblo; un gato que lo vio todo",
  "edicion": "corte",
- "dia": "2026-12-27",
+ "dia": "2026-12-31",
  "hora_sugerida": "12:00",
- "portada_ms": 3600
+ "portada_ms": 3600,
+ "redes": "instagram,youtube"
 }

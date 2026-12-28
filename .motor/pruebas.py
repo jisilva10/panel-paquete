@@ -1,7 +1,7 @@
 """Las dos pruebas que decidió JIS y empiezan el 01/01/2027. Se miden aparte de Ecuador contra lo demás (ecuador.py).
-  SERIE   · «Latinoamérica increíble»: 1 de los 3 videos del día (el cupo que no es de Ecuador), con «#N» en título y
+  SERIE   · «Latinoamérica increíble»: el video abierto del día (1 de 5) hasta el episodio 10, con «#N» en título y
             portada y siempre la misma placa de apertura.
-  GANCHOS · de los 2 videos de Ecuador, uno abre con «desenlace primero» y el otro con «frase identificable»; se alternan.
+  GANCHOS · de los 4 videos de Ecuador, 2 abren con «desenlace primero» y 2 con «frase identificable»; se alternan.
 
   python .motor/pruebas.py --dia AAAA-MM-DD --video K              → qué le toca a ese video
   python .motor/pruebas.py --revisar "2 Funciones/NNN. Título"     → ¿cumple? (antes de programar; falla = no se programa)
@@ -18,9 +18,10 @@ RAIZ, FUN = ecuador.RAIZ, ecuador.FUN
 MANO = os.path.join(RAIZ, '3 Publicado', 'numeros-a-mano.csv')
 DESDE = '2027-01-01'
 SERIE = 'Latinoamérica increíble'
+EPISODIOS = 10             # después, el video abierto queda libre para cualquier tema (JIS, 28/12/2026)
 SERIE_SIN_EPISODIO = []    # días (AAAA-MM-DD) en que la serie no se hizo: así el #N no deja huecos
 DESENLACE, FRASE = 'desenlace primero', 'frase identificable'
-GANCHO_FIJO = None         # al terminar la prueba: el que ganó (DESENLACE o FRASE) y queda para los 2 de Ecuador
+GANCHO_FIJO = None         # al terminar la prueba: el que ganó (DESENLACE o FRASE) y queda para los de Ecuador
 META = 10                  # videos por grupo
 MANUALES = ('seguidores_ig', 'seguidores_yt', 'vistos_yt', 'retencion3s_ig')
 
@@ -33,9 +34,11 @@ def episodio(dia):
 def reparto(dia, k):
     """Lo que esta prueba fija en el video k: {} antes del 01/01; si no, serie+episodio o el gancho."""
     if dia < DESDE: return {}
-    if ecuador.reparto(dia, k)[0] == 'mundo': return dict(serie=SERIE, episodio=episodio(dia), region='latinoamérica', tipo='latinoamérica')
+    if k == ecuador.cupo_mundo(dia):
+        if episodio(dia) > EPISODIOS: return {}
+        return dict(serie=SERIE, episodio=episodio(dia), region='latinoamérica', tipo='latinoamérica')
     if GANCHO_FIJO: return dict(gancho=GANCHO_FIJO, arranque='ya en movimiento')
-    i = [x for x in (1, 2, 3) if x != ecuador.cupo_mundo(dia)].index(k)
+    i = ecuador.cupos_ec(dia).index(k)
     par = (datetime.date.fromisoformat(dia).toordinal() + i) % 2      # el turno cambia cada día
     return dict(gancho=(DESENLACE, FRASE)[par], arranque='ya en movimiento')
 
@@ -49,6 +52,7 @@ def vetadas(dia, palanca):
 
 def informe(dia, k):
     r = reparto(dia, k)
+    if not r and dia >= DESDE: return [f'  La serie ya completó sus {EPISODIOS} episodios: este video es abierto (cualquier tema). Nunca abrir con pregunta directa ni con una afirmación exagerada.']
     if not r: return [f'  Empiezan con los videos del {DESDE}: nada que hacer en este.']
     o = []
     if 'serie' in r:
@@ -98,7 +102,7 @@ def revisar(carpeta):
         n = len(palabras(e.get('texto_gancho') or ''))
         if e.get('gancho') == DESENLACE and not 3 <= n <= 7: mal.append(f'texto_gancho tiene {n} palabras (de 3 a 7)')
         if e.get('gancho') == FRASE and n: mal.append('texto_gancho va vacío en «frase identificable»')
-    else:
+    elif e.get('serie') or episodio(dia) <= EPISODIOS:
         num = e.get('episodio')
         if e.get('serie') != SERIE or not num: mal.append(f'faltan serie=«{SERIE}» y episodio en etiquetas.json')
         t = (leer(os.path.join(carpeta, 'texto.txt')).strip().splitlines() or [''])[0]
@@ -162,7 +166,7 @@ def medir_serie(fs):
     dias = {f['dia'] for f in ser}
     no = [f for f in fs if f['dia'] in dias and f['e'].get('serie') != SERIE]
     o = [f'## Serie «{SERIE}» contra los no-serie de los mismos días', '',
-         'Promedio por video. Los no-serie de esos días son 2 al día (los de Ecuador): se usan todos, y por ser promedio por video se comparan con los 10 episodios.', '',
+         'Promedio por video. Los no-serie de esos días son los de Ecuador (4 al día): se usan todos, y por ser promedio por video se comparan con los 10 episodios.', '',
          '| Grupo | Videos | Seguidores IG + YT por video | Vistas IG | Vistas YT | Vistas TikTok |', '|---|---|---|---|---|---|']
     for g, l in (('Serie', ser), ('No serie', no)):
         s = [f['x']['seguidores'] for f in l]

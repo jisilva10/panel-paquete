@@ -1,4 +1,4 @@
-"""El nicho Ecuador (JIS, 26/12/2026): 2 de los 3 videos del día son de Ecuador; el otro sigue como siempre.
+"""El nicho Ecuador (JIS): 4 de los 5 videos del día son de Ecuador y 1 es abierto (28/12/2026; antes, 2 de 3).
 Los temas y el registro de los usados viven en «1 Historias/ecuador.md». Este script reparte los cupos, rota las
 categorías, marca lo usado y mide Ecuador contra lo demás. No toca ninguna palanca (ni el gancho).
 
@@ -17,7 +17,9 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BANCO = os.path.join(RAIZ, '1 Historias', 'ecuador.md')
 FUN = os.path.join(RAIZ, '2 Funciones')
 DESDE = '2026-12-29'      # primer día con la regla (los anteriores ya estaban hechos)
-CUPO_MUNDO = None         # None = el cupo que no es de Ecuador rota (1, 2, 3); un número = siempre ese video
+CINCO = '2026-12-31'      # desde este día la rutina hace 5 videos (JIS, 28/12/2026); antes, 3
+SOLO_IG_YT = (4, 5)       # estos no van a TikTok: solo admite 5 borradores pendientes en 24 h
+CUPO_MUNDO = None         # None = el cupo que no es de Ecuador rota; un número = siempre ese video
 MIN_LIBRES = 5
 MIN_EC, MIN_MUNDO = 12, 6  # videos con 48 h antes de sacar una conclusión
 # El orden manda solo cuando dos categorías llevan lo mismo sin salir
@@ -35,26 +37,33 @@ def temas():
     return out
 
 
+def cupos(dia):
+    return tuple(range(1, 6 if dia >= CINCO else 4))
+
+
 def cupo_mundo(dia):
-    return CUPO_MUNDO or datetime.date.fromisoformat(dia).toordinal() % 3 + 1
+    return CUPO_MUNDO or datetime.date.fromisoformat(dia).toordinal() % len(cupos(dia)) + 1
+
+
+def cupos_ec(dia):
+    return [k for k in cupos(dia) if k != cupo_mundo(dia)]
 
 
 def reparto(dia, k):
-    """(nicho, categoría) del video k de ese día. Solo mira días anteriores: 3 sesiones a la vez no toman la misma."""
+    """(nicho, categoría) del video k de ese día. Solo mira días anteriores: varias sesiones a la vez no toman la misma."""
     if dia < DESDE or k == cupo_mundo(dia): return 'mundo', None
     ts = temas()
     ult = {c: max([t['dia'] for t in ts if t['cat'] == c and t['dia'] and t['dia'] < dia], default='') for c in CATS}
     libres = {t['cat'] for t in ts if not t['usado'] or t['dia'] == dia}
     orden = sorted([c for c in CATS if c in libres or c == 'NOT'], key=lambda c: ult[c])   # sorted respeta el orden de CATS
-    i = [x for x in (1, 2, 3) if x != cupo_mundo(dia)].index(k)
-    return 'ecuador', orden[i]
+    return 'ecuador', orden[cupos_ec(dia).index(k)]
 
 
 def informe(dia, k):
     nicho, cat = reparto(dia, k)
     if nicho == 'mundo':
         if dia < DESDE: return [f'  Ese día es anterior a la regla de Ecuador ({DESDE}): como siempre.']
-        return ['  **nicho=mundo**: el video que no es de los 2 de Ecuador: desde el 01/01/2027, la serie «Latinoamérica increíble»; antes, la mejor historia de fuera de Ecuador.']
+        return ['  **nicho=mundo**: el video abierto: del 01/01/2027 hasta el episodio 10, la serie «Latinoamérica increíble»; antes y después, la mejor historia de cualquier tema (si sale una de Ecuador, corrige nicho y categoria_ec).']
     ts = temas()
     o = [f'  **nicho=ecuador · categoria_ec={CATS[cat]}** ({cat})']
     ya = [t for t in ts if t['dia'] == dia and t['video'] == k]
@@ -62,7 +71,7 @@ def informe(dia, k):
     libres = [t for t in ts if t['cat'] == cat and not t['usado']]
     o += [f"  - {t['id']} · {t['texto']}" for t in libres]
     if len(libres) < MIN_LIBRES: o.append(f'  ⚠️ quedan {len(libres)} libres en {cat}: agrega 5 temas nuevos con --agregar antes de seguir')
-    o.append('  Otra categoría solo por una noticia fuerte de hoy o una fecha (31/12, carnaval…), y nunca la del otro video de Ecuador del día.')
+    o.append('  Otra categoría solo por una noticia fuerte de hoy o una fecha (31/12, carnaval…), y nunca la de otro video de Ecuador del día.')
     o.append('  Al elegir: ya_hecho.py, dos fuentes, y después --usar ID --dia D --video K.')
     return o
 
@@ -80,12 +89,12 @@ def cambiar(id_, hacer):
 
 def usar(id_, dia, k):
     datetime.date.fromisoformat(dia)
-    if k not in (1, 2, 3): sys.exit('--video tiene que ser 1, 2 o 3')
+    if k not in cupos(dia): sys.exit(f'--video tiene que ser de 1 a {len(cupos(dia))}')
     def hacer(m):
         if m[1] == 'x' and (m[6], m[7]) != (dia, str(k)): sys.exit(f'{id_} ya se usó: {m[6]} video {m[7]}. Elige otro.')
         return f'- [x] {m[2]} · {m[5]} → {dia} video {k}'
     otro = [t for t in temas() if t['dia'] == dia and t['video'] != k and t['cat'] == id_[:3]]
-    if otro: sys.exit(f"El otro video de Ecuador de ese día ya es de la misma categoría ({otro[0]['id']}). Elige otra.")
+    if otro: sys.exit(f"Otro video de Ecuador de ese día ya es de la misma categoría ({otro[0]['id']}). Elige otra.")
     cambiar(id_, hacer)
 
 
