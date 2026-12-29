@@ -1,0 +1,93 @@
+QUÉ SE HIZO · 112. El arquero que se cortó a sí mismo
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 112
+Título: El arquero que se cortó a sí mismo
+Nombre en el panel: 112. El arquero que se cortó a sí mismo
+Creado: 2026-12-29
+Hora programada: 2027-01-01 19:06 (Ecuador · viernes) · TikTok (borrador), Instagram y YouTube
+Duración (s): 59.3
+Tipo: latinoamérica (nicho mundo · serie «Latinoamérica increíble», episodio #1)
+Tema en una frase: en 1989, en el Maracaná, el arquero chileno Roberto «Cóndor» Rojas cayó sangrando junto a una bengala; una foto mostró que no lo tocó y meses después confesó que se había cortado con una hoja escondida en el guante.
+Por qué debería enganchar: hay sangre, hay bengala y no se tocan; la prueba es una foto real que se ve; y termina trabajando en el país al que quiso dejar afuera.
+Fuentes: 1) Emol, 3/9/2019, entrevista a Ricardo Alfieri  2) Al Aire Libre, 3/9/2019, «A 30 años del Maracanazo». Apoyo: Goal.com, CBC (30/4/2001), Wikipedia (inglés), La Tercera (3/9/2019) y Chilevisión. Ojo: otras fuentes dicen bisturí en vez de hoja de afeitar; la confesión sale como mayo o junio de 1990 (el calendario dice solo «año 1990»). No se nombra a la hincha de la bengala. No se dice que la FIFA lo perdonó en 2001: no cupo.
+
+== TEXTO ==
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El arquero cae lleno de sangre... y la bengala nunca lo tocó.»
+Tipo de gancho: contradicción
+Estructura: cae el arquero, la bengala lejos (0-3,7) · el Maracaná entero, el himno por la ventana (3,8-10,6) · el 1-0 y el reloj de 49 a 67 (10,8-14) · la bengala baja de la tribuna (14,2-17,3) · sangra y lo sacan (17,5-22,4) · Santiago, la embajada (22,6-27,4) · el fotógrafo y el rollo que baja (27,7-31,8) · silencio y la foto (32,5-36,5) · la lupa y el corte (36,6-41,6) · la FIFA (41,8-45,7) · el guante gigante en corte (45,9-50,7) · entrenador en Brasil (50,9-55,7) · llamado (56,1-59,3)
+Desarrollo (cómo se cuenta): dos versiones (la bengala lo hirió / se cortó él)
+Giros (cuántos y cuáles): 4 · la foto con la bengala a metro y medio · la herida es un corte · la hoja en el guante · terminó entrenando en Brasil
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «Quiso dejar a Brasil sin Mundial... y terminó entrenando arqueros en Brasil.» + «Síguenos... y revisa bien los guantes.»
+Palabras totales: 158
+Emociones usadas en la voz: asombro, confidencial, tension, alarma, indignado, indignado, misterio, asombro, misterio, solemne, confidencial, cierre, burla
+Ritmo de la voz: dramatico (silencios recortados a 0,165 s; 0,6 s antes de «Tres horas después»)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): un corte de lado a lado: los Andes y la embajada en Santiago, el Maracaná partido con sus gradas y su marcador, la cancha de entrenamiento de São Paulo, el mar y la FIFA; debajo, el cuarto oscuro, el camarín y la cámara del guante gigante.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar; en los viajes largos se aleja y vuelve; al cuarto oscuro baja con el rollo por un tubo
+Personajes dibujados (y a quién se parecen): Roberto Rojas (pelo negro hasta la oreja, cejas gruesas, buzo azul violeta con blanco y guantes claros, como en el video), Careca, tres compañeros, el fotógrafo (dibujo libre, con pechera), cuatro que protestan, el médico, un señor de la FIFA, un arquero joven
+Fotos reales (cuántas, de dónde, en qué segundo): 3 · dos de la secuencia de Ricardo Alfieri, tomadas del Jornal Nacional de 1989 (33-36,5 s) · Rojas en 1983, dominio público, Wikimedia (51-59 s)
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 5, por ventanas con persianas · el himno, el gol y la bengala (TV Globo, canal Flávio Baccarat, 7pVQ9q6SyZ8), la salida y el letrero de la FIFA (TV Globo, canal VHS Memória, 5lKeXmNs7RA); de 2 a 4 s cada uno
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · golpe grave («cae»), golpe seco («uno»), whoosh («tribuna»), metal («apedrean»), papel («sale»), cartón («vida»)
+Audio original de los clips: no
+Silencios: sí: 0,6 s de silencio total antes de «Tres horas después»
+Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas (unos 4,5 s), sin cortes, siempre en movimiento
+El primer segundo (qué se ve y qué se mueve): la cara del arquero con sangre, de cerca, debajo de la placa de la serie; se tambalea y cae
+Portada (escena y titular): el objeto clave: el guante en corte con la hoja y Rojas al lado (cuadro aparte, sin subtítulo) · placa de la serie #1 · «LA BENGALA NO LO TOCÓ» / «¿Y LA SANGRE?»
+Texto de la publicación: cifra · «La bengala cayó a 1,5 metros... y él sangraba · Latinoamérica increíble #1»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: reales
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso · Nicho: mundo · Categoría de Ecuador: no es de Ecuador
+Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: siempre en movimiento · ★ Fotos + clips reales: 6 o más · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): el corte de tierra con algo escondido abajo (071, 088), el contador que corre y las dos versiones (088)
+Lo nuevo que se probó en este video:
+- reales · de «0-1» a «6 o más» (8: 5 clips y 3 fotos) · hay video del partido y la foto es la prueba de la historia
+- (serie) primer episodio de «Latinoamérica increíble»: placa de apertura, «#1» en título y portada
+- (no es prueba) idea nueva: el mapa entero en un corte y el guante gigante escondido desde el principio
+Hipótesis (qué espero que pase): el video real de 1989 sube la retención en la mitad; muchos comentarios de Chile y Brasil
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 112. El arquero que se cortó a sí mismo · Maracaná, Río de Janeiro, 3 de septiembre de 1989 · Serie «Latinoamérica increíble» #1
+# Fuentes: 1) Emol, 3/9/2019, entrevista a Ricardo Alfieri (14 o 15 fotos; unas tres horas hasta revelar; la bengala cae a un metro y medio de Rojas; el veedor de la FIFA se llevó copias)
+# 2) Al Aire Libre, 3/9/2019, «A 30 años del Maracanazo» (Careca al 49; la hoja de afeitar en los guantes; la embajada de Brasil apedreada en Santiago; 8/12/1989: castigo de por vida; Chile fuera de las clasificatorias de 1994; confesión en 1990 a La Tercera)
+# Apoyo: Goal.com (minuto 67; Chile no volvió del camarín), CBC / AP 30/4/2001 (la FIFA lo perdona; trabajaba de entrenador en São Paulo), Wikipedia (la herida sin quemaduras ni pólvora), La Tercera 3/9/2019 (el informe médico habla de cortes; los guantes desaparecieron).
+# Ojo: la bengala SÍ cayó; la lanzó una hincha (no se nombra). Rojas está vivo: solo lo que él confesó y lo que resolvió la FIFA. Otras fuentes dicen bisturí: aquí «hoja de afeitar», como en Al Aire Libre, Wikipedia y Goal. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El arquero cae lleno de sangre... y la bengala nunca lo *tocó*.
+NARRADOR [confidencial]: Río de Janeiro, mil novecientos ochenta y nueve. Chile tiene que ganar... o se queda sin *Mundial*.
+NARRADOR [tension]: Pero Brasil mete el uno a cero... y el reloj *corre*.
+NARRADOR [alarma]: Minuto sesenta y siete. De la tribuna cae una *bengala*.
+NARRADOR [indignado]: Roberto Rojas, el Cóndor, sangra. Sus compañeros lo sacan en brazos... y no *vuelven*.
+NARRADOR [indignado]: Chile reclama los puntos. En Santiago, apedrean la embajada de *Brasil*.
+NARRADOR [misterio]: Pero junto a la cancha, un fotógrafo argentino tenía un rollo sin *revelar*.
+NARRADOR [asombro]: Tres horas después, sale la foto. La bengala cae a metro y *medio*.
+NARRADOR [misterio]: Entonces miran la herida. No hay ni una quemadura... es un *corte*.
+NARRADOR [solemne]: La FIFA lo suspende de por vida... y deja a Chile sin el *siguiente* Mundial.
+NARRADOR [confidencial]: Meses después, él confiesa. Llevaba una hoja de afeitar... en el *guante*.
+NARRADOR [cierre]: Quiso dejar a Brasil sin Mundial... y terminó entrenando arqueros en *Brasil*.
+NARRADOR [burla]: Síguenos... y revisa bien los *guantes*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: la #3 de hoy.md; se comprobaron las fuentes y se dejó la versión que comparten. 2. Voz: Qwen dramatico 1.00 dio 69,9 s; con ajustar.py quedó en 59,3 s. Revisada con Whisper, no de oído. Se corrigieron a mano los tiempos de 13 palabras que Whisper ponía antes de su silencio. 3. Reales con yt-dlp (640x480 y 320x240), recortados para sacar bordes y logos. 4. Mundo nuevo sobre la plantilla «corte». 5. Corregido mirando cuadros: la cara salía del cuadro al caer, la foto tapaba los subtítulos antes de subir, el mango de la lupa tapaba al médico, las cabezas tapaban la fuente de la foto, y el círculo de la mejilla salía con borde negro (se quitó solo en este video).
+6. Render: los clips salían en negro varios cuadros al empezar cada trabajador (el motor no esperaba a que cargaran). Se corrigió en la señal de carga y quedó en la plantilla base; revisar_celeste.py no lo detecta, se vio mirando cuadros. Tres renders enteros, el último con --crf 24 (42 MB). −14,4 LUFS.

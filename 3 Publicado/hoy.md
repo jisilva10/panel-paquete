@@ -12,7 +12,7 @@ Candidatas miradas: Isabel Godin, Pancho Segura, Dolores Cacuango, Vilcabamba, Z
 - Tema: inventos y ciencia. El pueblo famoso por sus vecinos de más de cien años. Un médico de Harvard, Alexander Leaf, vuelve tres años después y un señor había cumplido muchos más de tres; pide que lo revisen y resulta que exageraban la edad.
 - Fuentes: 1) Mazess y Forman, «Longevity and age exaggeration in Vilcabamba» (1979, PubMed 759498)  2) Smithsonian Magazine «Vilcabamba, Ecuador: contested Shangri-La» (y Wikipedia). Por verificar: las edades exactas de Miguel Carpio. Sin burlarse del pueblo. La frase puede ir por «todos conocemos a alguien que se quita años».
 
-## #3 · VIDEO 3 · SERIE «Latinoamérica increíble» #1 (Chile/Brasil) · franja noche (18-20, cerca de las 19:00) · El arquero que se cortó a sí mismo en el Maracaná
+## #3 · VIDEO 3 · SERIE «Latinoamérica increíble» #1 (Chile/Brasil) · franja noche (18-20, cerca de las 19:00) · El arquero que se cortó a sí mismo en el Maracaná · HECHO Y PROGRAMADO (112, 01/01 a las 19:06)
 - Tema: latinoamérica. 3/9/1989: Chile pierde 1-0 con Brasil, cae una bengala y el arquero Roberto «Cóndor» Rojas aparece con sangre. La bengala no lo tocó: se cortó él con una hoja que llevaba en el guante. Lo confesó; la FIFA lo suspendió de por vida (después se lo levantó) y dejó a Chile fuera del Mundial de 1994.
 - Fuentes: 1) Wikipedia «El Maracanazo»  2) El Gráfico «Sangre, trampa y una pelota de fútbol» y La Tercera. Ojo: ¿bisturí u hoja de afeitar? cambia según la fuente; el año en que le levantaron la sanción también (2000 o 2001). Está vivo: solo lo que él confesó. Nada de la vida de la chica de la bengala. Título con «· Latinoamérica increíble #1».
 

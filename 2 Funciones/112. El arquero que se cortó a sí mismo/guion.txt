@@ -1,0 +1,19 @@
+# 112. El arquero que se cortó a sí mismo · Maracaná, Río de Janeiro, 3 de septiembre de 1989 · Serie «Latinoamérica increíble» #1
+# Fuentes: 1) Emol, 3/9/2019, entrevista a Ricardo Alfieri (14 o 15 fotos; unas tres horas hasta revelar; la bengala cae a un metro y medio de Rojas; el veedor de la FIFA se llevó copias)
+# 2) Al Aire Libre, 3/9/2019, «A 30 años del Maracanazo» (Careca al 49; la hoja de afeitar en los guantes; la embajada de Brasil apedreada en Santiago; 8/12/1989: castigo de por vida; Chile fuera de las clasificatorias de 1994; confesión en 1990 a La Tercera)
+# Apoyo: Goal.com (minuto 67; Chile no volvió del camarín), CBC / AP 30/4/2001 (la FIFA lo perdona; trabajaba de entrenador en São Paulo), Wikipedia (la herida sin quemaduras ni pólvora), La Tercera 3/9/2019 (el informe médico habla de cortes; los guantes desaparecieron).
+# Ojo: la bengala SÍ cayó; la lanzó una hincha (no se nombra). Rojas está vivo: solo lo que él confesó y lo que resolvió la FIFA. Otras fuentes dicen bisturí: aquí «hoja de afeitar», como en Al Aire Libre, Wikipedia y Goal. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El arquero cae lleno de sangre... y la bengala nunca lo *tocó*.
+NARRADOR [confidencial]: Río de Janeiro, mil novecientos ochenta y nueve. Chile tiene que ganar... o se queda sin *Mundial*.
+NARRADOR [tension]: Pero Brasil mete el uno a cero... y el reloj *corre*.
+NARRADOR [alarma]: Minuto sesenta y siete. De la tribuna cae una *bengala*.
+NARRADOR [indignado]: Roberto Rojas, el Cóndor, sangra. Sus compañeros lo sacan en brazos... y no *vuelven*.
+NARRADOR [indignado]: Chile reclama los puntos. En Santiago, apedrean la embajada de *Brasil*.
+NARRADOR [misterio]: Pero junto a la cancha, un fotógrafo argentino tenía un rollo sin *revelar*.
+NARRADOR [asombro]: Tres horas después, sale la foto. La bengala cae a metro y *medio*.
+NARRADOR [misterio]: Entonces miran la herida. No hay ni una quemadura... es un *corte*.
+NARRADOR [solemne]: La FIFA lo suspende de por vida... y deja a Chile sin el *siguiente* Mundial.
+NARRADOR [confidencial]: Meses después, él confiesa. Llevaba una hoja de afeitar... en el *guante*.
+NARRADOR [cierre]: Quiso dejar a Brasil sin Mundial... y terminó entrenando arqueros en *Brasil*.
+NARRADOR [burla]: Síguenos... y revisa bien los *guantes*.

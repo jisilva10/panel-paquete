@@ -383,12 +383,12 @@ E.wa = ROOMS_A.map((_, i) => $("wa" + i)); E.wb = ROOMS_B.map((_, i) => $("wb" +
 window.__timelines = window.__timelines || {};
 const tl = gsap.timeline({ paused: true }); const rel = { t: 0 }; window.__ultimoT = 0;
 tl.to(rel, { t: T.dura, duration: T.dura, ease: "none", onUpdate: () => { window.__ultimoT = rel.t; pintar(rel.t); } }, 0);
-window.__timelines["main"] = tl; window.__hfTimelinesBuilding = true; window.pintar = pintar; window.M = M;
+window.__timelines["main"] = tl; let cargando = true; Object.defineProperty(window, "__hfTimelinesBuilding", { configurable: true, get: () => cargando, set: () => {} }); /* el motor soltaba la señal antes de que cargaran los clips y salían ventanas negras (29/12/2026) */ window.pintar = pintar; window.M = M;
 pintar(0);
 const cargar = (im) => new Promise((r) => (im.complete ? r() : ((im.onload = r), (im.onerror = r))));
 Promise.all([...Object.values(IMG), ...Object.values(CUADROS).flat()].map(cargar))
   .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel", "60px Caveat", "112px Lilita"].map((f) => document.fonts.load(f))))
-  .then(() => { window.__listo = true; grupoActual = null; pintar(window.__ultimoT || 0); window.__hfTimelinesBuilding = false; window.dispatchEvent(new Event("hf-timelines-built")); });
+  .then(() => { window.__listo = true; grupoActual = null; pintar(window.__ultimoT || 0); cargando = false; window.dispatchEvent(new Event("hf-timelines-built")); });
     </script>
   </body>
 </html>
