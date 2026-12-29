@@ -131,7 +131,7 @@ function build() {
   h += `<g id="jean">${titereG(JEAN)}</g>`;
   h += `<g id="cobija" opacity="0"><path d="M6306 ${J - 40}Q6316 ${J - 74} 6350 ${J - 72}Q6390 ${J - 78} 6402 ${J - 66}L6404 ${J - 38}Q6350 ${J - 30} 6306 ${J - 34}Z" fill="#a8433a" stroke="${INK}" stroke-width="1.8"/><path d="M6326 ${J - 68}l-6 32M6350 ${J - 72}l-3 38M6376 ${J - 74}l0 40" stroke="#e0ad1f" stroke-width="4"/><path d="M6427 ${J - 66} q10 -12 22 -4 q3 8 -5 10 q-12 2 -17 -6Z" fill="#8fb4c4" stroke="${INK}" stroke-width="1.4"/></g>`;
   h += `<g id="isaF" opacity="0">${titereG({ ...ISA_S, id: "if", hair: suelto("#c9c7c0") })}</g>`;
-  h += calen("k0", 60, -330, 1.5, "AÑO") + calen("k1", 2960, 372, 1.25, "DÍAS") + calen("k2", 3860, 430, 1, "DÍAS") + calen("k3", 0, 0, 1.15, "DÍAS SOLA") + calen("k4", 6000, 420, 0.9, "AÑOS") ;
+  h += calen("k0", 410, -346, 0.8, "AÑO") + calen("k1", 2960, 372, 1.25, "DÍAS") + calen("k2", 3860, 430, 1, "DÍAS") + calen("k3", 0, 0, 1.15, "DÍAS SOLA") + calen("k4", 6000, 420, 0.9, "AÑOS") ;
   h += nota("c0", 640, -128, 634, -52, "¿quién?", 17) + nota("c1", 1700, 372, 1935, 524, "un pueblo vacío", 46) + nota("c2", 5500, 420, 5640, 600, "30 remos", 46);
   return h;
 }
