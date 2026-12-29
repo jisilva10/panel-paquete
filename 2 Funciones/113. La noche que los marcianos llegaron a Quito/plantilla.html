@@ -295,8 +295,8 @@ const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp
 const CAMS = [
   (t) => L3([1786, 452, 215], [1885, 480, 900], eIO(pr(t, 1.2, S[1] - 0.6))),                                  // la cara del locutor entre llamas → el edificio ardiendo
   (t) => L3([700, 640, 1350], [2140, 500, 300], eIO(pr(t, M.canta - 1.7, M.canta + 0.1))),                        // Quito de noche → el dúo
-  (t) => L3([1830, 482, 340], [-985, 860, 760], eIO(pr(t, M.mar - 0.75, M.mar + 1.15))),                         // el locutor → vuela con la voz hasta Cotocollao
-  (t) => L3([-915, 870, 620], [-930, 862, 700], eIO(pr(t, M.desint - 0.2, M.desint + 0.8))),
+  (t) => L3([1830, 482, 340], [-945, 860, 780], eIO(pr(t, M.mar - 0.75, M.mar + 1.15))),                         // el locutor → vuela con la voz hasta Cotocollao
+  (t) => L3([-895, 868, 680], [-900, 862, 730], eIO(pr(t, M.desint - 0.2, M.desint + 0.8))),
   (t) => L3([1990, 505, 430], [2008, 478, 250], eIO(pr(t, M.vivo - 0.5, M.vivo + 0.6))),
   (t) => L3([1330, 880, 620], [1180, 868, 400], eIO(pr(t, S[5] + 0.6, S[5] + 2.6))),
   (t) => [1800, 480, 270],
@@ -394,8 +394,8 @@ function pintar(t) {
   { const im = IMG.pag; if (im && im.complete && im.naturalWidth && !E.fotoV.getAttribute("href")) E.fotoV.setAttribute("href", im.src); }
   const ka = eIO(pr(t, S[10] - 0.35, S[10] + 0.45)); E.post0.setAttribute("transform", `translate(2350 570) scale(${(1 - ka * 0.97).toFixed(3)} 1)`); E.post1.setAttribute("transform", `translate(2700 570) scale(${(1 - ka * 0.97).toFixed(3)} 1)`);
   // el reportero por los techos y ante el juez
-  const xp = pxT(t); op(E.paezt, t > S[11] - 0.9 && t < M.meses + 0.5 ? 1 : 0); tr(E.paezt, xp, techo(xp) - Math.abs(Math.sin(t * 10)) * 16, 8 + Math.sin(t * 10) * 5);
-  op(E.paezj, t > M.meses - 0.3 ? 1 : 0); const sal = Math.abs(Math.sin(Math.PI * pr(t, M.libre, M.libre + 0.9) * 2)) * 16; tr(E.paezj, 3170, 688 - sal, Math.sin(t * 2.4) * 2); tr(E.juez, 3390, 672, Math.sin(t * 2) * 2); tr(E.mazo, 3344, 622, -34 * Math.sin(Math.PI * pr(t, M.libre - 0.35, M.libre + 0.15)));
+  const xp = pxT(t); op(E.paezt, t > S[11] - 0.9 && t < M.meses + 0.1 ? 1 : 0); tr(E.paezt, xp, techo(xp) - Math.abs(Math.sin(t * 10)) * 16, 8 + Math.sin(t * 10) * 5);
+  op(E.paezj, pr(t, M.meses + 0.12, M.meses + 0.16)); const sal = Math.abs(Math.sin(Math.PI * pr(t, M.libre, M.libre + 0.9) * 2)) * 16; tr(E.paezj, 3170, 688 - sal, Math.sin(t * 2.4) * 2); tr(E.juez, 3390, 672, Math.sin(t * 2) * 2); tr(E.mazo, 3344, 622, -34 * Math.sin(Math.PI * pr(t, M.libre - 0.35, M.libre + 0.15)));
   // los soldados, solos en el campo con la vaca
   const ks = t > S[10] ? 1 : 0; op(E.camion, ks); tr(E.camion, -1530, 994); SO.forEach((i) => { op(E.so[i], ks); tr(E.so[i], [-1330, -1265, -1200, -1140, -1395][i], 996 - Math.abs(Math.sin(t * 2.4 + i)) * 3, Math.sin(t * 1.8 + i * 1.4) * 4); });
   E.vaca.setAttribute("transform", `translate(-985 994) scale(${t > S[10] ? -1 : 1} 1) rotate(${f1(Math.sin(t * 2) * 1.2)})`); op(E.vaca, t > M.mar - 1 && t < S[5] ? 0 : 1);

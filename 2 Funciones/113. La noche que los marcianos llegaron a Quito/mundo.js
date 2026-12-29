@@ -158,8 +158,8 @@ const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp
 const CAMS = [
   (t) => L3([1786, 452, 215], [1885, 480, 900], eIO(pr(t, 1.2, S[1] - 0.6))),                                  // la cara del locutor entre llamas → el edificio ardiendo
   (t) => L3([700, 640, 1350], [2140, 500, 300], eIO(pr(t, M.canta - 1.7, M.canta + 0.1))),                        // Quito de noche → el dúo
-  (t) => L3([1830, 482, 340], [-985, 860, 760], eIO(pr(t, M.mar - 0.75, M.mar + 1.15))),                         // el locutor → vuela con la voz hasta Cotocollao
-  (t) => L3([-915, 870, 620], [-930, 862, 700], eIO(pr(t, M.desint - 0.2, M.desint + 0.8))),
+  (t) => L3([1830, 482, 340], [-945, 860, 780], eIO(pr(t, M.mar - 0.75, M.mar + 1.15))),                         // el locutor → vuela con la voz hasta Cotocollao
+  (t) => L3([-895, 868, 680], [-900, 862, 730], eIO(pr(t, M.desint - 0.2, M.desint + 0.8))),
   (t) => L3([1990, 505, 430], [2008, 478, 250], eIO(pr(t, M.vivo - 0.5, M.vivo + 0.6))),
   (t) => L3([1330, 880, 620], [1180, 868, 400], eIO(pr(t, S[5] + 0.6, S[5] + 2.6))),
   (t) => [1800, 480, 270],
