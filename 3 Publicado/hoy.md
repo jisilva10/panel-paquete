@@ -1,3 +1,34 @@
+# Hoy · 01/01/2027
+
+Primer día de la serie «Latinoamérica increíble» y de la prueba de ganchos. 4 de Ecuador (personas · lugares · jerga y curiosidades · leyendas) y 1 abierto (serie #1). Cinco temas distintos (persona increíble · inventos y ciencia · latinoamérica · crimen · historia absurda).
+La armó la tarea 2 el 29/12 a las 4:45 (el laboratorio le dio DIA 2027-01-01 VIDEO 1). Franjas del laboratorio: video 1 mañana (~8:30), video 2 mediodía (~12:00), video 3 noche (~19:00), video 4 noche tarde (~21:45), video 5 tarde (~15:30).
+Candidatas miradas: Isabel Godin, Pancho Segura, Dolores Cacuango, Vilcabamba, Zaruma, la cascada San Rafael, la radio de los marcianos, la hora ecuatoriana, María Angula, Cantuña, el Cóndor Rojas, la guerra de la langosta (Brasil-Francia), Carlos Kaiser (casi todo lo cuenta él mismo).
+
+## #1 · VIDEO 1 · ECUADOR (personas, PER-12) · franja mañana (7-10, cerca de las 8:30) · gancho DESENLACE PRIMERO · La mujer que salió de la selva con los zapatos de su hermano
+- Tema: persona increíble. Isabel Godin, de Riobamba, 1769: cruza la Amazonía; mueren los siete que iban con ella, camina 8 o 9 días sola con las suelas de sus hermanos y el pelo se le vuelve gris. Iba a ver a su esposo, después de 20 años.
+- Fuentes: 1) carta de Jean Godin a La Condamine (1773), en Project Gutenberg n.º 22792  2) Wikipedia (inglés) «Isabel Godin des Odonais». Ojo: 8 personas en la selva según la carta; «42» cuenta a los 31 cargadores que se fueron, no que murieron. Hay retrato (dominio público, Archivos del Cher).
+
+## #2 · VIDEO 2 · ECUADOR (lugares, LUG-13) · franja mediodía (11-13, cerca de las 12:00) · gancho FRASE IDENTIFICABLE · Vilcabamba, el valle donde la gente se subía la edad
+- Tema: inventos y ciencia. El pueblo famoso por sus vecinos de más de cien años. Un médico de Harvard, Alexander Leaf, vuelve tres años después y un señor había cumplido muchos más de tres; pide que lo revisen y resulta que exageraban la edad.
+- Fuentes: 1) Mazess y Forman, «Longevity and age exaggeration in Vilcabamba» (1979, PubMed 759498)  2) Smithsonian Magazine «Vilcabamba, Ecuador: contested Shangri-La» (y Wikipedia). Por verificar: las edades exactas de Miguel Carpio. Sin burlarse del pueblo. La frase puede ir por «todos conocemos a alguien que se quita años».
+
+## #3 · VIDEO 3 · SERIE «Latinoamérica increíble» #1 (Chile/Brasil) · franja noche (18-20, cerca de las 19:00) · El arquero que se cortó a sí mismo en el Maracaná
+- Tema: latinoamérica. 3/9/1989: Chile pierde 1-0 con Brasil, cae una bengala y el arquero Roberto «Cóndor» Rojas aparece con sangre. La bengala no lo tocó: se cortó él con una hoja que llevaba en el guante. Lo confesó; la FIFA lo suspendió de por vida (después se lo levantó) y dejó a Chile fuera del Mundial de 1994.
+- Fuentes: 1) Wikipedia «El Maracanazo»  2) El Gráfico «Sangre, trampa y una pelota de fútbol» y La Tercera. Ojo: ¿bisturí u hoja de afeitar? cambia según la fuente; el año en que le levantaron la sanción también (2000 o 2001). Está vivo: solo lo que él confesó. Nada de la vida de la chica de la bengala. Título con «· Latinoamérica increíble #1».
+
+## #4 · VIDEO 4 · ECUADOR (jerga y curiosidades, JER-11) · franja noche tarde (21-23, cerca de las 21:45) · gancho DESENLACE PRIMERO · solo IG y YT · La radio que quemaron por anunciar marcianos
+- Tema: crimen. Quito, 12/2/1949: Radio Quito transmite «La guerra de los mundos» sin avisar que es teatro; la ciudad entra en pánico y, al saber que era ficción, una multitud quema el edificio de El Comercio, donde estaba la radio. Hubo muertos.
+- Fuentes: 1) FLACSO / Chasqui, Iván Rodrigo  2) NPR-Radio Ambulante «Los extraterrestres», apoyo El Comercio. Ojo: el número de muertos cambia (de 5 a más de diez): decir «varias personas» o citar la fuente. Con respeto. Leonardo Páez se fue a Venezuela y fue sobreseído.
+
+## #5 · VIDEO 5 · ECUADOR (leyendas y misterios, LEY-03) · franja tarde (14-17, cerca de las 15:30) · gancho FRASE IDENTIFICABLE · solo IG y YT · María Angula, la que decía que sí sabía cocinar
+- Tema: historia absurda. Leyenda de Quito: la recién casada que presume de saber cocinar, pide recetas a la vecina y responde «ah, eso ya lo sabía»; la vecina, harta, la manda a buscar las tripas a un cementerio… y el dueño vuelve por ellas. Contarla como leyenda («dicen que…»), sin sangre.
+- Fuentes: 1) El Telégrafo «María Angula en Quito»  2) Ministerio de Educación, «Cuentos, leyendas y tradiciones» (comprobar en qué tomo está) y El Universo. No se sabe de dónde salió: decirlo.
+
+## Reservas
+- ECUADOR · política (POL-04) · Adiós, sucre: el país que cambió de moneda · Banco Central + El Comercio.
+- FUERA (serie) · latinoamérica · La guerra de la langosta: Brasil y Francia discuten si la langosta nada o camina (1961-63) · Wikipedia + BBC Brasil.
+
+---
 # Hoy · 30/12/2026
 
 2 de Ecuador (marcas y tiendas · fiestas y costumbres) y 1 de fuera. Tres temas distintos (inventos y ciencia · persona increíble · latinoamérica).

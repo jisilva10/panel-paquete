@@ -43,7 +43,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 (se cuentan como lo que son: «dicen», «la leyenda cuenta»; se separa siempre lo que se sabe de lo que se cuenta; el folclore va sin predicar ni burlarse de ninguna fe)
 - [ ] LEY-01 · **Cantuña y la piedra que faltaba** · el trato del que se salió por una piedra; ¿existió Cantuña? · culturagenial, INPC
 - [ ] LEY-02 · **La Dama Tapada** · la mujer que seguían los trasnochadores de Guayaquil · El Universo, Expreso
-- [ ] LEY-03 · **María Angula** · la chica que no sabía cocinar · Ministerio de Educación, UDLA
+- [x] LEY-03 · **María Angula** · la chica que no sabía cocinar · Ministerio de Educación, UDLA → 2027-01-01 video 5
 - [ ] LEY-04 · **El tesoro de los Llanganates** · Rumiñahui, el derrotero de Valverde y los que entraron y no volvieron · Wikipedia, El Comercio
 - [ ] LEY-05 · **La Tunda** · la que cambia de forma en el monte de Esmeraldas · UDLA, INPC
 - [ ] LEY-06 · **El Riviel** · la canoa con luz de los ríos de Esmeraldas · INPC, Casa de la Cultura
@@ -137,7 +137,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] PER-09 · **Neisi Dajomes** · el primer oro olímpico de una ecuatoriana, en Tokio · COI, El Universo
 - [ ] PER-10 · **Richard Carapaz** · de la bicicleta de chatarra al oro · COI, El Comercio
 - [ ] PER-11 · **Iván Vallejo** · las 14 montañas más altas sin oxígeno · El Comercio, El Universo
-- [ ] PER-12 · **Isabel Godin** · la riobambeña que cruzó sola la Amazonía · Wikipedia, Smithsonian
+- [x] PER-12 · **Isabel Godin** · la riobambeña que cruzó sola la Amazonía · Wikipedia, Smithsonian → 2027-01-01 video 1
 - [ ] PER-13 · **Dolores Cacuango** · la que aprendió a leer para que no la engañaran · El Comercio, Ministerio de Educación
 - [ ] PER-14 · **Andrés Gómez** · Roland Garros 1990 · Roland Garros, El Universo
 - [ ] PER-15 · **Pancho Segura** · el niño enfermo que cambió el tenis · Tennis Hall of Fame, El Universo
@@ -159,7 +159,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] LUG-10 · **El Malecón y el cerro Santa Ana** · escalón por escalón · El Universo, Municipio de Guayaquil
 - [ ] LUG-11 · **La oficina de correos de Floreana** · un barril donde las cartas viajan sin estampilla (no repetir el 085) · Parque Nacional Galápagos, BBC Travel
 - [ ] LUG-12 · **La cascada San Rafael** · la más alta del país desapareció un día de 2020 · NASA, Mongabay
-- [ ] LUG-13 · **Vilcabamba** · el valle de los longevos que no eran tan viejos · Wikipedia, NYT
+- [x] LUG-13 · **Vilcabamba** · el valle de los longevos que no eran tan viejos · Wikipedia, NYT → 2027-01-01 video 2
 - [ ] LUG-14 · **La ciudad perdida del valle del Upano** · 2.500 años bajo la selva · Science, BBC
 - [ ] LUG-15 · **Riobamba, la ciudad que se mudó** · el terremoto de 1797 · Instituto Geofísico, El Comercio
 - [ ] LUG-16 · **El aeropuerto en medio de Quito** · aterrizar entre casas · El Comercio, BBC
@@ -178,7 +178,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] JER-08 · **La hora ecuatoriana** · la campaña de 2003 para que el país llegara a tiempo · BBC, The New Yorker
 - [ ] JER-09 · **La hora de Sixto** · el país adelantó el reloj por los apagones de los 90 · El Universo, El Comercio
 - [ ] JER-10 · **«Caleta», «camello», «biela»** · el diccionario de la calle · Academia Ecuatoriana de la Lengua, El Universo
-- [ ] JER-11 · **La radio que anunció marcianos en Quito** · 1949, La guerra de los mundos y una tragedia real · Wikipedia, El Comercio
+- [x] JER-11 · **La radio que anunció marcianos en Quito** · 1949, La guerra de los mundos y una tragedia real · Wikipedia, El Comercio → 2027-01-01 video 4
 - [ ] JER-12 · **Monos y longos: los apodos entre regiones** · contarlo con cuidado: algunos son insulto · Academia Ecuatoriana de la Lengua, Flacso
 - [ ] JER-13 · **Las rosas de Ecuador** · por qué crecen tan rectas · Expoflores, BBC
 - [ ] JER-14 · **Nombres imposibles del Registro Civil** · sin exponer a personas concretas · Registro Civil, El Comercio
