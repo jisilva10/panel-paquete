@@ -1,0 +1,19 @@
+# 111. El pueblo que se subía la edad · Vilcabamba (Loja, Ecuador), 1971-1978
+# Fuentes: 1) Mazess y Forman, «Longevity and age exaggeration in Vilcabamba, Ecuador», Journal of Gerontology, 1979 (PubMed 759498): exageración sistemática de la edad desde los 70; las edades de más de 100, incorrectas o sin prueba.
+# 2) Museum of Hoaxes, «Vilcabamba: the town of very old people» (censo de 1971: 819 habitantes, 7 hombres y 2 mujeres de más de 100; el hombre de 122 que tres años después dijo 134; Miguel Carpio: a los 61 decía 70, a los 91 le daban 127; nombres repetidos en las partidas; el mayor tenía 96). Apoyo: Wikipedia (inglés) «Vilcabamba, Ecuador» (National Geographic, enero de 1973; prestigio en la comunidad).
+# Ojo: lo del prestigio es lo que CREYERON los investigadores (la voz dice «creen»). El hombre de 122/134 no tiene nombre en las fuentes: no es Carpio. Nadie real habla. Sin burla del pueblo: vivían sanos y fuertes.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: La vecina que se quita años... la conocemos *todos*.
+NARRADOR [confidencial]: Pero en Vilcabamba, un pueblo del sur de Ecuador... se los *ponían*.
+NARRADOR [asombro]: Mil novecientos setenta y uno. Entre ochocientos vecinos, *nueve* dicen pasar de los cien.
+NARRADOR [misterio]: Un médico de Harvard le pregunta la edad a un señor... ciento *veintidós*.
+NARRADOR [confidencial]: El mundo entero viaja a buscar el *secreto*.
+NARRADOR [burla]: Tres años después, el médico vuelve. El mismo señor ya tiene...
+NARRADOR [asombro]: Ciento treinta y *cuatro*.
+NARRADOR [tension]: Doce cumpleaños... en tres años. El médico pide revisar los *papeles*.
+NARRADOR [misterio]: Miguel Carpio tenía noventa y uno... y le contaban ciento *veintisiete*.
+NARRADOR [indignado]: ¿Y las partidas de nacimiento? Eran de un tío... con el *mismo* nombre.
+NARRADOR [asombro]: De más de cien, no había *ninguno*. El mayor tenía noventa y seis.
+NARRADOR [confidencial]: Creen que era por prestigio. Allá, ser viejo daba *respeto*.
+NARRADOR [cierre]: En Vilcabamba no se vivía más... se *cumplía* más.
+NARRADOR [burla]: Síguenos... y di tu edad. La de *verdad*.

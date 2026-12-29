@@ -1,0 +1,93 @@
+QUÉ SE HIZO · 111. El pueblo que se subía la edad
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 111
+Título: El pueblo que se subía la edad
+Nombre en el panel: 111. El pueblo que se subía la edad
+Creado: 2026-12-29
+Hora programada: 2027-01-01 12:09 (Ecuador · viernes) · TikTok (borrador), Instagram y YouTube
+Duración (s): 59.8
+Tipo: inventos y ciencia (nicho Ecuador · lugares · LUG-13)
+Tema en una frase: Vilcabamba (Loja) fue famosa por sus vecinos de más de cien años; un médico de Harvard notó que un señor de 122 decía tener 134 tres años después, pidió revisar los papeles y no había nadie de cien: el mayor tenía 96.
+Por qué debería enganchar: todos conocen a alguien que se quita años; aquí es al revés, y el 122 → 134 en tres años se entiende sin explicación.
+Fuentes: 1) Mazess y Forman, «Longevity and age exaggeration in Vilcabamba, Ecuador», Journal of Gerontology, 1979 (resumen en PubMed 759498)  2) Museum of Hoaxes, «Vilcabamba: the town of very old people». Apoyo: Wikipedia (inglés). Ojo: del estudio solo se leyó el resumen; las cifras de detalle (819 vecinos, 122/134, 91/127, 96) salen de Museum of Hoaxes y Wikipedia, que coinciden pero se parecen mucho en el texto. El señor de 122 no tiene nombre en las fuentes: no es Carpio. Lo del prestigio es lo que creyeron los investigadores. Smithsonian no se pudo abrir.
+
+== TEXTO ==
+Primera palabra: La (el/la + cosa)
+Gancho (primera frase, literal): «La vecina que se quita años... la conocemos todos.» (9 palabras, sin texto arriba)
+Tipo de gancho: frase identificable (prueba de ganchos de enero)
+Estructura: la vecina cambia el 49 por un 39 en su torta (0-3,3) · la ventana con el valle real, la cámara cruza la montaña y en la plaza la torta sube de 80 a 110 (3,4-7,8) · los nueve del censo de 1971 con su «+100» (8-14,5) · el médico de Harvard y el 122 (14,6-19,4) · los viajeros buscan el secreto (19,5-22,1) · el calendario corre de 1971 a 1974 (22,2-26,6) · silencio y 134 (27,2-29,5) · doce velas y la cara del médico (29,5-34,5) · Miguel Carpio, el contador de 91 a 127 (34,6-38,6) · baja al archivo: el tío con el mismo nombre (38,7-44,2) · caen los «+100», queda un 96 (44,3-48,5) · los jóvenes se quitan el sombrero (48,6-52,1) · se aleja, velas gigantes en el valle (52,2-55,2) · llamado, la vecina otra vez: 29 y vuelve a 49 (55,3-59,8)
+Desarrollo (cómo se cuenta): dos versiones (el pueblo de los cien años / nadie los tenía)
+Giros (cuántos y cuáles): 4 · 122 pasa a 134 en tres años · los papeles eran de un tío con el mismo nombre · no había ninguno de cien · era por prestigio
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «En Vilcabamba no se vivía más... se cumplía más.» + «Síguenos... y di tu edad. La de verdad.»
+Palabras totales: 146
+Emociones usadas en la voz: burla, confidencial, asombro, misterio, confidencial, burla, asombro, tension, misterio, indignado, asombro, confidencial, cierre, burla
+Ritmo de la voz: dramatico (silencios recortados a 0,20 s; 0,68 s antes de «Ciento treinta y cuatro»)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): el valle en corte, de lado a lado, dibujado como una torta: bizcocho, crema y mermelada bajo un glaseado verde de pasto. La casa de la vecina en la ciudad, la montaña, la plaza con la iglesia, la casa del señor, la poza, la casa de Carpio y, debajo, el archivo.
+Lugares y cómo se entra a cada uno: la cámara entra por la ventana de la vecina (la foto real), sale por encima de la montaña y sigue sin cortar, una parada por frase; al archivo baja por la tierra
+Personajes dibujados (y a quién se parecen): la vecina, nueve viejos (7 hombres y 2 mujeres, como el censo), el señor del 122, el médico de Harvard (canoso, con lentes, bata; sin nombre), cuatro viajeros, Miguel Carpio (dibujo libre: no se buscó foto suya), una investigadora, el tío y «él», dos jóvenes
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Vilcabamba y su valle, The lifted lorax, dominio público (Wikimedia), por la ventana (3,4-6 s), con la fuente debajo
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel («quita») · whoosh («sur») · papel que aletea («nueve») · golpe seco («ciento treinta y cuatro») · cartón («ninguno») · papel («cumplía»)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,63 s de silencio total antes de «Ciento treinta y cuatro»
+Transiciones y cámara (cómo cambia y cada cuánto): 14 paradas (unos 4,3 s), sin cortes, paneo suave
+El primer segundo (qué se ve y qué se mueve): la vecina de cerca arranca la vela del 4 de su torta y la cámara ya se aleja
+Portada (escena y titular): el objeto clave: la torta con el 122 entre el señor y el médico, 1971 (cuadro aparte, sin subtítulo) · «TRES AÑOS DESPUÉS» / «134» gigante (PRUEBA)
+Texto de la publicación: cifra · «En 1971, un señor dijo tener 122 años. Tres años después... 134»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: portada_titular
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso · Nicho: ecuador · Categoría de Ecuador: lugares
+Texto: Tipo de gancho: frase identificable · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · ★ Titular de portada: cifra gigante · Texto de la publicación: cifra
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): el corte de tierra con capas y el número que corre (088, 071), la historia en dos versiones y la ironía final (088)
+Lo nuevo que se probó en este video: 
+- portada_titular · de «afirmación + pregunta» a «cifra gigante» · la cifra es la historia, y la escena muestra la otra (122)
+- gancho · «frase identificable», lo fija la prueba de enero (1 de 10)
+- (no es prueba) idea nueva: el mundo es una torta y cada edad es una vela con forma de número
+Hipótesis (qué espero que pase): más gente se queda en los 3 primeros segundos porque conoce a esa vecina; comentarios con edades
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 111. El pueblo que se subía la edad · Vilcabamba (Loja, Ecuador), 1971-1978
+# Fuentes: 1) Mazess y Forman, «Longevity and age exaggeration in Vilcabamba, Ecuador», Journal of Gerontology, 1979 (PubMed 759498): exageración sistemática de la edad desde los 70; las edades de más de 100, incorrectas o sin prueba.
+# 2) Museum of Hoaxes, «Vilcabamba: the town of very old people» (censo de 1971: 819 habitantes, 7 hombres y 2 mujeres de más de 100; el hombre de 122 que tres años después dijo 134; Miguel Carpio: a los 61 decía 70, a los 91 le daban 127; nombres repetidos en las partidas; el mayor tenía 96). Apoyo: Wikipedia (inglés) «Vilcabamba, Ecuador» (National Geographic, enero de 1973; prestigio en la comunidad).
+# Ojo: lo del prestigio es lo que CREYERON los investigadores (la voz dice «creen»). El hombre de 122/134 no tiene nombre en las fuentes: no es Carpio. Nadie real habla. Sin burla del pueblo: vivían sanos y fuertes.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: La vecina que se quita años... la conocemos *todos*.
+NARRADOR [confidencial]: Pero en Vilcabamba, un pueblo del sur de Ecuador... se los *ponían*.
+NARRADOR [asombro]: Mil novecientos setenta y uno. Entre ochocientos vecinos, *nueve* dicen pasar de los cien.
+NARRADOR [misterio]: Un médico de Harvard le pregunta la edad a un señor... ciento *veintidós*.
+NARRADOR [confidencial]: El mundo entero viaja a buscar el *secreto*.
+NARRADOR [burla]: Tres años después, el médico vuelve. El mismo señor ya tiene...
+NARRADOR [asombro]: Ciento treinta y *cuatro*.
+NARRADOR [tension]: Doce cumpleaños... en tres años. El médico pide revisar los *papeles*.
+NARRADOR [misterio]: Miguel Carpio tenía noventa y uno... y le contaban ciento *veintisiete*.
+NARRADOR [indignado]: ¿Y las partidas de nacimiento? Eran de un tío... con el *mismo* nombre.
+NARRADOR [asombro]: De más de cien, no había *ninguno*. El mayor tenía noventa y seis.
+NARRADOR [confidencial]: Creen que era por prestigio. Allá, ser viejo daba *respeto*.
+NARRADOR [cierre]: En Vilcabamba no se vivía más... se *cumplía* más.
+NARRADOR [burla]: Síguenos... y di tu edad. La de *verdad*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: LUG-13, la #2 de hoy.md; se comprobaron las cifras marcadas «por verificar». 2. Voz: Qwen dramatico 1.00; la primera toma dio 77,9 s con 161 palabras, demasiado larga: se acortaron cuatro frases y se rehicieron solo esas (las demás salieron de la primera toma); con .motor/ajustar.py quedó en 59,8 s. Revisada con Whisper, no de oído. 3. Los tiempos de «Mil novecientos setenta y uno» y «ciento veintidós» se pusieron a mano. 4. Mundo nuevo sobre la plantilla «corte». 5. Corregido mirando cuadros: el letrero del pueblo y la torta de la plaza salían cortados por el borde, el calendario tocaba las velas, los sombreros de los jóvenes caían sobre la torta y la boca de la vecina parecía un bigote.
+6. La mezcla: papel-aletea.mp3 dura 54 s y seguía sonando hasta el final, tapando el silencio del giro; ahora construir.py corta cada efecto a 2,5 s (también en la plantilla base) y se cambió solo el audio del video, sin otro render.

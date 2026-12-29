@@ -8,7 +8,7 @@ Candidatas miradas: Isabel Godin, Pancho Segura, Dolores Cacuango, Vilcabamba, Z
 - Tema: persona increíble. Isabel Godin, de Riobamba, 1769: cruza la Amazonía; mueren los siete que iban con ella, camina 8 o 9 días sola con las suelas de sus hermanos y el pelo se le vuelve gris. Iba a ver a su esposo, después de 20 años.
 - Fuentes: 1) carta de Jean Godin a La Condamine (1773), en Project Gutenberg n.º 22792  2) Wikipedia (inglés) «Isabel Godin des Odonais». Ojo: 8 personas en la selva según la carta; «42» cuenta a los 31 cargadores que se fueron, no que murieron. Hay retrato (dominio público, Archivos del Cher).
 
-## #2 · VIDEO 2 · ECUADOR (lugares, LUG-13) · franja mediodía (11-13, cerca de las 12:00) · gancho FRASE IDENTIFICABLE · Vilcabamba, el valle donde la gente se subía la edad
+## #2 · VIDEO 2 · ECUADOR (lugares, LUG-13) · franja mediodía (11-13, cerca de las 12:00) · gancho FRASE IDENTIFICABLE · Vilcabamba, el valle donde la gente se subía la edad · HECHO Y PROGRAMADO (111, 01/01 a las 12:09)
 - Tema: inventos y ciencia. El pueblo famoso por sus vecinos de más de cien años. Un médico de Harvard, Alexander Leaf, vuelve tres años después y un señor había cumplido muchos más de tres; pide que lo revisen y resulta que exageraban la edad.
 - Fuentes: 1) Mazess y Forman, «Longevity and age exaggeration in Vilcabamba» (1979, PubMed 759498)  2) Smithsonian Magazine «Vilcabamba, Ecuador: contested Shangri-La» (y Wikipedia). Por verificar: las edades exactas de Miguel Carpio. Sin burlarse del pueblo. La frase puede ir por «todos conocemos a alguien que se quita años».
 
