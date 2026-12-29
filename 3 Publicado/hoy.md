@@ -16,7 +16,7 @@ Candidatas miradas: Isabel Godin, Pancho Segura, Dolores Cacuango, Vilcabamba, Z
 - Tema: latinoamérica. 3/9/1989: Chile pierde 1-0 con Brasil, cae una bengala y el arquero Roberto «Cóndor» Rojas aparece con sangre. La bengala no lo tocó: se cortó él con una hoja que llevaba en el guante. Lo confesó; la FIFA lo suspendió de por vida (después se lo levantó) y dejó a Chile fuera del Mundial de 1994.
 - Fuentes: 1) Wikipedia «El Maracanazo»  2) El Gráfico «Sangre, trampa y una pelota de fútbol» y La Tercera. Ojo: ¿bisturí u hoja de afeitar? cambia según la fuente; el año en que le levantaron la sanción también (2000 o 2001). Está vivo: solo lo que él confesó. Nada de la vida de la chica de la bengala. Título con «· Latinoamérica increíble #1».
 
-## #4 · VIDEO 4 · ECUADOR (jerga y curiosidades, JER-11) · franja noche tarde (21-23, cerca de las 21:45) · gancho DESENLACE PRIMERO · solo IG y YT · La radio que quemaron por anunciar marcianos
+## #4 · VIDEO 4 · ECUADOR (jerga y curiosidades, JER-11) · franja noche tarde (21-23, cerca de las 21:45) · gancho DESENLACE PRIMERO · solo IG y YT · La radio que quemaron por anunciar marcianos · HECHO Y PROGRAMADO (113, 01/01 a las 21:52)
 - Tema: crimen. Quito, 12/2/1949: Radio Quito transmite «La guerra de los mundos» sin avisar que es teatro; la ciudad entra en pánico y, al saber que era ficción, una multitud quema el edificio de El Comercio, donde estaba la radio. Hubo muertos.
 - Fuentes: 1) FLACSO / Chasqui, Iván Rodrigo  2) NPR-Radio Ambulante «Los extraterrestres», apoyo El Comercio. Ojo: el número de muertos cambia (de 5 a más de diez): decir «varias personas» o citar la fuente. Con respeto. Leonardo Páez se fue a Venezuela y fue sobreseído.
 
