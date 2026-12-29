@@ -4,7 +4,7 @@ Primer día de la serie «Latinoamérica increíble» y de la prueba de ganchos.
 La armó la tarea 2 el 29/12 a las 4:45 (el laboratorio le dio DIA 2027-01-01 VIDEO 1). Franjas del laboratorio: video 1 mañana (~8:30), video 2 mediodía (~12:00), video 3 noche (~19:00), video 4 noche tarde (~21:45), video 5 tarde (~15:30).
 Candidatas miradas: Isabel Godin, Pancho Segura, Dolores Cacuango, Vilcabamba, Zaruma, la cascada San Rafael, la radio de los marcianos, la hora ecuatoriana, María Angula, Cantuña, el Cóndor Rojas, la guerra de la langosta (Brasil-Francia), Carlos Kaiser (casi todo lo cuenta él mismo).
 
-## #1 · VIDEO 1 · ECUADOR (personas, PER-12) · franja mañana (7-10, cerca de las 8:30) · gancho DESENLACE PRIMERO · La mujer que salió de la selva con los zapatos de su hermano
+## #1 · VIDEO 1 · ECUADOR (personas, PER-12) · franja mañana (7-10, cerca de las 8:30) · gancho DESENLACE PRIMERO · La mujer que salió de la selva con los zapatos de su hermano · HECHO Y PROGRAMADO (110, 01/01 a las 08:36)
 - Tema: persona increíble. Isabel Godin, de Riobamba, 1769: cruza la Amazonía; mueren los siete que iban con ella, camina 8 o 9 días sola con las suelas de sus hermanos y el pelo se le vuelve gris. Iba a ver a su esposo, después de 20 años.
 - Fuentes: 1) carta de Jean Godin a La Condamine (1773), en Project Gutenberg n.º 22792  2) Wikipedia (inglés) «Isabel Godin des Odonais». Ojo: 8 personas en la selva según la carta; «42» cuenta a los 31 cargadores que se fueron, no que murieron. Hay retrato (dominio público, Archivos del Cher).
 
