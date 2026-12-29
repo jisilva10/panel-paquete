@@ -47,7 +47,7 @@ if not os.path.exists(voz):
     if MOTOR != 'ejemplo': raise SystemExit(f'falta {voz}')
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', str(dura), voz], check=True)
 ins = ['-i', voz, '-stream_loop', '-1', '-i', MUS]
-f = ['[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,asplit=2[voz][llave]',
+f = ['[0:a]aresample=48000,apad,pan=stereo|c0=c0|c1=c0,asplit=2[voz][llave]',
      f'[1:a]aresample=48000,atrim=12:{12+dura},asetpts=N/SR/TB,volume=0.32,afade=t=out:st={dura-2}:d=2[m0]',
      '[m0][llave]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[mus]']
 mix = ['[voz]', '[mus]']

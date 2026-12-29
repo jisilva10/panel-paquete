@@ -1,0 +1,91 @@
+QUÉ SE HIZO · 109. El avión que iba a cruzar los Andes en hombros
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 109
+Título: El avión que iba a cruzar los Andes en hombros
+Nombre en el panel: 109. El avión que iba a cruzar los Andes en hombros
+Creado: 2026-12-29
+Hora programada: 2026-12-31 21:38 (Ecuador · jueves) · Instagram y YouTube (video 5: sin TikTok)
+Duración (s): 56.1
+Tipo: historia absurda (nicho Ecuador · cosas antiguas · ANT-08)
+Tema en una frase: en 1920 Cuenca (Ecuador) quiere ver un avión por sus cien años de independencia; el plan era desarmarlo, llevarlo en tren y subirlo a hombros por los Andes; el piloto italiano Elia Liut se niega y va volando: el 3 de noviembre el clima lo regresa, el 4 llega y aterriza donde le pusieron una cruz de sábanas; en 2020 otro piloto repite el vuelo y el clima también lo regresa el 3.
+Por qué debería enganchar: la imagen imposible de un avión cargado en hombros montaña arriba, y la casualidad de 2020 al final.
+Fuentes: 1) El Nuevo Tiempo (Cuenca, 4/11/2020)  2) El Mercurio (Cuenca, noviembre de 2020). Apoyo: Wikipedia en inglés, EcuRed (el plan del tren y los cargadores), El Telégrafo (piezas del museo). Ojo: la duración del vuelo cambia según la fuente (de 1 a 2 h), no se dice; las sábanas solo salen en El Nuevo Tiempo.
+
+== TEXTO ==
+Primera palabra: ¿Cruzar (pregunta)
+Gancho (primera frase, literal): «¿Cruzar los Andes en avión... con el avión en hombros?»
+Tipo de gancho: contradicción
+Estructura: gancho, de la cara del cargador al avión en hombros (0-3) · Cuenca de fiesta, el calendario corre de 1820 a 1920 (3,2-8,3) · el avión en Guayaquil y el corte entero (8,5-11,5) · el plan: el tren y los hombros (11,8-16) · la cara de Liut dice que no (16,3-19,8) · 3 de noviembre, las caras, silencio, cielo vacío (20-23,9) · el mal tiempo lo regresa y los dos señores con la cometa (24,1-28,1) · 4 de noviembre, despega (28,3-31) · los techos y la cruz de sábanas (31,3-35,7) · aterriza, el periódico del mismo día (35,9-40,7) · el museo, la foto real y la brújula (40,9-44,2) · 2020, las mismas nubes (44,4-51) · llamado, la señora con la sábana (51,5-56)
+Desarrollo (cómo se cuenta): dos versiones (creían que en «esa cometa» no se podía / llegó al día siguiente)
+Giros (cuántos y cuáles): 4 · el piloto se niega y va volando · el día de la fiesta no llega · la pista es una cruz de sábanas · cien años después el clima hace lo mismo
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): cómo está hoy (PRUEBA) + «Síguenos»
+Frase de cierre (literal): «¿Y hoy? Su brújula sigue en Cuenca. En dos mil veinte, otro piloto repitió el vuelo, en la misma fecha... y el clima también lo regresó.» + «Síguenos... y guarda las sábanas.»
+Palabras totales: 134
+Emociones usadas en la voz: asombro, confidencial, misterio, burla, indignado, tension, burla, tension, asombro, asombro, confidencial, cierre, burla
+Ritmo de la voz: dramatico (silencios recortados a 0,24-0,44 s, menos el del giro)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): el Ecuador en corte de lado a lado: Guayaquil al nivel del mar (casa de caña, palmas, campo, tren), los Andes como una muela altísima con sus capas y vetas, y Cuenca arriba, a 2.500 m (casas blancas de teja, potrero, museo). Bajo tierra: conchas en la costa, ollas y un muro de piedra bajo Cuenca.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase; una vez se aleja hasta ver el corte entero
+Personajes dibujados (y a quién se parecen): Elia Liut como en su retrato (pelo oscuro con raya, casaca de cuero con cuello de piel; con gorro de aviador en el avión), seis cargadores con poncho, seis vecinos de Cuenca, un abuelo con su nieta en el museo, la señora de las sábanas y el piloto de 2020 (sin nombre). El avión, como en las fotos: fuselaje oscuro, TELEGRAFO I en blanco.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · el avión recién aterrizado en Cuenca, 4/11/1920 (foto de archivo publicada por El Mercurio), por una ventana del museo que abre sus hojas (41-43 s), con la fuente debajo
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · cartón («hombros») · metal («tren») · whoosh («despega») · papel («cruz») · cartón («aterriza») · papel («periódico»)
+Audio original de los clips: no
+Silencios: sí: 0,65 s de silencio total antes de «y nada»
+Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas (unos 4,3 s), sin cortes, paneo suave
+El primer segundo (qué se ve y qué se mueve): la cara de un cargador que camina cuesta arriba con la hélice detrás; la cámara ya se aleja
+Portada (escena y titular): el objeto clave: el avión en hombros de seis cargadores (cuadro aparte, sin subtítulo, encuadre propio) · «AVIÓN EN HOMBROS» / «¿POR LOS ANDES?»
+Texto de la publicación: cifra · «En 1920 iban a cruzar los Andes con un avión de 80 caballos... cargado en hombros»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: cierre
+Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso · Nicho: ecuador · Categoría de Ecuador: cosas antiguas
+Texto: Tipo de gancho: contradicción · Primera palabra: pregunta · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · ★ Frase final: cómo está hoy · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): el corte de tierra y el calendario que corre (088, 071), las dos versiones, el gancho de contradicción
+Lo nuevo que se probó en este video: 
+- cierre · de «ironía» a «cómo está hoy» · lo pidió el laboratorio (3 usos antes): qué queda hoy (la brújula) y la repetición de 2020
+- (no es prueba) transición: la base pedía «cámara entra por un objeto»; quedó «viaje de lado» porque la historia es un corte de lado a lado
+Hipótesis (qué espero que pase): más retención al final por la casualidad de 2020; compartidos en Cuenca y Guayaquil
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 109. El avión que iba a cruzar los Andes en hombros · Elia Liut y El Telégrafo I · Guayaquil → Cuenca (Ecuador), 3 y 4/11/1920 → hoy
+# Fuentes: 1) El Nuevo Tiempo (Cuenca, 4/11/2020), «El biplano Telégrafo I despegó el progreso para Cuenca hace 100 años»: el plan de llevar el avión en tren hasta Huigra y de ahí con cargadores (guanderos), y Liut que se niega; el 3/11/1920 el mal clima impide el viaje y «no faltaron quienes aseguraron que todo era un fiasco» ni quien dijera que no se podía cruzar «en esa cometa»; los cuencanos en los techos; la pista marcada con sábanas de cama en forma de cruz sobre el potrero de la quinta Jericó; por primera vez se lee en Cuenca El Telégrafo del mismo día; traje y brújula en el museo Remigio Crespo.
+# 2) El Mercurio (Cuenca, noviembre de 2020), «Byron Miranda y Juan Rodríguez, los pilotos que emularon el viaje de Elia Liut»: en 2020 Rodríguez salió de Guayaquil el 3/11, el clima lo hizo volver y aterrizar en Naranjal; llegó a Cuenca el 4/11.
+# Apoyo: Wikipedia (inglés) «Elia Liut» y EcuRed (el plan del tren y los cargadores; el 3/11 regresó a Guayaquil); El Telégrafo (centenario de Cuenca, reloj y brújula; piezas del museo).
+# Ojo: la duración del vuelo cambia según la fuente (de 1 a 2 h): no se dice. Lo de las sábanas solo sale en El Nuevo Tiempo. Nadie real habla; «esa cometa» es lo que decía la gente.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cruzar los Andes en avión... con el avión en *hombros*?
+NARRADOR [confidencial]: Ecuador, mil novecientos veinte. Cuenca cumple cien años libre y quiere ver un *avión*.
+NARRADOR [misterio]: Pero está en Guayaquil... detrás de la *montaña*.
+NARRADOR [burla]: El plan: desarmarlo, llevarlo en tren... y de ahí, a *hombros*.
+NARRADOR [indignado]: El piloto, Elia Liut, se niega. Él va *volando*.
+NARRADOR [tension]: Tres de noviembre. Todos miran al cielo... y *nada*.
+NARRADOR [burla]: El mal tiempo lo regresó. ¿Quién cruza los Andes en esa *cometa*?
+NARRADOR [tension]: Al otro día, despega *otra vez*.
+NARRADOR [asombro]: Cuenca se sube a los techos. Y en un potrero... una cruz de *sábanas*.
+NARRADOR [asombro]: Ahí *aterriza*. Y trae el periódico... de ese mismo *día*.
+NARRADOR [confidencial]: ¿Y hoy? Su brújula sigue en *Cuenca*.
+NARRADOR [cierre]: En dos mil veinte, otro piloto repitió el vuelo, en la misma fecha... y el clima también lo *regresó*.
+NARRADOR [burla]: Síguenos... y guarda las *sábanas*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: laboratorio --dia auto --reservar tarea1 → DIA 2026-12-31 VIDEO 5 (los otros 4 del día son atrasados reprogramados); categoría «cosas antiguas», ANT-08. 2. Voz: Qwen dramatico 1.00 dio 59,9 s con 134 palabras; silencios recortados con ajustar.py (voz, boca y tiempos a la vez): 56,1 s. Revisada con Whisper, no de oído. 3. Mundo nuevo sobre la plantilla «corte»; el avión es una función (fuselaje, alas, hélice, piloto recortado dentro) que sirve para el de 1920, el que va en hombros y el de 2020; al dar la vuelta se voltea como un papel y el letrero se endereza. 4. Corregido mirando cuadros sueltos (4 tandas de 10, varias a la vez, 15 s cada una): vecinos flotando sobre los techos, el avión tapaba la cruz (aterriza a la derecha), el piloto colgaba por debajo del fuselaje, las nubes tapaban el avión, notas cortadas en la vista entera, títulos salidos del calendario y del periódico. 5. Ojo: W("Él") es lo mismo que «El» para la plantilla: se ató a «volando».

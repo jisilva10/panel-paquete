@@ -1,10 +1,10 @@
-# Pruebas de enero · 2026-12-28 03:11
+# Pruebas de enero · 2026-12-29 03:11
 
 Empiezan con los videos del 2027-01-01. Solo cuentan los que ya tienen 48 h publicados. Aparte de Ecuador contra lo demás (`ecuador.md`).
 
 ## Serie «Latinoamérica increíble» contra los no-serie de los mismos días
 
-Promedio por video. Los no-serie de esos días son 2 al día (los de Ecuador): se usan todos, y por ser promedio por video se comparan con los 10 episodios.
+Promedio por video. Los no-serie de esos días son los de Ecuador (4 al día): se usan todos, y por ser promedio por video se comparan con los 10 episodios.
 
 | Grupo | Videos | Seguidores IG + YT por video | Vistas IG | Vistas YT | Vistas TikTok |
 |---|---|---|---|---|---|

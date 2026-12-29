@@ -212,7 +212,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] ANT-05 · **Las cabinas telefónicas** · cuando llamabas por minuto · El Universo, El Comercio
 - [ ] ANT-06 · **Los primeros televisores del país** · la señal que empezó con un equipo usado, ¿Hartwell y Linda Zambrano? · El Universo, El Comercio
 - [ ] ANT-07 · **Los cines de barrio** · y en qué se convirtieron · El Comercio, El Universo
-- [ ] ANT-08 · **El Telégrafo I** · Elia Liut y el avión que cruzó los Andes con el correo, 1920 · El Telégrafo, El Universo
+- [x] ANT-08 · **El Telégrafo I** · Elia Liut y el avión que cruzó los Andes con el correo, 1920 · El Telégrafo, El Universo → 2026-12-31 video 5
 - [ ] ANT-09 · **Los buses de antes** · colectivos, trolebús y el cobrador colgado de la puerta · El Comercio, El Universo
 - [ ] ANT-10 · **Los serenos y los faroles** · Quito y Guayaquil antes de la luz eléctrica · El Universo, Museo de la Ciudad
 - [ ] ANT-11 · **El organillo y los oficios que se acaban** · hojalateros, sombrereros, fotógrafos de cajón · El Comercio, INPC

@@ -1,0 +1,19 @@
+# 109. El avión que iba a cruzar los Andes en hombros · Elia Liut y El Telégrafo I · Guayaquil → Cuenca (Ecuador), 3 y 4/11/1920 → hoy
+# Fuentes: 1) El Nuevo Tiempo (Cuenca, 4/11/2020), «El biplano Telégrafo I despegó el progreso para Cuenca hace 100 años»: el plan de llevar el avión en tren hasta Huigra y de ahí con cargadores (guanderos), y Liut que se niega; el 3/11/1920 el mal clima impide el viaje y «no faltaron quienes aseguraron que todo era un fiasco» ni quien dijera que no se podía cruzar «en esa cometa»; los cuencanos en los techos; la pista marcada con sábanas de cama en forma de cruz sobre el potrero de la quinta Jericó; por primera vez se lee en Cuenca El Telégrafo del mismo día; traje y brújula en el museo Remigio Crespo.
+# 2) El Mercurio (Cuenca, noviembre de 2020), «Byron Miranda y Juan Rodríguez, los pilotos que emularon el viaje de Elia Liut»: en 2020 Rodríguez salió de Guayaquil el 3/11, el clima lo hizo volver y aterrizar en Naranjal; llegó a Cuenca el 4/11.
+# Apoyo: Wikipedia (inglés) «Elia Liut» y EcuRed (el plan del tren y los cargadores; el 3/11 regresó a Guayaquil); El Telégrafo (centenario de Cuenca, reloj y brújula; piezas del museo).
+# Ojo: la duración del vuelo cambia según la fuente (de 1 a 2 h): no se dice. Lo de las sábanas solo sale en El Nuevo Tiempo. Nadie real habla; «esa cometa» es lo que decía la gente.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: ¿Cruzar los Andes en avión... con el avión en *hombros*?
+NARRADOR [confidencial]: Ecuador, mil novecientos veinte. Cuenca cumple cien años libre y quiere ver un *avión*.
+NARRADOR [misterio]: Pero está en Guayaquil... detrás de la *montaña*.
+NARRADOR [burla]: El plan: desarmarlo, llevarlo en tren... y de ahí, a *hombros*.
+NARRADOR [indignado]: El piloto, Elia Liut, se niega. Él va *volando*.
+NARRADOR [tension]: Tres de noviembre. Todos miran al cielo... y *nada*.
+NARRADOR [burla]: El mal tiempo lo regresó. ¿Quién cruza los Andes en esa *cometa*?
+NARRADOR [tension]: Al otro día, despega *otra vez*.
+NARRADOR [asombro]: Cuenca se sube a los techos. Y en un potrero... una cruz de *sábanas*.
+NARRADOR [asombro]: Ahí *aterriza*. Y trae el periódico... de ese mismo *día*.
+NARRADOR [confidencial]: ¿Y hoy? Su brújula sigue en *Cuenca*.
+NARRADOR [cierre]: En dos mil veinte, otro piloto repitió el vuelo, en la misma fecha... y el clima también lo *regresó*.
+NARRADOR [burla]: Síguenos... y guarda las *sábanas*.

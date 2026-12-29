@@ -234,7 +234,7 @@ def main():
     maduras = puntuar(fs, piezas)
     est = estadistica(fs)
     hoy_ya = [f for f in fs if f['creado'] == HOY.isoformat()]
-    k_video = int(arg('--video', ocupados(HOY.isoformat()) + 1))
+    k_video = min(int(arg('--video', ocupados(HOY.isoformat()) + 1)), len(ecuador.cupos(HOY.isoformat())))
     pl = plan(fs, est, maduras, k_video)
     franjas, usos = franjas_del_dia(fs)
     dia = (HOY - INICIO).days + 1

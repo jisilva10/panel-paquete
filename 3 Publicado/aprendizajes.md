@@ -2,6 +2,11 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-29 (día 37 · tarea 1, que hizo el video 5 del 31/12)
+- Siguen los mismos 89 videos con 48 h, pero ya vuelven a salir: 090, 091, 100, 101 y 102 se publicaron el 28/12 en Instagram y YouTube, y se miden desde el 30/12. Ninguna palanca cambió de estado.
+- Se aprende de lo escrito: con «dramático» y 1.00, 134 palabras dieron 59,9 s sin pasarse (antes 125 daban 71 s). El largo de Qwen varía mucho: generar primero y recortar después.
+- Historia absurda sigue última (0,20 con 8) y aun así el 109 va ahí: es el tema que faltaba hoy. Tiene corte, contador y giro final; si también cae, el problema es el tema y no la forma.
+
 ## 2026-12-28 (día 36 · tarea 1, que hizo el video 1 del 30/12)
 - Siguen los mismos 89 videos con 48 h: el almacén no se ha reactivado y desde el 24/12 no sale nada (097 a 105 hechos y sin subir; 090 a 096 con error). Ninguna palanca cambió de estado.
 - Lo que más retiene sigue siendo el corte donde lo de abajo sorprende sin explicación (088, 54 %): por eso hoy va una ciudad debajo del hielo.
