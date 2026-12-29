@@ -1,0 +1,18 @@
+# 110. La mujer que salió viva de la selva · Isabel Godin · Riobamba → río Bobonaza → Oyapock, 1769-1770
+# Fuentes: 1) Carta de Jean Godin a La Condamine (28/7/1773), traducida en «Perils and Captivity» (Project Gutenberg n.º 22792): sale de Riobamba el 1/10/1769 con 31 cargadores, que la dejan apenas llegan a Canelos (vacío por la viruela); el piloto de la canoa se ahoga al querer recoger un sombrero; esperan 25 días; la balsa se vuelca; se pierden a pie; eran ocho y mueren siete; ella pasa dos días junto a sus hermanos, les corta los zapatos y se amarra las suelas; ocho días sola; el pelo se le pone gris; dos indígenas la llevan en su canoa; reencuentro tras veinte años, Oyapock, 22/7/1770. El rey de Portugal había mandado un barco de treinta remos para que él fuera por ella: se enfermó y mandó a otro.
+# 2) Wikipedia (inglés), «Isabel Godin des Odonais»: Riobamba, separación de más de 20 años, el barco de treinta remos, reencuentro.
+# Ojo: Wikipedia dice que él dejó el barco por desconfianza; él escribe que cayó enfermo. La voz dice «dijo que estaba enfermo». «42 personas» suma a los cargadores que se fueron: no se dice que murieron. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La mujer sale viva... con zapatos de un *muerto*.
+NARRADOR [confidencial]: Mil setecientos sesenta y nueve. Isabel Godín deja Riobamba, hoy Ecuador, para cruzar el *continente*.
+NARRADOR [misterio]: Alguien la espera al *otro lado*.
+NARRADOR [burla]: Treinta y un cargadores la llevan a la selva... y se *van*.
+NARRADOR [tension]: El piloto de su canoa se ahoga... por recoger un *sombrero*.
+NARRADOR [tension]: Esperan ayuda veinticinco días. *Nadie* llega.
+NARRADOR [triste]: Se pierden a pie. Eran ocho... y mueren *siete*.
+NARRADOR [solemne]: Dos días se queda tirada, junto a sus *hermanos*.
+NARRADOR [misterio]: Y se *levanta*. Les corta las suelas, se las amarra... y camina.
+NARRADOR [asombro]: Ocho días sola. Dos indígenas la salvan... y ya tiene el pelo *gris*.
+NARRADOR [confidencial]: ¿Y quién la esperaba? Su *esposo*. Veinte años sin verla.
+NARRADOR [cierre]: Un rey le había dado un barco para ir por ella... y él dijo que estaba *enfermo*.
+NARRADOR [burla]: Síguenos... y si te esperan, ve *tú*.

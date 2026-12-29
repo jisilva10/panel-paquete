@@ -1,0 +1,94 @@
+QUÉ SE HIZO · 110. La mujer que salió viva de la selva
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 110
+Título: La mujer que salió viva de la selva
+Nombre en el panel: 110. La mujer que salió viva de la selva
+Creado: 2026-12-29
+Hora programada: 2027-01-01 08:36 (Ecuador · viernes) · TikTok (borrador), Instagram y YouTube
+Duración (s): 58.2
+Tipo: persona increíble (nicho Ecuador · personas · PER-12)
+Tema en una frase: en 1769 Isabel Godin, de Riobamba, cruza la Amazonía; la dejan los cargadores, mueren los siete que quedaban con ella, se amarra las suelas de sus hermanos y camina ocho días sola; iba a ver a su esposo, que tuvo un barco para ir por ella y no fue.
+Por qué debería enganchar: la imagen de los zapatos de un muerto, y el «¿por quién?» que solo se contesta al final.
+Fuentes: 1) Carta de Jean Godin a La Condamine (1773), Project Gutenberg n.º 22792  2) Wikipedia (inglés) «Isabel Godin des Odonais». Ojo: Wikipedia dice que él dejó el barco por desconfianza y él escribe que enfermó: la voz dice «dijo que estaba enfermo». Las «42 personas» incluyen a los cargadores que se fueron.
+
+== TEXTO ==
+Primera palabra: La (el/la + cosa)
+Gancho (primera frase, literal): «La mujer sale viva... con zapatos de un muerto.» (9 palabras) + texto arriba «OCHO DÍAS SOLA EN LA SELVA» (0-3 s)
+Tipo de gancho: desenlace primero (prueba de ganchos de enero)
+Estructura: sale de la selva y la cámara baja a los zapatos (0-3) · Riobamba, la ventana con su retrato, ella y la cuesta (3,5-10,7) · alguien la espera, el hilo rojo (11-12,4) · los 31 cargadores bajan y se van (12,7-16,4) · la canoa, el piloto y el sombrero (16,7-20,6) · 25 días en el rancho (21-24,6) · ocho en fila, caen siete (25-28,9) · de noche junto a sus hermanos (28,9-33) · silencio, se levanta, las suelas, camina (33,2-38,4) · ocho días sola, el pelo gris, los dos indígenas (38,8-43,8) · la cámara sigue el hilo hasta su esposo, 20 años (44,1-48,7) · el barco del rey y la cama (49-54,3) · llamado, ella llega (54,6-58)
+Desarrollo (cómo se cuenta): misterio que se revela al final (PRUEBA)
+Giros (cuántos y cuáles): 4 · los cargadores se van · mueren siete de ocho · se levanta con las suelas de sus hermanos · él tuvo un barco y no fue
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «Un rey le había dado un barco para ir por ella... y él dijo que estaba enfermo.» + «Síguenos... y si te esperan, ve tú.»
+Palabras totales: 136
+Emociones usadas en la voz: asombro, confidencial, misterio, burla, tension, tension, triste, solemne, misterio, asombro, confidencial, cierre, burla
+Ritmo de la voz: dramatico (silencios recortados a 0,30 s; 0,65 s antes de «Y se levanta»)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): el continente en corte de lado a lado: Riobamba arriba (casa blanca de teja, iglesia, Chimborazo pálido), la cuesta, el pueblo vacío, el río Bobonaza con peces, el rancho de hojas, la selva con raíces bajo tierra, el río otra vez y la casa de él en Oyapock.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase; en «¿Y quién la esperaba?» sigue el hilo rojo por encima del río
+Personajes dibujados (y a quién se parecen): Isabel como en su retrato (pelo oscuro recogido, vestido crema, chal azul) y después en harapos, descalza y con el pelo que pasa a gris; sus dos hermanos, el sobrino, tres mujeres, un mozo; 31 cargadores; el piloto; dos indígenas en canoa; Jean Godin (no hay retrato seguro: dibujo libre, casaca azul)
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · retrato de Isabel Godin (Archivos departamentales del Cher, dominio público, Wikimedia), por la ventana de su casa (3,5-8 s), con la fuente debajo
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): en caja de papel (PRUEBA): letra tinta de 84 px sobre un papel recortado, resaltador amarillo en la palabra que suena, y=1600
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio) · papel que aletea («van») · cartón («ahoga») · cartón («mueren») · papel («suelas») · whoosh (el viaje por el hilo)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,6 s de silencio total antes de «Y se levanta»
+Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas (unos 4,5 s), sin cortes, paneo suave
+El primer segundo (qué se ve y qué se mueve): ella sale caminando de la selva, de cerca; la cámara va a sus zapatos
+Portada (escena y titular): el objeto clave: ella con las suelas amarradas (cuadro aparte, sin subtítulo) · «CON SUELAS DE MUERTO» / «¿POR QUIÉN?»
+Texto de la publicación: frase del video (PRUEBA) · «La mujer sale viva... con zapatos de un muerto»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: nuevo · Pruebas: desarrollo, subtitulos, texto_pub
+Historia: Tema: persona increíble · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: suspenso · Nicho: ecuador · Categoría de Ecuador: personas
+Texto: Tipo de gancho: desenlace primero · Primera palabra: el/la + cosa · ★ Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · ★ Subtítulos: en caja de papel · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: nuevo
+Lo que se repitió de los ganadores (y de cuál): el corte de tierra con capas y el contador que corre (088, 071), la foto en una ventana, la ironía al final
+Lo nuevo que se probó en este video: 
+- desarrollo · de «dos versiones» a «misterio que se revela al final» · se dice que alguien la espera y no se dice quién hasta el segundo 45
+- subtitulos · de «Lilita 84 px abajo» a «en caja de papel» · solo 2 usos antes
+- texto_pub · de «cifra» a «frase del video» · el gancho tal cual
+- idea nunca hecha · un hilo rojo cruza todo el mundo dibujado, de la mano de ella a la de él, y la cámara lo sigue en la revelación
+- gancho · «desenlace primero», lo fija la prueba de enero (1 de 10)
+- (no es prueba) transición: la base pedía «cámara entra por un objeto»; quedó «viaje de lado» porque la historia cruza un continente
+Hipótesis (qué espero que pase): más retención en la segunda mitad por el «¿quién?» abierto; comentarios contra el esposo
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 110. La mujer que salió viva de la selva · Isabel Godin · Riobamba → río Bobonaza → Oyapock, 1769-1770
+# Fuentes: 1) Carta de Jean Godin a La Condamine (28/7/1773), traducida en «Perils and Captivity» (Project Gutenberg n.º 22792): sale de Riobamba el 1/10/1769 con 31 cargadores, que la dejan apenas llegan a Canelos (vacío por la viruela); el piloto de la canoa se ahoga al querer recoger un sombrero; esperan 25 días; la balsa se vuelca; se pierden a pie; eran ocho y mueren siete; ella pasa dos días junto a sus hermanos, les corta los zapatos y se amarra las suelas; ocho días sola; el pelo se le pone gris; dos indígenas la llevan en su canoa; reencuentro tras veinte años, Oyapock, 22/7/1770. El rey de Portugal había mandado un barco de treinta remos para que él fuera por ella: se enfermó y mandó a otro.
+# 2) Wikipedia (inglés), «Isabel Godin des Odonais»: Riobamba, separación de más de 20 años, el barco de treinta remos, reencuentro.
+# Ojo: Wikipedia dice que él dejó el barco por desconfianza; él escribe que cayó enfermo. La voz dice «dijo que estaba enfermo». «42 personas» suma a los cargadores que se fueron: no se dice que murieron. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La mujer sale viva... con zapatos de un *muerto*.
+NARRADOR [confidencial]: Mil setecientos sesenta y nueve. Isabel Godín deja Riobamba, hoy Ecuador, para cruzar el *continente*.
+NARRADOR [misterio]: Alguien la espera al *otro lado*.
+NARRADOR [burla]: Treinta y un cargadores la llevan a la selva... y se *van*.
+NARRADOR [tension]: El piloto de su canoa se ahoga... por recoger un *sombrero*.
+NARRADOR [tension]: Esperan ayuda veinticinco días. *Nadie* llega.
+NARRADOR [triste]: Se pierden a pie. Eran ocho... y mueren *siete*.
+NARRADOR [solemne]: Dos días se queda tirada, junto a sus *hermanos*.
+NARRADOR [misterio]: Y se *levanta*. Les corta las suelas, se las amarra... y camina.
+NARRADOR [asombro]: Ocho días sola. Dos indígenas la salvan... y ya tiene el pelo *gris*.
+NARRADOR [confidencial]: ¿Y quién la esperaba? Su *esposo*. Veinte años sin verla.
+NARRADOR [cierre]: Un rey le había dado un barco para ir por ella... y él dijo que estaba *enfermo*.
+NARRADOR [burla]: Síguenos... y si te esperan, ve *tú*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: laboratorio --dia auto --reservar tarea2 → DIA 2027-01-01 VIDEO 1; armó hoy.md del día. Los datos salen de la carta original, no de los resúmenes. 2. Voz: Qwen dramatico 1.00 dio 63,5 s con 136 palabras; silencios recortados con .motor/ajustar.py (nuevo: voz, boca y tiempos a la vez): 58,2 s. Revisada con Whisper, no de oído; los tiempos de «mil setecientos sesenta y nueve» se pusieron a mano (Whisper los juntó). «Godin» se escribió «Godín» para la voz. 3. Mundo nuevo sobre la plantilla «corte»; los grupos de gente se dibujan una vez en <defs> y se repiten con <use> (31 cargadores sin peso). 4. Corregido mirando cuadros: el texto del gancho tapaba la cara, la tierra oscura acababa en un escalón al borde del río, el sombrero no se veía, el pelo parecía un gorro, los hermanos quedaban fuera cuando ella corta las suelas, y en la primera portada las placas tapaban los zapatos.

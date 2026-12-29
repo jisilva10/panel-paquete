@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Lilita"; src: url("fuentes/LilitaOne-Regular.ttf"); }
+      @font-face { font-family: "Rye"; src: url("fuentes/Rye-Regular.ttf"); }
+      @font-face { font-family: "Bagel"; src: url("fuentes/BagelFatOne-Regular.ttf"); }
+      @font-face { font-family: "Caveat"; src: url("fuentes/CaveatBrush-Regular.ttf"); }
+      html, body { margin: 0; background: #d3dccf; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #d3dccf; }
+      #escena, #escena svg { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #grano { position: absolute; inset: 0; pointer-events: none; }
+      .pre { position: absolute; left: -999px; font-size: 10px; }
+      /* títeres de papel: sombra, borde blanco y el dibujo encima (cada títere se dibuja 3 veces) */
+      .shd { opacity: .22 } .shd * { fill: #2a1a0e !important; stroke: #2a1a0e !important; stroke-width: 7px }
+      .brd * { fill: #fffaf0 !important; stroke: #fffaf0 !important; stroke-width: 8px; stroke-linejoin: round }
+      .top * { stroke: #2b1d14; stroke-width: 1.3px }
+    </style>
+  </head>
+  <body>
+    <div class="pre" style="font-family: Lilita">a</div><div class="pre" style="font-family: Rye">a</div><div class="pre" style="font-family: Bagel">a</div><div class="pre" style="font-family: Caveat">a</div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="58.17" data-width="1080" data-height="1920">
+      <div id="escena" class="clip" data-start="0" data-duration="58.17" data-track-index="1">
+        <svg id="sv" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="-900" x2="0" y2="720"><stop offset="0" stop-color="#9db8c2"/><stop offset=".62" stop-color="#d3dccf"/><stop offset="1" stop-color="#efe3c2"/></linearGradient>
+            <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86a9ae"/><stop offset="1" stop-color="#4b7280"/></linearGradient>
+            <linearGradient id="salt" gradientUnits="userSpaceOnUse" x1="0" y1="1400" x2="0" y2="3400"><stop offset="0" stop-color="#f4f0e5"/><stop offset="1" stop-color="#d9d0bb"/></linearGradient>
+            <linearGradient id="sep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdb894"/><stop offset="1" stop-color="#8f7556"/></linearGradient>
+            <radialGradient id="glow"><stop offset="0" stop-color="#ffe7a0" stop-opacity=".75"/><stop offset="1" stop-color="#ffe7a0" stop-opacity="0"/></radialGradient>
+            <radialGradient id="vig" cx=".5" cy=".46" r=".75"><stop offset=".62" stop-color="#2a1d15" stop-opacity="0"/><stop offset="1" stop-color="#2a1d15" stop-opacity=".28"/></radialGradient>
+            <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="1.4" fill="#6e4f2e" opacity=".35"/><circle cx="18" cy="17" r="1.1" fill="#6e4f2e" opacity=".3"/><circle cx="20" cy="4" r=".8" fill="#fff" opacity=".35"/></pattern>
+            <pattern id="xtal" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M6 10l8 -4M28 30l9 3M20 18l-3 8M36 8l4 6M8 34l6 2" stroke="#b9ae95" stroke-width="1.3" fill="none" opacity=".7"/></pattern>
+            <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v6" stroke="#5b4636" stroke-width=".8" opacity=".35"/></pattern>
+          </defs>
+          <rect width="1080" height="1920" fill="#d3dccf"/>
+          <g id="cam"><g id="world"></g></g>
+          <rect id="noche" width="1080" height="1920" fill="#152238" opacity="0"/>
+          <rect width="1080" height="1920" fill="url(#vig)"/>
+          <g id="subg" opacity="0"><path id="subs2" d="" fill="#1f1622" opacity=".28"/><path id="subc" d="" fill="#f5efe2" stroke="#1f1622" stroke-width="5" stroke-linejoin="round"/><rect id="subr" y="1528" height="92" rx="10" fill="#ffd23f"/><text id="sub" x="540" y="1600" text-anchor="middle" font-family="Lilita" font-size="84" fill="#1f1622"></text></g>
+          <g id="apertura"></g>
+        </svg>
+        <div id="grano"></div>
+      </div>
+      <audio id="mezcla" src="mezcla.wav" data-start="0" data-duration="58.17" data-track-index="30" data-volume="1"></audio>
+    </div>
+    <script>
+/* =====================================================================================
+   PLANTILLA «CORTE» (desde el 21/12/2026, JIS: «hagamos desde ahora de esa manera»)
+   Un SOLO dibujo grande en corte (como un libro de cortes transversales) y la cámara nunca corta:
+   viaja y se acerca a cada parte. Una frase del guion = una parada de la cámara.
+   Ejemplo: el lago Peigneur (ya contado en el 064; es solo el ejemplo, no se publica).
+
+   PARA OTRA HISTORIA se cambia:
+     1. EL MUNDO  (build): el corte de esa historia, de arriba abajo o de lado a lado, con capas y detalle.
+     2. LOS MOMENTOS (momentos): cada cosa atada a una PALABRA del guion con W("palabra", n).
+     3. LAS PARADAS (CAMS): una por frase. [x, y, ancho visible] en coordenadas del mundo.
+     4. LO QUE SE MUEVE (pintar): el estado de cada cosa en el segundo t.
+     5. LO REAL (REALES): fotos en fotos/ y clips (fotogramas) en clips/<nombre>/, dentro del mundo.
+   REGLAS DE LAS PARADAS (21/12/2026, tras el 087):
+     - CARAS GRANDES: al menos 3 paradas de cerca a un títere, con ancho visible ≈ 190-260 × su escala (la cara ocupa 1/8 del cuadro o más).
+     - Los 3 primeros segundos se mueven: abre cerca de alguien o de algo que pasa, y de ahí se aleja. Nunca un plano quieto.
+     - La cámara sale 0,75 s ANTES de la frase y llega 0,5 s después (ANTES / DESPUES): cuando la voz dice «Abajo…», ya se ve abajo.
+     - Ninguna zona grande vacía: cada parada tiene algo que mirar arriba y abajo. Detrás de los subtítulos (y≈1600 de 1920), dibujo tranquilo.
+     - Notas ≈ 5 % del ancho visible. Si la voz dice un número (11 barcazas), se dibuja ese número.
+   No se toca: utilidades, títeres, subtítulos, grano, reloj de Hyperframes.
+   ===================================================================================== */
+const T = {"fps": 30, "ritmo": "dramatico", "velocidad": 1.0, "dura": 58.17, "lineas": [{"quien": "NARRADOR", "emo": "asombro", "texto": "La mujer sale viva... con zapatos de un *muerto*.", "ini": 0.0, "fin": 3.211, "palabras": [{"p": "La", "a": 0.0, "f": 0.14}, {"p": "mujer", "a": 0.14, "f": 0.48}, {"p": "sale", "a": 0.48, "f": 0.82}, {"p": "viva...", "a": 0.82, "f": 1.26}, {"p": "con", "a": 1.48, "f": 1.77}, {"p": "zapatos", "a": 1.77, "f": 2.33}, {"p": "de", "a": 2.33, "f": 2.51}, {"p": "un", "a": 2.51, "f": 2.67}, {"p": "muerto.", "a": 2.67, "f": 3.07}]}, {"quien": "NARRADOR", "emo": "confidencial", "texto": "Mil setecientos sesenta y nueve. Isabel Godín deja Riobamba, hoy Ecuador, para cruzar el *continente*.", "ini": 3.431, "fin": 10.741, "palabras": [{"p": "Mil", "a": 3.48, "f": 3.68}, {"p": "setecientos", "a": 3.68, "f": 4.24}, {"p": "sesenta", "a": 4.24, "f": 4.66}, {"p": "y", "a": 4.66, "f": 4.74}, {"p": "nueve.", "a": 4.74, "f": 5.15}, {"p": "Isabel", "a": 5.55, "f": 6.03}, {"p": "Godin", "a": 6.03, "f": 6.49}, {"p": "deja", "a": 6.49, "f": 6.81}, {"p": "Riobamba,", "a": 6.81, "f": 7.41}, {"p": "hoy", "a": 7.83, "f": 8.07}, {"p": "Ecuador,", "a": 8.07, "f": 8.73}, {"p": "para", "a": 9.18, "f": 9.24}, {"p": "cruzar", "a": 9.24, "f": 9.74}, {"p": "el", "a": 9.74, "f": 9.94}, {"p": "continente.", "a": 9.94, "f": 10.66}]}, {"quien": "NARRADOR", "emo": "misterio", "texto": "Alguien la espera al *otro lado*.", "ini": 10.961, "fin": 12.539, "palabras": [{"p": "Alguien", "a": 10.94, "f": 11.32}, {"p": "la", "a": 11.32, "f": 11.46}, {"p": "espera", "a": 11.46, "f": 11.76}, {"p": "al", "a": 11.76, "f": 11.94}, {"p": "otro", "a": 11.94, "f": 12.08}, {"p": "lado.", "a": 12.08, "f": 12.36}]}, {"quien": "NARRADOR", "emo": "burla", "texto": "Treinta y un cargadores la llevan a la selva... y se *van*.", "ini": 12.759, "fin": 16.521, "palabras": [{"p": "Treinta", "a": 12.75, "f": 13.063}, {"p": "y", "a": 13.063, "f": 13.113}, {"p": "un", "a": 13.107, "f": 13.197}, {"p": "cargadores", "a": 13.197, "f": 13.931}, {"p": "la", "a": 13.931, "f": 14.229}, {"p": "llevan", "a": 14.229, "f": 14.631}, {"p": "a", "a": 14.631, "f": 14.76}, {"p": "la", "a": 14.76, "f": 14.897}, {"p": "selva...", "a": 14.897, "f": 15.473}, {"p": "y", "a": 15.473, "f": 15.824}, {"p": "se", "a": 15.824, "f": 16.103}, {"p": "van.", "a": 16.103, "f": 16.39}]}, {"quien": "NARRADOR", "emo": "tension", "texto": "El piloto de su canoa se ahoga... por recoger un *sombrero*.", "ini": 16.741, "fin": 20.764, "palabras": [{"p": "El", "a": 16.73, "f": 16.87}, {"p": "piloto", "a": 16.87, "f": 17.29}, {"p": "de", "a": 17.29, "f": 17.47}, {"p": "su", "a": 17.47, "f": 17.63}, {"p": "canoa", "a": 17.63, "f": 18.01}, {"p": "se", "a": 18.01, "f": 18.31}, {"p": "ahoga...", "a": 18.31, "f": 18.75}, {"p": "por", "a": 18.75, "f": 19.36}, {"p": "recoger", "a": 19.36, "f": 19.82}, {"p": "un", "a": 19.82, "f": 20.04}, {"p": "sombrero.", "a": 20.04, "f": 20.58}]}, {"quien": "NARRADOR", "emo": "tension", "texto": "Esperan ayuda veinticinco días. *Nadie* llega.", "ini": 20.984, "fin": 24.851, "palabras": [{"p": "Esperan", "a": 20.94, "f": 21.42}, {"p": "ayuda", "a": 21.42, "f": 21.72}, {"p": "veinticinco", "a": 21.72, "f": 22.36}, {"p": "días.", "a": 22.36, "f": 23.22}, {"p": "Nadie", "a": 23.82, "f": 24.24}, {"p": "llega.", "a": 24.24, "f": 24.62}]}, {"quien": "NARRADOR", "emo": "triste", "texto": "Se pierden a pie. Eran ocho... y mueren *siete*.", "ini": 25.071, "fin": 29.266, "palabras": [{"p": "Se", "a": 25.04, "f": 25.28}, {"p": "pierden", "a": 25.28, "f": 25.84}, {"p": "a", "a": 25.84, "f": 26.0}, {"p": "pie.", "a": 26.0, "f": 26.24}, {"p": "Eran", "a": 26.57, "f": 27.03}, {"p": "ocho...", "a": 27.03, "f": 27.51}, {"p": "y", "a": 27.51, "f": 27.96}, {"p": "mueren", "a": 27.96, "f": 28.44}, {"p": "siete.", "a": 28.44, "f": 28.92}]}, {"quien": "NARRADOR", "emo": "solemne", "texto": "Dos días se queda tirada, junto a sus *hermanos*.", "ini": 29.486, "fin": 33.091, "palabras": [{"p": "Dos", "a": 29.42, "f": 29.76}, {"p": "días", "a": 29.76, "f": 30.12}, {"p": "se", "a": 30.12, "f": 30.38}, {"p": "queda", "a": 30.38, "f": 30.64}, {"p": "tirada,", "a": 30.64, "f": 31.16}, {"p": "junto", "a": 31.16, "f": 31.85}, {"p": "a", "a": 31.85, "f": 32.15}, {"p": "sus", "a": 32.15, "f": 32.25}, {"p": "hermanos.", "a": 32.25, "f": 33.01}]}, {"quien": "NARRADOR", "emo": "misterio", "texto": "Y se *levanta*. Les corta las suelas, se las amarra... y camina.", "ini": 33.671, "fin": 38.588, "palabras": [{"p": "Y", "a": 33.63, "f": 33.79}, {"p": "se", "a": 33.79, "f": 33.87}, {"p": "levanta.", "a": 33.87, "f": 34.41}, {"p": "Les", "a": 34.76, "f": 34.81}, {"p": "corta", "a": 34.8, "f": 35.16}, {"p": "las", "a": 35.16, "f": 35.36}, {"p": "suelas,", "a": 35.36, "f": 35.74}, {"p": "se", "a": 36.42, "f": 36.5}, {"p": "las", "a": 36.5, "f": 36.66}, {"p": "amarra...", "a": 36.66, "f": 37.34}, {"p": "y", "a": 37.34, "f": 37.94}, {"p": "camina.", "a": 37.94, "f": 38.4}]}, {"quien": "NARRADOR", "emo": "asombro", "texto": "Ocho días sola. Dos indígenas la salvan... y ya tiene el pelo *gris*.", "ini": 38.828, "fin": 43.929, "palabras": [{"p": "Ocho", "a": 38.81, "f": 39.09}, {"p": "días", "a": 39.09, "f": 39.37}, {"p": "sola.", "a": 39.37, "f": 39.77}, {"p": "Dos", "a": 40.22, "f": 40.5}, {"p": "indígenas", "a": 40.5, "f": 41.32}, {"p": "la", "a": 41.32, "f": 41.46}, {"p": "salvan...", "a": 41.46, "f": 41.88}, {"p": "y", "a": 41.88, "f": 42.34}, {"p": "ya", "a": 42.34, "f": 42.52}, {"p": "tiene", "a": 42.52, "f": 42.9}, {"p": "el", "a": 42.9, "f": 43.1}, {"p": "pelo", "a": 43.1, "f": 43.34}, {"p": "gris.", "a": 43.34, "f": 43.8}]}, {"quien": "NARRADOR", "emo": "confidencial", "texto": "¿Y quién la esperaba? Su *esposo*. Veinte años sin verla.", "ini": 44.149, "fin": 48.838, "palabras": [{"p": "¿Y", "a": 44.16, "f": 44.3}, {"p": "quién", "a": 44.3, "f": 44.54}, {"p": "la", "a": 44.54, "f": 44.7}, {"p": "esperaba?", "a": 44.7, "f": 45.2}, {"p": "Su", "a": 45.69, "f": 45.83}, {"p": "esposo.", "a": 45.83, "f": 46.47}, {"p": "Veinte", "a": 47.05, "f": 47.43}, {"p": "años", "a": 47.43, "f": 47.81}, {"p": "sin", "a": 47.81, "f": 48.15}, {"p": "verla.", "a": 48.15, "f": 48.71}]}, {"quien": "NARRADOR", "emo": "cierre", "texto": "Un rey le había dado un barco para ir por ella... y él dijo que estaba *enfermo*.", "ini": 49.058, "fin": 54.413, "palabras": [{"p": "Un", "a": 49.03, "f": 49.29}, {"p": "rey", "a": 49.29, "f": 49.77}, {"p": "le", "a": 49.77, "f": 49.89}, {"p": "había", "a": 49.89, "f": 50.13}, {"p": "dado", "a": 50.13, "f": 50.41}, {"p": "un", "a": 50.41, "f": 50.65}, {"p": "barco", "a": 50.65, "f": 51.09}, {"p": "para", "a": 51.09, "f": 51.31}, {"p": "ir", "a": 51.31, "f": 51.47}, {"p": "por", "a": 51.47, "f": 51.67}, {"p": "ella...", "a": 51.67, "f": 51.97}, {"p": "y", "a": 51.97, "f": 52.49}, {"p": "él", "a": 52.49, "f": 52.67}, {"p": "dijo", "a": 52.67, "f": 53.01}, {"p": "que", "a": 53.01, "f": 53.25}, {"p": "estaba", "a": 53.25, "f": 53.61}, {"p": "enfermo.", "a": 53.61, "f": 54.33}]}, {"quien": "NARRADOR", "emo": "burla", "texto": "Síguenos... y si te esperan, ve *tú*.", "ini": 54.643, "fin": 57.95, "palabras": [{"p": "Síguenos...", "a": 54.61, "f": 55.29}, {"p": "y", "a": 56.03, "f": 56.19}, {"p": "si", "a": 56.19, "f": 56.29}, {"p": "te", "a": 56.29, "f": 56.43}, {"p": "esperan,", "a": 56.43, "f": 57.09}, {"p": "ve", "a": 57.29, "f": 57.39}, {"p": "tú.", "a": 57.39, "f": 57.73}]}], "boca": [0.26, 0.98, 1.0, 0.93, 0.58, 0.52, 0.57, 0.76, 0.69, 0.43, 0.31, 0.18, 0.23, 0.87, 1.0, 1.0, 1.0, 0.61, 0.52, 0.45, 0.45, 0.73, 1.0, 0.76, 0.69, 0.71, 0.72, 0.27, 0.31, 0.54, 0.56, 0.59, 0.48, 0.21, 0.14, 0.27, 0.31, 0.24, 0.18, 0.07, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.04, 0.18, 0.79, 0.74, 0.51, 0.37, 0.37, 0.39, 0.54, 0.79, 0.38, 0.06, 0.0, 0.62, 1.0, 1.0, 1.0, 0.45, 0.03, 0.24, 0.77, 0.74, 0.55, 0.36, 0.07, 0.38, 0.78, 0.74, 0.8, 0.74, 0.61, 0.58, 0.55, 0.64, 0.73, 0.68, 0.66, 0.54, 0.18, 0.07, 0.01, 0.02, 0.21, 0.19, 0.13, 0.09, 0.05, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.6, 1.0, 1.0, 1.0, 1.0, 1.0, 0.84, 0.52, 0.54, 0.55, 0.39, 1.0, 0.64, 0.13, 0.66, 1.0, 0.54, 0.74, 0.52, 0.53, 1.0, 1.0, 1.0, 0.93, 0.19, 0.42, 1.0, 0.77, 0.55, 0.61, 0.45, 0.61, 0.42, 0.54, 0.31, 0.69, 0.61, 0.52, 0.13, 0.3, 0.61, 0.54, 0.42, 0.32, 0.25, 0.2, 0.16, 0.11, 0.06, 0.04, 0.06, 0.06, 0.03, 0.02, 0.0, 0.0, 0.0, 0.01, 0.02, 0.03, 0.03, 0.03, 0.02, 0.01, 0.0, 0.0, 0.0, 0.25, 0.44, 0.36, 0.55, 0.59, 0.47, 0.46, 0.57, 0.31, 0.47, 1.0, 1.0, 1.0, 0.9, 0.55, 0.17, 0.6, 1.0, 0.99, 0.46, 0.57, 0.95, 0.82, 0.73, 0.77, 0.81, 0.75, 0.4, 0.54, 1.0, 1.0, 0.31, 0.13, 0.13, 0.36, 0.53, 0.36, 0.31, 0.25, 0.38, 0.46, 0.43, 0.39, 0.29, 0.36, 0.65, 0.62, 0.59, 0.53, 0.49, 0.4, 0.29, 0.18, 0.22, 0.11, 0.06, 0.02, 0.0, 0.01, 0.02, 0.02, 0.01, 0.01, 0.0, 0.0, 0.41, 0.79, 0.97, 1.0, 1.0, 1.0, 0.89, 0.72, 0.25, 0.01, 0.0, 0.44, 0.82, 0.74, 0.14, 0.01, 0.05, 0.56, 0.89, 0.75, 0.69, 0.47, 0.75, 0.68, 0.52, 0.38, 0.24, 0.09, 0.04, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.24, 0.39, 0.26, 0.27, 0.25, 0.16, 0.0, 0.05, 0.14, 0.22, 0.36, 0.2, 0.19, 0.33, 0.33, 0.3, 0.2, 0.43, 0.38, 0.42, 0.24, 0.43, 0.46, 0.36, 0.28, 0.07, 0.0, 0.11, 0.51, 0.41, 0.41, 0.35, 0.11, 0.14, 0.4, 0.41, 0.38, 0.43, 0.36, 0.27, 0.2, 0.12, 0.08, 0.01, 0.06, 0.1, 0.07, 0.04, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.04, 0.23, 0.35, 0.39, 0.6, 0.5, 0.24, 0.3, 1.0, 1.0, 1.0, 0.98, 0.84, 0.74, 0.58, 0.38, 0.42, 0.22, 0.01, 0.04, 1.0, 1.0, 1.0, 0.58, 0.83, 0.8, 0.76, 0.71, 0.8, 0.84, 0.31, 0.06, 0.49, 0.6, 0.7, 0.52, 0.44, 0.38, 0.31, 0.26, 0.08, 0.1, 0.11, 0.11, 0.05, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.58, 0.57, 0.59, 0.41, 0.44, 0.29, 0.03, 0.07, 0.54, 0.54, 0.42, 0.4, 0.86, 0.9, 0.69, 0.65, 0.24, 0.04, 0.13, 0.8, 1.0, 0.85, 0.68, 0.64, 0.24, 0.63, 1.0, 0.94, 0.5, 0.13, 0.33, 0.91, 1.0, 0.97, 0.53, 0.75, 0.97, 0.72, 0.29, 0.23, 0.07, 0.41, 0.61, 0.68, 0.56, 0.44, 0.18, 0.09, 0.51, 0.95, 0.94, 0.25, 0.58, 1.0, 0.98, 0.44, 0.48, 0.61, 0.66, 0.61, 0.45, 0.49, 0.6, 0.31, 0.18, 0.23, 0.28, 0.29, 0.28, 0.33, 0.55, 0.97, 0.77, 0.58, 0.23, 0.1, 0.04, 0.09, 0.08, 0.05, 0.08, 0.05, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.62, 0.73, 0.37, 0.43, 0.45, 0.44, 0.92, 0.67, 0.31, 0.1, 0.45, 1.0, 1.0, 0.95, 0.5, 0.33, 0.16, 0.1, 0.06, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.27, 0.45, 0.37, 0.31, 0.05, 0.0, 0.4, 0.66, 0.53, 0.35, 0.41, 0.51, 0.69, 0.76, 0.19, 0.0, 0.41, 0.98, 0.78, 0.32, 1.0, 1.0, 0.71, 0.58, 0.41, 1.0, 0.42, 0.01, 0.34, 1.0, 1.0, 0.97, 0.86, 0.88, 0.86, 0.77, 0.84, 0.85, 0.86, 0.94, 0.96, 0.51, 0.63, 0.59, 0.41, 0.91, 1.0, 1.0, 0.88, 0.83, 0.74, 0.64, 0.69, 0.73, 0.93, 0.99, 0.63, 0.14, 0.12, 0.31, 0.33, 0.23, 0.18, 0.15, 0.13, 0.08, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.04, 0.47, 0.56, 0.37, 0.33, 0.27, 0.45, 0.44, 0.14, 0.03, 0.33, 0.54, 0.33, 0.08, 0.08, 0.25, 0.66, 0.7, 0.61, 0.29, 0.59, 0.54, 0.73, 0.66, 0.41, 0.48, 0.62, 0.41, 0.84, 0.62, 0.61, 0.46, 0.26, 0.36, 0.38, 0.38, 0.32, 0.27, 0.15, 0.18, 0.16, 0.11, 0.09, 0.07, 0.04, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.12, 0.36, 0.35, 0.41, 0.12, 0.0, 0.12, 1.0, 0.88, 0.71, 0.97, 0.97, 0.91, 0.91, 0.69, 0.6, 0.36, 0.63, 1.0, 1.0, 0.76, 0.46, 0.86, 0.83, 0.79, 0.45, 0.38, 0.35, 0.27, 0.19, 0.43, 0.59, 0.49, 0.36, 0.29, 0.26, 0.2, 0.06, 0.0, 0.04, 0.21, 0.27, 0.19, 0.19, 0.23, 0.22, 0.26, 0.3, 0.44, 0.93, 0.9, 0.84, 0.48, 0.08, 0.01, 0.33, 0.71, 0.63, 0.48, 0.16, 0.24, 0.24, 0.22, 0.22, 0.25, 0.19, 0.19, 0.2, 0.17, 0.15, 0.23, 0.2, 0.2, 0.16, 0.15, 0.09, 0.03, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.97, 1.0, 1.0, 1.0, 1.0, 1.0, 0.8, 0.39, 0.65, 0.66, 0.98, 1.0, 1.0, 0.57, 0.28, 0.22, 0.44, 0.59, 0.36, 0.3, 0.12, 0.04, 0.16, 0.18, 0.15, 0.13, 0.16, 0.1, 0.04, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.13, 0.36, 0.42, 0.52, 0.61, 0.75, 0.25, 0.03, 0.0, 0.0, 0.0, 0.45, 0.73, 1.0, 1.0, 1.0, 1.0, 0.94, 0.69, 0.39, 0.58, 1.0, 0.9, 0.81, 0.93, 0.85, 0.38, 0.02, 0.0, 0.41, 0.42, 0.36, 0.34, 0.28, 0.28, 0.36, 0.47, 0.37, 0.22, 0.06, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.15, 0.53, 0.6, 0.69, 0.35, 0.91, 0.9, 0.7, 0.79, 0.79, 0.77, 0.96, 0.79, 0.4, 0.03, 0.09, 0.59, 0.48, 0.31, 0.16, 0.14, 0.12, 0.18, 0.13, 0.09, 0.04, 0.01, 0.0, 0.0, 0.01, 0.01, 0.0, 0.0, 0.0, 0.0, 0.33, 0.35, 0.34, 0.4, 0.47, 0.48, 0.54, 0.62, 0.86, 0.89, 1.0, 1.0, 0.95, 1.0, 0.64, 0.74, 0.66, 0.61, 0.62, 0.51, 0.44, 0.48, 0.45, 0.44, 0.45, 0.35, 0.4, 0.45, 0.54, 0.44, 0.27, 0.02, 0.0, 0.13, 0.15, 0.18, 0.19, 0.17, 0.18, 0.12, 0.04, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.06, 0.2, 0.18, 0.59, 1.0, 1.0, 1.0, 1.0, 0.79, 0.48, 0.29, 0.18, 0.61, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.83, 0.7, 0.44, 0.4, 0.29, 0.52, 0.21, 0.03, 0.21, 0.31, 0.96, 0.96, 0.98, 0.75, 0.54, 0.8, 0.69, 0.23, 0.09, 0.22, 0.51, 0.2, 0.65, 0.75, 0.6, 0.49, 0.41, 0.27, 0.14, 0.26, 0.22, 0.16, 0.18, 0.15, 0.11, 0.06, 0.03, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.03, 0.11, 0.15, 0.76, 1.0, 1.0, 1.0, 0.93, 0.66, 0.16, 0.11, 0.46, 0.63, 0.41, 0.24, 0.21, 0.13, 0.22, 0.27, 0.29, 0.17, 0.37, 0.23, 0.23, 0.29, 0.41, 0.47, 0.42, 0.28, 0.17, 0.1, 0.1, 0.1, 0.09, 0.08, 0.08, 0.21, 0.23, 0.21, 0.18, 0.17, 0.09, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.82, 0.49, 0.42, 0.99, 1.0, 1.0, 1.0, 1.0, 0.79, 1.0, 1.0, 1.0, 1.0, 1.0, 0.39, 0.24, 0.48, 0.34, 0.22, 0.12, 0.03, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.02, 0.47, 0.66, 0.34, 0.44, 0.24, 0.0, 0.24, 0.79, 0.83, 0.3, 0.1, 0.08, 0.67, 0.69, 0.64, 0.64, 0.42, 0.28, 0.29, 0.33, 0.16, 0.3, 0.81, 1.0, 0.87, 0.91, 0.78, 0.75, 0.77, 0.76, 0.79, 0.69, 0.7, 0.59, 0.52, 0.35, 0.22, 0.25, 0.24, 0.21, 0.16, 0.15, 0.1, 0.05, 0.01, 0.01, 0.01, 0.01, 0.03, 0.13, 0.17, 0.13, 0.47, 0.48, 0.38, 0.43, 0.38, 0.26, 0.2, 0.2, 0.28, 0.49, 0.45, 0.47, 0.49, 0.56, 0.7, 0.73, 0.85, 0.87, 0.62, 0.4, 0.34, 0.44, 0.65, 0.61, 0.6, 0.61, 0.55, 0.54, 0.48, 0.48, 0.4, 0.29, 0.08, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.12, 0.55, 0.65, 0.33, 0.01, 0.17, 0.43, 0.8, 0.65, 0.69, 0.73, 0.73, 0.69, 0.59, 0.42, 0.29, 0.19, 0.15, 0.1, 0.07, 0.05, 0.03, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.05, 0.79, 1.0, 1.0, 0.12, 0.14, 0.33, 0.33, 1.0, 1.0, 0.4, 0.4, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.4, 0.4, 0.37, 0.37, 0.31, 1.0, 0.93, 0.93, 0.26, 0.27, 0.22, 0.22, 0.05, 0.05, 0.02, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.14, 0.31, 0.13, 0.36, 1.0, 1.0, 1.0, 0.98, 0.5, 0.35, 0.34, 0.29, 0.04, 0.0, 0.58, 1.0, 0.98, 0.81, 0.59, 0.14, 0.42, 1.0, 0.95, 0.47, 0.09, 0.1, 0.13, 0.73, 0.58, 0.6, 0.67, 0.64, 0.49, 0.23, 0.21, 0.1, 0.22, 0.62, 0.37, 0.17, 0.19, 0.23, 0.36, 0.71, 0.65, 0.52, 0.37, 0.16, 0.27, 0.26, 0.2, 0.11, 0.06, 0.04, 0.01, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.02, 0.64, 0.56, 0.25, 0.04, 0.28, 1.0, 1.0, 0.93, 0.15, 0.02, 0.01, 0.0, 0.12, 0.61, 0.66, 1.0, 1.0, 0.89, 0.72, 0.71, 0.55, 0.4, 0.29, 0.34, 0.22, 0.02, 0.01, 0.09, 0.56, 0.6, 0.31, 0.32, 0.38, 0.34, 0.11, 0.04, 0.07, 0.19, 0.22, 0.12, 0.04, 0.03, 0.15, 0.21, 0.18, 0.2, 0.13, 0.08, 0.03, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.25, 0.39, 0.23, 0.14, 0.02, 0.0, 0.06, 0.14, 0.21, 0.74, 0.95, 0.72, 0.79, 0.54, 0.42, 0.19, 0.17, 0.19, 0.13, 0.0, 0.0, 0.2, 0.21, 0.13, 0.15, 0.19, 0.2, 0.2, 0.16, 0.06, 0.1, 0.16, 0.15, 0.11, 0.05, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.03, 0.19, 0.26, 0.29, 0.37, 0.85, 0.94, 0.96, 0.62, 0.26, 0.22, 0.23, 0.23, 0.05, 0.0, 0.0, 0.02, 1.0, 1.0, 1.0, 1.0, 0.88, 0.36, 0.31, 0.32, 0.24, 0.24, 0.2, 0.09, 0.06, 0.05, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.06, 0.11, 0.13, 0.3, 1.0, 1.0, 1.0, 1.0, 0.81, 0.77, 0.78, 0.54, 0.15, 0.02, 0.04, 0.8, 1.0, 1.0, 1.0, 1.0, 1.0, 0.95, 0.88, 0.54, 0.58, 0.69, 0.82, 0.75, 0.35, 0.28, 0.3, 0.28, 0.26, 0.3, 0.6, 0.52, 0.49, 0.4, 0.37, 0.27, 0.14, 0.11, 0.43, 0.9, 0.9, 0.92, 0.5, 0.23, 0.1, 0.13, 0.13, 0.1, 0.1, 0.08, 0.09, 0.08, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.41, 0.73, 0.96, 0.97, 1.0, 0.96, 0.77, 0.46, 0.34, 0.49, 0.57, 0.86, 1.0, 1.0, 1.0, 0.92, 0.88, 0.79, 0.71, 0.59, 0.43, 0.44, 0.67, 0.72, 0.73, 0.72, 0.6, 0.34, 0.66, 0.93, 0.9, 0.98, 0.9, 0.81, 0.41, 0.6, 0.97, 1.0, 0.72, 0.32, 0.73, 0.82, 0.77, 0.84, 0.84, 0.82, 0.75, 0.69, 0.42, 0.2, 0.87, 1.0, 1.0, 1.0, 0.69, 0.86, 0.2, 0.01, 0.21, 0.44, 0.62, 0.36, 0.04, 0.17, 0.73, 0.54, 0.71, 0.78, 0.78, 0.82, 0.72, 0.43, 0.23, 0.01, 0.29, 0.7, 0.69, 0.49, 0.83, 0.91, 0.75, 0.65, 0.43, 0.16, 0.28, 0.34, 0.22, 0.22, 0.12, 0.06, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.09, 0.42, 0.46, 0.49, 0.58, 0.73, 0.86, 0.76, 0.55, 0.29, 0.07, 0.05, 0.53, 0.8, 0.76, 0.52, 0.14, 0.13, 0.19, 0.28, 0.28, 0.18, 0.02, 0.0, 0.09, 0.38, 0.46, 0.3, 0.31, 0.34, 0.34, 0.16, 0.0, 0.45, 0.72, 0.72, 0.41, 0.32, 0.59, 0.49, 0.47, 0.39, 0.36, 0.1, 0.08, 0.1, 0.11, 0.1, 0.59, 0.89, 0.91, 0.72, 0.28, 0.26, 0.17, 0.14, 0.19, 0.21, 0.16, 0.14, 0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.04, 0.45, 0.68, 0.7, 0.61, 0.63, 0.95, 1.0, 0.81, 0.35, 0.15, 0.23, 0.29, 0.21, 0.07, 0.09, 0.1, 0.14, 0.13, 0.15, 0.25, 0.31, 0.29, 0.26, 0.25, 0.2, 0.14, 0.12, 0.09, 0.04, 0.01, 0.0, 0.0, 0.0, 0.01, 0.02, 0.04, 0.04, 0.05, 0.05, 0.04, 0.03, 0.01, 0.02, 0.26, 0.32, 0.35, 0.47, 0.35, 0.37, 0.18, 0.02, 0.2, 0.36, 0.38, 0.51, 0.31, 0.0, 0.0, 0.34, 1.0, 1.0, 1.0, 1.0, 0.41, 0.21, 0.14, 0.1, 0.06, 0.06, 0.05, 0.05, 0.03, 0.01, 0.0, 0.0, 0.01, 0.06, 0.09, 0.5, 0.95, 1.0, 1.0, 0.32, 0.01, 0.0, 0.0, 0.0, 0.4, 0.8, 0.71, 0.65, 0.59, 0.41, 0.23, 0.13, 0.09, 0.06, 0.05, 0.03, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]};
+const APERTURA = {"serie": null, "episodio": null, "texto_gancho": "OCHO DÍAS SOLA EN LA SELVA"};      // {serie, episodio, texto_gancho} de etiquetas.json (lo pone construir.py)
+const CLIPS = {};            // {"remolino": 75, ...} = cuántos fotogramas hay en clips/<nombre>/ (lo pone construir.py)
+const $ = (id) => document.getElementById(id);
+
+// ================= utilidades (no tocar) =================
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const pr = (t, a, b) => cl((t - a) / (b - a));
+const eIO = (x) => (x < 0.5 ? 4 * x * x * x : 1 - ((-2 * x + 2) ** 3) / 2);
+const eOut = (x) => 1 - (1 - x) ** 3;
+const eBack = (x) => { const c = 1.7; return x <= 0 ? 0 : 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; };
+const lerp = (a, b, k) => a + (b - a) * k;
+const f1 = (n) => Math.round(n * 10) / 10;
+let sd = 11; const rn = () => (sd = (sd * 16807) % 2147483647) / 2147483647;   // azar con semilla: igual en cada trabajador del render
+const INK = "#3a2a20";
+// trazo a mano: puntos → curva con un temblor leve
+function sm(p, close) { let d = `M${f1(p[0][0])} ${f1(p[0][1])}`; for (let i = 1; i < p.length - 1; i++) { const m = [(p[i][0] + p[i + 1][0]) / 2, (p[i][1] + p[i + 1][1]) / 2]; d += `Q${f1(p[i][0])} ${f1(p[i][1])} ${f1(m[0])} ${f1(m[1])}`; } const q = p[p.length - 1]; d += `L${f1(q[0])} ${f1(q[1])}`; return d + (close ? "Z" : ""); }
+function rough(p, close, a = 2.4, step = 34) { const o = []; const pts = close ? [...p, p[0]] : p; for (let i = 0; i < pts.length - 1; i++) { const [x0, y0] = pts[i], [x1, y1] = pts[i + 1]; const n = Math.max(1, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / step)); for (let j = 0; j < n; j++) { const k = j / n; o.push([x0 + (x1 - x0) * k + (rn() - 0.5) * a, y0 + (y1 - y0) * k + (rn() - 0.5) * a]); } } if (!close) o.push(pts[pts.length - 1]); return sm(o, close); }
+const P = (pts, fill, sw = 2, a = 2.4, step = 34) => `<path d="${rough(pts, true, a, step)}" fill="${fill}" stroke="${INK}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+// cada cosa se ata a una PALABRA del guion, no a un segundo: sirve igual con cualquier voz
+const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+const PAL = T.lineas.flatMap((l) => l.palabras.map((w) => ({ ...w, n: norm(w.p) })));
+function W(p, k = 1) { const n = norm(p); let c = 0; for (const w of PAL) if (w.n === n && ++c === k) return w.a; throw new Error("falta la palabra " + p + " #" + k); }
+const LINEA = (q, k = 1) => T.lineas.filter((l) => l.quien === q)[k - 1];
+const boca = (t, q) => { const l = T.lineas.find((l) => t >= l.ini && t <= l.fin); return l && l.quien === q ? T.boca[Math.min(T.boca.length - 1, Math.round(t * T.fps))] || 0 : 0; };
+const S = T.lineas.map((l) => l.ini);   // S[i] = cuándo empieza la frase i = cuándo llega la cámara a la parada i
+const FIN = T.dura;
+
+// ================= títeres de papel (no tocar la forma; sí la ropa, el pelo y el sombrero) =================
+function cuerpo(o) {
+  const s = o.skin || "#e6b58c", sh = o.shirt, pa = o.pants || "#3d4a5c";
+  let h = o.stick === 0 ? "" : `<rect x="-3.5" y="-8" width="7" height="${o.stick ?? 46}" rx="3" fill="#8a5a32"/>`;
+  h += `<path d="M-11 -40 L-12 -2 L-4 -2 L-2 -38Z M2 -38 L4 -2 L12 -2 L11 -40Z" fill="${pa}"/><path d="M-13 -2 h10 v4 h-12Z M4 -2 h10 l3 4 h-13Z" fill="#3a2a20"/>`;
+  h += `<path d="M-14 -38 Q-17 -58 -11 -70 Q0 -75 11 -70 Q17 -58 14 -38Z" fill="${sh}"/>`;
+  if (o.pick) h += `<path d="M20 -62 L27 -36 L24 -35 L17 -61Z" fill="#7a5a3a"/><path d="M10 -63 Q22 -71 34 -61 L31 -58 Q22 -66 13 -60Z" fill="#9a9a96"/>`;
+  h += `<path d="M8 -68 Q20 -60 24 -48 L19 -46 Q15 -56 6 -60Z" fill="${sh}"/><circle cx="22" cy="-47" r="3.8" fill="${s}"/>`;
+  h += `<rect x="-3.5" y="-77" width="7" height="8" fill="${s}"/><path d="M-12 -88 Q-12 -102 0 -102 Q13 -102 13 -88 Q13 -76 0 -75 Q-12 -76 -12 -88Z" fill="${s}"/><path d="M12 -91 q5 3 0 6Z" fill="${s}"/>`;
+  if (o.hair) h += o.hair;
+  h += `<circle cx="6" cy="-91" r="1.8" fill="#1f1622"/><circle cx="2" cy="-84" r="2.6" fill="#e0866e" opacity=".55"/><ellipse class="mo mo-${o.id}" cx="7" cy="-81" rx="3.3" ry="0.9" fill="#6b2323"/>`;
+  if (o.hat) h += o.hat;
+  return h;
+}
+// sin fill="none" dentro de un títere: el borde blanco lo rellenaría
+const titere = (o, x, y, sc, flip, id) => { const b = cuerpo(o); return `<g ${id ? `id="${id}"` : ""} transform="translate(${x} ${y})"><g transform="scale(${sc * (flip ? -1 : 1)} ${sc})"><g class="shd" transform="translate(3 4)">${b}</g><g class="brd">${b}</g><g class="top">${b}</g></g></g>`; };
+// la boca se abre con la voz: bocas("SUSAN","susan") en pintar()
+const BOCAS = {};
+function bocas(t, quien, id) { const v = boca(t, quien); (BOCAS[id] ||= [...document.querySelectorAll(".mo-" + id)]).forEach((m) => m.setAttribute("ry", f1(0.9 + 4.6 * v))); }
+
+// nota escrita a mano con su flecha (como en los libros de cortes); fs ≈ 5 % del ancho visible de la parada
+function nota(id, x, y, ax, ay, txt, fs) { const mx = (x + ax) / 2 + (ay - y) * 0.15, my = (y + ay) / 2; return `<g id="${id}" opacity="0"><path d="M${x + fs * 0.2} ${y + fs * 0.25}Q${f1(mx)} ${f1(my)} ${ax} ${ay}" fill="none" stroke="${INK}" stroke-width="${f1(fs * 0.06)}" stroke-linecap="round"/><circle cx="${ax}" cy="${ay}" r="${f1(fs * 0.12)}" fill="${INK}"/><text x="${x}" y="${y}" font-family="Caveat" font-size="${fs}" fill="${INK}" stroke="#f6eedb" stroke-width="${f1(fs * 0.22)}" paint-order="stroke" stroke-linejoin="round">${txt}</text></g>`; }
+
+// ================= LO REAL: fotos y clips dentro del mundo, con la fuente chiquita =================
+// Si el archivo no está, sale un papel rayado que dice qué va ahí (así la plantilla se ve sin material).
+const FOTOS = { isabel: "fotos/isabel.jpg" };
+const IMG = {}; Object.entries(FOTOS).forEach(([k, src]) => { const im = new Image(); im.src = src; IMG[k] = im; });
+const CUADROS = {}; Object.entries(CLIPS).forEach(([k, n]) => { CUADROS[k] = []; for (let i = 1; i <= n; i++) { const im = new Image(); im.src = `clips/${k}/${String(i).padStart(3, "0")}.jpg`; CUADROS[k].push(im); } });
+// una hoja de papel con lo real adentro; w×h del hueco; la fuente va abajo, chiquita
+function hojaReal(id, w, h, pie, fuente) {
+  return `<g id="${id}" opacity="0"><g transform="rotate(-3) translate(0 ${f1(-h * 0.3)})"><rect x="${-w / 2 - 9}" y="${-h - 40}" width="${w + 18}" height="${f1(h * 1.3 + 40)}" fill="#fbf7ee" stroke="${INK}" stroke-width="1.4"/>` +
+    `<rect x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#sep)"/><rect id="${id}-vacio" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#hatch)"/>` +
+    `<image id="${id}-img" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>` +
+    `<text x="${-w / 2}" y="${f1(h * 0.13 - 24)}" font-family="Caveat" font-size="${f1(h * 0.16)}" fill="${INK}">${pie}</text><text x="${-w / 2}" y="${f1(h * 0.25 - 22)}" font-family="Lilita" font-size="${f1(h * 0.085)}" fill="${INK}" opacity=".7">${fuente}</text>` +
+    `<rect x="-22" y="${-h - 48}" width="44" height="14" fill="#dccb9e" opacity=".9" transform="rotate(3)"/></g></g>`;
+}
+function ponerFoto(id, k) { const im = IMG[k]; const ok = im && im.complete && im.naturalWidth > 0; const el = $(id + "-img"); if (ok && !el.getAttribute("href")) el.setAttribute("href", im.src); $(id + "-vacio").setAttribute("opacity", ok ? 0 : 1); }
+function ponerClip(id, k, t, desde) { const fr = CUADROS[k] || []; const el = $(id + "-img"); if (!fr.length) { $(id + "-vacio").setAttribute("opacity", 1); return; } const im = fr[Math.min(fr.length - 1, Math.max(0, Math.floor((t - desde) * 30)))]; if (el.getAttribute("href") !== im.src) el.setAttribute("href", im.src); $(id + "-vacio").setAttribute("opacity", 0); }
+
+// ================= 1. EL MUNDO: de los Andes al Atlántico, en corte, de izquierda a derecha =================
+// Riobamba (y=0) → la cuesta → Canelos → río Bobonaza → el rancho → la selva → el río otra vez → Oyapock (y=650). Un hilo rojo une las dos puntas.
+const ss = (x) => { x = cl(x); return x * x * (3 - 2 * x); };
+const J = 650, R1 = [2120, 2800], R2 = [4700, 6010], AG = 664;
+const G = (x) => { if (x < 700) return 0; if (x < 1750) return J * ss((x - 700) / 1050); const r = x > R1[0] && x < R1[1] ? [...R1, 105] : x > R2[0] && x < R2[1] ? [...R2, 170] : null; return r ? J + r[2] * Math.sin((Math.PI * (x - r[0])) / (r[1] - r[0])) ** 0.5 : J; };
+const pick = (a) => a[Math.floor(rn() * a.length) % a.length];
+const C = (x, y, r, f, o = 1) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(r)}" fill="${f}" opacity="${o}"/>`;
+function nube(x, y, s) { const b = [[-60, 0, 38], [-20, -22, 46], [30, -14, 40], [66, 4, 30], [0, 6, 40]]; return `<g transform="translate(${x} ${y}) scale(${s})">` + b.map(([a, c, r]) => `<ellipse cx="${a + 4}" cy="${c + 10}" rx="${r * 1.15}" ry="${r * 0.8}" fill="#cfd3c6"/>`).join("") + b.map(([a, c, r]) => `<ellipse cx="${a}" cy="${c}" rx="${r * 1.15}" ry="${r * 0.8}" fill="#f8f2e1"/>`).join("") + `</g>`; }
+function arbol(x, y, h, lej) { // árbol de selva con raíces altas y copa; lej = 1 pálido
+  const tr = lej ? "#93a08a" : pick(["#7a5b3e", "#6d5138", "#846548"]), v = lej ? ["#9db193", "#a9bb9c", "#b3c3a5"] : pick([["#4f6b3c", "#6f8a4c", "#8fa862"], ["#48684a", "#62845a", "#84a272"], ["#5b7038", "#7d9150", "#a0b068"]]);
+  const w = h * 0.045 + 5, sw = lej ? 0 : 1.6; let s = `<g transform="translate(${f1(x)} ${f1(y)})">`;
+  s += `<path d="${rough([[-w * 3, 4], [-w * 1.1, -h * 0.13], [-w * 0.7, -h * 0.5], [-w * 0.6, -h * 0.86], [w * 0.6, -h * 0.86], [w * 0.7, -h * 0.5], [w * 1.1, -h * 0.13], [w * 3, 4]], true, 2, 30)}" fill="${tr}" stroke="${INK}" stroke-width="${sw}"/>`;
+  if (!lej) s += `<path d="M${f1(w * 0.1)} ${f1(-h * 0.8)}L${f1(w * 0.3)} -20" stroke="#4d3826" stroke-width="2" opacity=".45"/><path d="M${f1(-w * 0.2)} ${f1(-h * 0.6)}L${f1(-w * 0.4)} -60" stroke="#fff" stroke-width="2" opacity=".12"/>`;
+  const R = h * 0.17, b = [[-1.15, -0.82, 0.95], [1.15, -0.84, 0.9], [-0.55, -1.0, 1.05], [0.6, -1.01, 1.0], [0, -0.88, 1.15]];
+  s += b.map(([a, c, r]) => C(a * R + 6, c * h + 9, R * r, v[0])).join("") + b.map(([a, c, r]) => C(a * R, c * h, R * r * 0.97, v[1])).join("") + b.slice(0, 4).map(([a, c, r]) => C(a * R - R * 0.3, c * h - R * 0.32, R * r * 0.42, v[2])).join("");
+  if (!lej && rn() < 0.7) { const a = (rn() - 0.5) * R * 2, l = h * (0.3 + rn() * 0.25); s += `<path d="M${f1(a)} ${f1(-h * 0.8)}q${f1(10 + rn() * 14)} ${f1(l * 0.6)} ${f1(-4 + rn() * 10)} ${f1(l)}" stroke="#5d7040" stroke-width="3" fill="none"/>`; }
+  return s + `</g>`;
+}
+function palma(x, y, h, lej) { const c = lej ? "#a4b596" : pick(["#5f7f45", "#6f8d4c"]); let s = `<g transform="translate(${f1(x)} ${f1(y)})"><path d="M-6 3 Q2 ${f1(-h * 0.5)} -3 ${-h} L5 ${-h} Q11 ${f1(-h * 0.5)} 7 3Z" fill="${lej ? "#98a48c" : "#8a6b48"}" stroke="${INK}" stroke-width="${lej ? 0 : 1.4}"/>`; for (let i = 0; i < 9; i++) { if (i === 4) continue; const a = -Math.PI * (0.02 + (i / 8) * 0.96), L = h * 0.42 + 26, ex = Math.cos(a) * L, ey = -h + Math.sin(a) * L * 0.55 + L * 0.28; s += `<path d="M1 ${-h}Q${f1(ex * 0.55)} ${f1(-h + Math.sin(a) * L * 0.7 - 12)} ${f1(ex)} ${f1(ey)}Q${f1(ex * 0.5)} ${f1(-h + Math.sin(a) * L * 0.45)} 1 ${-h + 6}Z" fill="${c}" stroke="${INK}" stroke-width="${lej ? 0 : 1}"/>`; } return s + `</g>`; }
+function mata(x, y, s) { const c = pick(["#5c7a3f", "#6d8b49", "#4d6d43"]); let h = `<g transform="translate(${f1(x)} ${f1(y)}) scale(${f1(s * 10) / 10})">`; [-62, -34, -8, 20, 48, 70].forEach((a) => { const l = 30 + rn() * 16; h += `<path d="M0 2Q-7 ${f1(-l * 0.55)} 0 ${f1(-l)}Q8 ${f1(-l * 0.5)} 0 2Z" transform="rotate(${a})" fill="${c}" stroke="${INK}" stroke-width="1"/>`; }); return h + `</g>`; }
+const choza = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})">` + [-52, 52].map((a) => `<rect x="${a - 4}" y="-62" width="8" height="64" fill="#7a5a3a" stroke="${INK}" stroke-width="1.3"/>`).join("") + `<rect x="-46" y="-58" width="92" height="58" fill="#5b4632" opacity=".55"/>` + P([[-82, -48], [-6, -122], [6, -122], [82, -48]], "#a98c52", 1.8, 3, 14) + [-56, -34, -12, 12, 34, 56].map((a) => `<path d="M${a * 0.12} -118L${a} -50" stroke="#7d6334" stroke-width="2.2"/>`).join("") + `</g>`;
+const casa = (x, y, w, h, c, t = 34) => P([[x, y], [x, y - h], [x + w, y - h], [x + w, y]], c, 2, 1.4, 34) + `<path d="M${x + w * 0.72} ${y - h}H${x + w}V${y}H${x + w * 0.72}Z" fill="#b9a786" opacity=".28"/>` + P([[x - 14, y - h], [x + 10, y - h - t], [x + w - 10, y - h - t], [x + w + 14, y - h]], "#b05a3a", 2, 1.6, 22) + Array.from({ length: Math.floor(w / 18) }, (_, i) => `<path d="M${x + 14 + i * 18} ${y - h - t + 3}l-3 ${t - 6}" stroke="#7d3b24" stroke-width="1.6" opacity=".6"/>`).join("");
+const pez = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s} ${Math.abs(s)})"><path d="M-30 0Q-6 -17 22 -2L36 -12L33 11L22 3Q-6 17 -30 0Z" fill="${c}" stroke="${INK}" stroke-width="1.3"/><circle cx="-18" cy="-2" r="2" fill="${INK}"/></g>`;
+const olla = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-10 -26H10L8 -18Q24 -8 20 10Q12 24 0 24Q-12 24 -20 10Q-24 -8 -8 -18Z" fill="#b5593b" stroke="${INK}" stroke-width="1.8"/><path d="M-21 0l7 6 7 -6 7 6 7 -6 7 6 7 -6" stroke="#f0dcb8" stroke-width="2.4" fill="none"/></g>`;
+const calen = (id, x, y, s, tit) => `<g id="${id}" opacity="0"><g transform="translate(${x} ${y}) scale(${s})"><path d="M-22 -40L0 -58L22 -40" stroke="${INK}" stroke-width="2" fill="none"/><rect x="-46" y="-40" width="92" height="82" rx="3" fill="#fbf7ee" stroke="${INK}" stroke-width="2"/><rect x="-46" y="-40" width="92" height="23" rx="3" fill="#b23a2a"/><text x="0" y="-23" text-anchor="middle" font-family="Lilita" font-size="16" fill="#fff8ea">${tit}</text><text id="${id}-n" x="0" y="30" text-anchor="middle" font-family="Rye" font-size="${tit === "AÑO" ? 34 : 46}" fill="${INK}"></text></g></g>`;
+
+// ---- gente ----
+const pelo = (c) => `<path d="M-14 -84 Q-18 -106 0 -107 Q16 -106 14 -94 Q4 -99 -3 -94 Q-7 -90 -8 -82Z" fill="${c}"/>`;
+const cola = (c) => pelo(c) + `<path d="M-13 -92 Q-22 -84 -18 -62 L-12 -62 Q-11 -78 -9 -86Z" fill="${c}"/>`;
+const mono = (c) => `<circle cx="-12" cy="-101" r="7.5" fill="${c}"/>` + pelo(c);                        // recogido, como en su retrato
+const suelto = (c) => `<path d="M13 -94 Q14 -108 0 -108 Q-17 -107 -18 -88 Q-19 -72 -24 -57 L-18 -61 L-15 -54 L-11 -62 Q-8 -74 -9 -84 Q-6 -93 1 -98 Q7 -99 13 -94Z" fill="${c}"/>`;
+const paja = `<path d="M-22 -97 Q0 -91 23 -97 L21 -93 Q0 -87 -21 -93Z" fill="#e2c88a"/><path d="M-11 -97 Q-10 -112 1 -112 Q12 -112 12 -97 Q0 -94 -11 -97Z" fill="#ecd59b"/>`;
+const tricornio = `<path d="M-20 -99 Q-4 -118 22 -100 Q8 -95 0 -96 Q-10 -96 -20 -99Z" fill="#4a4452"/><path d="M-18 -100 Q-4 -112 20 -100" stroke="#e0ad1f" stroke-width="2" fill="none"/>`;
+const falda = (c, b) => `<path d="M-12 -44 Q-20 -22 -23 -4 Q0 2 23 -4 Q20 -22 12 -44Z" fill="${c}"/><path d="M-22 -11 Q0 -5 22 -11 L23 -4 Q0 2 -23 -4Z" fill="${b}"/>`;
+const harapos = `<path d="M-12 -44 Q-18 -28 -20 -14 L-13 -19 L-9 -9 L-3 -17 L3 -8 L8 -17 L14 -11 L19 -16 Q17 -30 12 -44Z" fill="#c9b88f"/><path d="M-3 -40 L-6 -22 L-1 -26Z" fill="#a3926b"/>`;
+const BASEP = cuerpo;
+// persona = cuerpo + lo que va encima (falda, chal…) y los pies
+function gente(o) { let h = BASEP({ ...o, hair: (o.sobre || "") + (o.hair || "") }); if (o.descalzo) h = h.replace(/<path d="M-13 -2 h10[^>]*>/, `<path d="M-13 -4 h9 v5 h-10Z M4 -4 h9 l3 5 h-12Z" fill="${o.skin || "#e6b58c"}"/>`); return h + (o.fin || ""); }
+const T3 = (b) => `<g class="shd" transform="translate(3 4)">${b}</g><g class="brd">${b}</g><g class="top">${b}</g>`;
+const SUELAS = `<g class="su"><path d="M-15 0 h14 v4 h-14Z M2 0 h16 v4 h-16Z" fill="#6b4226"/><path d="M-11 -5 l2.4 0 l2 6 l-2.4 0Z M-5 -5 l-2.4 0 l-2 6 l2.4 0Z M6 -5 l2.4 0 l2 6 l-2.4 0Z M12.5 -5 l-2.4 0 l-2 6 l2.4 0Z" fill="#b23a2a"/></g>`;
+const CHAL = `<path d="M-15 -66 Q-19 -46 -16 -36 L-7 -40 Q-9 -56 -4 -70Z" fill="#3f63a8"/>`;
+const ISA_R = { id: "ir", shirt: "#e9dfc6", pants: "#e9dfc6", skin: "#efc7a2", stick: 40, sobre: falda("#d9c49a", "#b98f4a") + CHAL + `<path d="M-9 -72 Q0 -64 10 -72 L8 -67 Q0 -60 -8 -67Z" fill="#fffaf0"/>`, hair: mono("#33241d"), fin: `<circle cx="-1" cy="-73" r="1.5" fill="#e0ad1f"/><circle cx="4" cy="-72.6" r="1.5" fill="#e0ad1f"/>` };
+const ISA_S = { id: "is", shirt: "#d8cba6", pants: "#e3b48d", skin: "#e9bd96", stick: 26, descalzo: true, sobre: harapos + `<path d="M-13 -62 L-9 -52 L-6 -60Z" fill="#a3926b"/>`, hair: `<g class="hd">${suelto("#33241d")}</g><g class="hg" opacity="0">${suelto("#c9c7c0")}</g>`, fin: SUELAS };
+const PERS = {
+  her1: { shirt: "#7c3f34", pants: "#4a4238", hair: cola("#3a281e"), stick: 26, sobre: `<path d="M-3 -71 L4 -71 L2 -54 L-1 -54Z" fill="#fffaf0"/>` }, her2: { shirt: "#3f5d52", pants: "#50453a", hair: cola("#5a3c28"), stick: 26, sobre: `<path d="M-3 -71 L4 -71 L2 -54 L-1 -54Z" fill="#fffaf0"/>` },
+  sob: { shirt: "#c08a3a", pants: "#4b5a6a", hair: pelo("#3a281e"), stick: 26 },
+  m1: { shirt: "#f0e6d0", pants: "#a8433a", skin: "#c98f66", hair: suelto("#211915"), sobre: falda("#a8433a", "#7d2d28"), stick: 26 }, m2: { shirt: "#f0e6d0", pants: "#3d6f73", skin: "#c98f66", hair: suelto("#211915"), sobre: falda("#3d6f73", "#28494c"), stick: 26 }, m3: { shirt: "#f0e6d0", pants: "#7a4f86", skin: "#c98f66", hair: suelto("#2b1d14"), sobre: falda("#7a4f86", "#55345f"), stick: 26 },
+  mozo: { shirt: "#dcd2ba", pants: "#5c5346", hair: pelo("#4a3020"), stick: 26 },
+  pil: { shirt: "#cbb27c", pants: "#8a6b48", skin: "#b9774f", hair: suelto("#1d1613"), stick: 0 }, ind1: { shirt: "#c4553a", pants: "#8a6b48", skin: "#b9774f", hair: suelto("#1d1613"), stick: 0 }, ind2: { shirt: "#d9a441", pants: "#6d5138", skin: "#b9774f", hair: suelto("#1d1613"), stick: 0 },
+  c0: { shirt: "#a8433a", pants: "#e6dcc4", skin: "#b9774f", hair: pelo("#1d1613"), hat: paja, stick: 16 }, c1: { shirt: "#3d6f73", pants: "#e6dcc4", skin: "#b9774f", hair: pelo("#1d1613"), hat: paja, stick: 16 }, c2: { shirt: "#7a4f86", pants: "#e6dcc4", skin: "#b9774f", hair: pelo("#1d1613"), hat: paja, stick: 16 },
+};
+const BULTO = `<path d="M-30 -76 Q-34 -46 -14 -44 L-12 -74 Q-20 -84 -30 -76Z" fill="#c9a66b"/><path d="M-30 -62 L-13 -60 L-13 -56 L-31 -58Z" fill="#8a5a32"/>`;
+const JEAN = { id: "je", shirt: "#3b5a86", pants: "#e6dcc4", skin: "#efc19c", stick: 26, hair: cola("#ddd8cc"), sobre: `<path d="M-3 -71 L5 -71 L4 -44 L-2 -44Z" fill="#f3ead6"/><path d="M-6 -72 Q1 -64 8 -72 L6 -58 L-3 -58Z" fill="#fffaf0"/>`, hat: `<path d="M0 -97 l9 -2 l0 2.4 l-9 2Z" fill="#a9a498"/>` };
+const U = (k, x, y, s = 1, fl, id) => `<g ${id ? `id="${id}"` : ""} transform="translate(${x} ${y})"><g transform="scale(${fl ? -s : s} ${s})"><use href="#p-${k}"/></g></g>`;
+const FILA = ["m1", "sob", "m2", "mozo", "m3", "her1", "her2"];                        // siete; Isabel es la octava
+const FX0 = 3130, PASO = 125, ISX = FX0 + PASO * 7;                                     // 4005
+
+function hiloRojo() { // de la mano de ella a la mano de él, colgado de árbol en árbol
+  const a = [[628, -48], [790, -150]]; for (let x = 1050; x < 6000; x += 262) a.push([x, Math.min(G(x), J) - 176 - (x % 3) * 8]); a.push([6092, J - 48]);
+  let d = `M${a[0]}`; for (let i = 1; i < a.length; i++) { const [x0, y0] = a[i - 1], [x1, y1] = a[i]; d += `Q${f1((x0 + x1) / 2)} ${f1(Math.max(y0, y1) + 26)} ${x1} ${f1(y1)}`; }
+  return `<path d="${d}" fill="none" stroke="#fffaf0" stroke-width="7" opacity=".55"/><path d="${d}" fill="none" stroke="#c22f25" stroke-width="3.6"/>`;
+}
+function build() {
+  let h = `<defs>` + Object.entries(PERS).map(([k, o]) => `<g id="p-${k}">${T3(gente({ id: "x" + k, ...o, sobre: (k[0] === "c" ? BULTO : "") + (o.sobre || "") }))}</g>`).join("") + `</defs>`;
+  h += `<rect x="-900" y="-1700" width="8400" height="3300" fill="url(#sky)"/>` + C(900, -420, 60, "#f7ecc6", 0.9);
+  [[120, -420, 1.1], [620, -560, 0.8], [1350, -330, 1.2], [1900, -120, 0.9], [2500, 60, 1], [3350, -160, 1.1], [4500, 40, 0.9], [5000, -20, 1.1], [5500, 80, 0.8], [5900, -120, 1.2], [6500, 40, 0.9]].forEach((n) => (h += nube(...n)));
+  // el Chimborazo y la cordillera, pálidos
+  h += P([[-900, 200], [-560, -240], [-330, -110], [40, -470], [130, -490], [240, -430], [560, -130], [820, -210], [1200, 160], [1700, 560], [1700, 900], [-900, 900]], "#aebfb4", 0, 6, 50) + P([[-90, -340], [40, -470], [130, -490], [240, -430], [350, -326], [290, -346], [240, -300], [170, -352], [110, -296], [40, -350], [-20, -306]], "#f6f2e6", 0, 5, 24);
+  h += P([[-900, 200], [-500, -40], [-100, -110], [300, -50], [760, -90], [1300, 330], [1800, 640], [1800, 900], [-900, 900]], "#9db0a0", 0, 6, 50);
+  // la selva de lejos, dos capas
+  { const p = [[1500, 900]]; for (let x = 1500; x <= 7400; x += 46) p.push([x, 372 + Math.sin(x * 0.011) * 26 - Math.abs(Math.sin(x * 0.047)) * 30 + (x < 2100 ? (2100 - x) * 0.18 : 0)]); p.push([7400, 900]); h += `<path d="${sm(p, true)}" fill="#bccbb2"/>`; }
+  for (let x = 1780; x < 7300; x += 88) h += rn() < 0.75 ? arbol(x + rn() * 40, 664, 210 + rn() * 130, 1) : palma(x, 664, 170 + rn() * 80, 1);
+  h += `<rect x="1700" y="560" width="5700" height="110" fill="#a9bc9b" opacity=".6"/>`;
+  // Riobamba
+  h += casa(-560, 0, 200, 130, "#efe6d2") + casa(-330, 0, 150, 108, "#ead9c0") + P([[-160, 0], [-160, -250], [-90, -250], [-90, 0]], "#f3ead6", 2, 1.4, 30) + P([[-170, -250], [-125, -320], [-80, -250]], "#b05a3a", 2, 1.5, 24) + `<path d="M-142 -190 v-24 q17 -20 34 0 v24Z" fill="#5b4632" stroke="${INK}" stroke-width="1.6"/><path d="M-133 -196 q8 -20 16 0Z" fill="#d6a93a" stroke="${INK}" stroke-width="1"/>`;
+  [-520, -450, -300, -250].forEach((x) => (h += `<rect x="${x}" y="-86" width="24" height="36" fill="#5b7480" stroke="${INK}" stroke-width="1.6"/>`));
+  h += casa(140, 0, 400, 252, "#f3ead6", 48) + `<rect x="134" y="-14" width="412" height="14" fill="#7d9aa8"/>`;
+  h += P([[470, 0], [470, -112], [524, -112], [524, 0]], "#6a4630", 2, 1, 24) + C(481, -54, 3, "#e0ad1f");
+  h += `<rect x="156" y="-190" width="40" height="66" fill="#5b7480" stroke="${INK}" stroke-width="2"/><path d="M176 -190V-124M156 -158H196" stroke="#f3ead6" stroke-width="2.4"/>`;
+  // la ventana con su retrato (lo real)
+  h += `<rect x="240" y="-226" width="140" height="192" fill="#5b4632" stroke="${INK}" stroke-width="2.4"/>`;
+  h += `<g id="foto1"><rect id="foto1-vacio" x="246" y="-220" width="128" height="180" fill="url(#hatch)"/><image id="foto1-img" x="246" y="-220" width="128" height="180" preserveAspectRatio="xMidYMid slice"/></g><g id="hojaI"><rect x="0" y="-226" width="70" height="192" fill="#3d6f73" stroke="${INK}" stroke-width="2"/>${[0, 1, 2, 3, 4, 5, 6].map((i) => `<path d="M8 ${-212 + i * 26}h54" stroke="#28494c" stroke-width="4"/>`).join("")}</g><g id="hojaD"><rect x="-70" y="-226" width="70" height="192" fill="#3d6f73" stroke="${INK}" stroke-width="2"/>${[0, 1, 2, 3, 4, 5, 6].map((i) => `<path d="M-62 ${-212 + i * 26}h54" stroke="#28494c" stroke-width="4"/>`).join("")}</g>`;
+  h += `<rect x="232" y="-34" width="156" height="17" fill="#fbf7ee" stroke="${INK}" stroke-width="1"/><text x="310" y="-22" text-anchor="middle" font-family="Lilita" font-size="8.6" fill="${INK}">Retrato: Archivos del Cher (Francia)</text>`;
+  // árboles de la cuesta y de la selva de cerca (detrás de la gente)
+  [[820, 90], [1000, 120], [1240, 150], [1420, 170]].forEach(([x, a]) => (h += arbol(x, G(x) + 6, a + 60)));
+  h += choza(1935, J, 1.05) + choza(2062, J, 0.82);
+  [[1790, 330], [2010, 380], [2098, 300]].forEach(([x, a]) => (h = h + arbol(x, J + 4, a)));
+  h += palma(2830, J, 250) + arbol(3075, J + 4, 360) + choza(2955, J, 1.5);
+  for (let x = 3160; x < 4640; x += 98) h += rn() < 0.78 ? arbol(x + rn() * 34, J + 4, 330 + rn() * 170) : palma(x + rn() * 30, J + 2, 230 + rn() * 90);
+  h += palma(6120, J, 280) + arbol(6700, J + 4, 380) + palma(6830, J, 260) + arbol(6950, J + 4, 420);
+  // Oyapock: la casa de él, abierta en corte, y el muelle
+  h += P([[6190, J], [6190, 470], [6560, 470], [6560, J]], "#d9c7a0", 2, 1.4, 34) + `<rect x="6202" y="482" width="346" height="${J - 482}" fill="#8d6f52"/><path d="M6202 530H6548M6202 580H6548M6202 620H6548" stroke="#745a42" stroke-width="2"/>` + P([[6166, 472], [6240, 388], [6510, 388], [6584, 472]], "#a98c52", 2, 3, 16) + Array.from({ length: 13 }, (_, i) => `<path d="M${6246 + i * 21} 392l${(i - 6) * 5} 74" stroke="#7d6334" stroke-width="2.4"/>`).join("");
+  h += `<rect x="6470" y="506" width="52" height="56" fill="#a9c6c9" stroke="${INK}" stroke-width="2.4"/><path d="M6496 506V562M6470 534H6522" stroke="${INK}" stroke-width="2"/>` + C(6232, 520, 30, "url(#glow)") + `<path d="M6232 482v26" stroke="${INK}" stroke-width="2"/><path d="M6224 508h16l3 18h-22Z" fill="#ffe08a" stroke="${INK}" stroke-width="1.6"/>` + `<rect x="6190" y="${J - 128}" width="14" height="128" fill="#8d6f52"/>`;
+  h += `<rect x="5985" y="${J - 5}" width="150" height="9" fill="#a08566" stroke="${INK}" stroke-width="1.6"/>` + [5996, 6030].map((x) => `<rect x="${x}" y="${J + 4}" width="8" height="74" fill="#6a4a30" stroke="${INK}" stroke-width="1.2"/>`).join("");
+  h += hiloRojo();
+  // la tierra en corte
+  const sp = []; for (let x = -900; x <= 7400; x += 20) sp.push([x, G(x)]); [R1[0], R1[1], R2[0], R2[1]].forEach((x) => sp.push([x, J])); sp.sort((a, b) => a[0] - b[0]);
+  const gp = `M` + sp.map((p) => `${p[0]} ${f1(p[1])}`).join("L") + `L7400 2600L-900 2600Z`;
+  h += `<clipPath id="gc"><path d="${gp}"/></clipPath><path d="${gp}" fill="#c4a167"/><g clip-path="url(#gc)">`;
+  const capa = (d, c, a) => { const p = []; for (let x = -900; x <= 7400; x += 90) p.push([x, (x < 700 ? 0 : x < 1750 ? J * ss((x - 700) / 1050) : J) + d + Math.sin(x * 0.006 + d) * a]); return `<path d="${sm([...p, [7400, 2600], [-900, 2600]], true)}" fill="${c}"/>`; };
+  h += capa(150, "#b58f56", 16) + capa(330, "#a17e4b", 24) + capa(560, "#8d6e44", 26) + `<rect x="-900" y="-10" width="8300" height="2600" fill="url(#dots)"/>`;
+  const orilla = sp.filter(([x]) => !(x > R1[0] && x < R1[1]) && !(x > R2[0] && x < R2[1])).reduce((a, p) => { const l = a[a.length - 1]; if (l && p[0] - l[l.length - 1][0] < 30) l.push(p); else a.push([p]); return a; }, []);
+  h += `<path d="M${sp.map((p) => `${p[0]} ${f1(p[1] + 12)}`).join("L")}" fill="none" stroke="#6e5236" stroke-width="30"/>`;
+  h += orilla.map((o) => `<path d="M${o.map((p) => `${p[0]} ${f1(p[1] + 12)}`).join("L")}" fill="none" stroke="#6e5236" stroke-width="2"/><path d="M${o.map((p) => `${p[0]} ${f1(p[1] + 2)}`).join("L")}" fill="none" stroke="#6f8a4c" stroke-width="10"/>`).join("");
+  for (let i = 0; i < 95; i++) { const x = -800 + rn() * 8000, d = 70 + rn() * 620, r = 7 + rn() * 15; h += `<path d="${rough([[x - r, G(x) + d], [x - r * 0.3, G(x) + d - r * 0.7], [x + r * 0.8, G(x) + d - r * 0.4], [x + r, G(x) + d + r * 0.4], [x - r * 0.2, G(x) + d + r * 0.6]], true, 1.5, 12)}" fill="${pick(["#9b8f78", "#8a7f6b", "#b0a288"])}" stroke="${INK}" stroke-width="1.2"/>`; }
+  [[-260, 130], [230, 150], [430, 270], [1880, 860], [2950, 830], [6330, 830], [6480, 960]].forEach(([x, y], i) => (h += olla(x, y, 0.9 + (i % 3) * 0.25)));
+  for (let x = 3200; x < 4660; x += 130) { const a = x + rn() * 60, l = 60 + rn() * 90; h += `<path d="M${f1(a)} ${J}q${f1(-14 + rn() * 28)} ${f1(l * 0.5)} ${f1(-24 + rn() * 48)} ${f1(l)}M${f1(a)} ${J + 14}q22 ${f1(l * 0.3)} ${f1(38 + rn() * 22)} ${f1(l * 0.6)}" stroke="#6a4a30" stroke-width="5" fill="none" stroke-linecap="round"/>`; }
+  h += `</g><path d="M${sp.map((p) => `${p[0]} ${f1(p[1])}`).join("L")}" fill="none" stroke="${INK}" stroke-width="2.4"/>`;
+  // los ríos
+  const agua = ([a, b]) => { let d = `M${a} ${AG}`; for (let x = a; x <= b; x += 20) d += `L${x} ${f1(Math.max(AG, G(x)))}`; return d + `L${b} ${AG}Z`; };
+  h += [R1, R2].map((r) => `<path d="${agua(r)}" fill="url(#wat)"/><path d="M${r[0] + 4} ${AG}H${r[1] - 4}" stroke="#e3eeea" stroke-width="3"/>`).join("");
+  h += pez(2300, 722, 0.6, "#d98a5a") + pez(2600, 730, -0.7, "#8fa3a8") + pez(4900, 760, 0.8, "#c9705a") + pez(5250, 790, -1, "#8fa3a8") + pez(5700, 770, 0.8, "#d9a441");
+  // pasto alto y matas (bajitas, detrás de la gente)
+  for (let x = 1770; x < 7000; x += 74) if (!(x > 2090 && x < 2830) && !(x > 4670 && x < 6190) && !(x > 6170 && x < 6580)) h += mata(x + rn() * 40, J + 3, 0.7 + rn() * 0.5);
+  // --- gente que se mueve ---
+  h += `<g id="isaR">${titereG(ISA_R)}</g>`;
+  h += `<g id="carg">${Array.from({ length: 31 }, (_, i) => U("c" + (i % 3), 0, 0, 0.74, false, "cg" + i)).join("")}<g id="silla"><path d="M-26 -58 L-26 -112 L-20 -112 L-20 -76 L22 -76 L22 -58Z" fill="#8a5a32" stroke="${INK}" stroke-width="1.6"/><path d="M-60 -60H60" stroke="#6a4630" stroke-width="5"/><g transform="translate(0 -46) scale(.7)">${T3(gente({ ...ISA_R, id: "ir2", stick: 0 }))}</g></g></g>`;
+  h += `<g id="grp1">${FILA.map((k, i) => U(k, 1850 + i * 34, J, 0.74)).join("")}</g>`;
+  h += `<g id="can1">${U("her1", -118, 2, 0.66)}${U("m1", -84, 2, 0.66)}${U("sob", -50, 6, 0.54)}${U("m2", -18, 2, 0.66)}${U("mozo", 14, 2, 0.66)}${U("m3", 46, 2, 0.66)}${U("her2", 78, 2, 0.66)}<g transform="translate(-152 2) scale(.66)">${T3(gente({ ...ISA_R, id: "ir3", stick: 0 }))}</g><g id="pil">${U("pil", 0, 0, 0.7)}<path d="M14 -34 L34 34" stroke="#6a4630" stroke-width="4"/></g>${canoa(210)}</g>`;
+  h += `<g id="somb"><g transform="translate(0 104) scale(1.1)">${tricornio}</g></g><g id="burb" opacity="0">${[0, 1, 2, 3, 4].map((i) => `<circle id="bu${i}" r="${3 + (i % 3) * 1.6}" fill="#eef5f2" stroke="#5b7480" stroke-width="1"/>`).join("")}</g>`;
+  h += `<path d="${agua(R1)}" fill="#6f969e" opacity=".42"/>`;
+  h += `<g id="grp2">${FILA.map((k, i) => U(k, 2856 + i * 33 + (i > 2 ? 26 : 0), J, k === "sob" ? 0.66 : 0.84, i > 3, "g2" + i)).join("")}<g id="isa2" transform="translate(2958 ${J + 2}) scale(.88)">${T3(gente({ ...ISA_R, id: "ir4", stick: 26 }))}</g></g>`;
+  h += `<g id="grp3">${FILA.map((k, i) => U(k, 0, 0, k === "sob" ? 0.76 : 1, false, "g3" + i)).join("")}</g>`;
+  h += `<g id="sol0"><path d="M-9 0 h18 q4 3 0 5 h-18 q-4 -3 0 -5Z" fill="#6b4226" stroke="${INK}" stroke-width="1"/></g><g id="sol1"><path d="M-9 0 h18 q4 3 0 5 h-18 q-4 -3 0 -5Z" fill="#6b4226" stroke="${INK}" stroke-width="1"/></g>`;
+  h += `<g id="isaS">${titereG(ISA_S)}</g>`;
+  h += `<g id="can2">${U("ind1", -34, 2, 0.95, true)}${U("ind2", 34, 2, 0.95, true)}${canoa(110)}</g>`;
+  h += `<g id="barco">${galeota()}</g>`;
+  h += `<path d="${agua(R2)}" fill="#6f969e" opacity=".4"/>`;
+  // la cama, él y ella al final
+  h += `<g id="cama0"><rect x="6300" y="${J - 34}" width="176" height="12" fill="#6a4630" stroke="${INK}" stroke-width="1.6"/><path d="M6304 ${J - 34}v34M6470 ${J - 74}v74" stroke="#6a4630" stroke-width="9"/><rect x="6308" y="${J - 46}" width="156" height="13" fill="#f3ead6" stroke="${INK}" stroke-width="1.4"/><path d="M6418 ${J - 46}q4 -17 24 -15 q24 -2 22 15Z" fill="#fffaf0" stroke="${INK}" stroke-width="1.4"/></g>`;
+  h += `<g id="jean">${titereG(JEAN)}</g>`;
+  h += `<g id="cobija" opacity="0"><path d="M6306 ${J - 40}Q6316 ${J - 74} 6350 ${J - 72}Q6390 ${J - 78} 6402 ${J - 66}L6404 ${J - 38}Q6350 ${J - 30} 6306 ${J - 34}Z" fill="#a8433a" stroke="${INK}" stroke-width="1.8"/><path d="M6326 ${J - 68}l-6 32M6350 ${J - 72}l-3 38M6376 ${J - 74}l0 40" stroke="#e0ad1f" stroke-width="4"/><path d="M6427 ${J - 66} q10 -12 22 -4 q3 8 -5 10 q-12 2 -17 -6Z" fill="#8fb4c4" stroke="${INK}" stroke-width="1.4"/></g>`;
+  h += `<g id="isaF" opacity="0">${titereG({ ...ISA_S, id: "if", hair: suelto("#c9c7c0") })}</g>`;
+  h += calen("k0", 60, -330, 1.5, "AÑO") + calen("k1", 2960, 372, 1.25, "DÍAS") + calen("k2", 3860, 430, 1, "DÍAS") + calen("k3", 0, 0, 1.15, "DÍAS SOLA") + calen("k4", 6000, 420, 0.9, "AÑOS") ;
+  h += nota("c0", 640, -128, 634, -52, "¿quién?", 17) + nota("c1", 1700, 372, 1935, 524, "un pueblo vacío", 46) + nota("c2", 5500, 420, 5640, 600, "30 remos", 46);
+  return h;
+}
+const titereG = (o) => T3(gente(o));
+const canoa = (L) => P([[-L, -20], [-L + 30, -14], [L - 30, -14], [L, -20], [L - 34, 16], [-L + 34, 16]], "#8a5a32", 2, 1.4, 26) + `<path d="M${-L + 30} -6H${L - 30}M${-L + 40} 4H${L - 40}" stroke="#5e3b20" stroke-width="2" opacity=".6"/>`;
+function galeota() { // treinta remos: 15 de cada lado
+  let h = `<path d="M-30 -60V-330" stroke="#6a4630" stroke-width="9"/>` + P([[-24, -318], [96, -286], [110, -110], [-24, -90]], "#f3ead6", 2, 2, 30) + `<path d="M36 -238 l10 14 l10 -20 l10 20 l10 -14 l-4 34 h-32Z" fill="#e0ad1f" stroke="${INK}" stroke-width="2"/>` + P([[-30, -330], [-86, -318], [-30, -302]], "#3b5a86", 1.6, 1, 16);
+  h += `<g id="rem2">${Array.from({ length: 15 }, (_, i) => `<path d="M${-168 + i * 24} -44 l-16 62" stroke="#a98c6a" stroke-width="3.4"/>`).join("")}</g>`;
+  h += P([[-225, -76], [-190, -58], [180, -58], [236, -96], [204, 14], [-186, 14]], "#7a4a30", 2.2, 1.6, 30) + `<path d="M-206 -40H212M-198 -16H206" stroke="#e0ad1f" stroke-width="4"/>` + P([[128, -58], [128, -100], [226, -106], [222, -80], [180, -58]], "#9a6440", 1.8, 1.2, 20) + `<rect x="146" y="-92" width="18" height="18" fill="#5b7480" stroke="${INK}" stroke-width="1.4"/><rect x="178" y="-94" width="18" height="18" fill="#5b7480" stroke="${INK}" stroke-width="1.4"/>`;
+  return h + `<g id="rem1">${Array.from({ length: 15 }, (_, i) => `<path d="M${-176 + i * 24} -30 l-22 76" stroke="#e2c88a" stroke-width="4.4"/><path d="M${-196 + i * 24} 36 l-5 18" stroke="#c9a66b" stroke-width="8"/>`).join("")}</g>`;
+}
+
+// ================= 2. LOS MOMENTOS (atados a palabras) =================
+const M = {};
+function momentos() {
+  M.zap = W("zapatos"); M.deja = W("deja"); M.cruzar = W("cruzar"); M.selva = W("selva"); M.van = W("van"); M.ahoga = W("ahoga"); M.som = W("sombrero"); M.dias = W("veinticinco"); M.nadie = W("nadie");
+  M.ocho = W("ocho", 1); M.mueren = W("mueren"); M.siete = W("siete"); M.lev = W("levanta"); M.corta = W("corta"); M.suelas = W("suelas"); M.amarra = W("amarra"); M.camina = W("camina");
+  M.sola = W("sola"); M.dosi = W("indigenas"); M.pelo = W("pelo"); M.quien = W("quien"); M.esposo = W("esposo"); M.veinte = W("veinte"); M.barco = W("barco"); M.el = W("dijo"); M.enf = W("enfermo"); M.ve = W("ve");
+  M.notas = [[S[2] + 0.2, S[3] - 0.5], [S[3] + 0.6, S[4] - 0.5], [M.barco - 0.3, M.el - 0.1]];
+}
+const paso = (t, v = 9) => -Math.abs(Math.sin(t * v)) * 4;
+// dónde está Isabel en la selva: [x, giro, caminando]
+function isaSel(t) {
+  if (t < S[1] + 0.6) return [4585 + 55 * eOut(pr(t, 0, 2.6)), 0, t < 2.4 ? 1 : 0];
+  if (t < S[8] - 0.3) { const x = ISX - 260 * (1 - eIO(pr(t, S[6] - 0.9, M.ocho))); return [x, -88 * eIO(pr(t, M.siete + 0.25, S[7] + 0.5)), t < M.ocho && t > S[6] - 1 ? 1 : 0]; }
+  const up = eBack(pr(t, M.lev - 0.1, M.lev + 0.55)), k = eIO(pr(t, M.camina - 0.2, M.dosi + 0.2)); return [lerp(ISX, 4640, pr(t, M.camina, M.dosi) * 0.75 + k * 0.25), -88 * (1 - up), k > 0 && k < 1 ? 1 : 0];
+}
+const canX = (t) => 2330 + 26 * (t - S[4]);
+// ================= 3. LAS PARADAS: una por frase =================
+const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp(Math.log(A[2]), Math.log(B[2]), k))];
+const CAMS = [
+  (t) => { const x = isaSel(t)[0]; return L3([x + 8, J - 62, 205], [x + 6, J - 62, 160], eIO(pr(t, M.zap - 0.55, M.zap + 0.35))); },        // su cara al salir → los zapatos
+  (t) => L3(L3([312, -122, 330], [520, -165, 760], eIO(pr(t, M.deja - 0.2, M.deja + 1.2))), [900, 90, 1250], eIO(pr(t, M.cruzar - 0.7, M.cruzar + 0.7))), // la ventana con su retrato → ella → la cuesta
+  (t) => [628, -84, 205],                                                                                     // su cara, el hilo en la mano
+  (t) => [1560, 420, 1080],                                                                                   // los 31 en la cuesta
+  (t) => L3([canX(t) + 20, J - 110, 520], [canX(t) + 170, J - 62, 330], eIO(pr(t, M.ahoga - 0.9, M.ahoga))),  // la canoa → el piloto y el sombrero
+  (t) => [2960, J - 130, 560],                                                                                // el rancho y los días
+  (t) => [3590, J - 190, 1080],                                                                               // ocho en fila
+  (t) => [ISX - 110, J - 40, 330],                                                                            // tirada junto a sus hermanos
+  (t) => { const a = [ISX + 6, J - 82, 205], b = [ISX - 58, J - 40, 250]; const c = L3(L3([ISX - 20, J - 60, 300], a, eIO(pr(t, M.lev - 0.2, M.lev + 0.5))), b, eIO(pr(t, M.corta - 0.3, M.corta + 0.4))); return L3(c, [isaSel(t)[0] + 20, J - 80, 420], eIO(pr(t, M.camina - 0.5, M.camina + 0.5))); }, // se levanta → las suelas → camina
+  (t) => { const x = isaSel(t)[0]; return L3([x + 50, J - 110, 470], [x + 12, J - 82, 205], eIO(pr(t, M.pelo - 1.1, M.pelo - 0.1))); },        // ocho días → el pelo gris
+  (t) => L3(L3([4700, J - 230, 700], [6086, J - 82, 215], eIO(pr(t, S[10] - 0.1, M.esposo + 0.1))), [6060, J - 105, 400], eIO(pr(t, M.esposo + 0.7, M.veinte + 0.2))), // siguiendo el hilo → él
+  (t) => L3([5800, J - 130, 760], [6372, J - 66, 330], eIO(pr(t, M.el - 0.5, M.el + 0.6))),                    // el barco del rey → la cama
+  (t) => L3([6345, J - 72, 330], [6322, J - 72, 270], eIO(pr(t, S[12] + 0.4, M.ve + 0.3))),                   // ella llega
+];
+const ANTES = 0.75, DESPUES = 0.5;   // sale antes de la frase y llega con ella
+function camara(t) {
+  let i = 0; for (let j = 0; j < S.length; j++) if (t >= S[j] - ANTES) i = j;
+  const nx = i + 1 < S.length ? S[i + 1] : FIN; const cur = CAMS[i](t); cur[2] *= 1 - 0.05 * pr(t, S[i], nx);
+  if (i === 0) return cur;
+  const k = eIO(pr(t, S[i] - ANTES, S[i] + DESPUES)); if (k >= 1) return cur;
+  const pv = CAMS[i - 1](t); pv[2] *= 1 - 0.05 * pr(t, S[i - 1], S[i]); return L3(pv, cur, k);
+}
+
+// ================= subtítulos: hasta 3 palabras, la que suena en amarillo (no tocar) =================
+// cortan en la puntuación; sin «...» ni «:» ni coma o punto final
+const GRUPOS = [];
+T.lineas.forEach((l, li) => { let cur = []; l.palabras.forEach((w, wi) => { cur.push(w); if (cur.length === 3 || /[.,:;!?…]$/.test(w.p) || wi === l.palabras.length - 1) { GRUPOS.push({ ws: cur, li }); cur = []; } }); });
+GRUPOS.forEach((g) => (g.a = Math.max(0, g.ws[0].a)));
+GRUPOS.forEach((g, i) => { const nx = GRUPOS[i + 1]; g.b = nx && nx.li === g.li ? nx.a : T.lineas[g.li].fin + 0.2; });
+const limpia = (p) => p.replace(/\.\.\.|…|:/g, "").replace(/[*,.;]+$/g, "");
+let grupoActual = null, spans = [];
+// ================= apertura (no tocar): la placa de la serie «Latinoamérica increíble #N», igual en todos los episodios,
+// o el texto del gancho «desenlace primero» (3 a 7 palabras). Van en el tercio superior, se ven desde el cuadro 0 y no paran la cámara.
+const APE = (() => {
+  const g = $("apertura"), { serie, episodio, texto_gancho } = APERTURA, esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  if (serie && episodio) {
+    const [a, ...b] = serie.toUpperCase().split(" ");
+    g.innerHTML = `<g transform="rotate(-2 540 380)"><rect x="150" y="262" width="780" height="236" rx="30" fill="#1f1622" opacity=".25" transform="translate(8 12)"/><rect x="150" y="262" width="780" height="236" rx="30" fill="#ffd23f" stroke="#fff8ea" stroke-width="10"/><text x="540" y="368" text-anchor="middle" font-family="Bagel" font-size="84" fill="#1f1622" textLength="700" lengthAdjust="spacingAndGlyphs">${esc(a)}</text><text x="540" y="462" text-anchor="middle" font-family="Bagel" font-size="84" fill="#1f1622">${esc(b.join(" "))}</text></g><g transform="rotate(3 540 560)"><rect x="430" y="490" width="220" height="130" rx="26" fill="#1f1622" stroke="#fff8ea" stroke-width="10"/><text x="540" y="588" text-anchor="middle" font-family="Bagel" font-size="92" fill="#fff8ea">#${esc(episodio)}</text></g>`;
+    return { g, fin: 1.8 };
+  }
+  if (!texto_gancho) return null;
+  const ps = texto_gancho.trim().split(/\s+/), lineas = [""];
+  ps.forEach((p) => { const l = lineas.length - 1; if (lineas[l] && (lineas[l] + " " + p).length > 15) lineas.push(p); else lineas[l] = (lineas[l] + " " + p).trim(); });
+  const fs = Math.min(112, 1500 / Math.max(...lineas.map((l) => l.length)), 380 / lineas.length), y0 = 400 - ((lineas.length - 1) * fs * 1.12) / 2 + fs * 0.35;
+  g.innerHTML = lineas.map((l, i) => `<text x="540" y="${f1(y0 + i * fs * 1.12)}" text-anchor="middle" font-family="Lilita" font-size="${f1(fs)}" fill="#fffaf0" stroke="#1f1622" stroke-width="${f1(fs * 0.19)}" stroke-linejoin="round" paint-order="stroke">${esc(l)}</text>`).join("");
+  return { g, fin: 3 };
+})();
+function apertura(t) { if (!APE) return; const k = pr(t, APE.fin - 0.35, APE.fin); APE.g.setAttribute("opacity", f1((1 - k) * 100) / 100); APE.g.setAttribute("transform", `translate(0 ${f1(-160 * eIO(k))})`); }
+function subs(t) {
+  apertura(t);
+  const SUB = $("sub"); const gr = GRUPOS.find((x) => t >= x.a && t < x.b) || null;
+  if (gr !== grupoActual) { grupoActual = gr; SUB.textContent = ""; spans = []; SUB.removeAttribute("transform"); if (gr) gr.ws.forEach((w, i) => { const s = document.createElementNS("http://www.w3.org/2000/svg", "tspan"); s.textContent = (i ? " " : "") + limpia(w.p); SUB.appendChild(s); spans.push(s); }); }
+  const SG = $("subg"); SG.setAttribute("opacity", gr ? 1 : 0); if (!gr) return;
+  const an = SUB.getComputedTextLength(), fit = Math.min(1, 900 / Math.max(1, an)), pop = eBack(pr(t, gr.a, gr.a + 0.16)), sc = fit * (0.86 + 0.14 * pop);
+  SG.setAttribute("transform", `translate(540 1574) rotate(-1) scale(${sc.toFixed(3)}) translate(-540 -1574)`);
+  const x0 = 540 - an / 2 - 36, x1 = 540 + an / 2 + 36, d = `M${f1(x0)} 1512L${f1(x0 + an * 0.4)} 1507L${f1(x1)} 1513L${f1(x1 - 5)} 1570L${f1(x1 + 3)} 1638L${f1(x0 + an * 0.6)} 1642L${f1(x0 - 3)} 1636L${f1(x0 + 5)} 1580Z`;
+  $("subc").setAttribute("d", d); $("subs2").setAttribute("d", d); $("subs2").setAttribute("transform", "translate(7 10)");
+  let k = -1; gr.ws.forEach((w, i) => { if (t >= w.a && t < (w.f ?? w.a + 0.3) + 0.06) k = i; }); const R = $("subr");
+  if (k < 0) R.setAttribute("opacity", 0); else { let x = 540 - an / 2; for (let i = 0; i < k; i++) x += spans[i].getComputedTextLength(); const e = k ? 18 : 0; R.setAttribute("x", f1(x + e - 8)); R.setAttribute("width", f1(spans[k].getComputedTextLength() - e + 16)); R.setAttribute("opacity", 1); }
+}
+
+// ================= 4. LO QUE SE MUEVE: pintar un fotograma =================
+const tr = (el, x, y, r = 0, s = 1, sy) => el.setAttribute("transform", `translate(${f1(x)} ${f1(y)}) rotate(${f1(r)}) scale(${s} ${sy ?? s})`);
+const op = (el, v) => el.setAttribute("opacity", f1(cl(v) * 100) / 100);
+let E = {};
+const num = (id, v) => { const n = $(id + "-n"); if (n.textContent !== String(v)) n.textContent = v; };
+const POR = Array.from({ length: 31 }, (_, i) => 1790 - i * 31 + (i % 2) * 8);
+function pintar(t) {
+  const [cx, cy, vw] = window.CAMFIJA || camara(t); const s = 1080 / vw;
+  E.cam.setAttribute("transform", `translate(${f1(540 - cx * s)} ${f1(960 - cy * s)}) scale(${s.toFixed(4)})`);
+  // la ventana del retrato se abre
+  const ab = eIO(pr(t, S[1] - 0.2, S[1] + 0.7)); E.hojaI.setAttribute("transform", `translate(240 0) scale(${f1((1 - ab * 1.55) * 100) / 100} 1)`); E.hojaD.setAttribute("transform", `translate(380 0) scale(${f1((1 - ab * 1.55) * 100) / 100} 1)`); ponerFoto("foto1", "isabel");
+  tr(E.isaR, 604, 1 + Math.sin(t * 2) * 0.8, Math.sin(t * 1.6) * 1.2); op(E.isaR, t < S[3] - 0.2 ? 1 : 1 - pr(t, S[3] - 0.2, S[3] + 0.1));
+  // los 31 cargadores bajan… y se van
+  const vis = t > S[2] && t < S[4] + 1, baja = 75 * (1 - eOut(pr(t, S[3] - 0.7, M.selva + 0.2))), sube = pr(t, M.van - 0.55, M.van + 1.6) ** 1.4 * 1500; op(E.carg, vis ? 1 : 0); op(E.grp1, t > S[2] && t < S[4] + 1 ? 1 : 0);
+  if (vis) { E.cg.forEach((g, i) => { const x = POR[i] - baja - sube * (0.85 + (i % 5) * 0.07), y = x < 700 ? 0 : G(x); tr(g, x, y + (baja > 2 || sube > 0 ? paso(t + i * 0.37, 11) : 0), 0, 1); g.firstElementChild.setAttribute("transform", `scale(${sube > 0 ? -0.74 : 0.74} .74)`); }); const xs = 1752 - baja; const suelta = eIO(pr(t, M.van - 0.6, M.van - 0.2)); tr(E.silla, xs, G(xs) + (baja > 2 ? paso(t, 11) : 0) + suelta * 22, 0, 0.9); }
+  // la canoa, el sombrero y el piloto
+  const x4 = canX(Math.max(t, S[4] - 1)), y4 = AG - 4 + Math.sin(t * 2.4) * 2; tr(E.can1, x4, y4, Math.sin(t * 2) * 1.2 + 4 * Math.sin(pr(t, M.ahoga - 0.2, M.ahoga + 0.9) * Math.PI)); op(E.can1, t > S[3] && t < S[5] + 0.7 ? 1 : 0);
+  const inc = eIO(pr(t, M.ahoga - 1.2, M.ahoga - 0.3)), cae = eIO(pr(t, M.ahoga - 0.25, M.ahoga + 0.9)); tr(E.pil, 152 + inc * 14 + cae * 62, 0 + cae * 78 - Math.sin(cae * Math.PI) * 26, inc * 26 + cae * 92); op(E.pil, 1 - pr(t, M.ahoga + 0.7, M.ahoga + 1.3));
+  tr(E.somb, canX(S[4]) + 292 + (t - S[4]) * 16, AG - 2 + Math.sin(t * 2.6) * 2.4, Math.sin(t * 2) * 7); op(E.somb, t > S[3] && t < S[5] + 0.7 ? 1 : 0);
+  op(E.burb, pr(t, M.ahoga + 0.5, M.ahoga + 0.8) * (1 - pr(t, S[5], S[5] + 0.4))); E.bu.forEach((b, i) => { const u = (t * 0.9 + i * 0.23) % 1; b.setAttribute("cx", f1(canX(M.ahoga) + 232 + i * 7 + Math.sin(t * 4 + i) * 3)); b.setAttribute("cy", f1(AG + 66 - u * 62)); });
+  // el rancho: veinticinco días mirando el río
+  op(E.grp2, t > S[4] ? 1 - pr(t, S[6] - 0.7, S[6] - 0.35) : 0); E.g2.forEach((g, i) => { const bx = 2856 + i * 33 + (i > 2 ? 26 : 0); tr(g, bx, J + Math.sin(t * 1.8 + i) * 1, Math.sin(t * 1.3 + i * 0.8) * 1.6 + 7 * pr(t, M.nadie, M.nadie + 0.5)); });
+  op(E.k1, pr(t, S[5] - 0.2, S[5] + 0.2) * (1 - pr(t, S[6], S[6] + 0.4))); num("k1", Math.max(1, Math.round(25 * pr(t, S[5], M.dias + 0.55))));
+  // ocho en fila; caen siete
+  op(E.grp3, t < S[10] ? pr(t, S[6] - 0.7, S[6] - 0.35) : 0); E.g3.forEach((g, i) => { const x = FX0 + PASO * i, k = eIO(pr(t, S[6] - 0.9, M.ocho)), c = eIO(pr(t, M.mueren - 0.35 + i * 0.09, M.mueren + 0.25 + i * 0.09)); tr(g, x - 260 * (1 - k), J + (k < 1 ? paso(t + i * 0.4, 9) : 0) - c * 11, -88 * c + (k < 1 ? Math.sin(t * 9 + i) * 3 : 0)); });
+  // Isabel en la selva
+  const [ix, ig, an] = isaSel(t), hook = t < S[1] + 0.6; op(E.isaS, hook ? 1 : t < S[10] + 0.9 ? pr(t, S[6] - 0.7, S[6] - 0.35) : 0);
+  const re = t > S[7] - 0.2 && t < M.lev - 0.2 ? Math.sin(t * 2.6) * 0.8 : 0; tr(E.isaS, ix, J + (an ? paso(t, 8) : 0) - 11 * Math.min(1, -ig / 88), ig + (an ? Math.sin(t * 8) * 3 : 0) + re);
+  const gris = hook ? 1 : eIO(pr(t, M.sola, M.pelo + 0.1)); if (t < S[9] - 0.3 && !hook) E.hg.forEach((e) => op(e, 0)); else E.hg.forEach((e) => op(e, gris)); E.hd.forEach((e) => op(e, 1 - (hook ? 1 : t < S[9] - 0.3 ? 0 : gris)));
+  const puesta = hook || t > M.amarra - 0.1; E.su.forEach((e) => op(e, puesta ? 1 : 0));
+  [E.sol0, E.sol1].forEach((e, i) => { const a = M.corta + 0.05 + i * 0.12, k = eIO(pr(t, a, M.suelas + 0.45 + i * 0.12)); tr(e, lerp(ISX - 128 + i * 8, ISX - 8 + i * 17, k), lerp(J - 10 - i * 12, J, k) - Math.sin(k * Math.PI) * 42, lerp(90, 0, k) + k * 0, 0.86); op(e, t > a && !(t > M.amarra - 0.05) && !hook ? 1 : 0); });
+  op(E.k2, pr(t, S[7] - 0.1, S[7] + 0.3) * (1 - pr(t, S[8] - 0.5, S[8] - 0.2))); num("k2", t < S[7] + 1.3 ? 1 : 2);
+  E.k3.setAttribute("transform", `translate(${f1(ix + 60)} ${J - 330})`); op(E.k3, pr(t, S[9] - 0.3, S[9] + 0.1) * (1 - pr(t, M.pelo - 0.9, M.pelo - 0.5))); num("k3", Math.max(1, Math.round(8 * pr(t, S[9] - 0.1, M.sola + 0.35))));
+  tr(E.can2, lerp(4960, 4810, eOut(pr(t, M.dosi - 1.6, M.dosi + 0.2))), AG - 2 + Math.sin(t * 2.2) * 2, Math.sin(t * 1.8)); op(E.can2, t > S[8] && t < S[11] ? 1 : 0);
+  // él: espera, tiene barco… y se acuesta
+  const ka = eIO(pr(t, M.barco + 0.5, M.el + 0.1)), kc = eIO(pr(t, M.el - 0.15, M.el + 0.55)); tr(E.jean, lerp(6070, 6322, ka), J - kc * 54 + (ka > 0 && ka < 1 ? paso(t, 11) : 0), kc * 88 + Math.sin(t * 1.7) * 1.2 * (1 - kc)); E.jean.firstElementChild && E.jean.setAttribute("transform", E.jean.getAttribute("transform") + (ka > 0.02 && kc < 0.02 ? "" : " scale(-1 1)")); op(E.cobija, pr(t, M.el + 0.4, M.el + 0.6));
+  op(E.barco, 1); tr(E.barco, 5770, AG - 8 + Math.sin(t * 1.6) * 3, Math.sin(t * 1.3) * 0.8); E.rem1.setAttribute("transform", `translate(${f1(Math.sin(t * 3) * 9)} ${f1(Math.cos(t * 3) * 5)})`); E.rem2.setAttribute("transform", `translate(${f1(Math.sin(t * 3 + 0.6) * 9)} ${f1(Math.cos(t * 3 + 0.6) * 5)})`);
+  op(E.k4, pr(t, M.esposo + 0.6, M.esposo + 1) * (1 - pr(t, S[11] - 0.4, S[11]))); num("k4", Math.max(1, Math.round(20 * pr(t, M.esposo + 0.8, M.veinte + 0.5))));
+  const kf = eOut(pr(t, S[12] - 0.3, S[12] + 0.9)); op(E.isaF, t > S[12] - 0.4 ? 1 : 0); tr(E.isaF, lerp(6150, 6278, kf), J + (kf < 1 ? paso(t, 10) : 0), kf < 1 ? Math.sin(t * 9) * 3 : Math.sin(t * 2) * 1.2);
+  op(E.k0, pr(t, S[1] - 0.2, S[1] + 0.2)); num("k0", Math.round(lerp(1700, 1769, eOut(pr(t, S[1], M.deja - 1.2)))));
+  // la noche de la selva
+  op(E.noche, 0.34 * eIO(pr(t, M.siete, S[7] + 0.6)) * (1 - eIO(pr(t, M.lev - 0.1, M.lev + 0.7))));
+  E.notas.forEach((c, i) => { const [a, b] = M.notas[i]; op(c, pr(t, a, a + 0.35) * (1 - pr(t, b - 0.3, b))); });
+  subs(t);
+}
+
+// ================= grano de papel (con semilla: igual en todos los trabajadores) =================
+{ const c = document.createElement("canvas"); c.width = c.height = 220; const g = c.getContext("2d"), im = g.createImageData(220, 220); let z = 7; const r = () => (z = (z * 16807) % 2147483647) / 2147483647; for (let i = 0; i < im.data.length; i += 4) { im.data[i] = 90; im.data[i + 1] = 62; im.data[i + 2] = 34; im.data[i + 3] = r() < 0.55 ? r() * 30 : 0; } g.putImageData(im, 0, 0); $("grano").style.backgroundImage = `url(${c.toDataURL()})`; }
+
+// ================= reloj de Hyperframes (no tocar) =================
+// Pinta SIEMPRE, aunque falte cargar una foto o un clip (si no, salen cuadros vacíos: el «destello celeste» del 25/11/2026).
+$("world").innerHTML = build();
+momentos();
+["cam", "noche", "hojaI", "hojaD", "isaR", "carg", "silla", "grp1", "can1", "pil", "somb", "burb", "grp2", "grp3", "isaS", "sol0", "sol1", "can2", "barco", "rem1", "rem2", "jean", "cobija", "isaF", "k0", "k1", "k2", "k3", "k4"].forEach((k) => (E[k] = $(k)));
+E.cg = Array.from({ length: 31 }, (_, i) => $("cg" + i)); E.g2 = FILA.map((_, i) => $("g2" + i)); E.g3 = FILA.map((_, i) => $("g3" + i)); E.bu = [0, 1, 2, 3, 4].map((i) => $("bu" + i)); E.notas = M.notas.map((_, i) => $("c" + i));
+["hd", "hg", "su"].forEach((k) => (E[k] = [...E.isaS.querySelectorAll("." + k)]));
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true }); const rel = { t: 0 }; window.__ultimoT = 0;
+tl.to(rel, { t: T.dura, duration: T.dura, ease: "none", onUpdate: () => { window.__ultimoT = rel.t; pintar(rel.t); } }, 0);
+window.__timelines["main"] = tl; window.__hfTimelinesBuilding = true; window.pintar = pintar; window.M = M;
+pintar(0);
+const cargar = (im) => new Promise((r) => (im.complete ? r() : ((im.onload = r), (im.onerror = r))));
+Promise.all([...Object.values(IMG), ...Object.values(CUADROS).flat()].map(cargar))
+  .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel", "60px Caveat", "112px Lilita"].map((f) => document.fonts.load(f))))
+  .then(() => { window.__listo = true; grupoActual = null; pintar(window.__ultimoT || 0); window.__hfTimelinesBuilding = false; window.dispatchEvent(new Event("hf-timelines-built")); });
+    </script>
+  </body>
+</html>
