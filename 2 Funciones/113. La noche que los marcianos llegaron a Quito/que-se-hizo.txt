@@ -1,0 +1,94 @@
+QUÉ SE HIZO · 113. La noche que los marcianos llegaron a Quito
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 113
+Título: La noche que los marcianos llegaron a Quito
+Nombre en el panel: 113. La noche que los marcianos llegaron a Quito
+Creado: 2026-12-29
+Hora programada: 2027-01-01 21:52 (Ecuador · viernes) · solo Instagram y YouTube
+Duración (s): 60.0
+Tipo: crimen (nicho Ecuador · jerga y curiosidades · JER-11)
+Tema en una frase: el 12/2/1949 Radio Quito dramatiza «La guerra de los mundos» sin avisar; la ciudad huye y, al saber que es ficción, una multitud quema el edificio; la radio pide auxilio y muchos creen que sigue la obra.
+Por qué debería enganchar: la mentira que se vuelve verdad: cuando por fin es cierto, no les creen. Y el remate: parte de los soldados estaba buscando marcianos.
+Fuentes: 1) Associated Press, Herald-Journal, 14/2/1949  2) Time, «Martians & Wild Animals», 21/2/1949. Apoyo: Radio Ambulante «Los extraterrestres» (2020), El Telégrafo (16/2/2015), El Comercio, Historia Viva (TV)
+
+== TEXTO ==
+Primera palabra: La (el/la + cosa)
+Gancho (primera frase, literal): «La radio arde, pide auxilio... y creen que actúa.» (9 palabras) + texto arriba «EL FUEGO ERA DE VERDAD» (0-3 s)
+Tipo de gancho: desenlace primero (prueba de ganchos de enero)
+Estructura: el locutor entre llamas y el edificio entero ardiendo (0-3,2) · Quito de noche, la casa con la radio y el dúo (3,4-8,8) · cortan la canción y la cámara vuela a Cotocollao, platillos verdes (9-13,9) · desintegran al reportero (14-18,3) · el estudio: está vivo, junto a un ministro de mentira (18,5-23,7) · huyen en pijama (23,8-27,8) · la aclaración (28-30,8) · la multitud, piedras y gasolina (31-35,3) · el sótano lleno de papel (35,4-38,5) · silencio, el auxilio de verdad y la familia que cree que es la obra (38,7-43,6) · la página real en la ventana (43,8-46,5) · los tejados y el juzgado (46,7-51,7) · los soldados y la vaca (51,9-56,6) · llamado, la radio de la casa (56,8-60)
+Desarrollo (cómo se cuenta): dos versiones (lo que creían vs. lo que pasó)
+Giros (cuántos y cuáles): 4 · es teatro y nadie lo avisa · la aclaración lo empeora · el auxilio es de verdad y no les creen · los soldados se habían ido a pelear con los marcianos
+Narrador en: tercera persona
+Personajes que hablan: solo narrador (el locutor mueve la boca con la voz)
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «¿Y los soldados? Una parte se había ido... a pelear con los marcianos.» + «Síguenos... y no creas todo lo que oyes.»
+Palabras totales: 152
+Emociones usadas en la voz: tension, confidencial, asombro, misterio, burla, tension, confidencial, tension, misterio, solemne, triste, confidencial, cierre, burla
+Ritmo de la voz: medio (PRUEBA); silencios recortados a 0,24 s
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): Quito de noche en corte, de lado a lado: Cotocollao, la casa que oye la radio, la calle, el edificio de El Comercio (sótano con la prensa, planta baja, redacción, estudio, archivo), la casa vecina, los tejados y el juzgado.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase
+Personajes dibujados (y a quién se parecen): locutor, reportero (Leonardo Páez, dibujo libre: no hay retrato seguro), actor de ministro, dúo Benítez y Valencia (dibujo libre), familia, gente en pijama, 10 de la multitud, juez, 5 soldados, una vaca
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · página de El Comercio de 1949 con el edificio antes y después del incendio (tomada del programa Historia Viva, YouTube), en la ventana de la casa vecina (43,8-46,5 s), con su fuente
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, la que suena en amarillo
+Música (cuál y a qué volumen): épica (PRUEBA), al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio) · whoosh («marcianos») · subida («desintegran») · papel («huye») · golpe seco («piedras») · cartón, el mazo («libre»)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,6 s sin música antes de «El locutor pide auxilio»
+Transiciones y cámara (cómo cambia y cada cuánto): 14 paradas (unos 4,3 s), sin cortes, paneo suave, viaje de lado
+El primer segundo (qué se ve y qué se mueve): la cara del locutor gritando al micrófono, con las llamas moviéndose a los lados
+Portada (escena y titular): el objeto clave: el micrófono de la radio entre llamas · «LA RADIO ARDE» / «¿ES TEATRO?»
+Texto de la publicación: cifra · «9:00 p. m.: anuncian marcianos en Quito. 11:00 p. m.: la radio está en llamas»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: musica, ritmo
+Historia: Tema: crimen · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso · Nicho: ecuador · Categoría de Ecuador: jerga y curiosidades
+Texto: Tipo de gancho: desenlace primero · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · ★ Música: épica · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): el corte con capas y el reloj que corre (088), la ironía al final (071), los objetos del gancho a la vista desde el primer cuadro (009)
+Lo nuevo que se probó en este video: 
+- musica · de «suspenso» a «épica» · la rival más cercana
+- ritmo · de «dramatico» a «medio» · la rival más cercana
+- idea nunca hecha · lo que inventa la radio se dibuja en trazo verde y lo real en papel de color
+- gancho · «desenlace primero», lo fija la prueba de enero
+- (no es prueba) transición: la base pedía «cámara entra por un objeto»; quedó «viaje de lado» porque la historia va de un lado a otro de la ciudad
+Hipótesis (qué espero que pase): más retención al volver a la escena del gancho en el segundo 39, ya sabiendo por qué no le creen
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 113. La noche que los marcianos llegaron a Quito · Radio Quito, 12 de febrero de 1949
+# Fuentes: 1) Associated Press (Herald-Journal, 14/2/1949): la multitud quema el edificio de El Comercio, donde estaba la radio; al menos 6 muertos y 15 heridos; acusan a Leonardo Páez y a Eduardo Alcaraz. 2) Time, «Martians & Wild Animals» (21/2/1949): la gente sale a medio vestir; parte de los policías y soldados se había ido a Cotocollao a repeler a los marcianos; 15 muertos según ellos.
+# Apoyo: Radio Ambulante/NPR «Los extraterrestres» (2020): el dúo Benítez y Valencia, el reportero Páez «desintegrado» al aire, actores de ministro y alcalde, colchones, la aclaración, antorchas y gasolina, los que oyeron el pedido de auxilio y creyeron que seguía la obra (José Laso), la huida por los techos, el juez que lo absuelve; 8 muertos. El Telégrafo (16/2/2015): 21:00, 21:06, Cotocollao. Historia Viva (TV): no se avisó que era un dramatizado; páginas de El Comercio.
+# Ojo: los muertos cambian (6 AP, 8 Radio Ambulante y ElyEx, 15 Time, hasta 20): la voz dice «al menos seis». Nadie real habla. Con respeto.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [tension]: La radio arde, pide auxilio... y creen que *actúa*.
+NARRADOR [confidencial]: Quito, Ecuador, mil novecientos cuarenta y nueve. En Radio Quito canta un *dúo*.
+NARRADOR [asombro]: De pronto, cortan la canción. ¡Unos marcianos aterrizaron al norte de la *ciudad*!
+NARRADOR [misterio]: Un reportero lo narra... y lo *desintegran* al aire.
+NARRADOR [burla]: Es teatro... pero no lo avisan. El reportero sigue en el estudio, *vivo*.
+NARRADOR [tension]: Afuera, la gente huye en pijama, con el colchón al *hombro*.
+NARRADOR [confidencial]: La radio aclara todo. Es una *radionovela*.
+NARRADOR [tension]: Y es peor. El miedo se vuelve rabia... y llegan con piedras y *gasolina*.
+NARRADOR [misterio]: Abajo se imprime un diario. Está lleno de *papel*.
+NARRADOR [solemne]: El locutor pide auxilio, de verdad... y muchos creen que la obra *sigue*.
+NARRADOR [triste]: Así quedó. Murieron al menos *seis* personas.
+NARRADOR [confidencial]: El reportero huye por los *tejados*. Meses después, un juez lo deja libre.
+NARRADOR [cierre]: ¿Y los soldados? Una parte se había ido... a pelear con los *marcianos*.
+NARRADOR [burla]: Síguenos... y no creas todo lo que *oyes*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: la #4 de hoy.md; los hechos salen de AP y Time de 1949 y de los testigos de Radio Ambulante. Los muertos cambian según la fuente (6 AP, 8 Radio Ambulante, 15 Time, hasta 20): la voz dice «al menos seis». Lo de que creyeron que el auxilio era parte de la obra lo cuenta un testigo, José Laso; lo de los soldados, Time (Cotocollao). Los relojes son aproximados. 2. Voz: Qwen medio 1.00; la primera toma dio 68,8 s: se acortaron ocho frases y se grabó otra vez. En la segunda, Qwen INVENTÓ una frase al final de la línea 4 («Me he ido con Marta»): se oyó con Whisper y se cortó del audio, la boca y los tiempos. 3. Mundo nuevo sobre la plantilla «corte». 4. Corregido mirando cuadros: el letrero del estudio quedaba bajo el subtítulo, las antorchas detrás de las cabezas, el cartel de Cotocollao cortado, el texto del gancho sobre «EL COMERCIO» y una cara cortada en el plano final. 5. La voz se revisó con Whisper, no de oído.

@@ -1,0 +1,19 @@
+# 113. La noche que los marcianos llegaron a Quito · Radio Quito, 12 de febrero de 1949
+# Fuentes: 1) Associated Press (Herald-Journal, 14/2/1949): la multitud quema el edificio de El Comercio, donde estaba la radio; al menos 6 muertos y 15 heridos; acusan a Leonardo Páez y a Eduardo Alcaraz. 2) Time, «Martians & Wild Animals» (21/2/1949): la gente sale a medio vestir; parte de los policías y soldados se había ido a Cotocollao a repeler a los marcianos; 15 muertos según ellos.
+# Apoyo: Radio Ambulante/NPR «Los extraterrestres» (2020): el dúo Benítez y Valencia, el reportero Páez «desintegrado» al aire, actores de ministro y alcalde, colchones, la aclaración, antorchas y gasolina, los que oyeron el pedido de auxilio y creyeron que seguía la obra (José Laso), la huida por los techos, el juez que lo absuelve; 8 muertos. El Telégrafo (16/2/2015): 21:00, 21:06, Cotocollao. Historia Viva (TV): no se avisó que era un dramatizado; páginas de El Comercio.
+# Ojo: los muertos cambian (6 AP, 8 Radio Ambulante y ElyEx, 15 Time, hasta 20): la voz dice «al menos seis». Nadie real habla. Con respeto.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [tension]: La radio arde, pide auxilio... y creen que *actúa*.
+NARRADOR [confidencial]: Quito, Ecuador, mil novecientos cuarenta y nueve. En Radio Quito canta un *dúo*.
+NARRADOR [asombro]: De pronto, cortan la canción. ¡Unos marcianos aterrizaron al norte de la *ciudad*!
+NARRADOR [misterio]: Un reportero lo narra... y lo *desintegran* al aire.
+NARRADOR [burla]: Es teatro... pero no lo avisan. El reportero sigue en el estudio, *vivo*.
+NARRADOR [tension]: Afuera, la gente huye en pijama, con el colchón al *hombro*.
+NARRADOR [confidencial]: La radio aclara todo. Es una *radionovela*.
+NARRADOR [tension]: Y es peor. El miedo se vuelve rabia... y llegan con piedras y *gasolina*.
+NARRADOR [misterio]: Abajo se imprime un diario. Está lleno de *papel*.
+NARRADOR [solemne]: El locutor pide auxilio, de verdad... y muchos creen que la obra *sigue*.
+NARRADOR [triste]: Así quedó. Murieron al menos *seis* personas.
+NARRADOR [confidencial]: El reportero huye por los *tejados*. Meses después, un juez lo deja libre.
+NARRADOR [cierre]: ¿Y los soldados? Una parte se había ido... a pelear con los *marcianos*.
+NARRADOR [burla]: Síguenos... y no creas todo lo que *oyes*.
