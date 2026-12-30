@@ -37,7 +37,7 @@ Fotos reales (cuántas, de dónde, en qué segundo): 1 · página de El Espectad
 Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
 Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
 Música (cuál y a qué volumen): suspenso, al 20 %
-Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio), cartón («basura»), whoosh (al barco), golpe seco («descubren»), timbre de teléfono hecho con ffmpeg («teléfono»), golpe grave («ahí»)
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio), cartón («basura»), whoosh (al barco), golpe seco («descubren»), timbre de teléfono hecho con ffmpeg («teléfono»), pop («ahí»)
 Audio original de los clips: no
 Silencios: sí: 0,6 s de silencio total antes de «Su mamá nunca lo abandonó»
 Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas (unos 4,5 s), sin cortes; paneo suave con acercamientos
@@ -45,7 +45,13 @@ El primer segundo (qué se ve y qué se mueve): la cara del soldado de cerca, ba
 Portada (escena y titular): el objeto clave: la bolsa en corte con el niño adentro · placa de la serie #2 · «NO ERA EQUIPAJE» / «¿QUIÉN ES EL NIÑO?»
 Texto de la publicación: pregunta · «¿Quién viajaba en la bolsa de este soldado? · Latinoamérica increíble #2»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: texto_pub
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: tierno · Nicho: mundo · Categoría de Ecuador: no es de Ecuador
+Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
+Publicación: Hora de subida: noche tarde (21-23)
 
 == QUÉ SE PROBÓ ==
 Modo del laboratorio: ganador

@@ -16,7 +16,7 @@ Candidatas miradas: la venta de la bandera, el taurazo, adiós sucre (guardar pa
 - Tema: noticia/tendencia. Por qué un mar más caliente termina en el plato de arroz: de la lluvia al sembrío y del sembrío a la tienda. El viceministro habló de 40.000 hectáreas perdidas (EFE, 30/12/2026).
 - Fuentes: 1) EFE en Infobae, 30/12/2026  2) Extra «El Niño amenaza las cosechas de 2027» y Expreso (cultivos en riesgo). Por verificar: las cifras el mismo día que se haga, con su fecha y su fuente oficial; el precio no se predice. Tono serio, sin opinión y sin víctimas en pantalla.
 
-## #4 · VIDEO 4 · ABIERTO · serie «Latinoamérica increíble» #2 · franja noche (18-20, cerca de las 19:00) · solo IG y YT · El niño que llegó de una guerra en una bolsa
+## #4 · VIDEO 4 · ABIERTO · serie «Latinoamérica increíble» #2 · franja noche (18-20, cerca de las 19:00) · solo IG y YT · El niño que llegó de una guerra en una bolsa · HECHO Y PROGRAMADO (118, 02/01 a las 21:41, noche tarde)
 - Tema: latinoamérica. Colombia: un soldado del batallón que peleó en la guerra de Corea se lleva escondido en una bolsa a un niño coreano huérfano, que crece allá como Carlos Arturo Gallón.
 - Fuentes: 1) BBC News Mundo (en El Observador, 30/4/2025, y Acento)  2) buscar una segunda (El Tiempo, Semana o El Espectador). Portada con su «#2» y título «… · Latinoamérica increíble #2».
 
