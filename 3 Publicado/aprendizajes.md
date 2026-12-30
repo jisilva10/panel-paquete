@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-30 (día 38 · tarea 1, que hizo el video 1 del 02/01/2027)
+- Siguen 89 videos con 48 h: los publicados el 28/12 las cumplen entre hoy y mañana. Ninguna palanca cambió de estado; arriba 009, 088 y 071, abajo 054 y 072.
+- TikTok avisó que el 093 quedó de 10 s cuando dura 58 (visto el 30/12 a las 11:16): sus números de TikTok no sirven para comparar.
+- Se eligió una historia de política (0,61 con 10) con un objeto que se entiende solo, la bandera en el mástil: 085 y 089 cayeron por contar gente con nombre en vez de cosas que se ven.
+- Prueba del día: cámara que persigue lo que cruza (solo 2 veces hasta hoy, sin datos).
+
 ## 2026-12-29 (día 37 · tarea 1, que hizo el video 5 del 31/12)
 - Siguen los mismos 89 videos con 48 h, pero ya vuelven a salir: 090, 091, 100, 101 y 102 se publicaron el 28/12 en Instagram y YouTube, y se miden desde el 30/12. Ninguna palanca cambió de estado.
 - Se aprende de lo escrito: con «dramático» y 1.00, 134 palabras dieron 59,9 s sin pasarse (antes 125 daban 71 s). El largo de Qwen varía mucho: generar primero y recortar después.

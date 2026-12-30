@@ -10,7 +10,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 (cada día se buscan las de hoy; estas son las que siguen vivas. Una noticia nueva se agrega con `--agregar NOT "…"`)
 - [ ] NOT-01 · **El Niño 2026: qué está pasando** · lluvias e inundaciones en la Costa; explicar por qué un mar más caliente inunda una ciudad. Las cifras cambian cada día: usar el último informe de Gestión de Riesgos, con su fecha · Inamhi, SNGR, Primicias, Ecuavisa
 - [x] NOT-02 · **El Niño y la marea alta en Guayaquil** · por qué la ciudad se inunda aunque deje de llover · Inamhi, Inocar, El Universo → 2026-12-29 video 1
-- [ ] NOT-03 · **Lo que El Niño le hace al cacao, el banano y el camarón** · del campo al precio en la tienda · Primicias, Expreso, gremios
+- [x] NOT-03 · **Lo que El Niño le hace al cacao, el banano y el camarón** · del campo al precio en la tienda · Primicias, Expreso, gremios → 2027-01-02 video 3
 - [ ] NOT-04 · **La refinería de Esmeraldas bajo el agua** · ¿qué pasó y qué se detuvo? · Petroecuador, Primicias
 - [ ] NOT-05 · **La vía Alóag-Santo Domingo** · por qué la carretera que une Sierra y Costa se cierra tanto · MTOP, El Comercio
 - [ ] NOT-06 · **1982-83, 1997-98 y ahora** · los otros El Niño que cambiaron al país, comparados con el actual · CAF, Cepal, Inamhi
@@ -24,7 +24,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] COM-04 · **La fanesca** · la sopa de los muchos granos; contar el plato, no la religión · INPC, El Comercio
 - [ ] COM-05 · **El cuy** · de los Andes antiguos a la mesa de hoy · INPC, estudios de arqueología
 - [ ] COM-06 · **El bolón y el tigrillo** · el desayuno de plátano verde; Zaruma y su tigrillo · El Universo, Ministerio de Turismo
-- [ ] COM-07 · **El helado de paila** · Ibarra y Rosalía Suárez, helado hecho sin máquina · El Comercio, El Norte
+- [x] COM-07 · **El helado de paila** · Ibarra y Rosalía Suárez, helado hecho sin máquina · El Comercio, El Norte → 2027-01-02 video 5
 - [ ] COM-08 · **La espumilla** · el «helado» que no se derrite · El Universo, El Comercio
 - [ ] COM-09 · **Los secos y su nombre** · ¿por qué se llama «seco» un plato con jugo? La leyenda de Ancón y los ingleses, ¿es cierta? · El Universo, Academia Ecuatoriana de la Lengua
 - [ ] COM-10 · **El hornado de Riobamba y la Merced** · un mercado donde todas te llaman a la vez · El Comercio, Ministerio de Turismo
@@ -112,7 +112,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] POL-03 · **El feriado bancario** · 1999: el día que el dinero se quedó encerrado · Banco Central, El Universo
 - [ ] POL-04 · **Adiós, sucre** · un país que cambió de moneda en enero de 2000 (aniversario: 9 de enero) · Banco Central, El Comercio
 - [ ] POL-05 · **El taurazo** · 1987: el presidente secuestrado por sus propios comandos · El Comercio, El Universo
-- [ ] POL-06 · **La venta de la bandera** · 1894: un barco chileno, un país en guerra y un escándalo · Wikipedia, Casa de la Cultura
+- [x] POL-06 · **La venta de la bandera** · 1894: un barco chileno, un país en guerra y un escándalo · Wikipedia, Casa de la Cultura → 2027-01-02 video 1
 - [ ] POL-07 · **La Gloriosa** · 28 de mayo de 1944 · El Universo, Flacso
 - [ ] POL-08 · **El 30S** · 2010: lo que pasó hora por hora y lo que aún se discute, con las dos versiones · El Universo, BBC Mundo
 - [ ] POL-09 · **La rebelión de los forajidos** · 2005: una radio y cacerolas · El Universo, Flacso
@@ -199,7 +199,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] HIS-12 · **El terremoto de Ambato, 1949** · Instituto Geofísico, El Comercio
 - [ ] HIS-13 · **El 16 de abril de 2016** · Pedernales, contado con respeto · Instituto Geofísico, BBC Mundo
 - [ ] HIS-14 · **La Josefina** · 1993: un cerro tapó un río y hubo que reventar la presa · El Mercurio, El Universo
-- [ ] HIS-15 · **Los esclavos libres de Esmeraldas** · Alonso de Illescas y un naufragio · Wikipedia, INPC
+- [x] HIS-15 · **Los esclavos libres de Esmeraldas** · Alonso de Illescas y un naufragio · Wikipedia, INPC → 2027-01-02 video 2
 - [ ] HIS-16 · **Las Venus de Valdivia** · de las cerámicas más antiguas de América · INPC, Museo Chileno de Arte Precolombino
 - [ ] HIS-17 · **¿Llegaron japoneses a Valdivia?** · la teoría de Estrada y Meggers y por qué hoy se rechaza · Smithsonian, estudios de arqueología
 - [ ] HIS-18 · **La guerra entre Huáscar y Atahualpa** · dos hermanos y un imperio · Wikipedia, El Comercio

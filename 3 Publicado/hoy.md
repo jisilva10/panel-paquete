@@ -1,3 +1,34 @@
+# Hoy · 02/01/2027
+
+Segundo día de la serie «Latinoamérica increíble» y de la prueba de ganchos. 4 de Ecuador (política con historia · historia · noticias actuales · comidas) y 1 abierto (serie #2). Cinco temas distintos (política · persona increíble · noticia/tendencia · latinoamérica · inventos y ciencia).
+La armó la tarea 1 el 30/12 a las 12:45 (el laboratorio le dio DIA 2027-01-02 VIDEO 1). Franjas del laboratorio: video 1 mañana (~8:30), video 2 mediodía (~12:00), video 3 tarde (~15:30), video 4 noche (~19:00), video 5 noche tarde (~21:45).
+Candidatas miradas: la venta de la bandera, el taurazo, adiós sucre (guardar para el 9 de enero), Illescas, La Josefina, El Niño y los cultivos, el helado de paila, la espumilla, el niño coreano de Colombia, el fusilado de Halachó, Evatima Tardo (gira en torno a crucifixiones: no).
+
+## #1 · VIDEO 1 · ECUADOR (política con historia, POL-06) · franja mañana (7-10, cerca de las 8:30) · gancho FRASE IDENTIFICABLE · La bandera que Ecuador prestó para vender un barco
+- Tema: política. 1894: Japón está en guerra con China y quiere un crucero de Chile, que es neutral y no puede vendérselo. En los papeles lo compra Ecuador; el barco cruza el Pacífico con bandera ecuatoriana. Se sabe, el pueblo sale a la calle y cae el presidente Luis Cordero.
+- Fuentes: 1) Wikipedia (inglés) «Chilean cruiser Esmeralda (1883)» (cita a Lauderbaugh, Brook y NYT 2/12/1894)  2) La Hora, «Anatomía de una traición: la venta de la bandera» (17/2/2024). Apoyo: Wikipedia «Luis Cordero Crespo», Revista de Marina de Chile (1983).
+
+## #2 · VIDEO 2 · ECUADOR (historia, HIS-15) · franja mediodía (11-13, cerca de las 12:00) · gancho DESENLACE PRIMERO · Los hombres libres de Esmeraldas
+- Tema: persona increíble. 1553: un barco con africanos esclavizados encalla en la costa de Esmeraldas; escapan y Alonso de Illescas termina al mando. Años después la corona, que no puede con ellos, le manda perdón y nombramiento de gobernador. En 1599 pintan en Quito a tres señores de Esmeraldas con lanzas y collares de oro (Museo del Prado / de América).
+- Fuentes: 1) Wikipedia «Alonso de Illescas»  2) El Comercio «Los tres mulatos de Esmeraldas» o Cambridge (The Americas, sobre los cimarrones de Esmeraldas). Por verificar: los del cuadro son don Francisco de Arobe y sus hijos, NO Illescas; si el nombramiento llegó a valer; la fecha del naufragio. Sin entrar en lo religioso.
+
+## #3 · VIDEO 3 · ECUADOR (noticias actuales, NOT-03) · franja tarde (14-17, cerca de las 15:30) · gancho FRASE IDENTIFICABLE · El arroz que El Niño dejó bajo el agua
+- Tema: noticia/tendencia. Por qué un mar más caliente termina en el plato de arroz: de la lluvia al sembrío y del sembrío a la tienda. El viceministro habló de 40.000 hectáreas perdidas (EFE, 30/12/2026).
+- Fuentes: 1) EFE en Infobae, 30/12/2026  2) Extra «El Niño amenaza las cosechas de 2027» y Expreso (cultivos en riesgo). Por verificar: las cifras el mismo día que se haga, con su fecha y su fuente oficial; el precio no se predice. Tono serio, sin opinión y sin víctimas en pantalla.
+
+## #4 · VIDEO 4 · ABIERTO · serie «Latinoamérica increíble» #2 · franja noche (18-20, cerca de las 19:00) · solo IG y YT · El niño que llegó de una guerra en una bolsa
+- Tema: latinoamérica. Colombia: un soldado del batallón que peleó en la guerra de Corea se lleva escondido en una bolsa a un niño coreano huérfano, que crece allá como Carlos Arturo Gallón.
+- Fuentes: 1) BBC News Mundo (en El Observador, 30/4/2025, y Acento)  2) buscar una segunda (El Tiempo, Semana o El Espectador). Portada con su «#2» y título «… · Latinoamérica increíble #2».
+
+## #5 · VIDEO 5 · ECUADOR (comidas, COM-07) · franja noche tarde (21-23, cerca de las 21:45) · gancho DESENLACE PRIMERO · solo IG y YT · El helado que se hace sin congelador
+- Tema: inventos y ciencia. Ibarra, 1896 o 1897: Rosalía Suárez, adolescente, hace helado batiendo jugo en una paila de bronce sobre hielo con sal y paja. Por qué la sal enfría más el hielo. La familia sigue con la heladería.
+- Fuentes: 1) El Comercio o Primicias (TasteAtlas, 2025)  2) Christian Science Monitor (5/12/2023) o RT (el bisnieto). Por verificar: el año cambia (1896/1897) y lo del hielo del Imbabura es relato de familia: «cuentan que…».
+
+## Reservas
+- Ecuador (historia, HIS-14) · error de millones · La Josefina · 1993: un cerro tapó un río y hubo que abrirle paso a la presa · El Mercurio, El Universo. Solo si no va el #2 (misma categoría).
+- Abierto (serie) · persona increíble · El fusilado de Halachó · México, 1915: Wenceslao Moguel sobrevive al pelotón y al tiro de gracia · La República (Perú) + buscar segunda. Solo si no va el #2 (mismo tema).
+
+---
 # Hoy · 01/01/2027
 
 Primer día de la serie «Latinoamérica increíble» y de la prueba de ganchos. 4 de Ecuador (personas · lugares · jerga y curiosidades · leyendas) y 1 abierto (serie #1). Cinco temas distintos (persona increíble · inventos y ciencia · latinoamérica · crimen · historia absurda).

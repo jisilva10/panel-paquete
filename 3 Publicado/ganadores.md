@@ -1,4 +1,4 @@
-# Ganadores · 2026-12-29 03:11
+# Ganadores · 2026-12-30 12:38
 
 89 piezas con más de 48 h. Puntaje v2 (desde el 14/12): vistas de TikTok + vistas de IG + mirada IG (retención y tiempo medio), cada una 0-1, + compartidos y guardados. YouTube se muestra pero no decide (ver mejoras.md).
 
@@ -139,15 +139,22 @@
 - error de millones: 10 piezas · mejor «088. El incendio que se apagaba con 175 dólares» (0.944) · peor «060. El buque que se hundió en su estreno» (0.118)
 - golpe/estafa: 13 piezas · mejor «004. El hombre que vendió la Torre Eiffel» (0.864) · peor «067. Los billetes falsos que eran de verdad» (0.343)
 - política: 11 piezas · mejor «075. El país que cabe en una plataforma» (0.864) · peor «017. El hombre que fue presidente 45 minutos» (0.348)
-- crimen: 10 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.708) · peor «089. Los rehenes que defendieron al ladrón» (0.163)
+- crimen: 10 piezas · mejor «058. La empresa que cavó hasta el Banco Central» (0.708) · peor «089. Los rehenes que defendieron al ladrón» (0.171)
 - inventos y ciencia: 9 piezas · mejor «009. El inventor que dañó el planeta dos veces» (0.959) · peor «054. Las palomas que iban a guiar bombas» (0.025)
-- latinoamérica: 10 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.927) · peor «085. La isla donde desapareció una emperatriz» (0.199)
+- latinoamérica: 10 piezas · mejor «071. La laguna que vaciaron para sacar El Dorado» (0.927) · peor «085. La isla donde desapareció una emperatriz» (0.202)
 - otro: sin piezas todavía
 
 ## Qué probar ahora
 Corre `python .motor/laboratorio.py`: dice qué palanca va ganando, el plan del próximo video (base + pruebas), las horas de hoy y los temas que faltan.
 
 ## Aún sin 48 h (no decidir con estas)
+- 097. La ciudad que apareció detrás de una pared
+- 108. El entierro donde todos se ríen
+- 093. La tapita que hizo millonario a medio país
+- 092. El vecino que oyó el robo por la radio
+- 105. El médico que se operó a sí mismo
+- 103. La calle que se inunda sin que llueva
+- 104. La sopa a la que llamaban muerte lenta
 - 102. El mejor restaurante de Londres era un cobertizo
 - 101. El papel que subió 700 metros
 - 091. El soldado que cayó al mar antes de ser leyenda
