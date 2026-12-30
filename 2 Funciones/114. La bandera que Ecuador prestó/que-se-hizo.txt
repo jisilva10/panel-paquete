@@ -7,7 +7,7 @@ Título: La bandera que Ecuador prestó
 Nombre en el panel: 114. La bandera que Ecuador prestó
 Creado: 2026-12-30
 Hora programada: 2027-01-02 08:37 (Ecuador · sábado) · TikTok (borrador), Instagram y YouTube
-Duración (s): 59.6
+Duración (s): 60.2
 Tipo: política (nicho Ecuador · política con historia · POL-06)
 Tema en una frase: en 1894 Chile, neutral, no podía vender un crucero a Japón, que estaba en guerra con China; Ecuador prestó su bandera para figurar como comprador, se supo, y en abril de 1895 cayó el presidente Luis Cordero. El barco llegó cuando la guerra ya se acababa.
 Por qué debería enganchar: todos conocen a alguien que prestó la firma por un favor; aquí un país prestó la bandera. El objeto (la bandera en el mástil) se entiende sin explicación.
@@ -17,7 +17,7 @@ Fuentes: 1) Observatorio Anticorrupción (Ecuador), «Venta de la Bandera» (cro
 Primera palabra: La (el/la + cosa)
 Gancho (primera frase, literal): «La firma que prestas por favor... la pagas tú.» (9 palabras, sin texto arriba)
 Tipo de gancho: frase identificable (prueba de ganchos de enero)
-Estructura: el garante firma y le llega la cuenta (0-2,9) · entra por su ventana y sale a la bandera en Guayaquil, 1894 (3,1-7,6) · Valparaíso, la foto real y el barco (7,8-11,6) · Chile es neutral (11,8-15,1) · el papel: se tacha Japón, compra Ecuador (15,3-20) · el telegrama viaja por el cable bajo el mar (20,2-24) · Cordero y el «embrollo odioso» (24,2-27,8) · acepta; Galápagos, el oficial escondido (28-32,9) · el barco sale y sube la bandera de Ecuador (33,1-37,2) · Guayaquil, el diario y las 4.000 libras, el barco pasa por delante (37,4-43,2) · la gente; silencio y la manta «LA VENTA DE LA BANDERA» (43,4-48) · Cordero se va, 1898 absuelto (48,2-53,2) · Japón, el reloj (53,3-57) · llamado, el garante esconde la pluma (57,2-59,6)
+Estructura: el garante firma y le llega la cuenta (0-2,9) · entra por su ventana y sale a la bandera en Guayaquil, 1894 (3,1-7,6) · Valparaíso, la foto real y el barco (7,8-11,6) · Chile es neutral (11,8-15,7) · el papel: se tacha Japón, compra Ecuador (16,0-20,7) · el telegrama viaja por el cable bajo el mar (20,9-24,7) · Cordero y el «embrollo odioso» (24,9-28,5) · acepta; Galápagos, el oficial escondido (28,7-33,6) · el barco sale y sube la bandera de Ecuador (33,8-37,9) · Guayaquil, el diario y las 4.000 libras, el barco pasa por delante (38,1-43,9) · la gente; silencio y la manta «LA VENTA DE LA BANDERA» (44,1-48,7) · Cordero se va, 1898 absuelto (48,9-53,9) · Japón, el reloj (54,0-57,7) · llamado, el garante esconde la pluma (57,9-60,3)
 Desarrollo (cómo se cuenta): dos versiones (lo que decían los papeles / lo que pasó)
 Giros (cuántos y cuáles): 4 · Ecuador compra en los papeles · el barco sale con la bandera ya puesta, a la vista · cae el presidente y después lo absuelven · el barco llegó tarde
 Narrador en: tercera persona
@@ -90,4 +90,4 @@ NARRADOR [cierre]: Un gobierno cayó por un barco... que llegó *tarde* a la gue
 NARRADOR [burla]: Síguenos... y no prestes la *bandera*.
 
 == CÓMO SE ARMÓ ==
-1. Historia: POL-06, la #1 de hoy.md. 2. Voz: Qwen medio 1.00, una sola toma (62,5 s; quedó en 59,6 con ajustar.py 0.27). Tardó 25 min porque la tarjeta tenía la memoria llena. tiempos-qwen.json salió en cp1252: hay que pasarlo a utf-8 antes de ajustar.py. Whisper corrió el «la» de «la venta»: se corrigieron a mano los tiempos de 9 palabras. La voz se revisó con Whisper, no de oído. 3. Mundo nuevo sobre la plantilla «corte». 4. Se dibujó y corrigió con tiempos inventados mientras salía la voz: letreros cortados (GALÁPAGOS, JAPÓN, GUAYAQUIL, NEUTRAL), la hoja de «ABSUELTO» encima de la cara y la nota del cable. 5. En «cuatro mil libras» el barco pasa por delante del letrero de GUAYAQUIL: es a propósito.
+1. Historia: POL-06, la #1 de hoy.md. 2. Voz: Qwen medio 1.00, una toma (62,5 s; quedó en 59,6 con ajustar.py 0.27) y una frase regrabada: decía «render» en vez de «vender» («No se lo puede vender»); se empalmó la toma nueva a 1,15 de velocidad y quedó en 60,2 s. Tardó 25 min porque la tarjeta tenía la memoria llena. tiempos-qwen.json salió en cp1252: hay que pasarlo a utf-8 antes de ajustar.py. Whisper corrió el «la» de «la venta»: se corrigieron a mano los tiempos de 9 palabras. La voz se revisó con Whisper, no de oído. 3. Mundo nuevo sobre la plantilla «corte». 4. Se dibujó y corrigió con tiempos inventados mientras salía la voz: letreros cortados (GALÁPAGOS, JAPÓN, GUAYAQUIL, NEUTRAL), la hoja de «ABSUELTO» encima de la cara y la nota del cable. 5. En «cuatro mil libras» el barco pasa por delante del letrero de GUAYAQUIL: es a propósito.

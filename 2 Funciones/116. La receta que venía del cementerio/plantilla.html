@@ -323,6 +323,9 @@ function pintar(t) {
   tr(E.mP, 738, 1000 + b(0, 4, 4), Math.sin(t * 2.6) * 2.4);
   tr(E.mK, 1160, 1000 + b(1, 2), Math.sin(t * 3) * 2); tr(E.vV, 205, 1000 + b(2, 2, 3), Math.sin(t * 2.1) * 2);
   tr(E.mV, 392, 1000 + b(0.5, 3, 4), Math.sin(t * 2.4) * 2.2);
+  // una sola María a la vez: pasa de un lugar a otro cuando la cámara viaja
+  const esta = (a, z) => (a === 0 ? 1 : pr(t, a - 0.25, a)) * (1 - pr(t, z - 0.25, z));
+  op(E.mP, esta(0, S[3])); op(E.mK, esta(S[3], S[4]) + esta(S[5], S[6]) + esta(S[9], S[10])); op(E.mV, esta(S[4], S[5]) + esta(S[6], S[8]));
   const cuenta = (e, a, z) => { const k = eBack(pr(t, a, a + 0.35)) * (1 - pr(t, z - 0.3, z)); op(e, k > 0.02 ? 1 : 0); e.firstElementChild.style.scale = ""; e.setAttribute("transform", `translate(0 ${f1((1 - k) * 26)})`); if (z < t) op(e, 0); };
   cuenta(E.g1, M.ya1, S[3] + 0.1); cuenta(E.g2, M.gracias - 0.7, S[5]); cuenta(E.g3, M.ya2, S[8]);
   // la cocina: la sartén quemada, el antojo, el caldo
@@ -333,16 +336,16 @@ function pintar(t) {
   op(E.idea, pr(t, M.cem - 0.5, M.cem - 0.1) * (1 - pr(t, S[7] - 0.2, S[7] + 0.1))); op(E.papelV, t < S[6] ? 1 : 0);
   // el cementerio: se abre la tumba
   const ab = eIO(pr(t, M.abrio - 0.4, S[9] - 0.6)); E.pozo.setAttribute("d", ab > 0.01 ? `M2060 1000 L2064 ${f1(1000 + 78 * ab)} L2196 ${f1(1000 + 78 * ab)} L2200 1000Z` : "");
-  op(E.monte, ab > 0.05 ? 1 : 0); const cava = t > S[8] - 1 && t < S[9] ? Math.sin(t * 7) : 0; tr(E.mC, 2222, 1000 + b(0, 2)); E.mC.firstElementChild && tr(E.pala, cava * 5 - 78, 4 + cava * 7, 14 + cava * 9); op(E.mC, t > S[7] && t < S[10] ? 1 : 0); op(E.vela, t > S[7] && t < S[10] ? 0.85 + 0.15 * Math.sin(t * 13) : 0);
+  op(E.monte, ab > 0.05 ? 1 : 0); const cava = t > S[8] - 1 && t < S[9] ? Math.sin(t * 7) : 0; tr(E.mC, 2222, 1000 + b(0, 2)); E.mC.firstElementChild && tr(E.pala, cava * 5 - 78, 4 + cava * 7, 14 + cava * 9); op(E.mC, esta(S[8], S[9])); op(E.vela, esta(S[8], S[9]) * (0.85 + 0.15 * Math.sin(t * 13)));
   // de noche: ella no duerme, el marido sí, el muerto sube
-  const enCama = t > S[9]; op(E.hB, enCama ? 1 : 0); op(E.ojos, 0); op(E.mB, enCama && t < S[12] - 0.2 ? 1 : 0); tr(E.mB, 1190, 738, t > S[10] ? Math.sin(t * 22) * 1.6 : 0); tr(E.hB, 1070, 738 + Math.sin(t * 1.8) * 3, -5);
-  op(E.hK, t > S[9] + 1 && t > S[10] - 0.3 ? 0 : 1); op(E.mK, t > S[10] - 0.3 ? 0 : 1);
+  op(E.hB, pr(t, S[10] - 0.25, S[10])); op(E.ojos, 0); op(E.mB, pr(t, S[10] - 0.25, S[10]) * (1 - pr(t, S[12] - 0.5, S[12] - 0.1))); tr(E.mB, 1190, 738, t > S[10] ? Math.sin(t * 22) * 1.6 : 0); tr(E.hB, 1070, 738 + Math.sin(t * 1.8) * 3, -5);
+  op(E.hK, 1 - pr(t, S[10] - 0.25, S[10]));
   const k1 = pr(t, S[10] - 0.2, M.sube + 1.7), k2 = eIO(pr(t, M.sube + 1.7, S[11] + 0.3)); const paso = Math.abs(Math.sin(t * 6)) * 5 * (k2 < 1 ? 1 : 0.25);
   tr(E.anda, lerp(lerp(1640, 1470, k1), 1410, k2), lerp(1000, 696, k1) - paso, Math.sin(t * 3) * 3); op(E.anda, pr(t, S[10] - 0.6, S[10] - 0.3) * (1 - pr(t, S[12] - 0.5, S[12] - 0.1)));
   op(E.huellas, t > S[12] - 0.4 ? 1 : 0); op(E.yace, t < S[10] - 0.6 ? 1 : 0);
   // bajo tierra
   const u = t > S[13] ? 1 : 0; op(E.clase, u); op(E.caja, u ? 0 : 1); op(E.vela2, u); op(E.luzT, u ? 0.85 + 0.15 * Math.sin(t * 11) : pr(t, M.abrio, S[9] - 0.6) * 0.9 * (1 - u)); tr(E.muU, 2060, 1278 + b(1, 2), Math.sin(t * 2) * 2); tr(E.mU, 2210, 1278 + b(0, t > S[15] - 0.4 ? 5 : 2, 6), Math.sin(t * 2.4) * 2);
-  op(E.gX, pr(t, M.vuelve + 0.3, M.vuelve + 0.6) * (1 - pr(t, S[15] - 0.5, S[15] - 0.1))); op(E.tacha, pr(t, M.no - 0.2, M.no) * (1 - pr(t, S[15] - 0.5, S[15] - 0.1)));
+  op(E.gX, pr(t, M.vuelve + 0.3, M.vuelve + 0.6) * (1 - pr(t, S[15], S[15] + 0.3))); op(E.tacha, pr(t, M.no - 0.2, M.no) * (1 - pr(t, S[15], S[15] + 0.3)));
   E.notas.forEach((c, i) => { const [a, z] = M.notas[i]; op(c, pr(t, a, a + 0.35) * (1 - pr(t, z - 0.3, z))); });
   subs(t);
 }

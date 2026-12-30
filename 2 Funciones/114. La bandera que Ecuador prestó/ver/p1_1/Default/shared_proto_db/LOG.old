@@ -1,5 +1,5 @@
-2026/12/30-13:07:48.470 2bcc Recovering log #15
-2026/12/30-13:07:48.472 2bcc Level-0 table #18: started
-2026/12/30-13:07:48.475 2bcc Level-0 table #18: 3911 bytes OK
-2026/12/30-13:07:48.491 2bcc Delete type=0 #15
-2026/12/30-13:07:48.491 2bcc Delete type=3 #13
+2026/12/30-13:08:01.779 f0c Recovering log #19
+2026/12/30-13:08:01.780 f0c Level-0 table #21: started
+2026/12/30-13:08:01.782 f0c Level-0 table #21: 3916 bytes OK
+2026/12/30-13:08:01.796 f0c Delete type=0 #19
+2026/12/30-13:08:01.796 f0c Delete type=3 #17

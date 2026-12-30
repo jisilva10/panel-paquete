@@ -26,7 +26,7 @@ ini = [l['ini'] for l in T['lineas']]   # cuándo empieza cada frase = cuándo l
 FX = [('papel-swish', 0.15, .6), ('whoosh-cine', ini[2] - .7, .5), ('papel-despliega', W('compra') + .05, .7),
       ('subdrop', ini[5] - .3, .45), ('whoosh-grave', W('sale') - .1, .5), ('golpe-seco', W('venta') - .05, .75)]
 dura = T['dura']
-SIL0, SIL1 = 46.0, 46.72   # el silencio antes de «la venta de la bandera»
+SIL0, SIL1 = 46.67, 47.39   # el silencio antes de «la venta de la bandera»
 clips = {d: len([f for f in os.listdir(os.path.join('clips', d)) if f.endswith('.jpg')])
          for d in sorted(os.listdir('clips')) if os.path.isdir(os.path.join('clips', d))} if os.path.isdir('clips') else {}
 # Placa de la serie o texto del gancho (etiquetas.json: serie, episodio, texto_gancho): la dibuja apertura() en la plantilla
