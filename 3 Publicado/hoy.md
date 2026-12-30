@@ -8,7 +8,7 @@ Candidatas miradas: la venta de la bandera, el taurazo, adiós sucre (guardar pa
 - Tema: política. 1894: Japón está en guerra con China y quiere un crucero de Chile, que es neutral y no puede vendérselo. En los papeles lo compra Ecuador; el barco cruza el Pacífico con bandera ecuatoriana. Se sabe, el pueblo sale a la calle y cae el presidente Luis Cordero.
 - Fuentes: 1) Wikipedia (inglés) «Chilean cruiser Esmeralda (1883)» (cita a Lauderbaugh, Brook y NYT 2/12/1894)  2) La Hora, «Anatomía de una traición: la venta de la bandera» (17/2/2024). Apoyo: Wikipedia «Luis Cordero Crespo», Revista de Marina de Chile (1983).
 
-## #2 · VIDEO 2 · ECUADOR (historia, HIS-15) · franja mediodía (11-13, cerca de las 12:00) · gancho DESENLACE PRIMERO · Los hombres libres de Esmeraldas
+## #2 · VIDEO 2 · ECUADOR (historia, HIS-15) · franja mediodía (11-13, cerca de las 12:00) · gancho DESENLACE PRIMERO · Los hombres libres de Esmeraldas · HECHO Y PROGRAMADO (115, 02/01 a las 12:11)
 - Tema: persona increíble. 1553: un barco con africanos esclavizados encalla en la costa de Esmeraldas; escapan y Alonso de Illescas termina al mando. Años después la corona, que no puede con ellos, le manda perdón y nombramiento de gobernador. En 1599 pintan en Quito a tres señores de Esmeraldas con lanzas y collares de oro (Museo del Prado / de América).
 - Fuentes: 1) Wikipedia «Alonso de Illescas»  2) El Comercio «Los tres mulatos de Esmeraldas» o Cambridge (The Americas, sobre los cimarrones de Esmeraldas). Por verificar: los del cuadro son don Francisco de Arobe y sus hijos, NO Illescas; si el nombramiento llegó a valer; la fecha del naufragio. Sin entrar en lo religioso.
 
