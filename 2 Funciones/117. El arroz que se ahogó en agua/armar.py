@@ -4,7 +4,7 @@ a=h.index('// ================= 1. EL MUNDO'); b=h.index('const ANTES = 0.75'); 
 a=h.index('let E = {};\n'); b=h.index('// ================= grano de papel'); h=h[:a]+p+'\n'+h[b:]
 h=h.replace('{ plataforma: "fotos/plataforma.jpg" }','{ arrozal: "fotos/arrozal.jpg" }')
 a=h.index('["cam", "hole"'); b=h.index('window.__timelines = window')
-h=h[:a]+'''["cam","atmo","nino","abu","cuch","sol","tibio","vapor","merc","ola","g1","g2","g3","aSano","aMalo","rana","jose","lluvia","rio","derrame","derrL","aguaB","aguaF","aguaT","bSano","bMuerto","dia","fam1","fam2","don","canoa","hojaL","hojaR"].forEach((k) => (E[k] = $(k)));
+h=h[:a]+'''["cam","atmo","nino","abu","cuch","sol","tibio","vapor","merc","ola","g1","g2","g3","p3","aSano","aMalo","rana","jose","lluvia","rio","derrame","derrL","aguaB","aguaF","aguaT","bSano","bMuerto","dia","fam1","fam2","don","canoa","hojaL","hojaR"].forEach((k) => (E[k] = $(k)));
 E.pez = [0, 1, 2].map((i) => $("pez" + i)); E.pl = PLAGA.map((_, i) => $("pl" + i)); E.sa = SACOS.map((_, i) => $("sa" + i)); E.dg = [0, 1, 2, 3, 4].map((i) => $("d" + i)); E.gota = [...document.querySelectorAll(".gota")]; E.venImg = $("ven-img"); E.venVacio = $("ven-vacio"); E.notas = M.notas.map((_, i) => $("c" + i));
 '''+h[b:]
 h=h.replace('Ejemplo: el lago Peigneur (ya contado en el 064; es solo el ejemplo, no se publica).','117: el arroz y El Niño.')

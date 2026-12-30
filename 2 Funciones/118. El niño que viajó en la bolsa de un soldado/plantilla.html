@@ -298,7 +298,7 @@ function build() {
   h += `<path id="ruta2" d="M1780 4240 C2500 3700 2620 1700 2330 500" stroke="#3d5f9a" stroke-width="12" stroke-dasharray="4 30" stroke-linecap="round" fill="none"/><path id="rutaV" d="M1780 4240 C2500 3700 2620 1700 2330 500" fill="none" stroke="none"/>`;
   h += `<g id="avion"><path d="M-120 0 Q-126 -34 -138 -56 L-112 -56 L-84 -16 L90 -20 Q136 -16 146 0 Q136 16 90 16 L-90 16 Q-116 12 -120 0Z" fill="#f4efe2" stroke="${INK}" stroke-width="3"/><path d="M-30 4 L-74 66 L-46 66 L30 6Z" fill="#c9d2cc" stroke="${INK}" stroke-width="2.6"/><path d="M-118 2 L146 0 L140 8 L-112 10Z" fill="#b8402e"/>${[-60, -34, -8, 18, 44, 70].map((x) => `<circle cx="${x}" cy="-7" r="5.5" fill="#5b7480" stroke="${INK}" stroke-width="1.2"/>`).join("")}<path d="M104 -14 L124 -9 L108 -4Z" fill="#5b7480"/></g>`;
   // notas a mano
-  h += nota("n0", 1374, 540, 1508, 602, "lo contó él en 1964", 17) + nota("n1", 1106, 2829, 1262, 2856, "un sargento de EE. UU.", 21) + nota("n2", -440, 640, -392, 770, "a otra ciudad", 34);
+  h += nota("n0", 1374, 540, 1508, 602, "lo contó él en 1964", 17) + nota("n1", 1106, 2829, 1262, 2856, "un sargento de EE. UU.", 21) + nota("n2", -418, 662, -392, 770, "a otra ciudad", 34);
   return h;
 }
 
@@ -308,7 +308,7 @@ function momentos() {
   Object.assign(M, { adentro: W("adentro"), nino: W("niño", 1), basura: W("basura"), comer: W("comer", 1), queda: W("queda"), entrena: W("entrena"), tres: W("Tres"), callado: W("callado"), arbol: W("árbol"),
     descubren: W("descubren"), sargento: W("sargento"), calla: W("calla"), once: W("Once"), periodico: W("periódico"), idea: W("idea"), aband: W("abandonado"), vuelta: W("vuelta"), telefono: W("teléfono", 1), mujer: W("mujer"), hermana: W("hermana"),
     busca: W("busca", 2), cicatriz: W("cicatriz"), esta: W("ahí"), trabajo: W("trabajo"), comer2: W("comer", 2), ella: W("ella", 3), esperando: W("esperando") });
-  M.notas = [[M.tres + 0.2, S[4] - 0.3], [M.sargento - 0.1, S[5] - 0.4], [M.trabajo - 0.2, S[11] - 0.3]];
+  M.notas = [[M.callado + 0.4, S[4] - 0.5], [M.sargento - 0.1, S[5] - 0.4], [M.trabajo - 0.2, S[11] - 0.3]];
 }
 const enRuta = (k) => { const p = E.rutaV, L = (p._L ||= p.getTotalLength()), a = p.getPointAtLength(L * k), b = p.getPointAtLength(Math.min(L, L * k + 4)); return [a.x, a.y, (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI]; };
 const kAvion = (t) => eIO(pr(t, S[7] - 0.2, M.vuelta - 0.2));
@@ -322,7 +322,7 @@ const CAMS = [
   (t) => [1172, 880, 370],                                                                                         // la comida
   (t) => L3([1390, 800, 700], [1500, 715, 290], eIO(pr(t, M.callado - 0.5, M.callado + 0.6))),                     // la bolsa en el árbol → el niño adentro
   (t) => L3([1100, 2720, 1400], [1090, 2925, 570], eIO(pr(t, M.descubren - 1.2, M.descubren + 0.1))),              // el barco y los días → la puerta
-  (t) => L3([440, 4640, 740], [706, 4590, 420], eIO(pr(t, M.periodico - 1.0, M.periodico - 0.1))),                 // la casa y los años → el periódico
+  (t) => L3([440, 4640, 740], [706, 4590, 420], eIO(pr(t, M.periodico - 1.9, M.periodico - 0.9))),                 // la casa y los años → el periódico
   (t) => L3([1590, 4640, 560], [1622, 4650, 315], eIO(pr(t, S[6] + 0.6, M.aband))),                                // Carlos Arturo y el cuadro
   (t) => { const [x, y] = enRuta(kAvion(t)); return L3([x - 60, y + 40, 1150], [2090, 800, 640], eIO(pr(t, M.vuelta - 1.2, M.vuelta + 0.2))); },   // el avión de vuelta → la televisión
   (t) => { const k = eIO(pr(t, M.mujer - 0.55, M.mujer + 0.55)); const c = L3([2118, 845, 430], [285, 860, 330], k); c[2] += 700 * Math.sin(Math.PI * k); c[1] -= 160 * Math.sin(Math.PI * k); return c; },   // suena → el hilo → la hermana
@@ -405,8 +405,8 @@ function pintar(t) {
   E.diaN.textContent = "DÍA " + Math.max(1, Math.round(28 * pr(t, S[4] + 0.1, M.descubren - 0.9)));
   // Colombia
   E.anio.textContent = Math.round(lerp(1953, 1964, pr(t, M.once - 0.1, M.once + 1.3)));
-  tr(E.aur3, 500, 4798, bob(t, 2, 1.6)); const kf = eIO(pr(t, M.periodico - 0.9, M.periodico - 0.2)); op(E.aur3, 1 - kf); tr(E.kid3, 625, 4798 - Math.abs(bob(t, 3.4, 5)), bob(t, 3, 2)); op(E.kid3, 1 - kf);
-  const kv = eIO(pr(t, M.periodico - 0.75, M.periodico)); E.hojI.setAttribute("transform", `translate(536 0) scale(${f1((1 - kv * 0.985) * 100) / 100} 1) translate(-536 0)`); E.hojD.setAttribute("transform", `translate(876 0) scale(${f1((1 - kv * 0.985) * 100) / 100} 1) translate(-876 0)`); ponerFoto("diario", "diario");
+  tr(E.aur3, 500, 4798, bob(t, 2, 1.6)); const kf = eIO(pr(t, M.periodico - 1.8, M.periodico - 1.1)); op(E.aur3, 1 - kf); tr(E.kid3, 625, 4798 - Math.abs(bob(t, 3.4, 5)), bob(t, 3, 2)); op(E.kid3, 1 - kf);
+  const kv = eIO(pr(t, M.periodico - 1.3, M.periodico - 0.6)); E.hojI.setAttribute("transform", `translate(536 0) scale(${f1((1 - kv * 0.985) * 100) / 100} 1) translate(-536 0)`); E.hojD.setAttribute("transform", `translate(876 0) scale(${f1((1 - kv * 0.985) * 100) / 100} 1) translate(-876 0)`); ponerFoto("diario", "diario");
   tr(E.lluvia, 0, (t * 260) % 120); tr(E.car7, 1560, 4790, 3 + bob(t, 1.4, 1.2)); op(E.silueta, 1 - eIO(pr(t, M.aband - 0.5, M.aband + 0.6)));
   // el avión de vuelta
   const ka = kAvion(t), [ax, ay, ar] = enRuta(ka); tr(E.avion, ax, ay, Math.abs(ar) > 90 ? ar + 180 : ar, Math.abs(ar) > 90 ? -1 : 1, 1); E.avion.setAttribute("transform", `translate(${f1(ax)} ${f1(ay)}) rotate(${f1(ar)}) scale(1.1)`); op(E.avion, pr(t, S[7] - 0.6, S[7] - 0.2) * (1 - pr(t, M.vuelta - 0.4, M.vuelta - 0.1)));

@@ -298,7 +298,7 @@ function build() {
   h += `<path id="ruta2" d="M1780 4240 C2500 3700 2620 1700 2330 500" stroke="#3d5f9a" stroke-width="12" stroke-dasharray="4 30" stroke-linecap="round" fill="none"/><path id="rutaV" d="M1780 4240 C2500 3700 2620 1700 2330 500" fill="none" stroke="none"/>`;
   h += `<g id="avion"><path d="M-120 0 Q-126 -34 -138 -56 L-112 -56 L-84 -16 L90 -20 Q136 -16 146 0 Q136 16 90 16 L-90 16 Q-116 12 -120 0Z" fill="#f4efe2" stroke="${INK}" stroke-width="3"/><path d="M-30 4 L-74 66 L-46 66 L30 6Z" fill="#c9d2cc" stroke="${INK}" stroke-width="2.6"/><path d="M-118 2 L146 0 L140 8 L-112 10Z" fill="#b8402e"/>${[-60, -34, -8, 18, 44, 70].map((x) => `<circle cx="${x}" cy="-7" r="5.5" fill="#5b7480" stroke="${INK}" stroke-width="1.2"/>`).join("")}<path d="M104 -14 L124 -9 L108 -4Z" fill="#5b7480"/></g>`;
   // notas a mano
-  h += nota("n0", 1374, 540, 1508, 602, "lo contó él en 1964", 17) + nota("n1", 1106, 2829, 1262, 2856, "un sargento de EE. UU.", 21) + nota("n2", -300, 640, -395, 740, "a otra ciudad", 34);
+  h += nota("n0", 1374, 540, 1508, 602, "lo contó él en 1964", 17) + nota("n1", 1106, 2829, 1262, 2856, "un sargento de EE. UU.", 21) + nota("n2", -440, 640, -392, 770, "a otra ciudad", 34);
   return h;
 }
 
@@ -312,22 +312,22 @@ function momentos() {
 }
 const enRuta = (k) => { const p = E.rutaV, L = (p._L ||= p.getTotalLength()), a = p.getPointAtLength(L * k), b = p.getPointAtLength(Math.min(L, L * k + 4)); return [a.x, a.y, (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI]; };
 const kAvion = (t) => eIO(pr(t, S[7] - 0.2, M.vuelta - 0.2));
-const mamaX = (t) => lerp(120, -260, pr(t, S[10] - 0.4, S[11] - 0.2));
+const mamaX = (t) => lerp(120, -330, pr(t, S[10] - 0.4, S[11] - 0.2));
 
 // ================= 3. LAS PARADAS: una por frase =================
 const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp(Math.log(A[2]), Math.log(B[2]), k))];
 const CAMS = [
-  (t) => L3(L3([910, 2885, 235], [930, 2895, 330], eIO(pr(t, 0, 2.4))), [1052, 2928, 230], eIO(pr(t, M.adentro - 0.7, M.adentro + 0.35))),      // la cara del soldado → la bolsa por dentro
+  (t) => L3(L3([910, 2885, 235], [930, 2895, 330], eIO(pr(t, 0, 2.4))), [1052, 2946, 245], eIO(pr(t, M.adentro - 0.7, M.adentro + 0.35))),      // la cara del soldado → la bolsa por dentro
   (t) => L3([900, 860, 820], [815, 895, 255], eIO(pr(t, S[1] + 0.9, M.basura - 0.1))),                            // el campamento → el niño en la basura
   (t) => [1172, 880, 370],                                                                                         // la comida
-  (t) => L3([1470, 800, 640], [1500, 715, 290], eIO(pr(t, M.callado - 0.5, M.callado + 0.6))),                     // la bolsa en el árbol → el niño adentro
+  (t) => L3([1390, 800, 700], [1500, 715, 290], eIO(pr(t, M.callado - 0.5, M.callado + 0.6))),                     // la bolsa en el árbol → el niño adentro
   (t) => L3([1100, 2720, 1400], [1090, 2925, 570], eIO(pr(t, M.descubren - 1.2, M.descubren + 0.1))),              // el barco y los días → la puerta
   (t) => L3([440, 4640, 740], [706, 4590, 420], eIO(pr(t, M.periodico - 1.0, M.periodico - 0.1))),                 // la casa y los años → el periódico
   (t) => L3([1590, 4640, 560], [1622, 4650, 315], eIO(pr(t, S[6] + 0.6, M.aband))),                                // Carlos Arturo y el cuadro
   (t) => { const [x, y] = enRuta(kAvion(t)); return L3([x - 60, y + 40, 1150], [2090, 800, 640], eIO(pr(t, M.vuelta - 1.2, M.vuelta + 0.2))); },   // el avión de vuelta → la televisión
   (t) => { const k = eIO(pr(t, M.mujer - 0.55, M.mujer + 0.55)); const c = L3([2118, 845, 430], [285, 860, 330], k); c[2] += 700 * Math.sin(Math.PI * k); c[1] -= 160 * Math.sin(Math.PI * k); return c; },   // suena → el hilo → la hermana
   (t) => L3([325, 865, 430], [338, 850, 350], eIO(pr(t, M.cicatriz, M.esta))),                                     // la cicatriz
-  (t) => [mamaX(t) - 35, 835, 440],                                                                                // la mamá se va a trabajar
+  (t) => [mamaX(t) - 80, 835, 470],                                                                                // la mamá se va a trabajar
   (t) => L3([215, 850, 460], [205, 850, 300], eIO(pr(t, S[11] + 0.4, M.ella + 0.3))),                              // la mamá espera
   (t) => L3([205, 850, 320], [1080, 2690, 2850], eIO(pr(t, S[12] - 0.7, S[12] + 1.9))),                            // el mundo entero
 ];

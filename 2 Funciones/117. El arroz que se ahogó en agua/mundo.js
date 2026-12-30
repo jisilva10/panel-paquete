@@ -104,7 +104,7 @@ function build() {
   // el del portal con la semilla
   h += `<g id="don">${titere({ id: "don", shirt: "#e9e0c8", pants: "#5a4a3a", skin: "#a87450", hair: pelo("#d9d4ca") + `<path d="M3 -85 q4 -3 9 0 q-5 2 -9 0Z" fill="#e9e4da"/>`, hat: PAJA("#e8cf8e"), stick: 0 }, 0, 0, 1.3, true)}</g>`;
   h += `<g transform="translate(3205 850)"><path d="M-24 0 Q-31 -24 -20 -42 Q0 -50 20 -42 Q31 -24 24 0Z" fill="#dcc79a" stroke="${INK}" stroke-width="1.8"/><ellipse cx="0" cy="-43" rx="20" ry="6" fill="#e2b33c" stroke="${INK}" stroke-width="1.4"/><text x="0" y="-14" text-anchor="middle" font-family="Rye" font-size="9.5" fill="${INK}">SEMILLA</text></g>`;
-  h += `<rect x="3007.4" y="980" width="9.2" height="54" fill="#7a5636" stroke="${INK}" stroke-width="1.6"/>`;
+  h += `<rect id="p3" x="3007.4" y="980" width="9.2" height="54" fill="#7a5636" stroke="${INK}" stroke-width="1.6"/>`;
   h += golpe("g3", 3012, 996, 1.15, 3, "2027");
     // la canoa
   h += `<g id="canoa">${titere({ id: "can", shirt: "#4f7c86", pants: "#4b4a3a", skin: "#b98056", hair: pelo("#2c211c"), hat: `<path d="M-13 -92 Q-12 -107 1 -107 Q13 -107 13 -94Z" fill="#b23a2a"/><path d="M10 -95 L26 -92 L13 -90Z" fill="#b23a2a"/>`, stick: 0 }, 10, 6, 1.25, true)}<path d="M-20 -52 Q-44 -78 -28 -98 Q-26 -84 -14 -62Z" fill="#c9ced0" stroke="${INK}" stroke-width="1.4"/><path d="M-20 -58 L-10 -40" stroke="#7a5636" stroke-width="5"/>` + [48, 66, 84].map((x, i) => `<g transform="translate(${x} -14) rotate(${14 + i * 6})"><path d="M-9 0 L-13 -44 M-4 0 L-5 -50 M1 0 L3 -50 M6 0 L12 -44" stroke="${INK}" stroke-width="5"/><path d="M-9 0 L-13 -44 M-4 0 L-5 -50 M1 0 L3 -50 M6 0 L12 -44" stroke="#dcae3e" stroke-width="3.4"/><rect x="-11" y="-20" width="20" height="5" fill="#a5482f" stroke="${INK}" stroke-width="1"/></g>`).join("") + P([[-118, -26], [-80, -14], [80, -14], [124, -26], [96, 12], [-90, 12]], "#9a6a3e", 2, 1, 26) + `<path d="M-100 -6 Q0 6 104 -8" stroke="#6a4526" stroke-width="3" fill="none"/></g>`;
@@ -114,8 +114,8 @@ function build() {
   // el borde de loza, por delante
   h += `<path fill-rule="evenodd" d="${out}Z ${din}Z" fill="#fbf6ea"/><path d="${out}" fill="none" stroke="${INK}" stroke-width="7"/><path d="${din}" fill="none" stroke="${INK}" stroke-width="5"/><path d="M-425 850 Q-330 960 -215 1190 Q50 1740 770 1836 H2830 Q3550 1740 3815 1190 Q3930 960 4025 850" stroke="#3f7a8c" stroke-width="16" fill="none"/>`;
   // notas a mano
-  h += nota("c0", 1262, 902, 1318, 985, "así crece, con poquita agua", 15) + nota("c1", 90, 800, 330, 985, "el mar, más caliente", 62);
-  h += nota("c2", 1478, 868, 1590, 935, "45 % menos por hectárea", 20) + nota("c3", 2180, 790, 2095, 925, "se sale", 62);
+  h += nota("c0", 1200, 902, 1245, 985, "así crece, con poquita agua", 15) + nota("c1", 90, 800, 330, 985, "el mar, más caliente", 62);
+  h += nota("c2", 1458, 868, 1590, 935, "45 % menos por hectárea", 20) + nota("c3", 2180, 790, 2095, 925, "se sale", 62);
   return h;
 }
 
@@ -136,14 +136,14 @@ const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp
 const CAMS = [
   (t) => L3([1900, -240, 4300], [1700, 150, 8600], eIO(pr(t, 0.05, 3))),
   (t) => L3([1800, 700, 5200], [2500, 880, 830], eIO(pr(t, S[1] + 0.2, M.bajo + 0.2))),
-  (t) => [1345, 978, 225],
+  (t) => [1285, 978, 225],
   (t) => L3([500, 900, 1080], [1330, 925, 470], eIO(pr(t, M.plagas - 0.9, M.plagas + 0.5))),
   (t) => [1525, 938, 285],
   (t) => L3([1960, 700, 1150], [1960, 860, 900], eIO(pr(t, S[5], S[6] - 0.8))),
   (t) => [2362, 972, 205],
   (t) => [2672, 903, 330],
   (t) => [3428, 792, 400],
-  (t) => [canX(Math.min(t, S[10] - 0.5)) - 6, 905, 330],
+  (t) => [canX(Math.min(t, S[10] - 0.5)) - 38, 905, 330],
   (t) => [3100, 830, 370],
   (t) => L3([3000, 850, 700], [1800, 560, 5600], eIO(pr(t, S[11] - 0.1, S[11] + 2.4))),
   (t) => [1880, -60, 5000],
