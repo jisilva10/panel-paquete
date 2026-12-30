@@ -24,9 +24,9 @@ ini = [l['ini'] for l in T['lineas']]   # cuándo empieza cada frase = cuándo l
 
 # (archivo, segundo, volumen) · un whoosh suave en cada viaje de la cámara, y los golpes en sus palabras
 FX = [('papel-despliega', 0.0, .5), ('carton-cae', W('encalla') + .02, .7), ('whoosh-grave', W('meten') - .6, .45),
-      ('golpe-seco', W('siete'), .6), ('papel-swish', W('papel') - .1, .6), ('carton-pone', W('ley') - .02, .6)]
+      ('golpe-seco', W('siete'), .6), ('papel-swish', W('papel') - 1.0, .6), ('carton-pone', W('ley') - .02, .6)]
 # silencio total (voz y música) antes de «Perdón del rey»
-SIL = (W('perdon') - .58, W('perdon') - .03)
+SIL = (W('perdon') - .56, W('perdon') + .02)
 dura = T['dura']
 clips = {d: len([f for f in os.listdir(os.path.join('clips', d)) if f.endswith('.jpg')])
          for d in sorted(os.listdir('clips')) if os.path.isdir(os.path.join('clips', d))} if os.path.isdir('clips') else {}

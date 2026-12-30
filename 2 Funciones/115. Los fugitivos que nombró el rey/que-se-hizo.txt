@@ -6,52 +6,61 @@ Número: 115
 Título: Los fugitivos que nombró el rey
 Nombre en el panel: 115. Los fugitivos que nombró el rey
 Creado: 2026-12-30
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: 2027-01-02 12:11 (Ecuador · sábado) · Instagram, TikTok y YouTube
+Duración (s): 60.9
+Tipo: persona increíble (nicho Ecuador · historia · HIS-15)
+Tema en una frase: en 1553 un barco encalla en Esmeraldas; 23 africanos esclavizados se meten en la selva y son libres; Alonso de Illescas termina mandando; siete expediciones fracasan y la corona le ofrece perdón y el cargo de gobernador; en 1599 a su rival, Francisco de Arobe, y sus hijos los pintan con seda y oro para el rey.
+Por qué debería enganchar: los que huían terminan posando para el rey que los perseguía, y con lo que la ley les prohibía. El cuadro existe y se ve al final.
+Fuentes: 1) Wikipedia (inglés y español) «Alonso de Illescas», «Francisco de Arobe» y «The Mulattos of Esmeraldas» (citan a Beatty-Medina, Cummins y Rueda)  2) El Comercio (Quito), «Los tres mulatos de Esmeraldas». Apoyo: Cambridge (The Americas, 2006), El Universo, Primicias (2019)
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: La (el/la + cosa)
+Gancho (primera frase, literal): «La corona los perseguía... y posan para el rey.» (9 palabras) + texto arriba «HIJO DE UN ESCLAVO FUGADO» (0-3 s)
+Tipo de gancho: desenlace primero (prueba de ganchos de enero)
+Estructura: los tres posan para el pintor (0-2,9) · el barco encalla, 1553 (3-8,2) · la bodega con las 23 personas (8,2-12,5) · los españoles se van por la playa (12,6-15,7) · a la selva, libres (15,8-19,9) · Alonso y su vihuela, de cerca (20-24,4) · alianzas, guerras y mando (24,4-28,4) · siete expediciones se hunden en el pantano con contador (28,5-34,2) · el papel; silencio (36,4-36,9); perdón y gobernador (34,3-39,5) · cavan por el oro y la choza queda vacía (39,5-43,1) · Arobe y sus hijos llegan a Quito (43,2-47,7) · posan y aparece la ley (47,8-52,5) · el mapa entero, el barquito, y se abre la ventana del palacio con el cuadro real (52,6-57,4) · llamado, la mirada de Arobe en el cuadro (57,5-60,9)
+Desarrollo (cómo se cuenta): dos versiones (lo que creían vs. lo que pasó)
+Giros (cuántos y cuáles): 4 · los que escapan son los que sobreviven · fracasan siete expediciones · la corona ofrece perdón y cargo · la ley les prohibía la seda y el oro con que los pintan
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «La corona quiso esa costa casi cincuenta años... y le mandaron un cuadro.» + «Síguenos... y mira bien a quién persigues.»
+Palabras totales: 153
+Emociones usadas en la voz: asombro, confidencial, tension, misterio, asombro, confidencial, tension, burla, asombro, triste, confidencial, indignado, cierre, burla
+Ritmo de la voz: dramatico; silencios recortados a 0,14 s (con 0,24 quedaba en 64 s)
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): un solo mapa: abajo la costa en corte con el barco, la selva, la choza y el pantano, y vetas de oro y esmeraldas bajo tierra; a la derecha la montaña con el camino en zigzag y Quito arriba con el taller del pintor; arriba a la izquierda, al otro lado del mar, el palacio del rey.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase; al final entra por la ventana del palacio al cuadro
+Personajes dibujados (y a quién se parecen): Francisco de Arobe y sus hijos Pedro y Domingo (parecidos al cuadro: gola, capas, lanza, nariguera de oro), Alonso de Illescas (dibujo libre, no hay retrato), 23 africanos (17 hombres y 6 mujeres), 6 indígenas de la costa, 4 españoles, 7 soldados numerados, mensajero, 2 que cavan, pintor, rey
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · el cuadro de Andrés Sánchez Gallque, 1599, Museo del Prado (Wikimedia, dominio público), por la ventana del palacio (55,5-60,9 s), con su fuente
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, la que suena en amarillo
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio) · cartón («encalla») · whoosh («meten») · golpe seco («siete») · papel («papel») · cartón («ley»)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,58 s de silencio total antes de «Perdón del rey»
+Transiciones y cámara (cómo cambia y cada cuánto): 14 paradas (unos 4,3 s), sin cortes, paneo suave
+El primer segundo (qué se ve y qué se mueve): los tres con sus lanzas, de cerca, y la cámara se aleja hacia el pintor
+Portada (escena y titular): el objeto clave: el papel del rey · «¿FUGITIVO...» / «O GOBERNADOR?»
+Texto de la publicación: cifra · «7 expediciones fueron por ellos y fracasaron. En 1599, el rey recibió su retrato»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: portada_titular
+Historia: Tema: persona increíble · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: suspenso · Nicho: ecuador · Categoría de Ecuador: historia
+Texto: Tipo de gancho: desenlace primero · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · ★ Titular de portada: solo pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mediodía (11-13)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): la tierra en corte con lo que se busca debajo y el contador que corre (088), la ironía al final (071), los objetos del gancho a la vista desde el primer cuadro (009)
+Lo nuevo que se probó en este video:
+- portada_titular · de «afirmación + pregunta» a «solo pregunta» · la pidió el laboratorio (7 veces antes)
+- idea nueva · un solo mapa con los tres mundos y la cámara que termina dentro del cuadro real
+- gancho · «desenlace primero», lo fija la prueba de enero
+Hipótesis (qué espero que pase): más retención al final, porque el cuadro del gancho aparece de verdad en el segundo 55
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +68,25 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 115. Los fugitivos que nombró el rey · Esmeraldas (hoy Ecuador), 1553-1599
+# Fuentes: 1) Wikipedia (inglés y español) «Alonso de Illescas», «Francisco de Arobe» y «The Mulattos of Esmeraldas» (citan a Beatty-Medina, Cummins y Rueda): el barco de Panamá a Lima encalla en 1553 con 23 africanos; ningún español llegó a Puerto Viejo; Illescas, criado en Sevilla, tocaba la vihuela; provisión real de 1577: perdón y gobernador; muere antes del acuerdo; Arobe y sus hijos en Quito en 1599; por ley los negros no podían llevar seda ni oro. 2) El Comercio (Quito), «Los tres mulatos de Esmeraldas»: 17 hombres y 6 mujeres se meten en la selva; siete expediciones militares hasta 1570, todas fracasan; negocian y lo reconocen como gobernador.
+# Apoyo: Cambridge, The Americas (Beatty-Medina, 2006): la carta de Illescas de 1586. El Universo «Pacificación de las Esmeraldas». Primicias (2019): el cuadro fue un regalo a Felipe III.
+# Ojo: los del cuadro NO son Illescas: son Francisco de Arobe, su rival, y sus hijos Pedro y Domingo. Illescas no llegó a ejercer en paz el cargo. Nadie real habla. Respeto: «africanos esclavizados». Sin entrar en lo religioso.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La corona los perseguía... y posan para el *rey*.
+NARRADOR [confidencial]: Esmeraldas, Ecuador, mil quinientos cincuenta y tres. Un barco *encalla*.
+NARRADOR [tension]: Adentro van veintitrés africanos esclavizados... y la selva está *ahí*.
+NARRADOR [misterio]: Los españoles se van por la playa. Nunca *llegaron*.
+NARRADOR [asombro]: Los africanos se meten entre los *árboles*... y son libres.
+NARRADOR [confidencial]: Uno es Alonso de Illescas. Se crio en Sevilla... y toca la *vihuela*.
+NARRADOR [tension]: Hace alianzas, hace guerras... y termina *mandando* en la costa.
+NARRADOR [burla]: Quito manda soldados. Una, dos, tres... *siete* expediciones. Todas fracasan.
+NARRADOR [asombro]: Entonces le mandan un papel. Perdón del rey... y cargo de *gobernador*.
+NARRADOR [triste]: Pero siguen queriendo su tierra, y Alonso muere sin ver la *paz*.
+NARRADOR [confidencial]: Su rival sí la alcanza. Francisco de Arobe llega a Quito con sus *hijos*.
+NARRADOR [indignado]: Posan con seda y oro... y la ley se los *prohibía* a los negros.
+NARRADOR [cierre]: La corona quiso esa costa casi cincuenta años... y le mandaron un *cuadro*.
+NARRADOR [burla]: Síguenos... y mira bien a quién *persigues*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #2 de hoy.md. Los del cuadro no son Illescas, son Arobe (su rival) y sus hijos: el guion lo dice. Las siete expediciones salen de El Comercio; que ningún español llegó a Puerto Viejo, de Wikipedia en inglés. 2. Voz: Qwen dramático 1.00 en una toma; dio 72,1 s y se recortaron los silencios hasta 60,9 (revisada con Whisper, no de oído). Tardó unos 50 min porque la tarjeta estaba ocupada por otras dos sesiones y un juego abierto. 3. El mundo se dibujó antes, con tiempos de prueba. 4. Corregido mirando cuadros: el agua tapaba a la gente en la bodega, los españoles caminaban por encima del letrero y del árbol, «GOBERNADOR» se salía del papel, la fuente del cuadro quedaba bajo el subtítulo y el letrero de Quito estorbaba al texto del gancho.

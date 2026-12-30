@@ -216,7 +216,7 @@ function build() {
   for (let i = 0; i < 16; i++) h += arbol(1830 + ((i * 197) % 830), [330, 40, -210, 620, 790][i % 5] + (i % 3) * 34, 0.4 + (i % 4) * 0.08, 1);
   h += terrazas() + `<path d="M1772 -697 L3300 -697" stroke="#7f8a55" stroke-width="10"/>`;
   // Quito y el taller
-  h += casa(1890, -700, 150, 120, "#f1e8d3") + casa(2090, -700, 180, 150, "#e7dcc0") + letrero("", 2074, -700, "QUITO", 130, 32);
+  h += casa(1890, -700, 150, 120, "#f1e8d3") + casa(2090, -700, 180, 150, "#e7dcc0") + `<g id="qui">${letrero("", 2074, -700, "QUITO", 130, 32)}</g>`;
   h += taller() + casa(2850, -700, 200, 150, "#f1e8d3");
   h += [0, 1, 2].map((i) => titere([PEDRO("wp"), FRAN("wf"), DOMI("wd")][i], 0, 0, [0.95, 1.05, 0.9][i], false, "cam" + i)).join("");
   // corte: agua y tierra
@@ -423,6 +423,7 @@ function pintar(t) {
   E.reyT.setAttribute("transform", `translate(122 ${f1(-508 - 8 * Math.abs(Math.sin(t * 5)) * pr(t, M.cuadro, M.cuadro + 0.2) * (1 - pr(t, S[13] - 0.3, S[13])))})`);
   E.ban.setAttribute("d", `M300 -1118 Q${330} ${f1(-1134 + Math.sin(t * 4) * 8)} 362 -1114 T424 -1112 L424 -1066 Q392 ${f1(-1056 - Math.sin(t * 4) * 8)} 362 -1070 T300 -1072Z`);
   M.notas.forEach(([p, q], i) => op(E["c" + i], pr(t, p, p + 0.35) * (1 - pr(t, q - 0.3, q))));
+  op(E.qui, t > S[1] ? 1 : 0);
   subs(t);
 }
 
