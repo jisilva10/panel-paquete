@@ -1,0 +1,19 @@
+# 114. La bandera que Ecuador prestó · «La venta de la bandera», 1894-1895
+# Fuentes: 1) Observatorio Anticorrupción (Ecuador), «Venta de la Bandera»: cronología con los cablegramas citados (Imprenta de El Tiempo 1895, Lloret 2011, Barrera-Agarwal 2013, Romero 2012). 2) Wikipedia (inglés) «Chilean cruiser Esmeralda (1883)» (Lauderbaugh, Brook, New York Times 2/12/1894).
+# Apoyo: Revista de Marina de Chile 3/1983 (F. Ghisolfo): entrega en la isla Chatham, Galápagos; 220.000 libras; caída de Cordero. Wikipedia y Lifeder «Luis Cordero Crespo»: renuncia en abril de 1895 y absolución en 1898.
+# Ojo: «embrollo odioso» es de Cordero (cablegrama a Caamaño, 17/10/1894). Caamaño dijo que Cordero autorizó; Cordero dijo que sus agentes se extralimitaron: la voz dice «acepta ayudar» y «lo absuelven». Las 4.000 libras aparecen en un cablegrama como «gratificación»: no se dice quién las cobró. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: La firma que prestas por favor... la pagas *tú*.
+NARRADOR [confidencial]: En mil ochocientos noventa y cuatro, Ecuador no prestó la firma... prestó la *bandera*.
+NARRADOR [misterio]: Japón está en guerra con China... y quiere este barco *chileno*.
+NARRADOR [tension]: Pero Chile es neutral. No se lo puede *vender*.
+NARRADOR [burla]: ¿El truco? En los papeles... lo compra *Ecuador*.
+NARRADOR [misterio]: Por un cable, bajo el mar, viaja el *secreto*.
+NARRADOR [confidencial]: El presidente Cordero desconfía. Teme un embrollo *odioso*.
+NARRADOR [burla]: Pero acepta ayudar. La bandera se cambiaría a escondidas, en *Galápagos*.
+NARRADOR [asombro]: Y el barco sale de Chile... con la bandera de Ecuador ya *puesta*.
+NARRADOR [indignado]: La prensa lo cuenta. En los telegramas hay hasta propina... cuatro mil *libras*.
+NARRADOR [solemne]: La gente le pone nombre... la venta de la *bandera*.
+NARRADOR [triste]: En abril, Cordero *renuncia*. Tres años después, un tribunal lo absuelve.
+NARRADOR [cierre]: Un gobierno cayó por un barco... que llegó *tarde* a la guerra.
+NARRADOR [burla]: Síguenos... y no prestes la *bandera*.

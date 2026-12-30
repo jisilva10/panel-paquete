@@ -67,6 +67,7 @@ VOZ_QWEN = {
   'SARGENTO':'Sargento boliviano de la armada, de unos treinta y cinco años, de La Paz, voz sencilla, grave y serena, un poco nostálgica, como quien mira un lago y sueña con el mar',
   'TIBURON':'Voz caricaturesca de un tiburón que habla: hombre latinoamericano de voz muy grave y ronca, educado, confundido y un poco ofendido, cómico',
   'GARDNER':'Científico de unos cuarenta y cinco años que estudia el hielo en la NASA, hablando español con leve acento inglés, voz clara, cercana y divertida, todavía sorprendido por lo que vio en la pantalla',
+  'DIFUNTO':'Fantasma de un viejo campesino de la Sierra de Ecuador, voz de hombre muy grave, ronca y cavernosa, lenta y ofendida, como quien reclama algo que le robaron',
   'INVESTIGADOR':'Investigador de policía brasileño de unos cuarenta y cinco años hablando español con leve acento brasileño, voz grave y firme, todavía impresionado por lo que acaba de ver',
 }
 PAUSA = {'...': R['silencio'], ',': 0.10, '.': 0.24, ':': 0.24, '?': 0.24, '!': 0.22}

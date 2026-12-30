@@ -1,0 +1,21 @@
+# 116. La receta que venía del cementerio · María Angula, leyenda de la Sierra norte de Ecuador (LEY-03)
+# Fuentes: 1) Diario El Llamado, «María Angula: la leyenda completa, el resumen y sus tres versiones» (8/10/2026): resume la versión escrita de Jorge Renán de la Torre («Cuentos de espantos y aparecidos», 1984): Cayambe, la sabelotodo, «ya lo sabía», se casa y no sabe cocinar, la vecina harta, el caldo de tripas con puzún, el muerto se la lleva; y las otras dos versiones. 2) El Universo, «El altillo le hace espacio a las leyendas» (30/5/2017): las tripas robadas a un muerto para el caldo que pidió el esposo, por consejo malicioso de una vecina.
+# Apoyo: El Telégrafo, «María Angula en Quito» (16/5/2019): puzún es estómago en quichua; el reclamo del muerto. GoRaymi y Quito360: la versión de Quito, una niña de unos 14 años, y la frase del muerto.
+# Ojo: es LEYENDA: «cuenta la leyenda», y al final se dice que cada pueblo la cambia. La frase del difunto es la tradicional. Sin sangre.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: La sabelotodo de la familia... todos tenemos *una*.
+NARRADOR [misterio]: Cuenta la leyenda que en Cayambe, Ecuador, esa era María *Angula*.
+NARRADOR [burla]: Le explicaban algo, y ella contestaba: ya lo *sabía*.
+NARRADOR [confidencial]: Hasta que se casó. No sabía cocinar ni un *plato*.
+NARRADOR [confidencial]: A escondidas, la vecina le daba las recetas. Y ella, ni *gracias*.
+NARRADOR [tension]: Un día, el marido pide caldo de tripas con puzún, que es el *estómago*.
+NARRADOR [misterio]: La vecina, harta, le inventa la receta. Las tripas... se sacan del *cementerio*.
+NARRADOR [asombro]: ¿Y ella? Ya lo *sabía*.
+NARRADOR [tension]: Esa noche, abrió la tumba más *fresca*.
+NARRADOR [burla]: El marido se tomó *todo* el caldo.
+NARRADOR [misterio]: Ya acostados, alguien sube la *escalera*.
+DIFUNTO [misterio]: María Angula, devuélveme mis tripas y mi puzún, que te robaste de mi santa *sepultura*.
+NARRADOR [confidencial]: Al amanecer, ella ya no *estaba*.
+NARRADOR [confidencial]: Es leyenda, y cada pueblo la cambia. En Quito, ella es una *niña*.
+NARRADOR [cierre]: Pero en todas, el muerto vuelve. Y eso... no lo *sabía*.
+NARRADOR [burla]: Síguenos... y pregunta sin *pena*.

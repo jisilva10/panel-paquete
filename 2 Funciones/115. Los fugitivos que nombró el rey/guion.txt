@@ -1,0 +1,19 @@
+# 115. Los fugitivos que nombró el rey · Esmeraldas (hoy Ecuador), 1553-1599
+# Fuentes: 1) Wikipedia (inglés y español) «Alonso de Illescas», «Francisco de Arobe» y «The Mulattos of Esmeraldas» (citan a Beatty-Medina, Cummins y Rueda): el barco de Panamá a Lima encalla en 1553 con 23 africanos; ningún español llegó a Puerto Viejo; Illescas, criado en Sevilla, tocaba la vihuela; provisión real de 1577: perdón y gobernador; muere antes del acuerdo; Arobe y sus hijos en Quito en 1599; por ley los negros no podían llevar seda ni oro. 2) El Comercio (Quito), «Los tres mulatos de Esmeraldas»: 17 hombres y 6 mujeres se meten en la selva; siete expediciones militares hasta 1570, todas fracasan; negocian y lo reconocen como gobernador.
+# Apoyo: Cambridge, The Americas (Beatty-Medina, 2006): la carta de Illescas de 1586. El Universo «Pacificación de las Esmeraldas». Primicias (2019): el cuadro fue un regalo a Felipe III.
+# Ojo: los del cuadro NO son Illescas: son Francisco de Arobe, su rival, y sus hijos Pedro y Domingo. Illescas no llegó a ejercer en paz el cargo. Nadie real habla. Respeto: «africanos esclavizados». Sin entrar en lo religioso.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La corona los perseguía... y posan para el *rey*.
+NARRADOR [confidencial]: Esmeraldas, Ecuador, mil quinientos cincuenta y tres. Un barco *encalla*.
+NARRADOR [tension]: Adentro van veintitrés africanos esclavizados... y la selva está *ahí*.
+NARRADOR [misterio]: Los españoles se van por la playa. Nunca *llegaron*.
+NARRADOR [asombro]: Los africanos se meten entre los *árboles*... y son libres.
+NARRADOR [confidencial]: Uno es Alonso de Illescas. Se crio en Sevilla... y toca la *vihuela*.
+NARRADOR [tension]: Hace alianzas, hace guerras... y termina *mandando* en la costa.
+NARRADOR [burla]: Quito manda soldados. Una, dos, tres... *siete* expediciones. Todas fracasan.
+NARRADOR [asombro]: Entonces le mandan un papel. Perdón del rey... y cargo de *gobernador*.
+NARRADOR [triste]: Pero siguen queriendo su tierra, y Alonso muere sin ver la *paz*.
+NARRADOR [confidencial]: Su rival sí la alcanza. Francisco de Arobe llega a Quito con sus *hijos*.
+NARRADOR [indignado]: Posan con seda y oro... y la ley se los *prohibía* a los negros.
+NARRADOR [cierre]: La corona quiso esa costa casi cincuenta años... y le mandaron un *cuadro*.
+NARRADOR [burla]: Síguenos... y mira bien a quién *persigues*.

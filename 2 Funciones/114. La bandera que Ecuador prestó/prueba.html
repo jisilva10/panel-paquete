@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Lilita"; src: url("fuentes/LilitaOne-Regular.ttf"); }
+      @font-face { font-family: "Rye"; src: url("fuentes/Rye-Regular.ttf"); }
+      @font-face { font-family: "Bagel"; src: url("fuentes/BagelFatOne-Regular.ttf"); }
+      @font-face { font-family: "Caveat"; src: url("fuentes/CaveatBrush-Regular.ttf"); }
+      html, body { margin: 0; background: #d3dccf; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #d3dccf; }
+      #escena, #escena svg { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+      #grano { position: absolute; inset: 0; pointer-events: none; }
+      .pre { position: absolute; left: -999px; font-size: 10px; }
+      /* títeres de papel: sombra, borde blanco y el dibujo encima (cada títere se dibuja 3 veces) */
+      .shd { opacity: .22 } .shd * { fill: #2a1a0e !important; stroke: #2a1a0e !important; stroke-width: 7px }
+      .brd * { fill: #fffaf0 !important; stroke: #fffaf0 !important; stroke-width: 8px; stroke-linejoin: round }
+      .top * { stroke: #2b1d14; stroke-width: 1.3px }
+    </style>
+  </head>
+  <body>
+    <div class="pre" style="font-family: Lilita">a</div><div class="pre" style="font-family: Rye">a</div><div class="pre" style="font-family: Bagel">a</div><div class="pre" style="font-family: Caveat">a</div>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="70.68" data-width="1080" data-height="1920">
+      <div id="escena" class="clip" data-start="0" data-duration="70.68" data-track-index="1">
+        <svg id="sv" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="-1500" x2="0" y2="1000"><stop offset="0" stop-color="#9db8c2"/><stop offset=".62" stop-color="#d3dccf"/><stop offset="1" stop-color="#efe3c2"/></linearGradient>
+            <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86a9ae"/><stop offset="1" stop-color="#4b7280"/></linearGradient>
+            <linearGradient id="salt" gradientUnits="userSpaceOnUse" x1="0" y1="1400" x2="0" y2="3400"><stop offset="0" stop-color="#f4f0e5"/><stop offset="1" stop-color="#d9d0bb"/></linearGradient>
+            <linearGradient id="sep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdb894"/><stop offset="1" stop-color="#8f7556"/></linearGradient>
+            <radialGradient id="glow"><stop offset="0" stop-color="#ffe7a0" stop-opacity=".75"/><stop offset="1" stop-color="#ffe7a0" stop-opacity="0"/></radialGradient>
+            <radialGradient id="vig" cx=".5" cy=".46" r=".75"><stop offset=".62" stop-color="#2a1d15" stop-opacity="0"/><stop offset="1" stop-color="#2a1d15" stop-opacity=".28"/></radialGradient>
+            <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="1.4" fill="#6e4f2e" opacity=".35"/><circle cx="18" cy="17" r="1.1" fill="#6e4f2e" opacity=".3"/><circle cx="20" cy="4" r=".8" fill="#fff" opacity=".35"/></pattern>
+            <pattern id="xtal" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M6 10l8 -4M28 30l9 3M20 18l-3 8M36 8l4 6M8 34l6 2" stroke="#b9ae95" stroke-width="1.3" fill="none" opacity=".7"/></pattern>
+            <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0v6" stroke="#5b4636" stroke-width=".8" opacity=".35"/></pattern>
+          </defs>
+          <rect width="1080" height="1920" fill="#d3dccf"/>
+          <g id="cam"><g id="world"></g></g>
+          <rect width="1080" height="1920" fill="url(#vig)"/>
+          <text id="sub" x="540" y="1600" text-anchor="middle" font-family="Lilita" font-size="84" stroke="#1f1622" stroke-width="16" stroke-linejoin="round" paint-order="stroke"></text>
+          <g id="apertura"></g>
+        </svg>
+        <div id="grano"></div>
+      </div>
+      
+    </div>
+    <script>
+/* =====================================================================================
+   PLANTILLA «CORTE» (desde el 21/12/2026, JIS: «hagamos desde ahora de esa manera»)
+   Un SOLO dibujo grande en corte (como un libro de cortes transversales) y la cámara nunca corta:
+   viaja y se acerca a cada parte. Una frase del guion = una parada de la cámara.
+   Ejemplo: el lago Peigneur (ya contado en el 064; es solo el ejemplo, no se publica).
+
+   PARA OTRA HISTORIA se cambia:
+     1. EL MUNDO  (build): el corte de esa historia, de arriba abajo o de lado a lado, con capas y detalle.
+     2. LOS MOMENTOS (momentos): cada cosa atada a una PALABRA del guion con W("palabra", n).
+     3. LAS PARADAS (CAMS): una por frase. [x, y, ancho visible] en coordenadas del mundo.
+     4. LO QUE SE MUEVE (pintar): el estado de cada cosa en el segundo t.
+     5. LO REAL (REALES): fotos en fotos/ y clips (fotogramas) en clips/<nombre>/, dentro del mundo.
+   REGLAS DE LAS PARADAS (21/12/2026, tras el 087):
+     - CARAS GRANDES: al menos 3 paradas de cerca a un títere, con ancho visible ≈ 190-260 × su escala (la cara ocupa 1/8 del cuadro o más).
+     - Los 3 primeros segundos se mueven: abre cerca de alguien o de algo que pasa, y de ahí se aleja. Nunca un plano quieto.
+     - La cámara sale 0,75 s ANTES de la frase y llega 0,5 s después (ANTES / DESPUES): cuando la voz dice «Abajo…», ya se ve abajo.
+     - Ninguna zona grande vacía: cada parada tiene algo que mirar arriba y abajo. Detrás de los subtítulos (y≈1600 de 1920), dibujo tranquilo.
+     - Notas ≈ 5 % del ancho visible. Si la voz dice un número (11 barcazas), se dibuja ese número.
+   No se toca: utilidades, títeres, subtítulos, grano, reloj de Hyperframes.
+   ===================================================================================== */
+const T = {"dura": 70.68, "fps": 30, "lineas": [{"quien": "NARRADOR", "ini": 0.0, "fin": 3.91, "palabras": [{"p": "La", "a": 0.0, "f": 0.23}, {"p": "firma", "a": 0.25, "f": 0.65}, {"p": "que", "a": 0.67, "f": 0.95}, {"p": "prestas", "a": 0.97, "f": 1.48}, {"p": "por", "a": 1.5, "f": 1.78}, {"p": "favor...", "a": 1.8, "f": 2.36}, {"p": "la", "a": 2.66, "f": 2.89}, {"p": "pagas", "a": 2.91, "f": 3.31}, {"p": "tú.", "a": 3.33, "f": 3.61}]}, {"quien": "NARRADOR", "ini": 4.26, "fin": 10.74, "palabras": [{"p": "En", "a": 4.26, "f": 4.49}, {"p": "mil", "a": 4.51, "f": 4.79}, {"p": "ochocientos", "a": 4.81, "f": 5.54}, {"p": "noventa", "a": 5.56, "f": 6.06}, {"p": "y", "a": 6.08, "f": 6.26}, {"p": "cuatro,", "a": 6.28, "f": 6.79}, {"p": "Ecuador", "a": 6.81, "f": 7.31}, {"p": "no", "a": 7.33, "f": 7.56}, {"p": "prestó", "a": 7.58, "f": 8.03}, {"p": "la", "a": 8.05, "f": 8.28}, {"p": "firma...", "a": 8.3, "f": 8.86}, {"p": "prestó", "a": 9.16, "f": 9.61}, {"p": "la", "a": 9.63, "f": 9.86}, {"p": "bandera.", "a": 9.88, "f": 10.44}]}, {"quien": "NARRADOR", "ini": 11.09, "fin": 16.05, "palabras": [{"p": "Japón", "a": 11.09, "f": 11.48}, {"p": "está", "a": 11.5, "f": 11.84}, {"p": "en", "a": 11.86, "f": 12.09}, {"p": "guerra", "a": 12.11, "f": 12.56}, {"p": "con", "a": 12.58, "f": 12.87}, {"p": "China...", "a": 12.89, "f": 13.45}, {"p": "y", "a": 13.75, "f": 13.92}, {"p": "quiere", "a": 13.94, "f": 14.39}, {"p": "este", "a": 14.41, "f": 14.75}, {"p": "barco", "a": 14.77, "f": 15.17}, {"p": "chileno.", "a": 15.19, "f": 15.75}]}, {"quien": "NARRADOR", "ini": 16.4, "fin": 20.25, "palabras": [{"p": "Pero", "a": 16.4, "f": 16.74}, {"p": "Chile", "a": 16.76, "f": 17.15}, {"p": "es", "a": 17.17, "f": 17.4}, {"p": "neutral.", "a": 17.42, "f": 17.98}, {"p": "No", "a": 18.28, "f": 18.51}, {"p": "se", "a": 18.53, "f": 18.76}, {"p": "lo", "a": 18.78, "f": 19.01}, {"p": "puede", "a": 19.03, "f": 19.43}, {"p": "vender.", "a": 19.45, "f": 19.95}]}, {"quien": "NARRADOR", "ini": 20.6, "fin": 24.48, "palabras": [{"p": "¿El", "a": 20.6, "f": 20.89}, {"p": "truco?", "a": 20.91, "f": 21.36}, {"p": "En", "a": 21.38, "f": 21.61}, {"p": "los", "a": 21.63, "f": 21.91}, {"p": "papeles...", "a": 21.93, "f": 22.6}, {"p": "lo", "a": 22.9, "f": 23.13}, {"p": "compra", "a": 23.15, "f": 23.6}, {"p": "Ecuador.", "a": 23.62, "f": 24.18}]}, {"quien": "NARRADOR", "ini": 24.83, "fin": 28.35, "palabras": [{"p": "Por", "a": 24.83, "f": 25.12}, {"p": "un", "a": 25.14, "f": 25.37}, {"p": "cable,", "a": 25.39, "f": 25.84}, {"p": "bajo", "a": 25.86, "f": 26.2}, {"p": "el", "a": 26.22, "f": 26.45}, {"p": "mar,", "a": 26.47, "f": 26.81}, {"p": "viaja", "a": 26.83, "f": 27.22}, {"p": "el", "a": 27.24, "f": 27.47}, {"p": "secreto.", "a": 27.49, "f": 28.05}]}, {"quien": "NARRADOR", "ini": 28.7, "fin": 33.13, "palabras": [{"p": "El", "a": 28.7, "f": 28.93}, {"p": "presidente", "a": 28.95, "f": 29.62}, {"p": "Cordero", "a": 29.64, "f": 30.15}, {"p": "desconfía.", "a": 30.17, "f": 30.84}, {"p": "Teme", "a": 31.14, "f": 31.48}, {"p": "un", "a": 31.5, "f": 31.73}, {"p": "embrollo", "a": 31.75, "f": 32.31}, {"p": "odioso.", "a": 32.33, "f": 32.83}]}, {"quien": "NARRADOR", "ini": 33.48, "fin": 38.94, "palabras": [{"p": "Pero", "a": 33.48, "f": 33.82}, {"p": "acepta", "a": 33.84, "f": 34.29}, {"p": "ayudar.", "a": 34.31, "f": 34.82}, {"p": "La", "a": 35.12, "f": 35.35}, {"p": "bandera", "a": 35.37, "f": 35.87}, {"p": "se", "a": 35.89, "f": 36.12}, {"p": "cambiaría", "a": 36.14, "f": 36.76}, {"p": "a", "a": 36.78, "f": 36.95}, {"p": "escondidas,", "a": 36.97, "f": 37.7}, {"p": "en", "a": 37.72, "f": 37.95}, {"p": "Galápagos.", "a": 37.97, "f": 38.64}]}, {"quien": "NARRADOR", "ini": 39.29, "fin": 44.53, "palabras": [{"p": "Y", "a": 39.29, "f": 39.46}, {"p": "el", "a": 39.48, "f": 39.71}, {"p": "barco", "a": 39.73, "f": 40.13}, {"p": "sale", "a": 40.15, "f": 40.49}, {"p": "de", "a": 40.51, "f": 40.74}, {"p": "Chile...", "a": 40.76, "f": 41.32}, {"p": "con", "a": 41.62, "f": 41.9}, {"p": "la", "a": 41.92, "f": 42.15}, {"p": "bandera", "a": 42.17, "f": 42.68}, {"p": "de", "a": 42.7, "f": 42.93}, {"p": "Ecuador", "a": 42.95, "f": 43.45}, {"p": "ya", "a": 43.47, "f": 43.7}, {"p": "puesta.", "a": 43.72, "f": 44.23}]}, {"quien": "NARRADOR", "ini": 44.88, "fin": 51.17, "palabras": [{"p": "La", "a": 44.88, "f": 45.11}, {"p": "prensa", "a": 45.13, "f": 45.58}, {"p": "lo", "a": 45.6, "f": 45.83}, {"p": "cuenta.", "a": 45.85, "f": 46.35}, {"p": "En", "a": 46.65, "f": 46.88}, {"p": "los", "a": 46.9, "f": 47.19}, {"p": "telegramas", "a": 47.21, "f": 47.88}, {"p": "hay", "a": 47.9, "f": 48.18}, {"p": "hasta", "a": 48.2, "f": 48.6}, {"p": "propina...", "a": 48.62, "f": 49.29}, {"p": "cuatro", "a": 49.59, "f": 50.04}, {"p": "mil", "a": 50.06, "f": 50.34}, {"p": "libras.", "a": 50.36, "f": 50.87}]}, {"quien": "NARRADOR", "ini": 51.52, "fin": 55.73, "palabras": [{"p": "La", "a": 51.52, "f": 51.75}, {"p": "gente", "a": 51.77, "f": 52.16}, {"p": "le", "a": 52.18, "f": 52.41}, {"p": "pone", "a": 52.43, "f": 52.77}, {"p": "nombre...", "a": 52.79, "f": 53.41}, {"p": "la", "a": 53.71, "f": 53.94}, {"p": "venta", "a": 53.96, "f": 54.35}, {"p": "de", "a": 54.37, "f": 54.6}, {"p": "la", "a": 54.62, "f": 54.85}, {"p": "bandera.", "a": 54.87, "f": 55.43}]}, {"quien": "NARRADOR", "ini": 56.08, "fin": 61.54, "palabras": [{"p": "En", "a": 56.08, "f": 56.31}, {"p": "abril,", "a": 56.33, "f": 56.78}, {"p": "Cordero", "a": 56.8, "f": 57.31}, {"p": "renuncia.", "a": 57.33, "f": 57.94}, {"p": "Tres", "a": 58.24, "f": 58.58}, {"p": "años", "a": 58.6, "f": 58.94}, {"p": "después,", "a": 58.96, "f": 59.52}, {"p": "un", "a": 59.54, "f": 59.77}, {"p": "tribunal", "a": 59.79, "f": 60.35}, {"p": "lo", "a": 60.37, "f": 60.6}, {"p": "absuelve.", "a": 60.62, "f": 61.24}]}, {"quien": "NARRADOR", "ini": 61.89, "fin": 66.88, "palabras": [{"p": "Un", "a": 61.89, "f": 62.12}, {"p": "gobierno", "a": 62.14, "f": 62.7}, {"p": "cayó", "a": 62.72, "f": 63.06}, {"p": "por", "a": 63.08, "f": 63.36}, {"p": "un", "a": 63.38, "f": 63.61}, {"p": "barco...", "a": 63.63, "f": 64.19}, {"p": "que", "a": 64.49, "f": 64.78}, {"p": "llegó", "a": 64.8, "f": 65.19}, {"p": "tarde", "a": 65.21, "f": 65.61}, {"p": "a", "a": 65.63, "f": 65.8}, {"p": "la", "a": 65.82, "f": 66.05}, {"p": "guerra.", "a": 66.07, "f": 66.58}]}, {"quien": "NARRADOR", "ini": 67.23, "fin": 70.33, "palabras": [{"p": "Síguenos...", "a": 67.23, "f": 67.95}, {"p": "y", "a": 68.25, "f": 68.43}, {"p": "no", "a": 68.45, "f": 68.68}, {"p": "prestes", "a": 68.7, "f": 69.2}, {"p": "la", "a": 69.22, "f": 69.45}, {"p": "bandera.", "a": 69.47, "f": 70.03}]}], "boca": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]};
+const APERTURA = {};      // {serie, episodio, texto_gancho} de etiquetas.json (lo pone construir.py)
+const CLIPS = {};            // {"remolino": 75, ...} = cuántos fotogramas hay en clips/<nombre>/ (lo pone construir.py)
+const $ = (id) => document.getElementById(id);
+
+// ================= utilidades (no tocar) =================
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const pr = (t, a, b) => cl((t - a) / (b - a));
+const eIO = (x) => (x < 0.5 ? 4 * x * x * x : 1 - ((-2 * x + 2) ** 3) / 2);
+const eOut = (x) => 1 - (1 - x) ** 3;
+const eBack = (x) => { const c = 1.7; return x <= 0 ? 0 : 1 + (c + 1) * (x - 1) ** 3 + c * (x - 1) ** 2; };
+const lerp = (a, b, k) => a + (b - a) * k;
+const f1 = (n) => Math.round(n * 10) / 10;
+let sd = 11; const rn = () => (sd = (sd * 16807) % 2147483647) / 2147483647;   // azar con semilla: igual en cada trabajador del render
+const INK = "#3a2a20";
+// trazo a mano: puntos → curva con un temblor leve
+function sm(p, close) { let d = `M${f1(p[0][0])} ${f1(p[0][1])}`; for (let i = 1; i < p.length - 1; i++) { const m = [(p[i][0] + p[i + 1][0]) / 2, (p[i][1] + p[i + 1][1]) / 2]; d += `Q${f1(p[i][0])} ${f1(p[i][1])} ${f1(m[0])} ${f1(m[1])}`; } const q = p[p.length - 1]; d += `L${f1(q[0])} ${f1(q[1])}`; return d + (close ? "Z" : ""); }
+function rough(p, close, a = 2.4, step = 34) { const o = []; const pts = close ? [...p, p[0]] : p; for (let i = 0; i < pts.length - 1; i++) { const [x0, y0] = pts[i], [x1, y1] = pts[i + 1]; const n = Math.max(1, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / step)); for (let j = 0; j < n; j++) { const k = j / n; o.push([x0 + (x1 - x0) * k + (rn() - 0.5) * a, y0 + (y1 - y0) * k + (rn() - 0.5) * a]); } } if (!close) o.push(pts[pts.length - 1]); return sm(o, close); }
+const P = (pts, fill, sw = 2, a = 2.4, step = 34) => `<path d="${rough(pts, true, a, step)}" fill="${fill}" stroke="${INK}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+// cada cosa se ata a una PALABRA del guion, no a un segundo: sirve igual con cualquier voz
+const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+const PAL = T.lineas.flatMap((l) => l.palabras.map((w) => ({ ...w, n: norm(w.p) })));
+function W(p, k = 1) { const n = norm(p); let c = 0; for (const w of PAL) if (w.n === n && ++c === k) return w.a; throw new Error("falta la palabra " + p + " #" + k); }
+const LINEA = (q, k = 1) => T.lineas.filter((l) => l.quien === q)[k - 1];
+const boca = (t, q) => { const l = T.lineas.find((l) => t >= l.ini && t <= l.fin); return l && l.quien === q ? T.boca[Math.min(T.boca.length - 1, Math.round(t * T.fps))] || 0 : 0; };
+const S = T.lineas.map((l) => l.ini);   // S[i] = cuándo empieza la frase i = cuándo llega la cámara a la parada i
+const FIN = T.dura;
+
+// ================= títeres de papel (no tocar la forma; sí la ropa, el pelo y el sombrero) =================
+function cuerpo(o) {
+  const s = o.skin || "#e6b58c", sh = o.shirt, pa = o.pants || "#3d4a5c";
+  let h = o.stick === 0 ? "" : `<rect x="-3.5" y="-8" width="7" height="${o.stick ?? 46}" rx="3" fill="#8a5a32"/>`;
+  h += `<path d="M-11 -40 L-12 -2 L-4 -2 L-2 -38Z M2 -38 L4 -2 L12 -2 L11 -40Z" fill="${pa}"/><path d="M-13 -2 h10 v4 h-12Z M4 -2 h10 l3 4 h-13Z" fill="#3a2a20"/>`;
+  h += `<path d="M-14 -38 Q-17 -58 -11 -70 Q0 -75 11 -70 Q17 -58 14 -38Z" fill="${sh}"/>`;
+  if (o.pick) h += `<path d="M20 -62 L27 -36 L24 -35 L17 -61Z" fill="#7a5a3a"/><path d="M10 -63 Q22 -71 34 -61 L31 -58 Q22 -66 13 -60Z" fill="#9a9a96"/>`;
+  h += `<path d="M8 -68 Q20 -60 24 -48 L19 -46 Q15 -56 6 -60Z" fill="${sh}"/><circle cx="22" cy="-47" r="3.8" fill="${s}"/>`;
+  h += `<rect x="-3.5" y="-77" width="7" height="8" fill="${s}"/><path d="M-12 -88 Q-12 -102 0 -102 Q13 -102 13 -88 Q13 -76 0 -75 Q-12 -76 -12 -88Z" fill="${s}"/><path d="M12 -91 q5 3 0 6Z" fill="${s}"/>`;
+  if (o.hair) h += o.hair;
+  h += `<circle cx="6" cy="-91" r="1.8" fill="#1f1622"/><circle cx="2" cy="-84" r="2.6" fill="#e0866e" opacity=".55"/><ellipse class="mo mo-${o.id}" cx="7" cy="-81" rx="3.3" ry="0.9" fill="#6b2323"/>`;
+  if (o.hat) h += o.hat;
+  return h;
+}
+// sin fill="none" dentro de un títere: el borde blanco lo rellenaría
+const titere = (o, x, y, sc, flip, id) => { const b = cuerpo(o); return `<g ${id ? `id="${id}"` : ""} transform="translate(${x} ${y})"><g transform="scale(${sc * (flip ? -1 : 1)} ${sc})"><g class="shd" transform="translate(3 4)">${b}</g><g class="brd">${b}</g><g class="top">${b}</g></g></g>`; };
+// la boca se abre con la voz: bocas("SUSAN","susan") en pintar()
+const BOCAS = {};
+function bocas(t, quien, id) { const v = boca(t, quien); (BOCAS[id] ||= [...document.querySelectorAll(".mo-" + id)]).forEach((m) => m.setAttribute("ry", f1(0.9 + 4.6 * v))); }
+
+// nota escrita a mano con su flecha (como en los libros de cortes); fs ≈ 5 % del ancho visible de la parada
+function nota(id, x, y, ax, ay, txt, fs) { const mx = (x + ax) / 2 + (ay - y) * 0.15, my = (y + ay) / 2; return `<g id="${id}" opacity="0"><path d="M${x + fs * 0.2} ${y + fs * 0.25}Q${f1(mx)} ${f1(my)} ${ax} ${ay}" fill="none" stroke="${INK}" stroke-width="${f1(fs * 0.06)}" stroke-linecap="round"/><circle cx="${ax}" cy="${ay}" r="${f1(fs * 0.12)}" fill="${INK}"/><text x="${x}" y="${y}" font-family="Caveat" font-size="${fs}" fill="${INK}" stroke="#f6eedb" stroke-width="${f1(fs * 0.22)}" paint-order="stroke" stroke-linejoin="round">${txt}</text></g>`; }
+
+// ================= LO REAL: fotos y clips dentro del mundo, con la fuente chiquita =================
+// Si el archivo no está, sale un papel rayado que dice qué va ahí (así la plantilla se ve sin material).
+const FOTOS = { barco: "fotos/barco.jpg" };
+const IMG = {}; Object.entries(FOTOS).forEach(([k, src]) => { const im = new Image(); im.src = src; IMG[k] = im; });
+const CUADROS = {}; Object.entries(CLIPS).forEach(([k, n]) => { CUADROS[k] = []; for (let i = 1; i <= n; i++) { const im = new Image(); im.src = `clips/${k}/${String(i).padStart(3, "0")}.jpg`; CUADROS[k].push(im); } });
+// una hoja de papel con lo real adentro; w×h del hueco; la fuente va abajo, chiquita
+function hojaReal(id, w, h, pie, fuente) {
+  return `<g id="${id}" opacity="0"><g transform="rotate(-3) translate(0 ${f1(-h * 0.3)})"><rect x="${-w / 2 - 9}" y="${-h - 40}" width="${w + 18}" height="${f1(h * 1.3 + 40)}" fill="#fbf7ee" stroke="${INK}" stroke-width="1.4"/>` +
+    `<rect x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#sep)"/><rect id="${id}-vacio" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" fill="url(#hatch)"/>` +
+    `<image id="${id}-img" x="${-w / 2}" y="${-h - 31}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>` +
+    `<text x="${-w / 2}" y="${f1(h * 0.13 - 24)}" font-family="Caveat" font-size="${f1(h * 0.16)}" fill="${INK}">${pie}</text><text x="${-w / 2}" y="${f1(h * 0.25 - 22)}" font-family="Lilita" font-size="${f1(h * 0.085)}" fill="${INK}" opacity=".7">${fuente}</text>` +
+    `<rect x="-22" y="${-h - 48}" width="44" height="14" fill="#dccb9e" opacity=".9" transform="rotate(3)"/></g></g>`;
+}
+function ponerFoto(id, k) { const im = IMG[k]; const ok = im && im.complete && im.naturalWidth > 0; const el = $(id + "-img"); if (ok && !el.getAttribute("href")) el.setAttribute("href", im.src); $(id + "-vacio").setAttribute("opacity", ok ? 0 : 1); }
+function ponerClip(id, k, t, desde) { const fr = CUADROS[k] || []; const el = $(id + "-img"); if (!fr.length) { $(id + "-vacio").setAttribute("opacity", 1); return; } const im = fr[Math.min(fr.length - 1, Math.max(0, Math.floor((t - desde) * 30)))]; if (el.getAttribute("href") !== im.src) el.setAttribute("href", im.src); $(id + "-vacio").setAttribute("opacity", 0); }
+
+// ================= 1. EL MUNDO: el Pacífico entero en un corte. De izquierda a derecha: Japón · Galápagos · Guayaquil · Quito · Valparaíso; abajo, el mar y el cable =================
+const MAR = 1000;
+const bed = (x) => 1740 + 46 * Math.sin(x * 0.0031) + 26 * Math.sin(x * 0.0083 + 1);
+// el cable: sube al malecón en x=1430 y al muelle de Valparaíso en x=3040
+const cabY = (x) => (x < 1560 ? lerp(MAR - 190, bed(1560) - 8, eIO(pr(x, 1430, 1560))) : x > 2900 ? lerp(bed(2900) - 8, MAR - 90, eIO(pr(x, 2900, 3040))) : bed(x) - 8 - 10 * Math.sin(x * 0.02));
+function nube(x, y, s) { const b = [[-60, 0, 38], [-20, -22, 46], [30, -14, 40], [66, 4, 30], [0, 6, 40]]; return `<g transform="translate(${x} ${y}) scale(${s})">` + b.map(([a, c, r]) => `<ellipse cx="${a + 4}" cy="${c + 10}" rx="${r * 1.15}" ry="${r * 0.8}" fill="#cfd3c6"/>`).join("") + b.map(([a, c, r]) => `<ellipse cx="${a}" cy="${c}" rx="${r * 1.15}" ry="${r * 0.8}" fill="#f8f2e1"/>`).join("") + `</g>`; }
+const rect = (x, y, w, h, f, sw = 1.6) => P([[x, y], [x + w, y], [x + w, y + h], [x, y + h]], f, sw, 1.4, 30);
+const letrero = (x, y, w, txt, fs, col = INK) => `<g transform="translate(${x} ${y})"><rect x="-4" y="0" width="8" height="70" fill="#6a4a30" stroke="${INK}" stroke-width="1.2"/>` + P([[-w / 2, -fs * 0.9], [w / 2, -fs * 0.9], [w / 2, fs * 0.75], [-w / 2, fs * 0.75]], "#efe3c4", 1.8, 1.2, 24) + `<text x="0" y="${f1(fs * 0.3)}" text-anchor="middle" font-family="Rye" font-size="${fs}" fill="${col}">${txt}</text></g>`;
+const pez = (x, y, s, c, f) => `<g transform="translate(${x} ${y}) scale(${f ? -s : s} ${s})"><path d="M-20 0 Q0 -14 22 0 Q0 14 -20 0Z M-18 0 L-32 -10 L-30 10Z" fill="${c}" stroke="${INK}" stroke-width="1.3"/><circle cx="12" cy="-3" r="2" fill="#1f1622"/></g>`;
+const alga = (x, h) => `<path d="M${x} ${f1(bed(x) + 6)}q-14 ${-h / 4} 0 ${-h / 2}q14 ${-h / 4} 0 ${-h / 2}M${x + 14} ${f1(bed(x) + 6)}q10 ${-h / 5} 0 ${-h / 2.6}" fill="none" stroke="#5f7d5a" stroke-width="6" stroke-linecap="round"/>`;
+// ropa y pelo (nada con fill="none" dentro de un títere)
+const BARBA = `<path d="M-13 -90 Q-14 -105 0 -105 Q13 -105 13 -95 Q6 -101 -2 -97 Q-8 -95 -9 -88Z" fill="#a9a398"/><path d="M-12 -90 L-7 -90 Q-5 -82 1 -80 L2 -74 Q-2 -64 -9 -66 Q-20 -72 -14 -82Z" fill="#f1ece0"/><path d="M12 -80 Q17 -78 17 -71 Q13 -64 6 -68 Q3 -72 4 -76 Q9 -75 12 -80Z" fill="#f1ece0"/><path d="M1 -86 Q7 -89 14 -85 Q10 -83 7 -84 Q3 -83 1 -86Z" fill="#f1ece0"/>`;
+const BANDA = `<path d="M-13 -66 L-8 -71 L14 -44 L12 -38Z" fill="#ffd23f"/><path d="M-14 -62 L-13 -66 L12 -38 L9 -38Z" fill="#2f5ea8"/><path d="M-15 -57 L-14 -62 L9 -38 L4 -38Z" fill="#c8372d"/>`;
+const PELO = (c) => `<path d="M-13 -86 Q-16 -105 0 -105 Q15 -105 13 -94 Q4 -99 -4 -95 Q-8 -92 -9 -85Z" fill="${c}"/>`;
+const BIGOTE = (c) => `<path d="M0 -85 Q7 -89 14 -85 Q8 -83 0 -85Z" fill="${c}"/>`;
+const COPA = `<path d="M-17 -97 L17 -97 L17 -93 L-17 -93Z" fill="#2b2530"/><path d="M-11 -97 L-12 -121 L12 -121 L11 -97Z" fill="#2b2530"/><path d="M-11.5 -103 L11.5 -103 L11 -97 L-11 -97Z" fill="#8c3a2e"/>`;
+const PAJA = `<path d="M-20 -95 Q0 -91 20 -95 L18 -98 L-18 -98Z" fill="#ead9a6"/><path d="M-11 -97 Q-11 -109 0 -109 Q11 -109 11 -97Z" fill="#ead9a6"/><path d="M-11 -100 L11 -100 L11 -96 L-11 -96Z" fill="#2b2530"/>`;
+const GORRO = `<path d="M-13 -94 Q-13 -106 2 -106 Q14 -105 14 -95Z" fill="#5a4a3a"/><path d="M10 -96 L23 -93 L12 -91Z" fill="#4a3b2e"/>`;
+const MARINO = (c) => `<path d="M-14 -96 L15 -96 L17 -105 Q0 -110 -16 -105Z" fill="${c}"/><path d="M-13 -97 L15 -97 L22 -92 L8 -93 L-13 -93Z" fill="#1f1a22"/>`;
+const PUNO = (s, c) => `<path d="M-10 -66 L-22 -96 L-16 -99 L-4 -68Z" fill="${c}"/><circle cx="-19" cy="-101" r="5" fill="${s}"/>`;
+const FALDA = (c) => `<path d="M-13 -42 L13 -42 L19 -3 L-19 -3Z" fill="${c}"/>`;
+const PANO = (c) => `<path d="M-14 -72 Q0 -78 14 -72 L17 -54 Q0 -48 -17 -54Z" fill="${c}"/>`;
+
+// ---- banderas que ondean: franjas [desde, hasta, color]
+const BAND = { ec: [[0, 0.5, "#ffd23f"], [0.5, 0.75, "#2f5ea8"], [0.75, 1, "#c8372d"]], cl: [[0, 0.5, "#faf6ea"], [0.5, 1, "#c8372d"]], jp: [[0, 1, "#faf6ea"]] };
+const bandera = (id) => `<g id="${id}"><path id="${id}-0"/><path id="${id}-1"/><path id="${id}-2"/><path id="${id}-c"/><path id="${id}-o" fill="none" stroke="${INK}" stroke-width="1.8" stroke-linejoin="round"/></g>`;
+const BE = {};
+function ondea(id, tipo, t, w, h, amp = 0.09) {
+  const e = (BE[id] ||= [0, 1, 2, "c", "o"].map((k) => $(id + "-" + k)));
+  const y = (u, v) => v * h + amp * h * (0.25 + u) * Math.sin(u * 5.2 - t * 5) + u * h * 0.05, x = (u) => u * w * (0.985 + 0.015 * Math.sin(t * 5));
+  const tira = (u0, u1, v0, v1) => { let d = ""; for (let i = 0; i <= 12; i++) { const u = lerp(u0, u1, i / 12); d += `${i ? "L" : "M"}${f1(x(u))} ${f1(y(u, v0))}`; } for (let i = 12; i >= 0; i--) { const u = lerp(u0, u1, i / 12); d += `L${f1(x(u))} ${f1(y(u, v1))}`; } return d + "Z"; };
+  const b = BAND[tipo]; for (let i = 0; i < 3; i++) { e[i].setAttribute("d", b[i] ? tira(0, 1, b[i][0], b[i][1]) : ""); if (b[i]) e[i].setAttribute("fill", b[i][2]); }
+  let c = "", col = "#2f5ea8";
+  if (tipo === "cl") { c = tira(0, 0.34, 0, 0.5); const p = []; for (let i = 0; i < 10; i++) { const r = i % 2 ? 0.07 : 0.17, a = -Math.PI / 2 + i * Math.PI / 5; p.push([x(0.17) + Math.cos(a) * r * h, y(0.17, 0.25) + Math.sin(a) * r * h]); } c += "M" + p.reverse().map((q) => `${f1(q[0])} ${f1(q[1])}`).join("L") + "Z"; }
+  if (tipo === "jp") { col = "#c8372d"; for (let i = 0; i <= 24; i++) { const a = i * Math.PI / 12, u = 0.5 + Math.cos(a) * 0.3 * h / w; c += `${i ? "L" : "M"}${f1(x(u))} ${f1(y(u, 0.5 + Math.sin(a) * 0.3))}`; } c += "Z"; }
+  e[3].setAttribute("d", c); e[3].setAttribute("fill", col); e[3].setAttribute("fill-rule", "evenodd"); e[4].setAttribute("d", tira(0, 1, 0, 1));
+}
+
+// ---- el Esmeralda: dos chimeneas, dos mástiles con cofa, cañones en las puntas; el casco abierto deja ver calderas y carbón. Proa a la izquierda.
+function barco() {
+  let h = "";
+  const mast = (x) => `<path d="M${x} -40 L${x + 3} -190" stroke="${INK}" stroke-width="6"/><path d="M${x - 14} -128 h34 l-5 12 h-24Z" fill="#8d8a7c" stroke="${INK}" stroke-width="1.6"/><path d="M${x + 2} -185 L${x - 88} -42 M${x + 2} -185 L${x + 88} -42 M${x - 30} -152 L${x + 36} -160" stroke="${INK}" stroke-width="1.2" fill="none"/>`;
+  h += mast(-150) + mast(120);
+  h += [-85, 25].map((x) => rect(x, -118, 38, 66, "#d8c08a", 2) + `<rect x="${x + 24}" y="-116" width="12" height="62" fill="#a88a55" opacity=".6"/><rect x="${x - 3}" y="-122" width="44" height="10" fill="#2f2a2c"/>`).join("");
+  h += rect(-190, -62, 350, 26, "#e9e0c8", 1.8) + [-170, -140, -110, -80, -50, -20, 10, 40, 70, 100, 130].map((x) => `<circle cx="${x}" cy="-49" r="5" fill="#5b7480" stroke="${INK}" stroke-width="1.2"/>`).join("") + rect(-140, -86, 46, 26, "#efe6d2", 1.6);
+  h += `<path d="M-215 -58 h-78 v9 h78Z M185 -58 h78 v9 h-78Z" fill="#5a5650" stroke="${INK}" stroke-width="1.6"/><path d="M-232 -38 q0 -30 24 -30 q24 0 24 30Z M160 -38 q0 -30 24 -30 q24 0 24 30Z" fill="#8d8a7c" stroke="${INK}" stroke-width="1.8"/>`;
+  h += P([[-318, -40], [300, -40], [304, 6], [282, 62], [-262, 62], [-300, 10]], "#3a3f48", 2.4, 1.4, 40) + `<path d="M-306 0 L303 0 L282 62 L-262 62Z" fill="#8c3a2e"/><path d="M-316 -36 H300" stroke="#efe6d2" stroke-width="3"/>`;
+  // corte del casco
+  h += rect(-140, -28, 260, 78, "#4a3a30", 2) + `<rect x="-136" y="-24" width="252" height="40" fill="#5f4a3b"/>`;
+  h += [-105, -35].map((x) => `<circle cx="${x}" cy="16" r="26" fill="#a8623a" stroke="${INK}" stroke-width="2"/><circle cx="${x}" cy="18" r="13" fill="#ffb43a"/><circle cx="${x}" cy="20" r="7" fill="#fff0a8"/>`).join("");
+  h += `<path d="M58 48 Q70 14 88 20 Q108 12 116 48Z" fill="#221c1e" stroke="${INK}" stroke-width="1.4"/>` + titere({ id: "fg", shirt: "#c9b28a", pants: "#4b5058", hair: PELO("#2b2222"), stick: 0 }, 22, 48, 0.62, true);
+  h += titere({ id: "mr1", shirt: "#f1ece0", pants: "#33415c", hat: MARINO("#f1ece0"), stick: 0 }, 222, -40, 0.62, true) + titere({ id: "mr2", shirt: "#33415c", pants: "#f1ece0", hat: MARINO("#f1ece0"), stick: 0 }, -255, -40, 0.55, true);
+  h += `<path d="M292 -38 L300 -190" stroke="${INK}" stroke-width="5"/><circle cx="300" cy="-193" r="5" fill="#ffd23f" stroke="${INK}" stroke-width="1.4"/><g id="fbCL">${bandera("bCL")}</g><g id="fbEC">${bandera("bEC")}</g><g id="fbJP">${bandera("bJP")}</g>`;
+  return h;
+}
+const tortuga = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-30 0 l-6 10 h12Z M18 0 l0 10 h12Z" fill="#8a7a55" stroke="${INK}" stroke-width="1.4"/><path d="M34 -6 Q50 -34 60 -28 Q68 -20 54 -16 Q48 -4 36 0Z" fill="#a39468" stroke="${INK}" stroke-width="1.6"/><circle cx="58" cy="-24" r="2" fill="#1f1622"/><path d="M-42 0 Q-34 -44 0 -44 Q36 -42 40 0Z" fill="#6f6a48" stroke="${INK}" stroke-width="2"/><path d="M-20 -38 L-14 -2 M2 -44 L4 -2 M22 -36 L24 -2 M-36 -18 H36" stroke="${INK}" stroke-width="1.3" opacity=".6"/></g>`;
+const cactus = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})">` + P([[-9, 0], [-9, -120], [9, -120], [9, 0]], "#9a7a4c", 1.6, 1.4, 20) + [[-2, -135, 26, 18], [-30, -150, 22, 16], [28, -152, 22, 16], [0, -168, 22, 16], [-20, -178, 16, 12], [24, -180, 16, 12]].map(([a, b, c, d]) => `<ellipse cx="${a}" cy="${b}" rx="${c}" ry="${d}" fill="#7f9057" stroke="${INK}" stroke-width="1.6"/>`).join("") + `</g>`;
+const palmera = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-6 0 Q-2 -80 8 -150 L16 -150 Q10 -80 8 0Z" fill="#8a6a44" stroke="${INK}" stroke-width="1.6"/>` + [[-70, -150], [-50, -190], [12, -205], [70, -188], [92, -148]].map(([a, b]) => `<path d="M12 -150 Q${(12 + a) / 2} ${b - 22} ${a} ${b + 26} Q${(12 + a) / 2 + 6} ${b + 14} 12 -150Z" fill="#7f9057" stroke="${INK}" stroke-width="1.5"/>`).join("") + `</g>`;
+const casa = (x, y, w, h, c, t) => rect(x, y - h, w, h, c, 1.8) + P([[x - 10, y - h], [x + w / 2, y - h - 42], [x + w + 10, y - h]], t, 1.8, 1.2, 26) + [0.22, 0.62].map((k) => `<rect x="${f1(x + w * k)}" y="${f1(y - h * 0.8)}" width="${f1(w * 0.18)}" height="${f1(h * 0.3)}" fill="#5b6e74" stroke="${INK}" stroke-width="1.2"/>`).join("");
+
+const GENTE = [[1000, 0.95, 0, "#b8452e", "#e0ad7e"], [1052, 0.88, 1, "#4f6b3a", "#c98f62"], [1106, 0.98, 2, "#33415c", "#d9a273"], [1160, 0.9, 1, "#8c3a5e", "#e6b58c"], [1214, 0.97, 0, "#c98a2a", "#c98f62"], [1268, 0.9, 2, "#5d7a8c", "#e0ad7e"], [1322, 0.96, 0, "#6d4a7a", "#d9a273"], [1372, 0.88, 1, "#3f6b62", "#e6b58c"]];
+
+function build() {
+  let h = `<rect x="-6000" y="-4000" width="13000" height="5200" fill="url(#sky)"/>`;
+  h += `<circle cx="820" cy="150" r="80" fill="#f7ecc6" opacity=".9"/>`;
+  h += [[-1900, 330, 1.2], [-1200, 480, 0.9], [-700, 300, 1.3], [-150, 520, 1], [330, 260, 1.1], [1060, 360, 0.9], [2200, 420, 1.2], [2600, 250, 1], [3250, 380, 1.1], [3700, 240, 1.2], [1750, 60, 1.2], [-1500, 100, 1.4], [2350, -60, 1.3]].map((n) => nube(...n)).join("");
+  // lo lejano: el Fuji, la cordillera
+  h += P([[-2350, 1000], [-1980, 640], [-1920, 600], [-1840, 610], [-1780, 650], [-1380, 1000]], "#aebcb4", 1.4, 3, 60) + P([[-2010, 668], [-1980, 640], [-1920, 600], [-1840, 610], [-1780, 650], [-1750, 676], [-1800, 660], [-1840, 690], [-1890, 662], [-1940, 694]], "#f6f1e4", 1.2, 2, 40);
+  { const p = [[60, 1000]]; for (let x = 60; x <= 4600; x += 90) p.push([x, 560 - Math.abs(Math.sin(x * 0.0042)) * 190 - Math.abs(Math.sin(x * 0.011)) * 60]); p.push([4600, 1000]); h += `<path d="${rough(p, true, 4, 60)}" fill="#b9c0a8"/>`; const q = [[60, 1000]]; for (let x = 60; x <= 4600; x += 70) q.push([x, 720 - Math.abs(Math.sin(x * 0.0061 + 1)) * 110]); q.push([4600, 1000]); h += `<path d="${rough(q, true, 4, 60)}" fill="#a9b18f"/>`; }
+
+  // ---- QUITO: el cerro y el palacio en corte
+  h += P([[1400, 1000], [1440, 800], [1500, 660], [1560, 545], [1600, 520], [1960, 520], [2010, 560], [2080, 700], [2170, 860], [2230, 1000]], "#b99558", 2.4, 4, 50);
+  h += `<path d="${rough([[1470, 720], [1700, 690], [1900, 710], [2085, 700]], false, 5, 50)}" fill="none" stroke="#8f7345" stroke-width="6"/><path d="${rough([[1430, 850], [1700, 820], [2160, 850]], false, 5, 50)}" fill="none" stroke="#8f7345" stroke-width="6"/><path d="M1400 1000 L1440 800 L1500 660 L1560 545 L1600 520 L1960 520 L2010 560 L2080 700 L2170 860 L2230 1000Z" fill="url(#dots)"/><path d="M1558 545 L1600 519 H1960 L2012 561" fill="none" stroke="#7f8a55" stroke-width="9"/>`;
+  h += [[1640, 770], [1880, 800], [1760, 910]].map(([x, y]) => `<path d="M${x - 14} ${y - 20} q-14 34 14 36 q28 -2 14 -36Z M${x - 16} ${y - 20} h32" fill="#a0603c" stroke="${INK}" stroke-width="1.5"/>`).join("");
+  h += rect(1622, 296, 316, 224, "#efe6d2", 2.4) + `<rect x="1614" y="282" width="332" height="18" fill="#d8c9a4" stroke="${INK}" stroke-width="1.8"/>` + P([[1690, 282], [1780, 232], [1870, 282]], "#d8c9a4", 2, 1.2, 26) + `<text x="1780" y="274" text-anchor="middle" font-family="Rye" font-size="26" fill="${INK}">QUITO</text>`;
+  h += rect(1650, 322, 262, 190, "#b5654a", 2) + `<rect x="1652" y="440" width="258" height="70" fill="#8c4a38"/><path d="M1652 440 H1910" stroke="#e8d9b0" stroke-width="3"/>` + [1624, 1916].map((x) => rect(x, 316, 20, 200, "#fbf6ea", 1.5)).join("");
+  h += rect(1662, 336, 44, 70, "#cfe0e2", 1.8) + `<path d="M1684 336 V406 M1662 370 H1706" stroke="${INK}" stroke-width="1.4"/><path d="M1656 330 Q1664 372 1658 412 L1668 412 Q1676 372 1668 330Z M1712 330 Q1704 372 1710 412 L1700 412 Q1694 372 1700 330Z" fill="#33415c"/>`;
+  // el calendario que corre
+  h += `<g transform="translate(1866 376)">` + P([[-34, -38], [34, -38], [34, 34], [-34, 34]], "#fbf7ee", 1.6, 1, 20) + `<rect x="-34" y="-38" width="68" height="20" fill="#b23a2a" stroke="${INK}" stroke-width="1.2"/><text id="calM" x="0" y="8" text-anchor="middle" font-family="Lilita" font-size="25" fill="${INK}"></text><text id="calA" x="0" y="28" text-anchor="middle" font-family="Lilita" font-size="19" fill="#b23a2a"></text></g>`;
+  // cable en postes, del malecón al palacio
+  h += [[1436, 800], [1512, 640], [1580, 530]].map(([x, y]) => `<path d="M${x} ${y} V${y - 92} M${x - 16} ${y - 84} H${x + 16}" stroke="#6a4a30" stroke-width="6"/>`).join("") + `<path id="alambre" d="M1430 716 Q1476 660 1512 556 Q1548 500 1580 446 Q1600 430 1652 432" fill="none" stroke="#2b1d14" stroke-width="2.4"/>`;
+  h += titere({ id: "cor", shirt: "#33343f", pants: "#e9e2d0", skin: "#e3b692", hair: BARBA, hat: BANDA, stick: 0 }, 1752, 510, 1.3, false, "cordero");
+  h += `<g id="escrit">` + rect(1790, 452, 112, 12, "#7a5236", 1.8) + `<path d="M1800 464 V510 M1892 464 V510" stroke="#5a3a24" stroke-width="9"/>` + rect(1846, 432, 40, 20, "#a98a4a", 1.6) + `<circle cx="1866" cy="424" r="13" fill="#d8b25a" stroke="${INK}" stroke-width="2"/><circle cx="1866" cy="424" r="4" fill="${INK}"/><path id="palanca" d="M1848 430 L1828 422" stroke="${INK}" stroke-width="4" stroke-linecap="round"/></g>`;
+  h += `<g id="cinta" opacity="0">` + P([[1640, 316], [1824, 316], [1824, 354], [1640, 354]], "#fbf7ee", 1.8, 1, 24) + `<text x="1732" y="344" text-anchor="middle" font-family="Caveat" font-size="25" fill="${INK}">«embrollo odioso»</text></g>`;
+  h += `<g id="absuelto" opacity="0">` + P([[-62, -30], [62, -30], [62, 30], [-62, 30]], "#fbf7ee", 1.8, 1, 24) + `<text x="0" y="-8" text-anchor="middle" font-family="Rye" font-size="17" fill="${INK}">TRIBUNAL 1898</text><text x="0" y="19" text-anchor="middle" font-family="Lilita" font-size="27" fill="#3f6b3a">ABSUELTO</text></g>`;
+
+  // ---- GUAYAQUIL: el malecón en corte
+  h += P([[120, 1010], [120, 800], [1440, 800], [1440, 1010]], "#c9a66b", 2.4, 3, 50) + `<path d="M120 800 H1440 V826 H120Z" fill="#d9cdb0" stroke="${INK}" stroke-width="2"/>`;
+  { let k = 0; for (let y = 832; y < 1000; y += 42) for (let x = 126 + (k++ % 2) * 40; x < 1400; x += 84) h += `<rect x="${x + f1(rn() * 4)}" y="${y}" width="${74 + f1(rn() * 6)}" height="36" rx="8" fill="${["#b99b72", "#c4a87f", "#ad9068"][Math.floor(rn() * 3)]}" stroke="#7b6142" stroke-width="1.3"/>`; }
+  // la casa del garante (sala en corte)
+  h += rect(170, 610, 300, 190, "#7a5a44", 2.4) + rect(182, 624, 276, 176, "#e3cf9f", 1.8) + P([[150, 612], [320, 520], [490, 612]], "#a0503a", 2.2, 1.6, 30) + `<rect x="183" y="738" width="274" height="62" fill="#b98a5a"/><path d="M183 738 H457" stroke="${INK}" stroke-width="1.6"/>`;
+  h += rect(402, 648, 46, 66, "#cfe0e2", 2) + `<path d="M402 690 q12 -10 23 0 t23 0 V714 H402Z" fill="#86a9ae"/><path d="M425 648 V714 M402 680 H448" stroke="${INK}" stroke-width="1.5"/>`;
+  h += rect(196, 640, 44, 34, "#f3ead6", 1.4) + `<path d="M202 668 l12 -14 l9 9 l6 -6 l8 11Z" fill="#7f9057"/>`;
+  h += titere({ id: "gar", shirt: "#5d86b8", pants: "#4a4238", skin: "#d9a273", hair: PELO("#3a2a22") + BIGOTE("#3a2a22"), stick: 0 }, 268, 796, 1.15, false, "garante");
+  h += titere({ id: "ami", shirt: "#c98a2a", pants: "#3d4a5c", skin: "#e6b58c", hat: PAJA, stick: 0 }, 392, 796, 1.12, true, "amigo");
+  h += rect(286, 744, 84, 9, "#7a5236", 1.6) + `<path d="M294 753 V797 M362 753 V797" stroke="#5a3a24" stroke-width="7"/>`;
+  h += `<g id="pagare">` + P([[300, 712], [350, 708], [354, 742], [304, 745]], "#fbf7ee", 1.4, 0.8, 16) + `<text x="327" y="721" text-anchor="middle" font-family="Rye" font-size="7.5" fill="${INK}" transform="rotate(-4 327 721)">GARANTE</text><path id="firma" d="M309 737 q5 -12 8 -2 q4 8 7 -4 q3 -8 6 2 q4 8 8 -3 l9 1" fill="none" stroke="#2f5ea8" stroke-width="2" stroke-linecap="round" stroke-dasharray="70"/></g><g id="pluma"><path d="M0 0 L16 -34 Q24 -44 26 -34 Q24 -22 5 -2Z" fill="#fbf7ee" stroke="${INK}" stroke-width="1.4"/></g>`;
+  h += `<g id="cuenta" opacity="0">` + P([[-24, -34], [24, -34], [24, 34], [-24, 34]], "#fbf7ee", 1.5, 0.8, 16) + `<text x="0" y="-16" text-anchor="middle" font-family="Rye" font-size="11" fill="${INK}">CUENTA</text><path d="M-16 -6 H16 M-16 3 H16 M-16 12 H8" stroke="${INK}" stroke-width="1.6"/><text x="0" y="29" text-anchor="middle" font-family="Lilita" font-size="14" fill="#b23a2a">TÚ</text></g>`;
+  // el asta con la bandera
+  h += palmera(905, 802, 0.95) + `<path d="M560 802 V330" stroke="#8a6a44" stroke-width="10"/><circle cx="560" cy="326" r="9" fill="#ffd23f" stroke="${INK}" stroke-width="1.8"/>` + rect(536, 782, 48, 20, "#d9cdb0", 1.8) + `<g transform="translate(565 340)">${bandera("bG")}</g>`;
+  h += `<g transform="translate(650 640)">` + P([[-58, -36], [58, -36], [58, 36], [-58, 36]], "#fbf7ee", 1.8, 1, 24) + `<rect x="-58" y="-36" width="116" height="16" fill="#b23a2a" stroke="${INK}" stroke-width="1.2"/><text id="anio" x="0" y="26" text-anchor="middle" font-family="Lilita" font-size="46" fill="${INK}">1894</text><rect x="-4" y="36" width="8" height="126" fill="#6a4a30" stroke="${INK}" stroke-width="1.2"/></g>`;
+  h += titere({ id: "vig", shirt: "#33415c", pants: "#e9e2d0", hat: MARINO("#33415c"), stick: 0 }, 606, 800, 0.95, true);
+  // el diario y la cinta de las libras
+  h += titere({ id: "can", shirt: "#e9e0c8", pants: "#5a4a3a", skin: "#c98f62", hat: GORRO, stick: 0 }, 726, 800, 0.95, false, "canillita");
+  h += `<g id="diario" opacity="0">` + P([[-62, -92], [62, -92], [62, 78], [-62, 78]], "#f6f0de", 2, 1.2, 26) + `<text x="0" y="-70" text-anchor="middle" font-family="Rye" font-size="17" fill="${INK}">EL IMPARCIAL</text><path d="M-54 -62 H54" stroke="${INK}" stroke-width="2"/><g transform="translate(-6 -8) scale(.15)"><path d="M-318 -40 L300 -40 L282 62 L-262 62Z" fill="#3a3f48"/><path d="M-150 -40 V-190 M120 -40 V-190 M296 -40 V-230" stroke="${INK}" stroke-width="12"/><path d="M-85 -118 h38 v80 h-38Z M25 -118 h38 v80 h-38Z" fill="#8d8a7c"/><path d="M296 -230 h190 v60 h-190Z" fill="#ffd23f"/><path d="M296 -170 h190 v30 h-190Z" fill="#2f5ea8"/><path d="M296 -140 h190 v30 h-190Z" fill="#c8372d"/></g><path d="M-54 14 H54 M-54 25 H-4 M4 25 H54 M-54 35 H-4 M4 35 H54 M-54 45 H-4 M4 45 H54 M-54 55 H-4 M4 55 H54 M-54 65 H-4 M4 65 H40" stroke="#6b5f50" stroke-width="2.6"/></g>`;
+  h += `<g id="libras" opacity="0">` + P([[-105, -38], [105, -38], [105, 38], [-105, 38]], "#ffe9a8", 2, 1.2, 26) + `<text x="0" y="-14" text-anchor="middle" font-family="Caveat" font-size="24" fill="${INK}">gratificación</text><text id="lib" x="0" y="26" text-anchor="middle" font-family="Lilita" font-size="42" fill="#b23a2a"></text></g>`;
+  // la gente y su manta
+  h += casa(960, 800, 0, 0, "#0000", "#0000").slice(0, 0);
+  h += `<path d="M1006 800 V560 M1366 800 V560" stroke="#6a4a30" stroke-width="8"/><g id="manta">` + P([[1000, 552], [1372, 552], [1372, 662], [1000, 662]], "#faf6ea", 2.2, 3, 40) + `<text id="m1" x="1186" y="594" text-anchor="middle" font-family="Lilita" font-size="38" fill="${INK}">LA VENTA DE</text><text id="m2" x="1186" y="646" text-anchor="middle" font-family="Lilita" font-size="54" fill="#b23a2a">LA BANDERA</text></g>`;
+  h += GENTE.map(([x, s, k, c, sk], i) => titere({ id: "g" + i, shirt: c, skin: sk, pants: k === 1 ? "#5a4a3a" : "#3d4a5c", hair: k === 1 ? PELO("#2b2222") + `<path d="M-12 -92 Q-22 -80 -17 -62 L-11 -64 Q-14 -78 -9 -86Z" fill="#2b2222"/>` : PELO("#3a2a22") + (i % 2 ? "" : BIGOTE("#3a2a22")), hat: (k === 0 ? PAJA : k === 1 ? FALDA(["#8c3a5e", "#33415c", "#7a5236"][i % 3]) + PANO(["#e9b949", "#c8372d", "#efe6d2"][i % 3]) : "") + PUNO(sk, c), stick: 0 }, x, 800, s, i % 3 === 1, "ge" + i)).join("");
+  h += letrero(845, 742, 0, "", 1).slice(0, 0) + `<g transform="translate(694 906)">` + P([[-108, -26], [108, -26], [108, 24], [-108, 24]], "#efe3c4", 1.8, 1.2, 26) + `<text x="0" y="13" text-anchor="middle" font-family="Rye" font-size="31" fill="${INK}">GUAYAQUIL</text></g>`;
+
+  // ---- GALÁPAGOS
+  h += P([[-960, 1010], [-900, 965], [-800, 930], [-740, 830], [-690, 770], [-630, 780], [-580, 850], [-500, 925], [-330, 935], [-250, 965], [-210, 1010]], "#6f6256", 2.4, 4, 40) + `<path d="M-700 775 Q-660 800 -622 783 L-634 779 L-690 770Z" fill="#c8573a" stroke="${INK}" stroke-width="1.5"/><path d="M-730 860 L-770 930 M-640 830 L-650 920 M-600 860 L-570 930" stroke="#4e443b" stroke-width="5"/><path d="M-800 932 L-740 926 L-500 925 L-330 936" fill="none" stroke="#7f8a55" stroke-width="8"/>`;
+  h += cactus(-560, 930, 1) + cactus(-830, 942, 0.8) + tortuga(-368, 932, 0.95) + `<g transform="translate(-290 942)"><ellipse cx="0" cy="-22" rx="13" ry="18" fill="#8a6f55" stroke="${INK}" stroke-width="1.5"/><circle cx="4" cy="-44" r="9" fill="#efe6d2" stroke="${INK}" stroke-width="1.4"/><path d="M12 -45 l16 3 l-16 3Z" fill="#7fa3ab" stroke="${INK}" stroke-width="1"/><circle cx="7" cy="-46" r="1.8" fill="#1f1622"/><path d="M-5 -5 v6 h8 M5 -5 v6 h8" stroke="#3f8fb8" stroke-width="5" fill="none"/></g>`;
+  h += titere({ id: "ofi", shirt: "#33415c", pants: "#e9e2d0", skin: "#d9a273", hair: BIGOTE("#2b2222"), hat: MARINO("#33415c"), stick: 0 }, -494, 930, 1.05, false, "oficial") + cactus(-520, 936, 0.72);
+  h += `<g id="doblada"><path d="M-22 -9 h44 v9 h-44Z" fill="#ffd23f" stroke="${INK}" stroke-width="1.4"/><path d="M-22 0 h44 v5 h-44Z" fill="#2f5ea8"/><path d="M-22 5 h44 v5 h-44Z" fill="#c8372d" stroke="${INK}" stroke-width="1"/></g>` + `<g transform="translate(-690 876)">` + P([[-92, -24], [92, -24], [92, 22], [-92, 22]], "#efe3c4", 1.8, 1.2, 26) + `<text x="0" y="11" text-anchor="middle" font-family="Rye" font-size="28" fill="${INK}">GALÁPAGOS</text></g>`;
+
+  // ---- VALPARAÍSO
+  h += [[3380, 640, 90, 70, "#d98f6a"], [3500, 600, 100, 80, "#e3cf9f"], [3270, 700, 90, 74, "#8fb0b0"], [3620, 660, 110, 84, "#c9b28a"], [3440, 740, 100, 76, "#efe6d2"], [3580, 770, 96, 70, "#b8452e"]].map(([x, y, w, hh, c]) => casa(x, y + 60, w, hh, c, "#7b5a44")).join("");
+  h += P([[3000, 1010], [3000, 900], [4400, 900], [4400, 1010]], "#b99b72", 2.4, 3, 50) + `<path d="M3000 900 H4400 V920 H3000Z" fill="#d9cdb0" stroke="${INK}" stroke-width="2"/>` + [3030, 3120, 3210, 3300, 3390, 3480, 3570].map((x) => `<rect x="${x}" y="924" width="16" height="84" fill="#6a4a30" stroke="${INK}" stroke-width="1.4"/>`).join("");
+  // la aduana: por su ventana se ve el barco de verdad
+  h += rect(3280, 650, 330, 250, "#efe0c0", 2.4) + `<rect x="3264" y="632" width="362" height="22" fill="#a0503a" stroke="${INK}" stroke-width="2"/><text x="3445" y="685" text-anchor="middle" font-family="Rye" font-size="30" fill="${INK}">VALPARAÍSO</text>`;
+  h += `<rect x="3316" y="698" width="258" height="168" fill="#7a5236" stroke="${INK}" stroke-width="2.4"/><rect x="3326" y="708" width="238" height="148" fill="url(#sep)"/><image id="real-img" x="3326" y="708" width="238" height="148" preserveAspectRatio="xMidYMid slice"/><path d="M3308 866 H3582 V878 H3308Z" fill="#8a5a38" stroke="${INK}" stroke-width="1.8"/><text x="3445" y="894" text-anchor="middle" font-family="Lilita" font-size="11.5" fill="${INK}">Foto: el barco en 1905 · Wikimedia, dominio público</text>`;
+  h += titere({ id: "jap", shirt: "#2f2b38", pants: "#4a4a55", skin: "#e8c39a", hair: PELO("#1f1a1c") + BIGOTE("#1f1a1c"), hat: COPA, stick: 0 }, 3062, 900, 1.05, true, "japones") + `<g transform="translate(3034 872)"><path d="M-17 26 Q-24 -4 0 -6 Q24 -4 17 26Z" fill="#c9a24f" stroke="${INK}" stroke-width="1.7"/><path d="M-8 -6 h16 l-4 -8 h-8Z" fill="#a8823a" stroke="${INK}" stroke-width="1.3"/><text x="0" y="19" text-anchor="middle" font-family="Lilita" font-size="19" fill="${INK}">£</text></g>`;
+  h += titere({ id: "chi", shirt: "#8c3a2e", pants: "#33343f", skin: "#e6b58c", hair: PELO("#5a4030") + BIGOTE("#5a4030"), stick: 0 }, 3190, 900, 1.15, true, "chileno");
+  h += `<g id="neutral" opacity="0">` + P([[-94, -25], [94, -25], [94, 25], [-94, 25]], "#fbf7ee", 2, 1, 24) + `<text x="0" y="12" text-anchor="middle" font-family="Rye" font-size="32" fill="#b23a2a">NEUTRAL</text></g>`;
+  // el papel de la venta (en el tablero del muelle)
+  h += `<g transform="translate(3760 700)">` + rect(-150, -190, 300, 390, "#8a5a38", 2.6) + P([[-128, -170], [128, -174], [130, 172], [-126, 176]], "#fbf7ee", 1.8, 1.4, 30) + `<text x="0" y="-126" text-anchor="middle" font-family="Rye" font-size="34" fill="${INK}">VENTA</text><path d="M-100 -110 H100" stroke="${INK}" stroke-width="2"/><text x="-104" y="-78" font-family="Caveat" font-size="27" fill="#6b5f50">Vende:</text><text x="0" y="-48" text-anchor="middle" font-family="Lilita" font-size="38" fill="${INK}">CHILE</text><text x="-104" y="-8" font-family="Caveat" font-size="27" fill="#6b5f50">Compra:</text><text x="0" y="28" text-anchor="middle" font-family="Lilita" font-size="38" fill="${INK}" id="pJ">JAPÓN</text><path id="tacha" d="M-70 18 Q-10 6 72 14" fill="none" stroke="#b23a2a" stroke-width="8" stroke-linecap="round" stroke-dasharray="150"/><g id="pE"><text x="0" y="80" text-anchor="middle" font-family="Lilita" font-size="50" fill="#2f5ea8">ECUADOR</text></g><path d="M-100 118 H-10 M30 118 H100" stroke="${INK}" stroke-width="1.6"/><path d="M-92 112 q10 -22 16 -4 q8 12 14 -8 q8 -10 12 6 l24 -2" fill="none" stroke="#2f5ea8" stroke-width="3"/></g>` + `<path d="M3640 900 V890 M3880 900 V890" stroke="#6a4a30" stroke-width="12"/>`;
+
+  // ---- JAPÓN
+  h += P([[-2500, 1010], [-2500, 900], [-1530, 900], [-1530, 1010]], "#b99b72", 2.4, 3, 50) + `<path d="M-2500 900 H-1530 V920 H-2500Z" fill="#d9cdb0" stroke="${INK}" stroke-width="2"/>` + [-1560, -1640, -1720, -1800, -1880, -1960, -2040].map((x) => `<rect x="${x}" y="924" width="16" height="84" fill="#6a4a30" stroke="${INK}" stroke-width="1.4"/>`).join("");
+  h += [0, 1, 2].map((i) => { const y = 900 - i * 84, w = 150 - i * 26; return rect(-1860 - w / 2, y - 60, w, 60, "#f1ece0", 1.8) + `<path d="M${-1860 - w / 2 - 34} ${y - 56} Q${-1860 - w / 2} ${y - 70} ${-1860 - w / 2 + 14} ${y - 88} H${-1860 + w / 2 - 14} Q${-1860 + w / 2} ${y - 70} ${-1860 + w / 2 + 34} ${y - 56}Z" fill="#8c3a2e" stroke="${INK}" stroke-width="2"/><path d="M${-1860 - w / 4} ${y - 52} V${y - 2} M${-1860 + w / 4} ${y - 52} V${y - 2}" stroke="#8c3a2e" stroke-width="5"/>`; }).join("") + `<path d="M-1860 644 V590" stroke="${INK}" stroke-width="5"/>`;
+  h += `<g transform="translate(-1690 806)">` + P([[-56, -28], [56, -28], [56, 26], [-56, 26]], "#efe3c4", 1.8, 1.2, 26) + `<text x="0" y="12" text-anchor="middle" font-family="Rye" font-size="32" fill="#b23a2a">JAPÓN</text><path d="M0 26 V94" stroke="#6a4a30" stroke-width="7"/></g>`;
+  h += titere({ id: "ofj", shirt: "#2f3a55", pants: "#e9e2d0", skin: "#e8c39a", hair: BIGOTE("#1f1a1c"), hat: MARINO("#2f3a55"), stick: 0 }, -1590, 900, 1.15, false, "oficialJ");
+  h += `<g id="reloj" transform="translate(-1548 838)"><circle r="17" fill="#f6f0de" stroke="#b8862f" stroke-width="5"/><circle r="19.5" fill="none" stroke="${INK}" stroke-width="1.2"/><path id="aguja" d="M0 0 V-12" stroke="${INK}" stroke-width="2.6" stroke-linecap="round"/><path d="M0 0 L7 4" stroke="${INK}" stroke-width="2.6" stroke-linecap="round"/><path d="M-4 -24 h8 v5 h-8Z" fill="#b8862f"/></g>`;
+  h += `<g id="paz" opacity="0">` + P([[-86, -34], [86, -34], [86, 34], [-86, 34]], "#fbf7ee", 2, 1, 26) + `<text x="0" y="-7" text-anchor="middle" font-family="Rye" font-size="21" fill="${INK}">LA GUERRA</text><text x="0" y="21" text-anchor="middle" font-family="Lilita" font-size="25" fill="#b23a2a">YA SE ACABA</text></g>`;
+
+  // ---- EL MAR en corte y el fondo
+  h += `<rect x="-6000" y="${MAR}" width="13000" height="1100" fill="url(#wat)"/>`;
+  const sp = []; for (let x = -6000; x <= 7000; x += 60) sp.push([x, bed(x)]);
+  const gp = sm(sp, false) + "L7000 5200L-6000 5200Z";
+  h += `<path d="${gp}" fill="#c9a66b"/><path d="${sm(sp.map(([x, y]) => [x, y + 190 + 20 * Math.sin(x * 0.004)]), false)}L7000 5200L-6000 5200Z" fill="#b08d52"/><path d="${sm(sp.map(([x, y]) => [x, y + 460 + 30 * Math.sin(x * 0.003 + 2)]), false)}L7000 5200L-6000 5200Z" fill="#94754a"/><path d="${gp}" fill="url(#dots)"/><path d="${sm(sp, false)}" fill="none" stroke="${INK}" stroke-width="2.6"/>`;
+  h += [1180, 1290, 1420, 1560].map((y, i) => `<path d="${sm(Array.from({ length: 140 }, (_, j) => [-2600 + j * 50, y + 5 * Math.sin(j * 1.7 + i)]), false)}" fill="none" stroke="#a9c4c4" stroke-width="2.4" stroke-dasharray="${90 + i * 30} ${150 + i * 40}" opacity=".55"/>`).join("");
+  // barco hundido, ballena, peces y algas
+  h += `<g transform="translate(560 ${f1(bed(560) - 10)}) rotate(-12)">` + P([[-130, -40], [120, -66], [150, -10], [90, 26], [-100, 26]], "#7a5a40", 2, 2, 30) + `<path d="M-40 -48 L-50 -170 M40 -58 L52 -140 M-110 -14 H130 M-104 6 H110" stroke="${INK}" stroke-width="3" fill="none"/></g>`;
+  h += `<g id="ballena"><path d="M-150 0 Q-120 -56 0 -54 Q120 -50 168 -6 Q196 -30 214 -34 Q206 -8 214 18 Q190 14 168 6 Q100 46 0 48 Q-120 46 -150 0Z" fill="#5f7a88" stroke="${INK}" stroke-width="2.4"/><path d="M-148 6 Q-90 40 20 47 Q-90 50 -148 6Z" fill="#d9e2dd"/><circle cx="-104" cy="-6" r="5" fill="#1f1622"/></g>`;
+  for (let x = -2300; x < 3500; x += 170) h += alga(x + rn() * 60, 70 + rn() * 80);
+  h += Array.from({ length: 26 }, (_, i) => `<g id="pz${i}">${pez(0, 0, 0.8 + (i % 4) * 0.25, ["#d98f4a", "#c8573a", "#e3cf9f", "#7f9fb0"][i % 4], i % 2)}</g>`).join("");
+  // el cable y el mensaje
+  { const c = []; for (let x = 1430; x <= 3040; x += 10) c.push([x, cabY(x)]); const d = sm(c, false); h += `<path d="${d}" fill="none" stroke="#2b1d14" stroke-width="13" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#8a6a44" stroke-width="7" stroke-dasharray="16 7"/>`; }
+  h += `<g id="msj" opacity="0"><circle r="95" fill="url(#glow)"/><g id="sobre">` + P([[-46, -30], [46, -30], [46, 30], [-46, 30]], "#fbf7ee", 2.2, 1, 20) + `<path d="M-46 -30 L0 6 L46 -30" fill="none" stroke="${INK}" stroke-width="2.2"/><circle cx="0" cy="8" r="12" fill="#b23a2a" stroke="${INK}" stroke-width="1.6"/></g></g>`;
+  h += `<g id="humo"></g><g id="barco"><g transform="scale(.8)">${barco()}</g></g>`;
+  h += `<path id="olas" fill="#6f969e" opacity=".5"/><path id="espuma" fill="none" stroke="#eef5f2" stroke-width="4"/>`;
+  h += nota("c0", -210, -190, -120, -8, "cable submarino", 46);
+  return h;
+}
+
+// ================= 2. LOS MOMENTOS =================
+const M = {};
+function momentos() {
+  M.pagas = W("pagas"); M.prestob = W("presto", 2); M.chileno = W("chileno"); M.neutral = W("neutral"); M.puede = W("puede"); M.papeles = W("papeles"); M.compra = W("compra");
+  M.embrollo = W("embrollo"); M.escondidas = W("escondidas"); M.sale = W("sale"); M.puesta = W("puesta"); M.prensa = W("prensa"); M.propina = W("propina"); M.cuatro = W("cuatro", 2);
+  M.venta = W("venta"); M.bandv = W("bandera", 5); M.renuncia = W("renuncia"); M.tres = W("tres"); M.absuelve = W("absuelve"); M.tarde = W("tarde"); M.sigue = W("siguenos");
+  M.notas = [[S[5] + 0.6, S[6] - 0.5]];
+}
+// el barco: quieto en el muelle, sale, pasa frente a Guayaquil, llega a Japón
+const barcoX = (t) => { const p = [[0, 2620], [M.sale, 2620], [S[9] - 0.6, 2080], [S[10] - 0.4, 640], [S[11], -300], [S[12] - 0.7, -1010], [M.tarde + 0.2, -1255], [FIN + 1, -1262]]; for (let i = 1; i < p.length; i++) if (t <= p[i][0]) { const k = pr(t, p[i - 1][0], p[i][0]); return lerp(p[i - 1][1], p[i][1], i === 2 ? k * k * (2 - k) : i === 6 ? eOut(k) : k); } return -1262; };
+const msjX = (t) => lerp(2960, 1440, pr(t, S[5] - 0.2, S[6] - 0.35));
+
+// ================= 3. LAS PARADAS: una por frase =================
+const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp(Math.log(A[2]), Math.log(B[2]), k))];
+const CAMS = [
+  (t) => L3([286, 706, 170], [326, 716, 300], eIO(pr(t, 0.15, 2.4))),                                         // la cara del garante, y el amigo
+  (t) => L3([425, 682, 60], [600, 560, 470], eIO(pr(t, S[1] + 0.1, S[1] + 1.3))),                             // entra por la ventana y sale a la bandera
+  (t) => L3([3445, 782, 330], [2745, 850, 790], eIO(pr(t, M.chileno - 1.1, M.chileno + 0.2))),                // la foto en la ventana → el barco
+  (t) => [3128, 812, 275],                                                                                    // el chileno
+  (t) => L3([3760, 700, 420], [3760, 726, 330], eIO(pr(t, M.compra - 0.5, M.compra + 0.5))),                  // el papel
+  (t) => [msjX(t) - 20, cabY(cl(msjX(t), 1600, 2860)) - 200, 640],                                             // persigue el mensaje por el cable
+  (t) => L3([1780, 420, 400], [1772, 404, 270], eIO(pr(t, M.embrollo - 1.2, M.embrollo))),                    // Cordero
+  (t) => L3([1772, 404, 330], [-500, 862, 480], eIO(pr(t, W("ayudar") + 0.15, W("ayudar") + 1.5))),           // acepta → Galápagos
+  (t) => L3([barcoX(t) + 100, 880, 720], [barcoX(t) + 268, 868, 330], eIO(pr(t, W("bandera", 3) - 0.4, M.puesta))), // la bandera en la popa
+  (t) => [790, 706, 450],                                                                                     // el canillita, el diario y las libras
+  (t) => L3([1186, 700, 520], [1186, 690, 440], eIO(pr(t, S[10] + 0.5, M.bandv))),                            // la gente y la manta
+  (t) => [1786, 410, 330],                                                                                    // Cordero se va; el tribunal
+  (t) => L3([-1330, 860, 700], [-1470, 850, 420], eIO(pr(t, M.tarde - 0.9, M.tarde + 0.3))),                  // Japón, el reloj
+  (t) => [330, 716, 300],                                                                                     // el garante otra vez
+];
+const ANTES = 0.75, DESPUES = 0.5;
+function camara(t) {
+  let i = 0; for (let j = 0; j < S.length; j++) if (t >= S[j] - ANTES) i = j;
+  const nx = i + 1 < S.length ? S[i + 1] : FIN; const cur = CAMS[i](t); cur[2] *= 1 - 0.05 * pr(t, S[i], nx);
+  if (i === 0) return cur;
+  const k = eIO(pr(t, S[i] - ANTES, S[i] + DESPUES)); if (k >= 1) return lejos(t, i, cur);
+  const pv = CAMS[i - 1](t); pv[2] *= 1 - 0.05 * pr(t, S[i - 1], S[i]);
+  const v = L3(pv, cur, k), d = Math.hypot(pv[0] - cur[0], pv[1] - cur[1]) / 1000; v[2] *= 1 + Math.min(3.2, d * 1.5) * Math.sin(Math.PI * k) ** 1.5; return v;   // en los viajes largos se aleja y se ve el mapa
+}
+function lejos(t, i, c) { if (i === 7) { const k = eIO(pr(t, W("ayudar") + 0.15, W("ayudar") + 1.5)); c[2] *= 1 + 3 * Math.sin(Math.PI * k) ** 1.5; } return c; }
+
+// ================= subtítulos: hasta 3 palabras, la que suena en amarillo (no tocar) =================
+// cortan en la puntuación; sin «...» ni «:» ni coma o punto final
+const GRUPOS = [];
+T.lineas.forEach((l, li) => { let cur = []; l.palabras.forEach((w, wi) => { cur.push(w); if (cur.length === 3 || /[.,:;!?…]$/.test(w.p) || wi === l.palabras.length - 1) { GRUPOS.push({ ws: cur, li }); cur = []; } }); });
+GRUPOS.forEach((g) => (g.a = Math.max(0, g.ws[0].a)));
+GRUPOS.forEach((g, i) => { const nx = GRUPOS[i + 1]; g.b = nx && nx.li === g.li ? nx.a : T.lineas[g.li].fin + 0.2; });
+const limpia = (p) => p.replace(/\.\.\.|…|:/g, "").replace(/[*,.;]+$/g, "");
+let grupoActual = null, spans = [];
+// ================= apertura (no tocar): la placa de la serie «Latinoamérica increíble #N», igual en todos los episodios,
+// o el texto del gancho «desenlace primero» (3 a 7 palabras). Van en el tercio superior, se ven desde el cuadro 0 y no paran la cámara.
+const APE = (() => {
+  const g = $("apertura"), { serie, episodio, texto_gancho } = APERTURA, esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  if (serie && episodio) {
+    const [a, ...b] = serie.toUpperCase().split(" ");
+    g.innerHTML = `<g transform="rotate(-2 540 380)"><rect x="150" y="262" width="780" height="236" rx="30" fill="#1f1622" opacity=".25" transform="translate(8 12)"/><rect x="150" y="262" width="780" height="236" rx="30" fill="#ffd23f" stroke="#fff8ea" stroke-width="10"/><text x="540" y="368" text-anchor="middle" font-family="Bagel" font-size="84" fill="#1f1622" textLength="700" lengthAdjust="spacingAndGlyphs">${esc(a)}</text><text x="540" y="462" text-anchor="middle" font-family="Bagel" font-size="84" fill="#1f1622">${esc(b.join(" "))}</text></g><g transform="rotate(3 540 560)"><rect x="430" y="490" width="220" height="130" rx="26" fill="#1f1622" stroke="#fff8ea" stroke-width="10"/><text x="540" y="588" text-anchor="middle" font-family="Bagel" font-size="92" fill="#fff8ea">#${esc(episodio)}</text></g>`;
+    return { g, fin: 1.8 };
+  }
+  if (!texto_gancho) return null;
+  const ps = texto_gancho.trim().split(/\s+/), lineas = [""];
+  ps.forEach((p) => { const l = lineas.length - 1; if (lineas[l] && (lineas[l] + " " + p).length > 15) lineas.push(p); else lineas[l] = (lineas[l] + " " + p).trim(); });
+  const fs = Math.min(112, 1500 / Math.max(...lineas.map((l) => l.length)), 380 / lineas.length), y0 = 400 - ((lineas.length - 1) * fs * 1.12) / 2 + fs * 0.35;
+  g.innerHTML = lineas.map((l, i) => `<text x="540" y="${f1(y0 + i * fs * 1.12)}" text-anchor="middle" font-family="Lilita" font-size="${f1(fs)}" fill="#fffaf0" stroke="#1f1622" stroke-width="${f1(fs * 0.19)}" stroke-linejoin="round" paint-order="stroke">${esc(l)}</text>`).join("");
+  return { g, fin: 3 };
+})();
+function apertura(t) { if (!APE) return; const k = pr(t, APE.fin - 0.35, APE.fin); APE.g.setAttribute("opacity", f1((1 - k) * 100) / 100); APE.g.setAttribute("transform", `translate(0 ${f1(-160 * eIO(k))})`); }
+function subs(t) {
+  apertura(t);
+  const SUB = $("sub"); const gr = GRUPOS.find((x) => t >= x.a && t < x.b) || null;
+  if (gr !== grupoActual) { grupoActual = gr; SUB.textContent = ""; spans = []; SUB.removeAttribute("transform"); if (gr) gr.ws.forEach((w, i) => { const s = document.createElementNS("http://www.w3.org/2000/svg", "tspan"); s.textContent = (i ? " " : "") + limpia(w.p); SUB.appendChild(s); spans.push(s); }); }
+  if (!gr) return;
+  const fit = Math.min(1, 940 / Math.max(1, SUB.getComputedTextLength())); const pop = eBack(pr(t, gr.a, gr.a + 0.16)); const sc = fit * (0.86 + 0.14 * pop);
+  SUB.setAttribute("transform", `translate(540 1600) scale(${sc.toFixed(3)}) translate(-540 -1600)`);
+  gr.ws.forEach((w, i) => spans[i].setAttribute("fill", t >= w.a && t < (w.f ?? w.a + 0.3) + 0.06 ? "#ffd23f" : "#fffaf0"));
+}
+
+// ================= 4. LO QUE SE MUEVE: pintar un fotograma =================
+const tr = (el, x, y, r = 0, s = 1, sy) => el.setAttribute("transform", `translate(${f1(x)} ${f1(y)}) rotate(${f1(r)}) scale(${s} ${sy ?? s})`);
+const op = (el, v) => el.setAttribute("opacity", f1(cl(v) * 100) / 100);
+const mueve = (el, x, y, r = 0) => el.setAttribute("transform", `translate(${f1(x)} ${f1(y)}) rotate(${f1(r)})`);
+let E = {};
+const sale = (t, a, b) => eBack(pr(t, a, a + 0.5)) * (1 - eIO(pr(t, b - 0.35, b)));
+const ficha = (el, x, y, t, a, b, r = -2) => { const k = sale(t, a, b); op(el, k > 0.01 ? 1 : 0); tr(el, x, y, r, Math.max(0.001, k)); };
+const MESES = [["NOV", 1894], ["DIC", 1894], ["ENE", 1895], ["FEB", 1895], ["MAR", 1895], ["ABR", 1895]];
+function pintar(t) {
+  const [cx, cy, vw] = camara(t); const s = 1080 / vw;
+  E.cam.setAttribute("transform", `translate(${f1(540 - cx * s)} ${f1(960 - cy * s)}) scale(${s.toFixed(4)})`);
+  // la sala del garante: firma, y le llega la cuenta. Al final esconde la pluma
+  const fin = t >= S[13] - 0.75, fk = fin ? 1 : pr(t, 0.1, 1.5); E.firma.setAttribute("stroke-dashoffset", f1(70 * (1 - fk)));
+  mueve(E.garante, 268, 796 - Math.abs(Math.sin(t * 2.6)) * 2, fin ? Math.sin(t * 9) * 3.2 * pr(t, M.sigue, M.sigue + 0.3) : Math.sin(t * 2) * 1.2);
+  mueve(E.amigo, 392 - (fin ? 0 : 0), 796 - Math.abs(Math.sin(t * 3.4)) * 3, Math.sin(t * 2.4) * 2);
+  if (fin) { const g = eIO(pr(t, M.sigue + 0.5, M.sigue + 1.3)); mueve(E.pluma, lerp(334, 262, g), lerp(730, 752, g), -60 * g); }
+  else mueve(E.pluma, 309 + 40 * fk + Math.sin(t * 26) * 2 * (fk < 1 ? 1 : 0), 735 + Math.sin(t * 31) * 3 * (fk < 1 ? 1 : 0), 0);
+  { const k = eBack(pr(t, M.pagas - 0.15, M.pagas + 0.35)); op(E.cuenta, !fin && k > 0.01 ? 1 : 0); tr(E.cuenta, 326, 664, 5 + Math.sin(t * 6) * 2, Math.max(0.001, k)); }
+  // la bandera del malecón
+  ondea("bG", "ec", t, 205, 128); E.anio.textContent = Math.round(lerp(1880, 1894, eOut(pr(t, S[1] + 0.3, W("cuatro") + 0.2))));
+  // Valparaíso
+  ponerReal();
+  mueve(E.japones, 3062, 900 - Math.abs(Math.sin(t * 3)) * 3, Math.sin(t * 2.2) * 2);
+  mueve(E.chileno, 3190, 900 - Math.abs(Math.sin(t * 2.4)) * 2, t > M.puede - 0.1 && t < S[4] ? Math.sin(t * 12) * 3 : Math.sin(t * 1.9) * 1.2);
+  ficha(E.neutral, 3150, 736, t, M.neutral - 0.1, S[4] + 0.6);
+  E.tacha.setAttribute("stroke-dashoffset", f1(150 * (1 - eOut(pr(t, M.papeles, M.papeles + 0.5))))); op(E.tacha, t > M.papeles ? 1 : 0); op(E.pJ, 1 - 0.55 * pr(t, M.papeles, M.papeles + 0.5));
+  { const k = eBack(pr(t, M.compra + 0.1, M.compra + 0.6)); op(E.pE, k > 0.01 ? 1 : 0); E.pE.setAttribute("transform", `translate(0 62) scale(${Math.max(0.001, k).toFixed(3)}) translate(0 -62)`); }
+  // el mensaje por el cable
+  const mx = msjX(t); mueve(E.msj, mx, cabY(mx) - 6, Math.sin(t * 7) * 5); op(E.msj, pr(t, S[5] - 0.6, S[5] - 0.2) * (1 - pr(t, S[6] - 0.4, S[6] - 0.2)));
+  // Quito
+  const ido = eIO(pr(t, M.renuncia + 0.3, M.renuncia + 1.5)) * (1 - eIO(pr(t, M.tres + 0.5, M.tres + 1.4)));
+  mueve(E.cordero, 1752 - ido * 190, 510 - Math.abs(Math.sin(t * (ido > 0 && ido < 1 ? 9 : 1.8))) * (ido > 0 && ido < 1 ? 6 : 1.6), t > S[6] && t < M.embrollo + 1 ? Math.sin(t * 5) * 1.8 : Math.sin(t * 1.7)); op(E.cordero, 1 - pr(ido, 0.75, 0.98));
+  E.palanca.setAttribute("transform", `rotate(${t > S[6] - 0.8 && t < S[7] ? f1(-7 * Math.abs(Math.sin(t * 16))) : 0} 1848 430)`);
+  op(E.cinta, pr(t, M.embrollo - 0.25, M.embrollo + 0.1) * (1 - pr(t, S[8] - 0.4, S[8])));
+  let cm = MESES[0]; if (t > S[11] - 0.8) cm = MESES[Math.min(5, Math.floor(6 * pr(t, S[11] - 0.4, W("abril") + 0.4)))]; let ca = cm[1], cn = cm[0]; if (t > M.tres) { ca = Math.round(lerp(1895, 1898, pr(t, M.tres, M.tres + 0.8))); cn = "AÑO"; }
+  E.calM.textContent = cn; E.calA.textContent = ca; ficha(E.absuelto, 1768, 356, t, M.absuelve - 0.25, S[12] + 0.6);
+  // Guayaquil: el canillita, el diario, las libras, la gente
+  mueve(E.canillita, 726, 800 - Math.abs(Math.sin(t * 6)) * 5, Math.sin(t * 5) * 3);
+  ficha(E.diario, 834, 690, t, M.prensa - 0.3, S[10] + 0.4, 3); ficha(E.libras, 790, 530, t, M.propina - 0.25, S[10] + 0.5, -3);
+  E.lib.textContent = "£ " + String(Math.round(40 * eOut(pr(t, M.propina, W("libras") + 0.1))) * 100).replace(/(\d)(\d{3})$/, "$1.$2");
+  const furia = pr(t, S[10] - 0.5, S[10] + 0.3); E.ge.forEach((g, i) => mueve(g, GENTE[i][0], 800 - Math.abs(Math.sin(t * (3 + 4 * furia) + i * 1.1)) * (2 + 10 * furia), Math.sin(t * (2 + 4 * furia) + i) * (1.5 + 2.5 * furia)));
+  const mk = eOut(pr(t, M.venta - 0.12, M.venta + 0.3)); op(E.manta, mk > 0.01 ? 1 : 0); E.manta.setAttribute("transform", `translate(0 ${f1(552)}) scale(1 ${Math.max(0.001, mk).toFixed(3)}) translate(0 -552)`); op(E.m1, pr(t, M.venta - 0.02, M.venta + 0.15)); op(E.m2, pr(t, M.bandv - 0.1, M.bandv + 0.1));
+  // Galápagos: el oficial se asoma con la bandera doblada
+  const as = eIO(pr(t, M.escondidas - 0.4, M.escondidas + 0.3)) * (0.75 + 0.25 * Math.cos(t * 2.4)), ox = -506 + 44 * as; mueve(E.oficial, ox, 930, -4 + 8 * as); mueve(E.doblada, ox + 24, 880, 4 * Math.sin(t * 3));
+  // el barco y sus banderas (la chilena baja, sube la ecuatoriana; en Japón baja la ecuatoriana y sube la japonesa)
+  const bx = barcoX(t), by = MAR - 4 + Math.sin(t * 1.9) * 3; mueve(E.barco, bx, by, Math.sin(t * 1.5) * 0.7);
+  const u1 = eIO(pr(t, M.sale - 0.2, W("bandera", 3) - 0.1)), u2 = eIO(pr(t, W("bandera", 3) - 0.1, M.puesta)), d1 = eIO(pr(t, S[12] + 0.6, M.tarde - 0.8)), d2 = eIO(pr(t, M.tarde - 0.8, M.tarde + 0.3));
+  const iza = (g, id, tipo, k) => { op(g, k > 0.02 ? 1 : 0); if (k > 0.02) { g.setAttribute("transform", `translate(${f1(lerp(294, 300, k))} ${f1(lerp(-62, -186, k))})`); ondea(id, tipo, t, 150 * lerp(0.75, 1, k), 96); } };
+  iza(E.fbCL, "bCL", "cl", 1 - u1); iza(E.fbEC, "bEC", "ec", u2 * (1 - d1)); iza(E.fbJP, "bJP", "jp", d2);
+  let hu = ""; const an = t > M.sale && t < M.tarde ? 1 : 0.45; for (let c = 0; c < 2; c++) for (let j = 0; j < 9; j++) { const a = (t * 0.55 + j / 9 + c * 0.05) % 1; hu += `<circle cx="${f1(bx + (c ? 36 : -52) + a * 190 * an + Math.sin(j * 3 + t) * 6)}" cy="${f1(by - 100 - a * 100)}" r="${f1(9 + a * 26)}" fill="#8d8a84" opacity="${f1(0.55 * (1 - a) * 100) / 100}"/>`; } E.humo.innerHTML = hu;
+  // Japón
+  mueve(E.oficialJ, -1590, 900 - Math.abs(Math.sin(t * 2.2)) * 2, Math.sin(t * 3) * 1.6); E.aguja.setAttribute("transform", `rotate(${f1(t * 300 % 360)})`);
+  ficha(E.paz, -1470, 742, t, M.tarde - 0.2, S[13] + 0.6);
+  // el mar: olas, ballena, peces
+  let o = `M${f1(cx - 2600)} ${MAR}`, es = ""; for (let j = 0; j <= 130; j++) { const x = Math.round((cx - 2600) / 40) * 40 + j * 40, y = MAR + 5 * Math.sin(x * 0.021 + t * 2) + 3 * Math.sin(x * 0.047 - t * 3); o += `L${x} ${f1(y)}`; es += `${j ? "L" : "M"}${x} ${f1(y)}`; }
+  E.olas.setAttribute("d", o + `` + `L${Math.round((cx - 2600) / 40) * 40 + 5200} ${f1(bed(Math.round((cx - 2600) / 40) * 40 + 5200))}` + Array.from({ length: 87 }, (_, j) => { const x = Math.round((cx - 2600) / 40) * 40 + 5200 - (j + 1) * 60; return `L${x} ${f1(bed(x))}`; }).join("") + "Z"); E.espuma.setAttribute("d", es);
+  mueve(E.ballena, 2250 - t * 6, 1340 + Math.sin(t * 1.1) * 14, Math.sin(t * 1.1) * 3);
+  E.pz.forEach((g, i) => { const d = i % 2 ? -1 : 1; mueve(g, -2100 + i * 215 + d * ((t * (16 + i % 5 * 5)) % 200), 1130 + ((i * 137) % 470) + Math.sin(t * 2 + i) * 8); });
+  E.notas.forEach((c, i) => { const [a, b] = M.notas[i]; op(c, pr(t, a, a + 0.35) * (1 - pr(t, b - 0.3, b))); });
+  E.notas[0].setAttribute("transform", `translate(${f1(mx)} ${f1(cabY(cl(mx, 1600, 2860)))})`);
+  subs(t);
+}
+function ponerReal() { const im = IMG.barco, e = E.real; if (im && im.complete && im.naturalWidth > 0 && !e.getAttribute("href")) e.setAttribute("href", im.src); }
+
+// ================= grano de papel (con semilla: igual en todos los trabajadores) =================
+{ const c = document.createElement("canvas"); c.width = c.height = 220; const g = c.getContext("2d"), im = g.createImageData(220, 220); let z = 7; const r = () => (z = (z * 16807) % 2147483647) / 2147483647; for (let i = 0; i < im.data.length; i += 4) { im.data[i] = 90; im.data[i + 1] = 62; im.data[i + 2] = 34; im.data[i + 3] = r() < 0.55 ? r() * 30 : 0; } g.putImageData(im, 0, 0); $("grano").style.backgroundImage = `url(${c.toDataURL()})`; }
+
+// ================= reloj de Hyperframes (no tocar) =================
+// Pinta SIEMPRE, aunque falte cargar una foto o un clip (si no, salen cuadros vacíos: el «destello celeste» del 25/11/2026).
+$("world").innerHTML = build();
+momentos();
+["cam", "garante", "amigo", "firma", "pluma", "cuenta", "anio", "japones", "chileno", "neutral", "tacha", "pJ", "pE", "msj", "cordero", "palanca", "cinta", "calM", "calA", "absuelto", "canillita", "diario", "libras", "lib", "manta", "m1", "m2", "oficial", "doblada", "barco", "fbCL", "fbEC", "fbJP", "humo", "oficialJ", "aguja", "paz", "olas", "espuma", "ballena"].forEach((k) => (E[k] = $(k)));
+E.real = $("real-img"); E.ge = GENTE.map((_, i) => $("ge" + i)); E.pz = Array.from({ length: 26 }, (_, i) => $("pz" + i)); E.notas = M.notas.map((_, i) => $("c" + i));
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true }); const rel = { t: 0 }; window.__ultimoT = 0;
+tl.to(rel, { t: T.dura, duration: T.dura, ease: "none", onUpdate: () => { window.__ultimoT = rel.t; pintar(rel.t); } }, 0);
+window.__timelines["main"] = tl; let cargando = true; Object.defineProperty(window, "__hfTimelinesBuilding", { configurable: true, get: () => cargando, set: () => {} }); /* el motor soltaba la señal antes de que cargaran los clips y salían ventanas negras (29/12/2026) */ window.pintar = pintar; window.M = M;
+pintar(0);
+const cargar = (im) => new Promise((r) => (im.complete ? r() : ((im.onload = r), (im.onerror = r))));
+Promise.all([...Object.values(IMG), ...Object.values(CUADROS).flat()].map(cargar))
+  .then(() => Promise.all(["84px Lilita", "64px Rye", "84px Bagel", "60px Caveat", "112px Lilita"].map((f) => document.fonts.load(f))))
+  .then(() => { window.__listo = true; grupoActual = null; pintar(window.__ultimoT || 0); cargando = false; window.dispatchEvent(new Event("hf-timelines-built")); });
+    </script>
+  <script>window.onerror=(m,s,l)=>{document.body.innerHTML="<h1 style=font-size:60px>"+m+" "+l+"</h1>"};const _i=setInterval(()=>{if(window.__listo){clearInterval(_i);pintar(parseFloat(location.hash.slice(1)))}},30)</script></body>
+</html>

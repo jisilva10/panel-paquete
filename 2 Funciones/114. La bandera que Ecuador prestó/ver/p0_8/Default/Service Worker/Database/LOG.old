@@ -1,0 +1,5 @@
+2026/12/30-12:56:45.998 c58 Recovering log #3
+2026/12/30-12:56:45.998 c58 Level-0 table #5: started
+2026/12/30-12:56:46.001 c58 Level-0 table #5: 300 bytes OK
+2026/12/30-12:56:46.015 c58 Delete type=0 #3
+2026/12/30-12:56:46.015 c58 Delete type=3 #2
