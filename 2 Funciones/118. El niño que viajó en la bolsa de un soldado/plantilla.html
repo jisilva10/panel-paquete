@@ -150,7 +150,7 @@ const PELO_MAMA = (c) => `<circle cx="-14" cy="-86" r="6.5" fill="${c}"/><path d
 const GORRA_SARG = `<path d="M-15 -95 Q-16 -110 1 -111 Q17 -110 17 -95Z" fill="#b99f6a"/><path d="M-14 -96 L16 -96 L16 -92 L-14 -92Z" fill="#6d5836"/><path d="M8 -93 L25 -90 L12 -88Z" fill="#3a2a20"/><circle cx="5" cy="-102" r="2.6" fill="#e4c65a"/>`;
 const PELO_CON = `<path d="M-13 -80 Q-18 -106 0 -107 Q16 -106 14 -94 Q4 -103 -4 -97 Q-7 -90 -8 -80Z" fill="#3a2a22"/>` + ceja("#3a2a22") + `<path d="M-3 -70 L2 -56 L7 -70Z" fill="#f7f1e2"/><path d="M1 -68 L4 -68 L4.5 -55 L2 -52 L0 -55Z" fill="#b8452e"/>`;
 const K1 = (id) => ({ id, shirt: "#a39a82", pants: "#6d6455", skin: "#eec39a", hair: PELO_NINO + `<path d="M-9 -56 h8 v7 h-8Z" fill="#7f8f8a"/>`, stick: 30 });
-const K2 = (id, st = 30) => ({ id, shirt: "#a98f58", pants: "#a98f58", skin: "#eec39a", hair: CINTO + ceja(), hat: GORRO, stick: st });
+const K2 = (id, st = 30) => ({ id, shirt: "#a98f58", pants: "#a98f58", skin: "#eec39a", hair: CINTO + ceja(), hat: `<g transform="translate(-1 -5)">${GORRO}</g>`, stick: st });
 const AUR = (id, st = 30) => ({ id, shirt: "#75764a", pants: "#5f603c", skin: "#dba57c", hair: PELO_AUR, stick: st });
 const CAR = (id) => ({ id, shirt: "#5d7890", pants: "#3f4a55", skin: "#e2b088", hair: PELO_CAR, stick: 30 });
 const HER = (id) => ({ id, shirt: "#7a3540", pants: "#4b4650", skin: "#e8bb94", hair: PELO_HER, stick: 30 });
@@ -289,7 +289,7 @@ function build() {
   h += `<clipPath id="nv"><rect x="500" y="60" width="1330" height="930"/></clipPath><g clip-path="url(#nv)"><g id="nieve">${[0, 900].map((d) => co.map(([x, y, r]) => `<circle cx="${f1(x)}" cy="${f1(y + d - 900)}" r="${f1(r)}" fill="#fffdf5"/>`).join("")).join("")}</g></g>`;
   // 1999 en la casa: la hermana y Carlos Arturo; antes y después, la mamá
   h += `<g id="casa99">${titere(HER("he"), 250, 984, 1.6, false, "herm")}${titere({ ...CAR("c10") }, 395, 984, 1.7, true, "car10")}<g id="auri"><path d="M-7 -20 Q-14 0 -7 20 L2 20 Q-4 0 2 -20Z" fill="#9a3325" stroke="${INK}" stroke-width="1.8"/><circle cx="-3" cy="-20" r="7" fill="#9a3325" stroke="${INK}" stroke-width="1.6"/><circle cx="-3" cy="20" r="7" fill="#9a3325" stroke="${INK}" stroke-width="1.6"/></g></g>`;
-  h += `<g id="lupa" opacity="0"><path d="M42 42 L84 90" stroke="#6a4a30" stroke-width="16" stroke-linecap="round"/><circle r="60" fill="#e2b088" stroke="#d9a13a" stroke-width="12"/><circle r="66" fill="none" stroke="${INK}" stroke-width="2"/><path d="M-54 -18 Q-20 -2 0 34 Q22 -4 54 -20 L54 -40 A60 60 0 0 0 -54 -40Z" fill="#5d7890"/><path d="M-26 14 Q-14 2 0 10 Q12 0 24 12 Q16 28 2 24 Q-14 32 -26 14Z" fill="#b9735a"/><path d="M-20 14 Q-10 10 0 16 M4 12 Q12 10 18 14" stroke="#f0c7a8" stroke-width="3" fill="none"/></g>`;
+  h += `<g id="lupa" opacity="0"><path d="M42 42 L84 90" stroke="#6a4a30" stroke-width="16" stroke-linecap="round"/><circle r="60" fill="#e2b088" stroke="#d9a13a" stroke-width="12"/><circle r="66" fill="none" stroke="${INK}" stroke-width="2"/><path d="M-54 -18 Q-20 -2 0 34 Q22 -4 54 -20 L54 -40 A60 60 0 0 0 -54 -40Z" fill="#5d7890"/><path d="M-46 -6 L-34 6 L-40 20 L-24 18 L-18 34 L-8 22 L4 30 L0 14 L10 6 L-4 0 L-8 -12 L-22 -2Z" fill="#c98468" stroke="#a05f48" stroke-width="2" stroke-linejoin="round" transform="translate(16 26) scale(.9 .7)"/></g>`;
   h += titere(MAMA("ma"), 0, 0, 1.6, true, "mama") + `<g id="atado"><circle cx="0" cy="0" r="27" fill="#b9735a" stroke="${INK}" stroke-width="2"/><path d="M-6 -26 L-16 -42 L0 -32 L14 -42 L6 -26Z" fill="#a05a44" stroke="${INK}" stroke-width="1.8"/><circle cx="-9" cy="4" r="4" fill="#efe6d2"/><circle cx="10" cy="-6" r="4" fill="#efe6d2"/><circle cx="6" cy="13" r="4" fill="#efe6d2"/></g>`;
   h += titere(MAMA("mv", "#a7a39a"), 215, 984, 1.7, true, "mamaV") + `<rect id="noche" x="-900" y="-100" width="1500" height="1100" fill="#1d2c4a" opacity="0"/>`;
   h += rasgado(1540);
@@ -312,7 +312,7 @@ function momentos() {
 }
 const enRuta = (k) => { const p = E.rutaV, L = (p._L ||= p.getTotalLength()), a = p.getPointAtLength(L * k), b = p.getPointAtLength(Math.min(L, L * k + 4)); return [a.x, a.y, (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI]; };
 const kAvion = (t) => eIO(pr(t, S[7] - 0.2, M.vuelta - 0.2));
-const mamaX = (t) => lerp(120, -330, pr(t, S[10] - 0.4, S[11] - 0.2));
+const mamaX = (t) => lerp(50, -330, pr(t, S[10] - 0.4, S[11] - 0.2));
 
 // ================= 3. LAS PARADAS: una por frase =================
 const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp(Math.log(A[2]), Math.log(B[2]), k))];
@@ -420,7 +420,7 @@ function pintar(t) {
   const en99 = t > S[8] && t < S[10] + 0.6; op(E.casa99, en99 ? 1 : 0); const kc = eIO(pr(t, S[9] - 0.6, S[9] + 0.1));
   op(E.telHA, t > S[8] && t < S[9] - 0.3 ? 0 : 1); op(E.auri, 1 - pr(kc, 0.2, 0.5)); tr(E.auri, 240, 846, 8 + bob(t, 2.2, 1.6));
   const kb = eIO(pr(t, M.busca - 0.2, M.busca + 0.5)); tr(E.herm, lerp(262, 268, kc) + 26 * kb, 984, bob(t, 2.2, 1.6) + 5 * kb); tr(E.car10, 415, 984, bob(t, 1.8, 1.4)); op(E.car10, kc);
-  const kl = eBack(pr(t, M.esta - 0.25, M.esta + 0.25)); tr(E.lupa, 330, 742, 0, Math.max(0.01, kl * 0.85)); op(E.lupa, kl > 0.02 ? 1 - pr(t, S[10] - 0.3, S[10] + 0.1) : 0);
+  const kl = eBack(pr(t, M.esta - 0.25, M.esta + 0.25)); tr(E.lupa, 290, 735, 0, Math.max(0.01, kl * 0.85)); op(E.lupa, kl > 0.02 ? 1 - pr(t, S[10] - 0.3, S[10] + 0.1) : 0);
   const mx = mamaX(t), anda = Math.abs(Math.sin(t * 6)) * 7; const vm = pr(t, S[10] - 0.5, S[10]) * (1 - pr(t, S[11] - 0.2, S[11] + 0.2)); tr(E.mama, mx, 1000 - anda, bob(t, 6, 2)); op(E.mama, vm); tr(E.atado, mx + 4, 1000 - anda - 196, bob(t, 6, 4)); op(E.atado, vm);
   op(E.mamaV, pr(t, S[11] - 0.5, S[11] - 0.1)); tr(E.mamaV, 215, 984, bob(t, 1.3, 1.2)); op(E.noche, t > S[11] ? 0.3 * (0.5 - 0.5 * Math.cos((t - S[11]) * 3.2)) * (1 - pr(t, S[12] - 0.5, S[12])) : 0);
   E.notas.forEach((c, i) => { const [a, b] = M.notas[i]; op(c, pr(t, a, a + 0.35) * (1 - pr(t, b - 0.3, b))); });

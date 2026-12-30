@@ -58,6 +58,6 @@ for i, (n, a, v) in enumerate(FX):
     k = sum(1 for x in ins if x == '-i')
     ins += ['-i', S + (n if '.' in n else n + '.mp3')]
     f.append(f'[{k}:a]aresample=48000,atrim=0:2.5,afade=t=out:st=1.9:d=0.6,volume={v},adelay={int(max(0,a)*1000)}|{int(max(0,a)*1000)}[f{i}]'); mix.append(f'[f{i}]')
-f.append(''.join(mix) + f'amix=inputs={len(mix)}:normalize=0,atrim=0:{dura},loudnorm=I=-14:TP=-1.5[out]')
+f.append(''.join(mix) + f'amix=inputs={len(mix)}:normalize=0,atrim=0:{dura},loudnorm=I=-14:TP=-1.5,volume=0:enable=\'between(t,{SIL[0]},{SIL[1]-.03})\'[out]')
 subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', *ins, '-filter_complex', ';'.join(f), '-map', '[out]', '-ar', '48000', 'mezcla.wav'], check=True)
 print('listo', MOTOR, dura, 's · clips', clips)

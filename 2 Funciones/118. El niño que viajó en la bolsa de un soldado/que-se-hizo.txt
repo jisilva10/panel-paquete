@@ -7,7 +7,7 @@ Título: El niño que viajó en la bolsa de un soldado
 Nombre en el panel: 118. El niño que viajó en la bolsa de un soldado
 Creado: 2026-12-30
 Hora programada: 2027-01-02 21:41 (Ecuador · sábado) · solo Instagram y YouTube
-Duración (s): 59.6
+Duración (s): 59.5
 Tipo: latinoamérica (nicho mundo · serie «Latinoamérica increíble», episodio #2)
 Tema en una frase: en 1953 un cabo colombiano se llevó de la guerra de Corea a un niño escondido en su tula (la bolsa militar); en 1999 la televisión coreana lo llevó de vuelta, su hermana lo reconoció por una cicatriz y supo que su mamá nunca lo había abandonado.
 Por qué debería enganchar: un niño dentro de una bolsa que respira, visto en corte; y el giro de la mamá, que toca a cualquiera.
@@ -27,13 +27,13 @@ Frase de cierre (literal): «Medio siglo creyó que ella no volvió... y fue ell
 Palabras totales: 164
 Emociones usadas en la voz: asombro, confidencial, tierno, tension, misterio, confidencial, triste, asombro, tension, misterio, conmovido, cierre, burla
 Ritmo de la voz: dramatico (silencios recortados a 0,16 s; 0,6 s antes de «Su mamá nunca»)
-Velocidad de la voz: 1.00 (al final se aceleró un 3,5 % para quedar bajo 60 s)
+Velocidad de la voz: 1.00 (al final se aceleró un 5 % para quedar bajo 60 s)
 
 == EDICIÓN ==
 Mundo (lugar de papel): un libro de papel en tres pisos: arriba Corea nevada, en medio el mar con el barco partido, abajo Colombia; bordes de papel rasgado entre uno y otro y el viaje en puntos
 Lugares y cómo se entra a cada uno: camarote del barco, basural, carpa de cocina, árbol, casa de Antioquia, casa de Bogotá, estudio de televisión, casa de la familia; la cámara viaja sin cortar y entra por la bolsa abierta, por la ventana y por el estudio
 Personajes dibujados (y a quién se parecen): Aureliano Gallón (pelo negro ondulado y bigote fino, como en la foto de 1964), el niño (ropa gris y después uniforme con gorro, como en la foto), un sargento de EE. UU., Carlos Arturo adulto (chaqueta de jean, como en la televisión en 1999), el conductor, la hermana (pelo corto rizado), la mamá joven y mayor (dibujo libre)
-Fotos reales (cuántas, de dónde, en qué segundo): 1 · página de El Espectador de 1964, vía BBC Mundo (28-30 s), en la ventana de la casa
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · página de El Espectador de 1964, vía BBC Mundo (27-30 s), en la ventana de la casa
 Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
 Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
 Música (cuál y a qué volumen): suspenso, al 20 %
@@ -45,13 +45,7 @@ El primer segundo (qué se ve y qué se mueve): la cara del soldado de cerca, ba
 Portada (escena y titular): el objeto clave: la bolsa en corte con el niño adentro · placa de la serie #2 · «NO ERA EQUIPAJE» / «¿QUIÉN ES EL NIÑO?»
 Texto de la publicación: pregunta · «¿Quién viajaba en la bolsa de este soldado? · Latinoamérica increíble #2»
 
-== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
-Modo: ganador · Pruebas: texto_pub
-Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: tierno · Nicho: mundo · Categoría de Ecuador: no es de Ecuador
-Texto: Tipo de gancho: contradicción · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
-Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
-Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.00 · Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: pregunta
-Publicación: Hora de subida: noche tarde (21-23)
+== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
 
 == QUÉ SE PROBÓ ==
 Modo del laboratorio: ganador
@@ -91,4 +85,4 @@ NARRADOR [cierre]: Medio siglo creyó que ella no volvió... y fue ella la que q
 NARRADOR [burla]: Síguenos... y si suena el teléfono, *contesta*.
 
 == CÓMO SE ARMÓ ==
-1. Historia: la #4 de hoy.md. La página de El Espectador de 1964 se pudo leer en la foto de BBC y dio dos detalles nuevos (el entrenamiento en el árbol y el sargento). 2. Voz: había un juego abierto en la PC, así que se hizo en el procesador (QWEN_DISPOSITIVO=cpu, 27 min con otras sesiones a la vez). Dio 71,7 s; ajustar.py la dejó en 61,7 y un 3,5 % de velocidad en 59,6. Revisada con Whisper, no de oído. 3. Mundo nuevo sobre la plantilla «corte», probado con tiempos simulados mientras salía la voz. 4. Corregido mirando cuadros: el niño y el cabo salían dos veces, las olas pasaban por encima del camarote, notas cortadas, el auricular tapaba el ojo de la hermana y el periódico se veía muy poco.
+1. Historia: la #4 de hoy.md. La página de El Espectador de 1964 se pudo leer en la foto de BBC y dio dos detalles nuevos (el entrenamiento en el árbol y el sargento). 2. Voz: había un juego abierto en la PC, así que se hizo en el procesador (QWEN_DISPOSITIVO=cpu, 27 min con otras sesiones a la vez). Dio 71,7 s; ajustar.py la dejó en 62,5 y un 5 % de velocidad en 59,5. Revisada con Whisper, no de oído. 3. Mundo nuevo sobre la plantilla «corte», probado con tiempos simulados mientras salía la voz. 4. Corregido mirando cuadros: el niño y el cabo salían dos veces, las olas pasaban por encima del camarote, notas cortadas, el auricular tapaba el ojo de la hermana y el periódico se veía muy poco. En el primer render la cámara se iba justo en «niño» y en «se calla»: se dio medio segundo de aire en esas dos pausas y se renderizó otra vez. Dos renders (--crf 23).

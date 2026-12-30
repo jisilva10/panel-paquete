@@ -1,5 +1,5 @@
 import json,re,subprocess,shutil,os
-F=1.035
+F=1.05
 subprocess.run(['ffmpeg','-loglevel','error','-y','-i','voz-qwen.wav','-filter:a',f'atempo={F}','-ar','24000','v2.wav'],check=True); os.replace('v2.wav','voz-qwen.wav')
 T=json.load(open('tiempos-qwen.json',encoding='utf8')); n=lambda x:round(x/F,3)
 for l in T['lineas']:

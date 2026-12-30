@@ -252,7 +252,7 @@ function build() {
   // el barquito que le lleva el cuadro al rey
   h += `<g id="correo" opacity="0">` + P([[-60, -14], [-40, -6], [44, -6], [66, -22], [50, 26], [-46, 26]], "#8a5a34", 2.6, 1, 20) + `<path d="M0 -6 V-120" stroke="${INK}" stroke-width="4"/>` + P([[-46, -112], [46, -112], [40, -34], [-40, -34]], "#efe6d0", 2.4, 1.5, 20) + `</g>`;
   h += nota("c0", 205, 1150, 330, 1062, "23 personas", 30) + nota("c1", 585, 470, 925, 560, "rumbo a Puerto Viejo", 34) + nota("c2", 1203, 740, 1274, 782, "Alonso de Illescas", 16);
-  h += nota("c3", 1052, 1168, 1238, 1110, "oro y esmeraldas", 25) + nota("c4", 1796, -935, 1890, -826, "Francisco de Arobe", 28);
+  h += nota("c3", 1062, 1160, 1238, 1110, "oro y esmeraldas", 25) + nota("c4", 1796, -935, 1890, -826, "Francisco de Arobe", 28);
   return h;
 }
 const PLAYA = (k) => { const a = [[690, 992, 1], [835, 715, 0.72], [1020, 380, 0.45], [1200, 60, 0.25]]; const j = Math.min(2, Math.floor(k * 3)), u = k * 3 - j; return [0, 1, 2].map((q) => lerp(a[j][q], a[j + 1][q], u)); };
@@ -286,7 +286,7 @@ function taller() {
   // el caballete, con el retrato a medio hacer (dibujo), y el pintor
   h += `<path d="M2566 -704 L2600 -860 L2636 -704 M2572 -758 H2632" stroke="#6a4226" stroke-width="6" fill="none"/>` + P([[2552, -846], [2652, -846], [2652, -764], [2552, -764]], "#efe6d2", 2.4, 1, 20) + [2577, 2602, 2627].map((x, i) => `<path d="M${x - 10} -768 Q${x - 11} -790 ${x} -792 Q${x + 11} -790 ${x + 10} -768Z" fill="${["#5f97a0", "#a8763e", "#4f6b3a"][i]}"/><circle cx="${x}" cy="-803" r="8" fill="#5c3a22"/><ellipse cx="${x}" cy="-793" rx="9" ry="3" fill="#fbf7ec"/>`).join("");
   h += titere(PINTOR, 2704, -703, 1.12, true, "pint");
-  h += `<g id="ley" opacity="0">` + P([[-44, -48], [44, -48], [44, 48], [-44, 48]], "#fbf3dc", 2, 1.2, 20) + `<text x="0" y="-26" text-anchor="middle" font-family="Rye" font-size="17" fill="${INK}">LEY</text><text x="0" y="0" text-anchor="middle" font-family="Rye" font-size="15" fill="#b23a2a">NI SEDA</text><text x="0" y="22" text-anchor="middle" font-family="Rye" font-size="15" fill="#b23a2a">NI ORO</text><circle cx="0" cy="-43" r="3.5" fill="#6b6b6b" stroke="${INK}" stroke-width="1"/></g>`;
+  h += `<g id="ley" opacity="0">` + P([[-44, -48], [44, -48], [44, 48], [-44, 48]], "#fbf3dc", 2, 1.2, 20) + `<text x="0" y="-22" text-anchor="middle" font-family="Rye" font-size="16" fill="${INK}">LEY</text><text x="0" y="0" text-anchor="middle" font-family="Rye" font-size="15" fill="#b23a2a">NI SEDA</text><text x="0" y="22" text-anchor="middle" font-family="Rye" font-size="15" fill="#b23a2a">NI ORO</text><circle cx="0" cy="-44" r="2.6" fill="#6b6b6b" stroke="${INK}" stroke-width="1"/></g>`;
   return h;
 }
 function palacio() {   // el cuadro real se ve por la ventana grande del palacio
@@ -307,10 +307,10 @@ const M = {};
 function momentos() {
   M.encalla = W("encalla"); M.selva = W("selva"); M.nunca = W("nunca"); M.meten = W("meten"); M.libres = W("libres");
   M.alianzas = W("alianzas"); M.guerras = W("guerras"); M.mandando = W("mandando");
-  M.sol = [W("una"), W("dos"), W("tres"), W("siete"), W("siete") + 0.18, W("siete") + 0.36, W("siete") + 0.54];
+  M.sol = [W("una"), W("dos"), W("tres", 2), W("siete"), W("siete") + 0.18, W("siete") + 0.36, W("siete") + 0.54];
   M.papel = W("papel"); M.perdon = W("perdon"); M.gob = W("gobernador"); M.tierra = W("tierra"); M.muere = W("muere");
   M.francisco = W("francisco"); M.ley = W("ley"); M.quiso = W("quiso"); M.costa = W("costa", 2); M.anios = W("anos"); M.cuadro = W("cuadro");
-  M.notas = [[S[2] + 0.5, S[3] - 0.5], [S[3] + 0.9, S[4] - 0.4], [W("alonso", 1), S[6] - 0.4], [M.tierra - 0.2, S[10] - 0.5], [M.francisco, S[11] - 0.5]];
+  M.notas = [[S[2] + 0.5, S[3] - 0.5], [S[3] + 0.9, S[4] - 0.4], [W("alonso", 1), S[6] - 0.4], [S[9] + 0.5, M.muere - 0.15], [M.francisco, S[11] - 0.5]];
 }
 
 // ================= 3. LAS PARADAS: una por frase =================
