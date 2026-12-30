@@ -12,7 +12,7 @@ Candidatas miradas: la venta de la bandera, el taurazo, adiós sucre (guardar pa
 - Tema: persona increíble. 1553: un barco con africanos esclavizados encalla en la costa de Esmeraldas; escapan y Alonso de Illescas termina al mando. Años después la corona, que no puede con ellos, le manda perdón y nombramiento de gobernador. En 1599 pintan en Quito a tres señores de Esmeraldas con lanzas y collares de oro (Museo del Prado / de América).
 - Fuentes: 1) Wikipedia «Alonso de Illescas»  2) El Comercio «Los tres mulatos de Esmeraldas» o Cambridge (The Americas, sobre los cimarrones de Esmeraldas). Por verificar: los del cuadro son don Francisco de Arobe y sus hijos, NO Illescas; si el nombramiento llegó a valer; la fecha del naufragio. Sin entrar en lo religioso.
 
-## #3 · VIDEO 3 · ECUADOR (noticias actuales, NOT-03) · franja tarde (14-17, cerca de las 15:30) · gancho FRASE IDENTIFICABLE · El arroz que El Niño dejó bajo el agua
+## #3 · VIDEO 3 · ECUADOR (noticias actuales, NOT-03) · franja tarde (14-17, cerca de las 15:30) · gancho FRASE IDENTIFICABLE · El arroz que El Niño dejó bajo el agua · HECHO Y PROGRAMADO (117, 02/01 a las 18:54)
 - Tema: noticia/tendencia. Por qué un mar más caliente termina en el plato de arroz: de la lluvia al sembrío y del sembrío a la tienda. El viceministro habló de 40.000 hectáreas perdidas (EFE, 30/12/2026).
 - Fuentes: 1) EFE en Infobae, 30/12/2026  2) Extra «El Niño amenaza las cosechas de 2027» y Expreso (cultivos en riesgo). Por verificar: las cifras el mismo día que se haga, con su fecha y su fuente oficial; el precio no se predice. Tono serio, sin opinión y sin víctimas en pantalla.
 

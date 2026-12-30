@@ -6,7 +6,7 @@ Número: 117
 Título: El arroz que se ahogó en agua
 Nombre en el panel: 117. El arroz que se ahogó en agua
 Creado: 2026-12-30
-Hora programada: @HORA@
+Hora programada: 2027-01-02 18:54 (Ecuador · sábado) · TikTok (borrador), Instagram y YouTube
 Duración (s): 57.3
 Tipo: noticia/tendencia (nicho Ecuador · noticias actuales · NOT-03)
 Tema en una frase: el arroz crece en el agua, pero El Niño lo golpea tres veces: el calor trae plagas, la lluvia tapa los sembríos y, si el agua no baja, no se puede volver a sembrar.
