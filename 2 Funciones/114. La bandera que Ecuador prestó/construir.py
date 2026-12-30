@@ -26,7 +26,7 @@ ini = [l['ini'] for l in T['lineas']]   # cuándo empieza cada frase = cuándo l
 FX = [('papel-swish', 0.15, .6), ('whoosh-cine', ini[2] - .7, .5), ('papel-despliega', W('compra') + .05, .7),
       ('subdrop', ini[5] - .3, .45), ('whoosh-grave', W('sale') - .1, .5), ('golpe-seco', W('venta') - .05, .75)]
 dura = T['dura']
-SIL1 = round(W('venta') - .16, 3); SIL0 = round(SIL1 - .75, 3)   # «la» suena justo antes de «venta»
+SIL0, SIL1 = 46.0, 46.72   # el silencio antes de «la venta de la bandera»
 clips = {d: len([f for f in os.listdir(os.path.join('clips', d)) if f.endswith('.jpg')])
          for d in sorted(os.listdir('clips')) if os.path.isdir(os.path.join('clips', d))} if os.path.isdir('clips') else {}
 # Placa de la serie o texto del gancho (etiquetas.json: serie, episodio, texto_gancho): la dibuja apertura() en la plantilla
@@ -42,7 +42,7 @@ if not os.path.exists(voz):
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=mono', '-t', str(dura), voz], check=True)
 ins = ['-i', voz, '-stream_loop', '-1', '-i', MUS]
 f = ['[0:a]aresample=48000,apad,pan=stereo|c0=c0|c1=c0,asplit=2[voz][llave]',
-     f'[1:a]aresample=48000,atrim=12:{12+dura},asetpts=N/SR/TB,volume=0.20,volume=0:enable='between(t,{SIL0},{SIL1})',afade=t=out:st={dura-2}:d=2[m0]',
+     f'[1:a]aresample=48000,atrim=12:{12+dura},asetpts=N/SR/TB,volume=0.20,volume=0:enable=\'between(t,{SIL0},{SIL1})\',afade=t=out:st={dura-2}:d=2[m0]',
      '[m0][llave]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[mus]']
 mix = ['[voz]', '[mus]']
 # Audio original de los clips reales: (archivo, desde qué segundo del original, en qué segundo entra, cuánto dura). Si el archivo no está, se salta.

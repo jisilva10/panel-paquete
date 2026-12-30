@@ -6,52 +6,62 @@ Número: 114
 Título: La bandera que Ecuador prestó
 Nombre en el panel: 114. La bandera que Ecuador prestó
 Creado: 2026-12-30
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: 2027-01-02 08:37 (Ecuador · sábado) · TikTok (borrador), Instagram y YouTube
+Duración (s): 59.6
+Tipo: política (nicho Ecuador · política con historia · POL-06)
+Tema en una frase: en 1894 Chile, neutral, no podía vender un crucero a Japón, que estaba en guerra con China; Ecuador prestó su bandera para figurar como comprador, se supo, y en abril de 1895 cayó el presidente Luis Cordero. El barco llegó cuando la guerra ya se acababa.
+Por qué debería enganchar: todos conocen a alguien que prestó la firma por un favor; aquí un país prestó la bandera. El objeto (la bandera en el mástil) se entiende sin explicación.
+Fuentes: 1) Observatorio Anticorrupción (Ecuador), «Venta de la Bandera» (cronología con los cablegramas)  2) Wikipedia (inglés) «Chilean cruiser Esmeralda (1883)». Apoyo: Revista de Marina de Chile 3/1983; Wikipedia y Lifeder sobre Cordero (renuncia y absolución de 1898). La Hora (17/2/2024) no se pudo abrir. Las fuentes no coinciden en quién autorizó: Caamaño dijo que Cordero; Cordero, que sus agentes se extralimitaron.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: La (el/la + cosa)
+Gancho (primera frase, literal): «La firma que prestas por favor... la pagas tú.» (9 palabras, sin texto arriba)
+Tipo de gancho: frase identificable (prueba de ganchos de enero)
+Estructura: el garante firma y le llega la cuenta (0-2,9) · entra por su ventana y sale a la bandera en Guayaquil, 1894 (3,1-7,6) · Valparaíso, la foto real y el barco (7,8-11,6) · Chile es neutral (11,8-15,1) · el papel: se tacha Japón, compra Ecuador (15,3-20) · el telegrama viaja por el cable bajo el mar (20,2-24) · Cordero y el «embrollo odioso» (24,2-27,8) · acepta; Galápagos, el oficial escondido (28-32,9) · el barco sale y sube la bandera de Ecuador (33,1-37,2) · Guayaquil, el diario y las 4.000 libras, el barco pasa por delante (37,4-43,2) · la gente; silencio y la manta «LA VENTA DE LA BANDERA» (43,4-48) · Cordero se va, 1898 absuelto (48,2-53,2) · Japón, el reloj (53,3-57) · llamado, el garante esconde la pluma (57,2-59,6)
+Desarrollo (cómo se cuenta): dos versiones (lo que decían los papeles / lo que pasó)
+Giros (cuántos y cuáles): 4 · Ecuador compra en los papeles · el barco sale con la bandera ya puesta, a la vista · cae el presidente y después lo absuelven · el barco llegó tarde
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «Un gobierno cayó por un barco... que llegó tarde a la guerra.» + «Síguenos... y no prestes la bandera.»
+Palabras totales: 144
+Emociones usadas en la voz: burla, confidencial, misterio, tension, burla, misterio, confidencial, burla, asombro, indignado, solemne, triste, cierre, burla
+Ritmo de la voz: medio (PRUEBA); silencios recortados a 0,27 s y 0,73 s antes de «la venta de la bandera»
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): el Pacífico entero en un corte, de lado a lado: Japón, Galápagos, Guayaquil (malecón), Quito (palacio en el cerro) y Valparaíso; abajo, el mar con ballena, peces, algas y el cable submarino en el fondo
+Lugares y cómo se entra a cada uno: a Guayaquil, por la ventana del garante; el resto, viajando. En los viajes largos la cámara se aleja y se ve el mapa
+Personajes dibujados (y a quién se parecen): el garante y su amigo, Luis Cordero (parecido a su foto de 1892: pelo gris, patillas blancas largas, banda), un comprador japonés y un funcionario chileno (sin nombre), oficial ecuatoriano, canillita, 8 del pueblo, marineros y fogonero, oficial japonés. El barco, según el grabado de 1884
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · el barco, ya como Izumi, en Kure, 1905 (Wikimedia, dominio público), en la ventana de la aduana (7,8-10,5 s), con su fuente
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio) · whoosh (viaje a Chile) · papel («compra») · grave (al bajar al mar) · whoosh grave («sale») · golpe seco («venta»)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,52 s de silencio total antes de «la venta de la bandera»
+Transiciones y cámara (cómo cambia y cada cuánto): 14 paradas (unos 4,2 s), sin cortes, paneo suave; persigue el telegrama y el barco
+El primer segundo (qué se ve y qué se mueve): la cara del garante mientras firma; la cámara ya se aleja
+Portada (escena y titular): la cara del protagonista (PRUEBA): Cordero con su banda · «PRESTÓ LA BANDERA» / «¿POR UN BARCO?»
+Texto de la publicación: cifra · «1894: Ecuador presta su bandera para vender un barco ajeno. 1895: se queda sin presidente»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: portada_escena, ritmo
+Historia: Tema: política · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso · Nicho: ecuador · Categoría de Ecuador: política con historia
+Texto: Tipo de gancho: frase identificable · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: cámara entra por un objeto · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · ★ Pausas de la voz: medio · Velocidad de la voz: 1.00 · ★ Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): el corte con algo escondido abajo y el calendario que corre (088), la ironía al final (071)
+Lo nuevo que se probó en este video: 
+- portada_escena · de «el objeto clave» a «la cara del protagonista» · la rival más cercana
+- ritmo · de «dramatico» a «medio» · la rival más cercana
+- idea nunca hecha · un océano entero en corte con el cable submarino, y en los viajes largos la cámara se aleja para que se vea el mapa
+- gancho · «frase identificable», lo fija la prueba de enero
+Hipótesis (qué espero que pase): la bandera que cambia de mano se sigue sin explicación; el gancho del garante retiene a quien no es de Ecuador
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +69,25 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 114. La bandera que Ecuador prestó · «La venta de la bandera», 1894-1895
+# Fuentes: 1) Observatorio Anticorrupción (Ecuador), «Venta de la Bandera»: cronología con los cablegramas citados (Imprenta de El Tiempo 1895, Lloret 2011, Barrera-Agarwal 2013, Romero 2012). 2) Wikipedia (inglés) «Chilean cruiser Esmeralda (1883)» (Lauderbaugh, Brook, New York Times 2/12/1894).
+# Apoyo: Revista de Marina de Chile 3/1983 (F. Ghisolfo): entrega en la isla Chatham, Galápagos; 220.000 libras; caída de Cordero. Wikipedia y Lifeder «Luis Cordero Crespo»: renuncia en abril de 1895 y absolución en 1898.
+# Ojo: «embrollo odioso» es de Cordero (cablegrama a Caamaño, 17/10/1894). Caamaño dijo que Cordero autorizó; Cordero dijo que sus agentes se extralimitaron: la voz dice «acepta ayudar» y «lo absuelven». Las 4.000 libras aparecen en un cablegrama como «gratificación»: no se dice quién las cobró. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: La firma que prestas por favor... la pagas *tú*.
+NARRADOR [confidencial]: En mil ochocientos noventa y cuatro, Ecuador no prestó la firma... prestó la *bandera*.
+NARRADOR [misterio]: Japón está en guerra con China... y quiere este barco *chileno*.
+NARRADOR [tension]: Pero Chile es neutral. No se lo puede *vender*.
+NARRADOR [burla]: ¿El truco? En los papeles... lo compra *Ecuador*.
+NARRADOR [misterio]: Por un cable, bajo el mar, viaja el *secreto*.
+NARRADOR [confidencial]: El presidente Cordero desconfía. Teme un embrollo *odioso*.
+NARRADOR [burla]: Pero acepta ayudar. La bandera se cambiaría a escondidas, en *Galápagos*.
+NARRADOR [asombro]: Y el barco sale de Chile... con la bandera de Ecuador ya *puesta*.
+NARRADOR [indignado]: La prensa lo cuenta. En los telegramas hay hasta propina... cuatro mil *libras*.
+NARRADOR [solemne]: La gente le pone nombre... la venta de la *bandera*.
+NARRADOR [triste]: En abril, Cordero *renuncia*. Tres años después, un tribunal lo absuelve.
+NARRADOR [cierre]: Un gobierno cayó por un barco... que llegó *tarde* a la guerra.
+NARRADOR [burla]: Síguenos... y no prestes la *bandera*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: POL-06, la #1 de hoy.md. 2. Voz: Qwen medio 1.00, una sola toma (62,5 s; quedó en 59,6 con ajustar.py 0.27). Tardó 25 min porque la tarjeta tenía la memoria llena. tiempos-qwen.json salió en cp1252: hay que pasarlo a utf-8 antes de ajustar.py. Whisper corrió el «la» de «la venta»: se corrigieron a mano los tiempos de 9 palabras. La voz se revisó con Whisper, no de oído. 3. Mundo nuevo sobre la plantilla «corte». 4. Se dibujó y corrigió con tiempos inventados mientras salía la voz: letreros cortados (GALÁPAGOS, JAPÓN, GUAYAQUIL, NEUTRAL), la hoja de «ABSUELTO» encima de la cara y la nota del cable. 5. En «cuatro mil libras» el barco pasa por delante del letrero de GUAYAQUIL: es a propósito.

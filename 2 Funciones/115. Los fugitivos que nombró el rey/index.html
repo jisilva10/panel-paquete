@@ -231,7 +231,7 @@ function build() {
   h += `<rect x="-1600" y="1010" width="5000" height="2400" fill="url(#dots)"/>`;
   h += `<path d="${sm([...SUELO.slice(3, 9), [3400, 1000]].map(([x, y]) => [x, y + 16]), false)}" fill="none" stroke="#6e5236" stroke-width="32"/><path d="${sm(SUELO.slice(0, 5).map(([x, y]) => [x, y + 12]), false)}" fill="none" stroke="#ead9a8" stroke-width="26"/><path d="${sm([...SUELO.slice(4, 9), [3400, 1000]], false)}" fill="none" stroke="#7f8a55" stroke-width="9"/><path d="${sm([...SUELO.slice(0, 9), [3400, 1000]].map(([x, y]) => [x, y - 4]), false)}" fill="none" stroke="${INK}" stroke-width="2.4"/>`;
   // lo que la corona buscaba: vetas de oro y esmeraldas
-  h += `<g id="veta">${[[925, 1235, 200], [1360, 1095, 260], [1820, 1290, 240], [1240, 1680, 420], [2150, 1640, 300], [420, 1700, 320]].map(([x, y, w]) => `<path d="${rough([[x - w / 2, y + 16], [x - w / 5, y - 16], [x + w / 6, y + 8], [x + w / 2, y - 14]], false, 5, 30)}" fill="none" stroke="#6e5020" stroke-width="20" stroke-linecap="round"/><path d="${rough([[x - w / 2, y + 16], [x - w / 5, y - 16], [x + w / 6, y + 8], [x + w / 2, y - 14]], false, 5, 30)}" fill="none" stroke="#eebf3a" stroke-width="13" stroke-linecap="round"/>` + [-0.32, 0.02, 0.34].map((k) => `<path d="M${f1(x + w * k)} ${y + 32} l13 -13 l13 13 l-13 19Z" fill="#3f9a6e" stroke="${INK}" stroke-width="1.8"/>`).join("")).join("")}</g>`;
+  h += `<g id="veta">${[[925, 1310, 200], [1360, 1095, 260], [1820, 1290, 240], [1240, 1680, 420], [2150, 1640, 300], [420, 1700, 320]].map(([x, y, w]) => `<path d="${rough([[x - w / 2, y + 16], [x - w / 5, y - 16], [x + w / 6, y + 8], [x + w / 2, y - 14]], false, 5, 30)}" fill="none" stroke="#6e5020" stroke-width="20" stroke-linecap="round"/><path d="${rough([[x - w / 2, y + 16], [x - w / 5, y - 16], [x + w / 6, y + 8], [x + w / 2, y - 14]], false, 5, 30)}" fill="none" stroke="#eebf3a" stroke-width="13" stroke-linecap="round"/>` + [-0.32, 0.02, 0.34].map((k) => `<path d="M${f1(x + w * k)} ${y + 32} l13 -13 l13 13 l-13 19Z" fill="#3f9a6e" stroke="${INK}" stroke-width="1.8"/>`).join("")).join("")}</g>`;
   h += [[700, 1160], [1560, 1130], [600, 1420], [1700, 1520], [1950, 1160], [1050, 1500], [880, 1820], [1600, 2180], [300, 2100]].map(([x, y], i) => P([[x - 26, y], [x - 12, y - 18], [x + 16, y - 16], [x + 28, y + 4], [x + 4, y + 16]], i % 2 ? "#d3bd8c" : "#8f7752", 1.8, 2, 12)).join("");
   h += `<path d="M840 1006 q-10 50 -34 84 M846 1006 q6 60 28 96 M1130 1006 q-8 46 -36 70 M1140 1006 q10 50 34 78" fill="none" stroke="#5b4028" stroke-width="6" stroke-linecap="round"/>`;
   // selva y palenque
@@ -318,7 +318,7 @@ const L3 = (A, B, k) => [lerp(A[0], B[0], k), lerp(A[1], B[1], k), Math.exp(lerp
 const cmX = (t) => lerp(1805, 1935, pr(t, S[10] - 0.6, S[11] - 0.3));
 const CAMS = [
   (t) => L3([2406, -795, 215], [2470, -815, 600], eIO(pr(t, 0.5, 3))),                              // la cara de Arobe → los tres posan y el pintor
-  (t) => [495, 850, 860],                                                                           // el barco encalla
+  (t) => [520, 850, 890],                                                                           // el barco encalla
   (t) => [388, 950, 440],                                                                           // la bodega: 23 personas
   (t) => L3([700, 860, 560], [870, 640, 640], eIO(pr(t, S[3] + 0.4, M.nunca + 0.4))),              // la playa que se aleja
   (t) => L3([800, 900, 640], [975, 900, 620], eIO(pr(t, S[4] + 0.2, S[5] - 0.6))),                 // entran a la selva

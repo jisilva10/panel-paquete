@@ -1,0 +1,21 @@
+# 118. El niño que viajó en la bolsa de un soldado · Corea → Colombia, 1953 · Corea, 1999 · Serie «Latinoamérica increíble» #2
+# Fuentes: 1) Noticias Caracol / Los Informantes, 2/10/2024, «Soldado colombiano rescató a un niño de guerra en Corea y lo trajo en secreto al país» (el cabo Aureliano Gallón trabajaba en la cocina, el «rancho»; le dio comida y el niño se quedó; la tula; polizón en un barco militar; salió a la luz en 1964; la madre se había ido a otra ciudad a buscar trabajo para darles comida; la hermana lo reconoció por una cicatriz; la madre nunca dejó de esperar que volviera)
+# 2) BBC News Mundo (El Observador, 30/4/2025; Andrés Sanín, libro «El niño de la tula») (buscaba comida en la basura; pedir permiso era inútil; 28 días de barco; 11 años de secreto; KBS, 1999; la llamada en vivo; la marca en el pecho; la madre lo lloró hasta morir)
+# 3) El Espectador, 1964, Guillermo García, «De Corea a Colombia, viajando escondido en una "tula"» (la página se lee en la foto de BBC): relato de Aureliano Gallón: tres horas diarias dentro de la tula, colgada de un árbol, sin hacer bulla; embarcan el 9 de julio de 1953; cerca de Hawái un sargento estadounidense abre la puerta y lo ve; otro sargento, Ospina, lo convence y al final resuelve no decir nada; veintiocho días de navegación.
+# Apoyo: El Espectador (entrevista a Sanín) y la página de El Espectador de 1964 (la foto).
+# Ojo: Caracol dice «diez años» de secreto y BBC «once» (1953-1964 = 11). No se sabe su edad ni su nombre exactos (Yung Ucheol): no se dicen. Si vino por voluntad propia se discute; su hermana recordó que él le pidió la bendición. La voz no dice «rescate» ni «robo». No se cuenta lo de su matrimonio. Nadie real habla.
+# Ojo 2: Caracol y BBC dicen que Gallón estaba en la cocina; en 1964 él dijo que manejaba un campero: la voz solo dice «le da de comer». Lo del árbol y el sargento lo cuenta él: va con su nota «así lo contó él, 1964».
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La bolsa de un soldado parece equipaje... pero adentro respira un *niño*.
+NARRADOR [confidencial]: Guerra de Corea. Un niño busca comida en la *basura* de los soldados colombianos.
+NARRADOR [tierno]: El cabo Aureliano Gallón le da de comer... y el niño se *queda*.
+NARRADOR [tension]: Para llevárselo, lo entrena. Tres horas diarias, callado... en una bolsa colgada de un *árbol*.
+NARRADOR [misterio]: Son veintiocho días en barco. En alta mar lo descubren... y el sargento se *calla*.
+NARRADOR [confidencial]: En Colombia es Carlos Arturo. Once años después, sale en el *periódico*.
+NARRADOR [triste]: Pero él carga otra idea... que su mamá lo había *abandonado*.
+NARRADOR [asombro]: Casi medio siglo después, la televisión coreana lo lleva de *vuelta*.
+NARRADOR [tension]: Habla en vivo... y suena el *teléfono*. Una mujer dice que es su hermana.
+NARRADOR [misterio]: Ella le busca en el pecho una cicatriz... y ahí *está*.
+NARRADOR [conmovido]: Su mamá nunca lo abandonó. Se había ido a buscar trabajo... para darles de *comer*.
+NARRADOR [cierre]: Medio siglo creyó que ella no volvió... y fue ella la que quedó *esperando*.
+NARRADOR [burla]: Síguenos... y si suena el teléfono, *contesta*.

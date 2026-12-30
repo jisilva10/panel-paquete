@@ -1,0 +1,19 @@
+# El arroz que se ahogó en agua · El Niño y el arroz de Ecuador, octubre-diciembre de 2026
+# Fuentes: 1) Primicias, «Arroz en Ecuador: industriales piden importar 237.000 toneladas» (diciembre de 2026) y El Telégrafo (boletín de Corpcom del 22/12/2026): plagas por el calor desde octubre, rendimiento cerca de 45 % menor; hasta noviembre, unas 45.000 hectáreas perdidas (30 % de lo sembrado en verano); la primera siembra de 2027, en riesgo.
+# 2) EFE en Infobae, 30/12/2026: una familia arrocera perdió su cultivo a menos de dos semanas de la cosecha; 40.000 hectáreas de cultivos perdidas (Gobierno, todos los cultivos de la Costa).
+# Apoyo: Radio Pichincha (cosechan a mano y sacan el arroz en canoas; agua a la cintura en Daule); Primicias, julio de 2026 («El arroz es de agua, pero demasiada lluvia tumba la espiga», Xavier Ronquillo, arrocero); revisiones sobre el gen Sub1 (PMC4243076 y otras): las variedades comunes suelen morir con unos 7 días tapadas del todo.
+# Ojo: las 45.000 son cálculo del GREMIO de industriales (la voz lo dice); otro gremio calcula 41.000 y no hay cifra oficial solo de arroz. No se habla de precios ni de importar. Lo de las compuertas de Daule-Peripa no se cuenta: no se culpa a nadie. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [confidencial]: El almuerzo sin arroz... aquí no cuenta como *almuerzo*.
+NARRADOR [misterio]: Pero en Ecuador, parte de ese arroz... está *bajo* el agua.
+NARRADOR [asombro]: Y eso que el arroz *vive* en el agua.
+NARRADOR [tension]: Golpe uno, el *calor*. El Niño calienta el mar... y con el calor llegan las *plagas*.
+NARRADOR [confidencial]: Según la industria, cada hectárea da casi la *mitad*.
+NARRADOR [tension]: Golpe dos, la *lluvia*. El río se sale... y entra al sembrío.
+NARRADOR [misterio]: Con los pies mojados, el arroz crece. Tapado una semana... suele *morir*.
+NARRADOR [triste]: Una familia lo perdió a menos de dos semanas de la *cosecha*.
+NARRADOR [asombro]: Hasta noviembre, el gremio contaba cuarenta y cinco mil hectáreas *perdidas*.
+NARRADOR [confidencial]: Algunos entran en *canoa*, a salvar lo que queda.
+NARRADOR [tension]: Golpe tres. Si el agua no baja... no se puede volver a *sembrar*.
+NARRADOR [cierre]: A la planta que vive en el agua... le sobró *agua*.
+NARRADOR [confidencial]: Síguenos... y hoy, no dejes arroz en el *plato*.

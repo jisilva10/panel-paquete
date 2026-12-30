@@ -1,8 +1,8 @@
 {
- "tipo": "",
- "epoca": "",
+ "tipo": "política",
+ "epoca": "antes de 1900",
  "region": "latinoamérica",
- "tono": "",
+ "tono": "chistoso",
  "nicho": "ecuador",
  "categoria_ec": "política con historia",
  "gancho": "frase identificable",
@@ -39,8 +39,9 @@
   "portada_escena",
   "ritmo"
  ],
- "novedad": "",
+ "novedad": "el océano entero en un corte: abajo, el cable submarino por donde viaja el secreto; la cámara persigue el telegrama y después el barco de Chile a Japón",
  "edicion": "corte",
  "dia": "2027-01-02",
- "hora_sugerida": "08:30"
+ "hora_sugerida": "08:30",
+ "portada_ms": 26450
 }
