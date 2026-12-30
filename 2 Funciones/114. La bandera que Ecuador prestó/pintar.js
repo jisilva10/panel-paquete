@@ -33,7 +33,7 @@ function pintar(t) {
   E.palanca.setAttribute("transform", `rotate(${t > S[6] - 0.8 && t < S[7] ? f1(-7 * Math.abs(Math.sin(t * 16))) : 0} 1848 430)`);
   op(E.cinta, pr(t, M.embrollo - 0.25, M.embrollo + 0.1) * (1 - pr(t, S[8] - 0.4, S[8])));
   let cm = MESES[0]; if (t > S[11] - 0.8) cm = MESES[Math.min(5, Math.floor(6 * pr(t, S[11] - 0.4, W("abril") + 0.4)))]; let ca = cm[1], cn = cm[0]; if (t > M.tres) { ca = Math.round(lerp(1895, 1898, pr(t, M.tres, M.tres + 0.8))); cn = "AÑO"; }
-  E.calM.textContent = cn; E.calA.textContent = ca; ficha(E.absuelto, 1768, 356, t, M.absuelve - 0.25, S[12] + 0.6);
+  E.calM.textContent = cn; E.calA.textContent = ca; ficha(E.absuelto, 1846, 458, t, M.absuelve - 0.25, S[12] + 0.6);
   // Guayaquil: el canillita, el diario, las libras, la gente
   mueve(E.canillita, 726, 800 - Math.abs(Math.sin(t * 6)) * 5, Math.sin(t * 5) * 3);
   ficha(E.diario, 834, 690, t, M.prensa - 0.3, S[10] + 0.4, 3); ficha(E.libras, 790, 530, t, M.propina - 0.25, S[10] + 0.5, -3);

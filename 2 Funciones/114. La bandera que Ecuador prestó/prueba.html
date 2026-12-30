@@ -199,9 +199,9 @@ const GENTE = [[1000, 0.95, 0, "#b8452e", "#e0ad7e"], [1052, 0.88, 1, "#4f6b3a",
 function build() {
   let h = `<rect x="-6000" y="-4000" width="13000" height="5200" fill="url(#sky)"/>`;
   h += `<circle cx="820" cy="150" r="80" fill="#f7ecc6" opacity=".9"/>`;
-  h += [[-1900, 330, 1.2], [-1200, 480, 0.9], [-700, 300, 1.3], [-150, 520, 1], [330, 260, 1.1], [1060, 360, 0.9], [2200, 420, 1.2], [2600, 250, 1], [3250, 380, 1.1], [3700, 240, 1.2], [1750, 60, 1.2], [-1500, 100, 1.4], [2350, -60, 1.3]].map((n) => nube(...n)).join("");
+  h += [[-1900, 330, 1.2], [-1200, 480, 0.9], [-700, 300, 1.3], [-150, 520, 1], [-560, 640, 0.6], [-330, 690, 0.45], [330, 260, 1.1], [1060, 360, 0.9], [2200, 420, 1.2], [2600, 250, 1], [3250, 380, 1.1], [3700, 240, 1.2], [1750, 60, 1.2], [-1500, 100, 1.4], [2350, -60, 1.3]].map((n) => nube(...n)).join("");
   // lo lejano: el Fuji, la cordillera
-  h += P([[-2350, 1000], [-1980, 640], [-1920, 600], [-1840, 610], [-1780, 650], [-1380, 1000]], "#aebcb4", 1.4, 3, 60) + P([[-2010, 668], [-1980, 640], [-1920, 600], [-1840, 610], [-1780, 650], [-1750, 676], [-1800, 660], [-1840, 690], [-1890, 662], [-1940, 694]], "#f6f1e4", 1.2, 2, 40);
+  h += `<g transform="translate(420 0)">` + P([[-2350, 1000], [-1980, 640], [-1920, 600], [-1840, 610], [-1780, 650], [-1380, 1000]], "#aebcb4", 1.4, 3, 60) + P([[-2010, 668], [-1980, 640], [-1920, 600], [-1840, 610], [-1780, 650], [-1750, 676], [-1800, 660], [-1840, 690], [-1890, 662], [-1940, 694]], "#f6f1e4", 1.2, 2, 40) + `</g>`;
   { const p = [[60, 1000]]; for (let x = 60; x <= 4600; x += 90) p.push([x, 560 - Math.abs(Math.sin(x * 0.0042)) * 190 - Math.abs(Math.sin(x * 0.011)) * 60]); p.push([4600, 1000]); h += `<path d="${rough(p, true, 4, 60)}" fill="#b9c0a8"/>`; const q = [[60, 1000]]; for (let x = 60; x <= 4600; x += 70) q.push([x, 720 - Math.abs(Math.sin(x * 0.0061 + 1)) * 110]); q.push([4600, 1000]); h += `<path d="${rough(q, true, 4, 60)}" fill="#a9b18f"/>`; }
 
   // ---- QUITO: el cerro y el palacio en corte
@@ -218,7 +218,7 @@ function build() {
   h += titere({ id: "cor", shirt: "#33343f", pants: "#e9e2d0", skin: "#e3b692", hair: BARBA, hat: BANDA, stick: 0 }, 1752, 510, 1.3, false, "cordero");
   h += `<g id="escrit">` + rect(1790, 452, 112, 12, "#7a5236", 1.8) + `<path d="M1800 464 V510 M1892 464 V510" stroke="#5a3a24" stroke-width="9"/>` + rect(1846, 432, 40, 20, "#a98a4a", 1.6) + `<circle cx="1866" cy="424" r="13" fill="#d8b25a" stroke="${INK}" stroke-width="2"/><circle cx="1866" cy="424" r="4" fill="${INK}"/><path id="palanca" d="M1848 430 L1828 422" stroke="${INK}" stroke-width="4" stroke-linecap="round"/></g>`;
   h += `<g id="cinta" opacity="0">` + P([[1640, 316], [1824, 316], [1824, 354], [1640, 354]], "#fbf7ee", 1.8, 1, 24) + `<text x="1732" y="344" text-anchor="middle" font-family="Caveat" font-size="25" fill="${INK}">«embrollo odioso»</text></g>`;
-  h += `<g id="absuelto" opacity="0">` + P([[-62, -30], [62, -30], [62, 30], [-62, 30]], "#fbf7ee", 1.8, 1, 24) + `<text x="0" y="-8" text-anchor="middle" font-family="Rye" font-size="17" fill="${INK}">TRIBUNAL 1898</text><text x="0" y="19" text-anchor="middle" font-family="Lilita" font-size="27" fill="#3f6b3a">ABSUELTO</text></g>`;
+  h += `<g id="absuelto" opacity="0">` + P([[-68, -32], [68, -32], [68, 30], [-68, 30]], "#fbf7ee", 1.8, 1, 24) + `<text x="0" y="-8" text-anchor="middle" font-family="Rye" font-size="14" fill="${INK}">TRIBUNAL 1898</text><text x="0" y="19" text-anchor="middle" font-family="Lilita" font-size="27" fill="#3f6b3a">ABSUELTO</text></g>`;
 
   // ---- GUAYAQUIL: el malecón en corte
   h += P([[120, 1010], [120, 800], [1440, 800], [1440, 1010]], "#c9a66b", 2.4, 3, 50) + `<path d="M120 800 H1440 V826 H120Z" fill="#d9cdb0" stroke="${INK}" stroke-width="2"/>`;
@@ -238,7 +238,7 @@ function build() {
   h += titere({ id: "vig", shirt: "#33415c", pants: "#e9e2d0", hat: MARINO("#33415c"), stick: 0 }, 606, 800, 0.95, true);
   // el diario y la cinta de las libras
   h += titere({ id: "can", shirt: "#e9e0c8", pants: "#5a4a3a", skin: "#c98f62", hat: GORRO, stick: 0 }, 726, 800, 0.95, false, "canillita");
-  h += `<g id="diario" opacity="0">` + P([[-62, -92], [62, -92], [62, 78], [-62, 78]], "#f6f0de", 2, 1.2, 26) + `<text x="0" y="-70" text-anchor="middle" font-family="Rye" font-size="17" fill="${INK}">EL IMPARCIAL</text><path d="M-54 -62 H54" stroke="${INK}" stroke-width="2"/><g transform="translate(-6 -8) scale(.15)"><path d="M-318 -40 L300 -40 L282 62 L-262 62Z" fill="#3a3f48"/><path d="M-150 -40 V-190 M120 -40 V-190 M296 -40 V-230" stroke="${INK}" stroke-width="12"/><path d="M-85 -118 h38 v80 h-38Z M25 -118 h38 v80 h-38Z" fill="#8d8a7c"/><path d="M296 -230 h190 v60 h-190Z" fill="#ffd23f"/><path d="M296 -170 h190 v30 h-190Z" fill="#2f5ea8"/><path d="M296 -140 h190 v30 h-190Z" fill="#c8372d"/></g><path d="M-54 14 H54 M-54 25 H-4 M4 25 H54 M-54 35 H-4 M4 35 H54 M-54 45 H-4 M4 45 H54 M-54 55 H-4 M4 55 H54 M-54 65 H-4 M4 65 H40" stroke="#6b5f50" stroke-width="2.6"/></g>`;
+  h += `<g id="diario" opacity="0">` + P([[-62, -92], [62, -92], [62, 78], [-62, 78]], "#f6f0de", 2, 1.2, 26) + `<text x="0" y="-70" text-anchor="middle" font-family="Rye" font-size="14" fill="${INK}">EL IMPARCIAL</text><path d="M-54 -62 H54" stroke="${INK}" stroke-width="2"/><g transform="translate(-6 -8) scale(.15)"><path d="M-318 -40 L300 -40 L282 62 L-262 62Z" fill="#3a3f48"/><path d="M-150 -40 V-190 M120 -40 V-190 M296 -40 V-230" stroke="${INK}" stroke-width="12"/><path d="M-85 -118 h38 v80 h-38Z M25 -118 h38 v80 h-38Z" fill="#8d8a7c"/><path d="M296 -230 h190 v60 h-190Z" fill="#ffd23f"/><path d="M296 -170 h190 v30 h-190Z" fill="#2f5ea8"/><path d="M296 -140 h190 v30 h-190Z" fill="#c8372d"/></g><path d="M-54 14 H54 M-54 25 H-4 M4 25 H54 M-54 35 H-4 M4 35 H54 M-54 45 H-4 M4 45 H54 M-54 55 H-4 M4 55 H54 M-54 65 H-4 M4 65 H40" stroke="#6b5f50" stroke-width="2.6"/></g>`;
   h += `<g id="libras" opacity="0">` + P([[-105, -38], [105, -38], [105, 38], [-105, 38]], "#ffe9a8", 2, 1.2, 26) + `<text x="0" y="-14" text-anchor="middle" font-family="Caveat" font-size="24" fill="${INK}">gratificación</text><text id="lib" x="0" y="26" text-anchor="middle" font-family="Lilita" font-size="42" fill="#b23a2a"></text></g>`;
   // la gente y su manta
   h += casa(960, 800, 0, 0, "#0000", "#0000").slice(0, 0);
@@ -250,7 +250,7 @@ function build() {
   h += P([[-960, 1010], [-900, 965], [-800, 930], [-740, 830], [-690, 770], [-630, 780], [-580, 850], [-500, 925], [-330, 935], [-250, 965], [-210, 1010]], "#6f6256", 2.4, 4, 40) + `<path d="M-700 775 Q-660 800 -622 783 L-634 779 L-690 770Z" fill="#c8573a" stroke="${INK}" stroke-width="1.5"/><path d="M-730 860 L-770 930 M-640 830 L-650 920 M-600 860 L-570 930" stroke="#4e443b" stroke-width="5"/><path d="M-800 932 L-740 926 L-500 925 L-330 936" fill="none" stroke="#7f8a55" stroke-width="8"/>`;
   h += cactus(-560, 930, 1) + cactus(-830, 942, 0.8) + tortuga(-368, 932, 0.95) + `<g transform="translate(-290 942)"><ellipse cx="0" cy="-22" rx="13" ry="18" fill="#8a6f55" stroke="${INK}" stroke-width="1.5"/><circle cx="4" cy="-44" r="9" fill="#efe6d2" stroke="${INK}" stroke-width="1.4"/><path d="M12 -45 l16 3 l-16 3Z" fill="#7fa3ab" stroke="${INK}" stroke-width="1"/><circle cx="7" cy="-46" r="1.8" fill="#1f1622"/><path d="M-5 -5 v6 h8 M5 -5 v6 h8" stroke="#3f8fb8" stroke-width="5" fill="none"/></g>`;
   h += titere({ id: "ofi", shirt: "#33415c", pants: "#e9e2d0", skin: "#d9a273", hair: BIGOTE("#2b2222"), hat: MARINO("#33415c"), stick: 0 }, -494, 930, 1.05, false, "oficial") + cactus(-520, 936, 0.72);
-  h += `<g id="doblada"><path d="M-22 -9 h44 v9 h-44Z" fill="#ffd23f" stroke="${INK}" stroke-width="1.4"/><path d="M-22 0 h44 v5 h-44Z" fill="#2f5ea8"/><path d="M-22 5 h44 v5 h-44Z" fill="#c8372d" stroke="${INK}" stroke-width="1"/></g>` + `<g transform="translate(-690 876)">` + P([[-92, -24], [92, -24], [92, 22], [-92, 22]], "#efe3c4", 1.8, 1.2, 26) + `<text x="0" y="11" text-anchor="middle" font-family="Rye" font-size="28" fill="${INK}">GALÁPAGOS</text></g>`;
+  h += `<g id="doblada"><path d="M-22 -9 h44 v9 h-44Z" fill="#ffd23f" stroke="${INK}" stroke-width="1.4"/><path d="M-22 0 h44 v5 h-44Z" fill="#2f5ea8"/><path d="M-22 5 h44 v5 h-44Z" fill="#c8372d" stroke="${INK}" stroke-width="1"/></g>` + `<path d="M-384 930 V800" stroke="#6a4a30" stroke-width="8"/><g transform="translate(-384 800)">` + P([[-92, -24], [92, -24], [92, 22], [-92, 22]], "#efe3c4", 1.8, 1.2, 26) + `<text x="0" y="11" text-anchor="middle" font-family="Rye" font-size="28" fill="${INK}">GALÁPAGOS</text></g>`;
 
   // ---- VALPARAÍSO
   h += [[3380, 640, 90, 70, "#d98f6a"], [3500, 600, 100, 80, "#e3cf9f"], [3270, 700, 90, 74, "#8fb0b0"], [3620, 660, 110, 84, "#c9b28a"], [3440, 740, 100, 76, "#efe6d2"], [3580, 770, 96, 70, "#b8452e"]].map(([x, y, w, hh, c]) => casa(x, y + 60, w, hh, c, "#7b5a44")).join("");
@@ -267,7 +267,7 @@ function build() {
   // ---- JAPÓN
   h += P([[-2500, 1010], [-2500, 900], [-1530, 900], [-1530, 1010]], "#b99b72", 2.4, 3, 50) + `<path d="M-2500 900 H-1530 V920 H-2500Z" fill="#d9cdb0" stroke="${INK}" stroke-width="2"/>` + [-1560, -1640, -1720, -1800, -1880, -1960, -2040].map((x) => `<rect x="${x}" y="924" width="16" height="84" fill="#6a4a30" stroke="${INK}" stroke-width="1.4"/>`).join("");
   h += [0, 1, 2].map((i) => { const y = 900 - i * 84, w = 150 - i * 26; return rect(-1860 - w / 2, y - 60, w, 60, "#f1ece0", 1.8) + `<path d="M${-1860 - w / 2 - 34} ${y - 56} Q${-1860 - w / 2} ${y - 70} ${-1860 - w / 2 + 14} ${y - 88} H${-1860 + w / 2 - 14} Q${-1860 + w / 2} ${y - 70} ${-1860 + w / 2 + 34} ${y - 56}Z" fill="#8c3a2e" stroke="${INK}" stroke-width="2"/><path d="M${-1860 - w / 4} ${y - 52} V${y - 2} M${-1860 + w / 4} ${y - 52} V${y - 2}" stroke="#8c3a2e" stroke-width="5"/>`; }).join("") + `<path d="M-1860 644 V590" stroke="${INK}" stroke-width="5"/>`;
-  h += `<g transform="translate(-1690 806)">` + P([[-56, -28], [56, -28], [56, 26], [-56, 26]], "#efe3c4", 1.8, 1.2, 26) + `<text x="0" y="12" text-anchor="middle" font-family="Rye" font-size="32" fill="#b23a2a">JAPÓN</text><path d="M0 26 V94" stroke="#6a4a30" stroke-width="7"/></g>`;
+  h += `<g transform="translate(-1590 962)">` + P([[-54, -25], [54, -25], [54, 24], [-54, 24]], "#efe3c4", 1.8, 1.2, 26) + `<text x="0" y="12" text-anchor="middle" font-family="Rye" font-size="29" fill="#b23a2a">JAPÓN</text></g>`;
   h += titere({ id: "ofj", shirt: "#2f3a55", pants: "#e9e2d0", skin: "#e8c39a", hair: BIGOTE("#1f1a1c"), hat: MARINO("#2f3a55"), stick: 0 }, -1590, 900, 1.15, false, "oficialJ");
   h += `<g id="reloj" transform="translate(-1548 838)"><circle r="17" fill="#f6f0de" stroke="#b8862f" stroke-width="5"/><circle r="19.5" fill="none" stroke="${INK}" stroke-width="1.2"/><path id="aguja" d="M0 0 V-12" stroke="${INK}" stroke-width="2.6" stroke-linecap="round"/><path d="M0 0 L7 4" stroke="${INK}" stroke-width="2.6" stroke-linecap="round"/><path d="M-4 -24 h8 v5 h-8Z" fill="#b8862f"/></g>`;
   h += `<g id="paz" opacity="0">` + P([[-86, -34], [86, -34], [86, 34], [-86, 34]], "#fbf7ee", 2, 1, 26) + `<text x="0" y="-7" text-anchor="middle" font-family="Rye" font-size="21" fill="${INK}">LA GUERRA</text><text x="0" y="21" text-anchor="middle" font-family="Lilita" font-size="25" fill="#b23a2a">YA SE ACABA</text></g>`;
@@ -297,7 +297,7 @@ const M = {};
 function momentos() {
   M.pagas = W("pagas"); M.prestob = W("presto", 2); M.chileno = W("chileno"); M.neutral = W("neutral"); M.puede = W("puede"); M.papeles = W("papeles"); M.compra = W("compra");
   M.embrollo = W("embrollo"); M.escondidas = W("escondidas"); M.sale = W("sale"); M.puesta = W("puesta"); M.prensa = W("prensa"); M.propina = W("propina"); M.cuatro = W("cuatro", 2);
-  M.venta = W("venta"); M.bandv = W("bandera", 5); M.renuncia = W("renuncia"); M.tres = W("tres"); M.absuelve = W("absuelve"); M.tarde = W("tarde"); M.sigue = W("siguenos");
+  M.venta = W("venta"); M.bandv = W("bandera", 4); M.renuncia = W("renuncia"); M.tres = W("tres"); M.absuelve = W("absuelve"); M.tarde = W("tarde"); M.sigue = W("siguenos");
   M.notas = [[S[5] + 0.6, S[6] - 0.5]];
 }
 // el barco: quieto en el muelle, sale, pasa frente a Guayaquil, llega a Japón
@@ -314,13 +314,13 @@ const CAMS = [
   (t) => L3([3760, 700, 420], [3760, 726, 330], eIO(pr(t, M.compra - 0.5, M.compra + 0.5))),                  // el papel
   (t) => [msjX(t) - 20, cabY(cl(msjX(t), 1600, 2860)) - 200, 640],                                             // persigue el mensaje por el cable
   (t) => L3([1780, 420, 400], [1772, 404, 270], eIO(pr(t, M.embrollo - 1.2, M.embrollo))),                    // Cordero
-  (t) => L3([1772, 404, 330], [-500, 862, 480], eIO(pr(t, W("ayudar") + 0.15, W("ayudar") + 1.5))),           // acepta → Galápagos
+  (t) => L3([1772, 404, 330], [-468, 846, 430], eIO(pr(t, W("ayudar") + 0.15, W("ayudar") + 1.5))),           // acepta → Galápagos
   (t) => L3([barcoX(t) + 100, 880, 720], [barcoX(t) + 268, 868, 330], eIO(pr(t, W("bandera", 3) - 0.4, M.puesta))), // la bandera en la popa
   (t) => [790, 706, 450],                                                                                     // el canillita, el diario y las libras
   (t) => L3([1186, 700, 520], [1186, 690, 440], eIO(pr(t, S[10] + 0.5, M.bandv))),                            // la gente y la manta
   (t) => [1786, 410, 330],                                                                                    // Cordero se va; el tribunal
-  (t) => L3([-1330, 860, 700], [-1470, 850, 420], eIO(pr(t, M.tarde - 0.9, M.tarde + 0.3))),                  // Japón, el reloj
-  (t) => [330, 716, 300],                                                                                     // el garante otra vez
+  (t) => L3([-1255, 850, 840], [-1475, 846, 400], eIO(pr(t, M.tarde - 0.9, M.tarde + 0.3))),                  // Japón, el reloj
+  (t) => [326, 716, 280],                                                                                     // el garante otra vez
 ];
 const ANTES = 0.75, DESPUES = 0.5;
 function camara(t) {
@@ -403,7 +403,7 @@ function pintar(t) {
   E.palanca.setAttribute("transform", `rotate(${t > S[6] - 0.8 && t < S[7] ? f1(-7 * Math.abs(Math.sin(t * 16))) : 0} 1848 430)`);
   op(E.cinta, pr(t, M.embrollo - 0.25, M.embrollo + 0.1) * (1 - pr(t, S[8] - 0.4, S[8])));
   let cm = MESES[0]; if (t > S[11] - 0.8) cm = MESES[Math.min(5, Math.floor(6 * pr(t, S[11] - 0.4, W("abril") + 0.4)))]; let ca = cm[1], cn = cm[0]; if (t > M.tres) { ca = Math.round(lerp(1895, 1898, pr(t, M.tres, M.tres + 0.8))); cn = "AÑO"; }
-  E.calM.textContent = cn; E.calA.textContent = ca; ficha(E.absuelto, 1768, 356, t, M.absuelve - 0.25, S[12] + 0.6);
+  E.calM.textContent = cn; E.calA.textContent = ca; ficha(E.absuelto, 1846, 458, t, M.absuelve - 0.25, S[12] + 0.6);
   // Guayaquil: el canillita, el diario, las libras, la gente
   mueve(E.canillita, 726, 800 - Math.abs(Math.sin(t * 6)) * 5, Math.sin(t * 5) * 3);
   ficha(E.diario, 834, 690, t, M.prensa - 0.3, S[10] + 0.4, 3); ficha(E.libras, 790, 530, t, M.propina - 0.25, S[10] + 0.5, -3);

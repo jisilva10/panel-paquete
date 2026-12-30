@@ -1,5 +1,3 @@
-2026/12/30-12:56:48.507 1de4 Recovering log #3
-2026/12/30-12:56:48.507 1de4 Level-0 table #5: started
-2026/12/30-12:56:48.511 1de4 Level-0 table #5: 130 bytes OK
-2026/12/30-12:56:48.599 1de4 Delete type=0 #3
-2026/12/30-12:56:48.599 1de4 Delete type=3 #2
+2026/12/30-12:57:25.518 5df4 Recovering log #6
+2026/12/30-12:57:25.565 5df4 Delete type=0 #6
+2026/12/30-12:57:25.565 5df4 Delete type=3 #4
