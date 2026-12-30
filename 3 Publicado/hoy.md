@@ -51,7 +51,7 @@ Candidatas miradas: Isabel Godin, Pancho Segura, Dolores Cacuango, Vilcabamba, Z
 - Tema: crimen. Quito, 12/2/1949: Radio Quito transmite «La guerra de los mundos» sin avisar que es teatro; la ciudad entra en pánico y, al saber que era ficción, una multitud quema el edificio de El Comercio, donde estaba la radio. Hubo muertos.
 - Fuentes: 1) FLACSO / Chasqui, Iván Rodrigo  2) NPR-Radio Ambulante «Los extraterrestres», apoyo El Comercio. Ojo: el número de muertos cambia (de 5 a más de diez): decir «varias personas» o citar la fuente. Con respeto. Leonardo Páez se fue a Venezuela y fue sobreseído.
 
-## #5 · VIDEO 5 · ECUADOR (leyendas y misterios, LEY-03) · franja tarde (14-17, cerca de las 15:30) · gancho FRASE IDENTIFICABLE · solo IG y YT · María Angula, la que decía que sí sabía cocinar
+## #5 · VIDEO 5 · ECUADOR (leyendas y misterios, LEY-03) · franja tarde (14-17, cerca de las 15:30) · gancho FRASE IDENTIFICABLE · solo IG y YT · María Angula, la que decía que sí sabía cocinar · HECHO Y PROGRAMADO (116, 01/01 a las 15:24)
 - Tema: historia absurda. Leyenda de Quito: la recién casada que presume de saber cocinar, pide recetas a la vecina y responde «ah, eso ya lo sabía»; la vecina, harta, la manda a buscar las tripas a un cementerio… y el dueño vuelve por ellas. Contarla como leyenda («dicen que…»), sin sangre.
 - Fuentes: 1) El Telégrafo «María Angula en Quito»  2) Ministerio de Educación, «Cuentos, leyendas y tradiciones» (comprobar en qué tomo está) y El Universo. No se sabe de dónde salió: decirlo.
 
