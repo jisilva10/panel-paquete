@@ -285,6 +285,6 @@ def main():
     rms = np.array([np.sqrt(np.mean(y[i*hop:(i+1)*hop]**2)) if i*hop < len(y) else 0 for i in range(n)])
     boca = np.clip(rms / np.percentile(rms[rms > 0.01], 90), 0, 1)
     json.dump(dict(fps=FPS, ritmo=RITMO, velocidad=R['tempo'], dura=round(len(y)/SR + 1.2, 3), lineas=lineas, boca=[round(float(v), 2) for v in boca]),
-              open(os.path.join(CARPETA, f'tiempos-{MOTOR}.json'), 'w'), ensure_ascii=False)
+              open(os.path.join(CARPETA, f'tiempos-{MOTOR}.json'), 'w', encoding='utf8'), ensure_ascii=False)
     print('listo', MOTOR, RITMO, R['tempo'], round(len(y)/SR, 1), 's')
 main()

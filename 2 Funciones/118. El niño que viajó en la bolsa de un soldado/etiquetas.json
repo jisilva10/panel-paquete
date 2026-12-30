@@ -1,8 +1,8 @@
 {
  "tipo": "latinoamérica",
- "epoca": "",
+ "epoca": "siglo XX",
  "region": "latinoamérica",
- "tono": "",
+ "tono": "tierno",
  "nicho": "mundo",
  "categoria_ec": "no es de Ecuador",
  "gancho": "contradicción",
@@ -38,7 +38,7 @@
  "pruebas": [
   "texto_pub"
  ],
- "novedad": "",
+ "novedad": "el mundo es un libro de papel en tres pisos (Corea, el mar y Colombia) y la bolsa se abre en corte: se ve al niño adentro",
  "edicion": "corte",
  "dia": "2027-01-02",
  "serie": "Latinoamérica increíble",
