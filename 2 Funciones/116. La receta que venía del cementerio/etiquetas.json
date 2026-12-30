@@ -28,7 +28,7 @@
  "silencio": "sí (todo calla 0,5 s)",
  "duracion": "50-60 s",
  "ritmo": "dramatico",
- "velocidad": "1.00",
+ "velocidad": "1.07",
  "portada_escena": "la cara del protagonista",
  "portada_titular": "afirmación + pregunta",
  "texto_pub": "cifra",
@@ -43,5 +43,6 @@
  "edicion": "corte",
  "dia": "2027-01-01",
  "redes": "instagram,youtube",
- "hora_sugerida": "15:30"
+ "hora_sugerida": "15:30",
+ "portada_ms": 150
 }

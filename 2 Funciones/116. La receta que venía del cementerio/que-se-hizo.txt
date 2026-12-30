@@ -6,60 +6,93 @@ Número: 116
 Título: La receta que venía del cementerio
 Nombre en el panel: 116. La receta que venía del cementerio
 Creado: 2026-12-30
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: 2027-01-01 15:24 (Ecuador · viernes) · solo Instagram y YouTube
+Duración (s): 59.9
+Tipo: historia absurda (nicho Ecuador · leyendas y misterios · LEY-03)
+Tema en una frase: María Angula, la sabelotodo de Cayambe, contesta «ya lo sabía» a todo; la vecina, harta, le inventa que las tripas del caldo se sacan del cementerio… y el muerto vuelve por ellas.
+Por qué debería enganchar: todos conocemos a alguien que todo lo sabe; la frase se repite y cada vez pesa más, hasta que cae a cero.
+Fuentes: 1) Diario El Llamado, «María Angula: la leyenda completa…» (8/10/2026), que resume la versión de Jorge Renán de la Torre (1984)  2) El Universo (30/5/2017): el esposo pide el caldo y la vecina, con malicia, da el consejo. Apoyo: El Telégrafo (puzún = estómago), GoRaymi y Quito360 (versión de Quito y frase del muerto)
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: La (el/la + cosa)
+Gancho (primera frase, literal): «La sabelotodo de la familia... todos tenemos una.» (8 palabras)
+Tipo de gancho: frase identificable (prueba de ganchos de enero)
+Estructura: la cara de María y la familia que la aguanta (0-3,9) · Cayambe entero con el volcán (3,9-7,9) · «ya lo sabía» ×1 (7,9-12) · casada, sartén quemada (12-15,5) · donde la vecina, ×2 (15,5-19,7) · el marido pide el caldo (19,7-23,7) · la vecina inventa la receta (23,7-29,6) · ×3 (29,6-32,5) · la tumba (32,5-34,8) · el marido se lo toma (34,8-37,9) · alguien sube (37,9-40,1) · silencio · el muerto habla (40,7-45,7) · amanece sin ella (45,7-47,7) · la versión de Quito (47,7-53,2) · bajo tierra, ×0 (53,2-57,9) · llamado (57,9-59,9)
+Desarrollo (cómo se cuenta): dos versiones (lo que ella creía: una receta; lo que era: una lección de la vecina)
+Giros (cuántos y cuáles): 4 · la receta es mentira · ella igual «ya lo sabía» · el muerto vuelve · en Quito es una niña
+Narrador en: tercera persona
+Personajes que hablan: narrador + el difunto, con la frase tradicional de la leyenda (PRUEBA)
+Cierre (estilo): ironía + «Síguenos»
+Frase de cierre (literal): «Pero en todas, el muerto vuelve. Y eso... no lo sabía.» + «Síguenos... y pregunta sin pena.»
+Palabras totales: 152
+Emociones usadas en la voz: burla, misterio, confidencial, tension, asombro, cierre
+Ritmo de la voz: dramatico; silencios recortados a 0,16 s para que quepa en 60 s
+Velocidad de la voz: 1.09 (se anota 1.07, la opción más cercana)
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): Cayambe en corte, de lado a lado: casa de la vecina, plaza, casa de María de dos pisos con escalera, cementerio con la tumba abierta bajo tierra; al final, una esquina de Quito. Detrás, el volcán.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase (16)
+Personajes dibujados (y a quién se parecen): todos de leyenda, dibujo libre: María Angula, el marido, la vecina, dos familiares, el difunto, la niña de Quito y su madre
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · volcán Cayambe (Kryptonit, Wikimedia, dominio público) en la ventana del dormitorio (12-15 y 46-47,5 s), con su fuente
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo, la que suena en amarillo
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio) · whoosh (Cayambe) · papel («cementerio») · golpe seco («abrió») · cartón («sube») · pop («sabía», el último)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,59 s de silencio total antes de que hable el muerto (40,1 s)
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado, unos 3,7 s por parada, paneo suave
+El primer segundo (qué se ve y qué se mueve): la cara de María con el dedo levantado, moviéndose, y la cámara se aleja
+Portada (escena y titular): la cara del protagonista (PRUEBA): María con el dedo levantado · «TODO LO SABÍA» / «¿Y ESTA RECETA?»
+Texto de la publicación: cifra · «Desde 1984 está escrita la receta que hizo volver a un muerto»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: portada_escena, voces
+Historia: Tema: historia absurda · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso · Nicho: ecuador · Categoría de Ecuador: leyendas y misterios
+Texto: Tipo de gancho: frase identificable · Primera palabra: el/la + cosa · Cómo se desarrolla: dos versiones (lo que creían vs. lo que pasó) · Giros: 3 o más · Narrador: tercera persona · ★ Quién habla: narrador + frase real · Frase final: ironía · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: dramatico · Velocidad de la voz: 1.07 · ★ Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: tarde (14-17)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): el corte con capas y el contador que corre (088), una frase que vuelve y remata (009)
+Lo nuevo que se probó en este video: 
+- voces · de «solo narrador» a «narrador + frase real» · el difunto dice la frase de la leyenda
+- portada_escena · de «el objeto clave» a «la cara del protagonista» · la rival más cercana
+- idea nunca hecha · un globito de papel lleva la cuenta de «ya lo sabía» y al final cae a cero
+- gancho · «frase identificable», lo fija la prueba de enero
+- (no es prueba) transición: la base pedía «cámara entra por un objeto»; quedó «viaje de lado» porque la historia va de casa en casa
+Hipótesis (qué espero que pase): más retención en el segundo 40 por la voz del muerto, y comentarios etiquetando a la sabelotodo
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
 Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
+
+
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 116. La receta que venía del cementerio · María Angula, leyenda de la Sierra norte de Ecuador (LEY-03)
+# Fuentes: 1) Diario El Llamado, «María Angula: la leyenda completa, el resumen y sus tres versiones» (8/10/2026): resume la versión escrita de Jorge Renán de la Torre («Cuentos de espantos y aparecidos», 1984): Cayambe, la sabelotodo, «ya lo sabía», se casa y no sabe cocinar, la vecina harta, el caldo de tripas con puzún, el muerto se la lleva; y las otras dos versiones. 2) El Universo, «El altillo le hace espacio a las leyendas» (30/5/2017): las tripas robadas a un muerto para el caldo que pidió el esposo, por consejo malicioso de una vecina.
+# Apoyo: El Telégrafo, «María Angula en Quito» (16/5/2019): puzún es estómago en quichua; el reclamo del muerto. GoRaymi y Quito360: la versión de Quito, una niña de unos 14 años, y la frase del muerto.
+# Ojo: es LEYENDA: «cuenta la leyenda», y al final se dice que cada pueblo la cambia. La frase del difunto es la tradicional. Sin sangre.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: La sabelotodo de la familia... todos tenemos *una*.
+NARRADOR [misterio]: Cuenta la leyenda que en Cayambe, Ecuador, esa era María *Angula*.
+NARRADOR [burla]: Le explicaban algo, y ella contestaba: ya lo *sabía*.
+NARRADOR [confidencial]: Hasta que se casó. No sabía cocinar ni un *plato*.
+NARRADOR [confidencial]: A escondidas, la vecina le daba las recetas. Y ella, ni *gracias*.
+NARRADOR [tension]: Un día, el marido pide caldo de tripas con puzún, que es el *estómago*.
+NARRADOR [misterio]: La vecina, harta, le inventa la receta. Las tripas... se sacan del *cementerio*.
+NARRADOR [asombro]: ¿Y ella? Ya lo *sabía*.
+NARRADOR [tension]: Esa noche, abrió la tumba más *fresca*.
+NARRADOR [burla]: El marido se tomó *todo* el caldo.
+NARRADOR [misterio]: Ya acostados, alguien sube la *escalera*.
+DIFUNTO [misterio]: María Angula, devuélveme mis tripas y mi puzún, que te robaste de mi santa *sepultura*.
+NARRADOR [confidencial]: Al amanecer, ella ya no *estaba*.
+NARRADOR [confidencial]: Es leyenda, y cada pueblo la cambia. En Quito, ella es una *niña*.
+NARRADOR [cierre]: Pero en todas, el muerto vuelve. Y eso... no lo *sabía*.
+NARRADOR [burla]: Síguenos... y pregunta sin *pena*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #5 de hoy.md. La versión de la casada es de Cayambe, no de Quito: se corrigió; la de Quito (una niña) sale al final. El libro de 1984 no se leyó directo: se conoce por El Llamado. 2. Voz: Qwen dramatico; esperó 1 h por la tarjeta (dos videos en cola y un juego abierto). Dio 76 s: silencios a 0,16 s y velocidad 1.09 hasta 59,9 s. 3. Mundo nuevo sobre la plantilla «corte», probado con tiempos falsos mientras se hacía la voz. 4. Corregido mirando cuadros: piernas bajo la cama, vasijas detrás de los subtítulos, repisas bajo los globos, tachón fuera de tiempo y María repetida en los planos abiertos (ahora hay una sola a la vez). 5. La voz se revisó con Whisper, no de oído.

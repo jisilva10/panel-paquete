@@ -1,3 +1,0 @@
-NARRADOR [tension]: No se lo puede *vender*.
-NARRADOR [tension]: No puede *venderle* el barco.
-NARRADOR [tension]: No se lo puede *vender* a Japón.

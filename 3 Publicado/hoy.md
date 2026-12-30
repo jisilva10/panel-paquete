@@ -4,7 +4,7 @@ Segundo día de la serie «Latinoamérica increíble» y de la prueba de ganchos
 La armó la tarea 1 el 30/12 a las 12:45 (el laboratorio le dio DIA 2027-01-02 VIDEO 1). Franjas del laboratorio: video 1 mañana (~8:30), video 2 mediodía (~12:00), video 3 tarde (~15:30), video 4 noche (~19:00), video 5 noche tarde (~21:45).
 Candidatas miradas: la venta de la bandera, el taurazo, adiós sucre (guardar para el 9 de enero), Illescas, La Josefina, El Niño y los cultivos, el helado de paila, la espumilla, el niño coreano de Colombia, el fusilado de Halachó, Evatima Tardo (gira en torno a crucifixiones: no).
 
-## #1 · VIDEO 1 · ECUADOR (política con historia, POL-06) · franja mañana (7-10, cerca de las 8:30) · gancho FRASE IDENTIFICABLE · La bandera que Ecuador prestó para vender un barco
+## #1 · VIDEO 1 · ECUADOR (política con historia, POL-06) · franja mañana (7-10, cerca de las 8:30) · gancho FRASE IDENTIFICABLE · La bandera que Ecuador prestó para vender un barco · HECHO Y PROGRAMADO (114, 02/01 a las 08:37)
 - Tema: política. 1894: Japón está en guerra con China y quiere un crucero de Chile, que es neutral y no puede vendérselo. En los papeles lo compra Ecuador; el barco cruza el Pacífico con bandera ecuatoriana. Se sabe, el pueblo sale a la calle y cae el presidente Luis Cordero.
 - Fuentes: 1) Wikipedia (inglés) «Chilean cruiser Esmeralda (1883)» (cita a Lauderbaugh, Brook y NYT 2/12/1894)  2) La Hora, «Anatomía de una traición: la venta de la bandera» (17/2/2024). Apoyo: Wikipedia «Luis Cordero Crespo», Revista de Marina de Chile (1983).
 
