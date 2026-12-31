@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2026-12-31 (día 39 · tarea 1, que hizo el video 5 del 02/01/2027)
+- Ya hay 94 videos con 48 h (5 más: vuelve a haber números tras el cambio de almacén). Arriba 009 (0,96), 088 (0,95) y 071 (0,93); abajo 054 y 072. Ninguna palanca pasa a «va ganando».
+- Golpe/estafa sigue primero (0,66 con 14) y política segunda (0,61 con 10); historia absurda sigue última (0,24 con 9).
+- Lideran sin pasar el corte: velocidad 1.00 (0,59 con 20), cierre «giro final» (0,60 con 10), ventana (0,59 con 11) y visor de cámara (0,64 con 5). «Contador que corre» sigue fijo (0,62 con 20).
+- Ecuador contra lo demás, serie y ganchos: 0 y 0 con 48 h; los primeros números de Ecuador llegan entre hoy y mañana.
+
 ## 2026-12-30 (día 38 · tarea 1, que hizo el video 1 del 02/01/2027)
 - Siguen 89 videos con 48 h: los publicados el 28/12 las cumplen entre hoy y mañana. Ninguna palanca cambió de estado; arriba 009, 088 y 071, abajo 054 y 072.
 - TikTok avisó que el 093 quedó de 10 s cuando dura 58 (visto el 30/12 a las 11:16): sus números de TikTok no sirven para comparar.

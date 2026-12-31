@@ -61,8 +61,8 @@ Lo nuevo que se probó en este video:
 Hipótesis (qué espero que pase): el nombre de la semana trae vistas y el cierre trae compartidos; si aun así el texto en pregunta queda bajo la media, se descarta.
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
-48 h · TikTok: ___  Instagram: ___  YouTube: ___
-Retención IG: ___
+48 h · TikTok: 415  Instagram: 488  YouTube: 1.351
+Retención IG: 28 %  · puntaje 0.469 (puesto 58 de 94)
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
