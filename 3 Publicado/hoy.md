@@ -8,7 +8,7 @@ Candidatas miradas: Güitig, Fioravanti (la fecha de 1878 sale casi solo de Wiki
 - Tema: inventos y ciencia. En Machachi el agua brota con burbujas: el gas lo pone la tierra volcánica. Al principio tapaban las botellas con tusas de maíz y salían disparadas; se vendía en boticas, como purgante. Hoy la marca calcula que cada gota tarda 30 a 35 años bajo tierra.
 - Fuentes: 1) Revista Líderes «Güitig, una historia de más de 100 años»  2) Primicias (2020, el gas de una falla geológica y los 30-35 años) y El Universo (16/9/2018, 1909 en boticas). Sin premios ni publicidad.
 
-## #2 · VIDEO 2 · ECUADOR (fiestas y costumbres, FIE-04) · franja mañana (7-10, cerca de las 8:30) · gancho FRASE IDENTIFICABLE · Los suegros que se disfrazaron de diablos
+## #2 · VIDEO 2 · ECUADOR (fiestas y costumbres, FIE-04) · franja mañana (7-10, cerca de las 8:30) · gancho FRASE IDENTIFICABLE · Los suegros que se disfrazaron de diablos · HECHO Y PROGRAMADO (121, 03/01 a las 08:22)
 - Tema: historia absurda. La Diablada de Píllaro (del 1 al 6 de enero: el video sale en plena fiesta). Una versión de su origen: los padres de un barrio (Marcos Espinel) se ponían caretas de diablo de noche para espantar a los que venían a enamorar a sus hijas; el otro barrio (Tunguipamba) hizo lo mismo. Hay otra versión, la de las haciendas: decirlo. Sin lo religioso.
 - Fuentes: 1) Primicias (infografía de la diablada)  2) El Universo (6/1/2013) o El Comercio; apoyo: tesis de Flacso 2022. Por verificar: qué barrio hizo qué.
 
