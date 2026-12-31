@@ -59,12 +59,12 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] LEY-16 · **Taita Imbabura y Mama Cotacachi** · los volcanes que se enamoran · INPC, El Norte
 - [ ] LEY-17 · **El Chuzalongo** · el ser de los páramos; versión apta, sin lo sexual, o no se hace · INPC, UDLA
 - [ ] LEY-18 · **La Mama Huaca** · la mujer del cerro que ofrece oro · INPC, UDLA
-- [ ] LEY-19 · **La colección del padre Crespi** · las piezas de Cuenca: qué es real y qué no · Banco Central, El Mercurio
+- [x] LEY-19 · **La colección del padre Crespi** · las piezas de Cuenca: qué es real y qué no · Banco Central, El Mercurio → 2027-01-03 video 4
 - [ ] LEY-20 · **El avión de SAETA de 1976** · 26 años perdido en el Chimborazo · El Comercio, El Universo
 
 ## MAR · marcas y tiendas reconocidas
 (ni publicidad ni ataque: fechas y hechos; nada de rumores sobre la empresa o sus dueños)
-- [ ] MAR-01 · **Güitig** · el agua que ya sale con gas de la tierra · Vistazo, Ekos
+- [x] MAR-01 · **Güitig** · el agua que ya sale con gas de la tierra · Vistazo, Ekos → 2027-01-03 video 1
 - [ ] MAR-02 · **Pingüino** · el helado que se volvió palabra del país · El Universo, Unilever
 - [x] MAR-03 · **Tía** · ¿qué tienen que ver dos checos con la tienda del barrio? · tia.com.ec, El Universo → 2026-12-30 video 2
 - [ ] MAR-04 · **Pycca** · de cero a la tienda de todo el mundo · El Universo, pycca.com
@@ -89,7 +89,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [x] FIE-01 · **Los años viejos** · por qué Ecuador quema muñecos cada 31 de diciembre (para el 29-31/12) · INPC, El Universo → 2026-12-30 video 3
 - [ ] FIE-02 · **Las viudas del 31** · hombres vestidos de viudas pidiendo monedas en la calle (para el 30-31/12) · El Universo, El Comercio
 - [ ] FIE-03 · **Los monigotes gigantes de Guayaquil** · la ruta del Suburbio (para el 28/12-02/01) · El Universo, Municipio
-- [ ] FIE-04 · **La Diablada de Píllaro** · un pueblo entero de diablos del 1 al 6 de enero (sin lo religioso) · INPC, El Comercio
+- [x] FIE-04 · **La Diablada de Píllaro** · un pueblo entero de diablos del 1 al 6 de enero (sin lo religioso) · INPC, El Comercio → 2027-01-03 video 2
 - [ ] FIE-05 · **La Mama Negra** · Latacunga; varias versiones de su origen · INPC, El Comercio
 - [ ] FIE-06 · **El carnaval de Guaranda y el Taita Carnaval** · (febrero) · INPC, El Comercio
 - [ ] FIE-07 · **Carnaval con agua, harina y espuma** · ¿desde cuándo nos mojamos? (febrero) · El Comercio, El Universo
@@ -210,7 +210,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] ANT-03 · **El tranvía y los carros de sangre de Guayaquil** · tranvías tirados por mulas · El Universo, Archivo Histórico
 - [ ] ANT-04 · **El trompo, las canicas y la rayuela** · los juegos sin batería · INPC, El Comercio
 - [ ] ANT-05 · **Las cabinas telefónicas** · cuando llamabas por minuto · El Universo, El Comercio
-- [ ] ANT-06 · **Los primeros televisores del país** · la señal que empezó con un equipo usado, ¿Hartwell y Linda Zambrano? · El Universo, El Comercio
+- [x] ANT-06 · **Los primeros televisores del país** · la señal que empezó con un equipo usado, ¿Hartwell y Linda Zambrano? · El Universo, El Comercio → 2027-01-03 video 3
 - [ ] ANT-07 · **Los cines de barrio** · y en qué se convirtieron · El Comercio, El Universo
 - [x] ANT-08 · **El Telégrafo I** · Elia Liut y el avión que cruzó los Andes con el correo, 1920 · El Telégrafo, El Universo → 2026-12-31 video 5
 - [ ] ANT-09 · **Los buses de antes** · colectivos, trolebús y el cobrador colgado de la puerta · El Comercio, El Universo

@@ -1,3 +1,34 @@
+# Hoy · 03/01/2027
+
+Tercer día de la serie «Latinoamérica increíble» y de la prueba de ganchos. 4 de Ecuador (marcas · fiestas · cosas antiguas · leyendas y misterios) y 1 abierto (serie #3). Cinco temas distintos (inventos y ciencia · historia absurda · persona increíble · golpe/estafa · latinoamérica).
+La armó la tarea 2 el 31/12 a las 4:50 (el laboratorio le dio DIA 2027-01-03 VIDEO 1). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 mañana (~8:30), video 3 noche (~19:00), video 4 noche tarde (~21:45), video 5 tarde (~15:30).
+Candidatas miradas: Güitig, Fioravanti (la fecha de 1878 sale casi solo de Wikipedia y blogs), La Universal, Pingüino, el Andino de Aymesa, la Diablada de Píllaro, el primer canal de TV, Crespi, el avión de SAETA (NO ahora: el 30/12 hubo un accidente aéreo con fallecidos en Cuenca), el fusilado de Halachó.
+
+## #1 · VIDEO 1 · ECUADOR (marcas y tiendas, MAR-01) · franja mediodía (11-13, cerca de las 12:00) · gancho DESENLACE PRIMERO · El agua que ya sale con gas de la tierra
+- Tema: inventos y ciencia. En Machachi el agua brota con burbujas: el gas lo pone la tierra volcánica. Al principio tapaban las botellas con tusas de maíz y salían disparadas; se vendía en boticas, como purgante. Hoy la marca calcula que cada gota tarda 30 a 35 años bajo tierra.
+- Fuentes: 1) Revista Líderes «Güitig, una historia de más de 100 años»  2) Primicias (2020, el gas de una falla geológica y los 30-35 años) y El Universo (16/9/2018, 1909 en boticas). Sin premios ni publicidad.
+
+## #2 · VIDEO 2 · ECUADOR (fiestas y costumbres, FIE-04) · franja mañana (7-10, cerca de las 8:30) · gancho FRASE IDENTIFICABLE · Los suegros que se disfrazaron de diablos
+- Tema: historia absurda. La Diablada de Píllaro (del 1 al 6 de enero: el video sale en plena fiesta). Una versión de su origen: los padres de un barrio (Marcos Espinel) se ponían caretas de diablo de noche para espantar a los que venían a enamorar a sus hijas; el otro barrio (Tunguipamba) hizo lo mismo. Hay otra versión, la de las haciendas: decirlo. Sin lo religioso.
+- Fuentes: 1) Primicias (infografía de la diablada)  2) El Universo (6/1/2013) o El Comercio; apoyo: tesis de Flacso 2022. Por verificar: qué barrio hizo qué.
+
+## #3 · VIDEO 3 · ECUADOR (cosas antiguas, ANT-06) · franja noche (18-20, cerca de las 19:00) · gancho DESENLACE PRIMERO · El canal de televisión que salió de un equipo abandonado
+- Tema: persona increíble. Gifford Hartwell encuentra en una bodega de General Electric (Syracuse, Nueva York) un equipo de TV abandonado, lo repara durante unos 4 años y lo manda a Quito. En paralelo, Linda Zambrano y su esposo José Rosenbaum traen equipos de una feria de Hannover: el Canal 4 de Guayaquil sale al aire el 12/12/1960.
+- Fuentes: 1) Razón y Palabra (artículo sobre la TV en Ecuador, cita a Mora 1982)  2) El Universo (5/12/2010, «Pionera de la televisión ecuatoriana»). Ojo: son dos historias paralelas y las fechas cambian; elegir una como hilo. Sin entrar en lo religioso (Hartwell trabajaba con una radio misionera: decir solo «una radio de Quito»).
+
+## #4 · VIDEO 4 · ECUADOR (leyendas y misterios, LEY-19) · franja noche tarde (21-23, cerca de las 21:45) · gancho FRASE IDENTIFICABLE · La colección del padre Crespi
+- Tema: golpe/estafa. En Cuenca, Carlos Crespi juntó miles de piezas que le llevaban los vecinos; entre las buenas había falsas, y él lo sabía. Las láminas de metal se volvieron leyenda; el Banco Central compró la colección, pero no las láminas, porque las consideró falsas.
+- Fuentes: 1) Wikipedia «Carlo Crespi Croci»  2) Jason Colavito (la pieza que era el flotador de un tanque de baño) + El Comercio (Óscar Vela) y El Mercurio. Por verificar: por qué las compraba y el año (1979-1982). No repetir el 012 (Armstrong y los Tayos). Sin hablar de fe ni de su causa de beatificación. Si no se sostiene: LEY-14 (los gigantes de Santa Elena) y otro tema.
+
+## #5 · VIDEO 5 · ABIERTO · SERIE «Latinoamérica increíble» #3 · franja tarde (14-17, cerca de las 15:30) · El fusilado que vivió para contarlo
+- Tema: latinoamérica. México, 18/3/1915: Wenceslao Moguel recibe la descarga del pelotón y el tiro de gracia en Halachó, Yucatán, y sobrevive. En 1937 cuenta su historia en la radio de Ripley. Murió en 1976.
+- Fuentes: 1) Wikipedia «Wenceslao Moguel»  2) México Desconocido / La República (12/1/2023) / ExecutedToday. Por verificar: cuántos disparos (8 o 9) y en qué bando iba (varias fuentes dicen villista; otras, del batallón yucateco). Sin mostrar heridas crudas.
+
+## Reservas
+- Ecuador (historia, HIS-14) · error de millones · La Josefina · 1993: un cerro tapó un río · El Mercurio, El Universo.
+- Abierto (serie) · hay que buscar una historia de otro país (Uruguay, Paraguay o Bolivia aún no salen en la serie).
+
+---
 # Hoy · 02/01/2027
 
 Segundo día de la serie «Latinoamérica increíble» y de la prueba de ganchos. 4 de Ecuador (política con historia · historia · noticias actuales · comidas) y 1 abierto (serie #2). Cinco temas distintos (política · persona increíble · noticia/tendencia · latinoamérica · inventos y ciencia).
