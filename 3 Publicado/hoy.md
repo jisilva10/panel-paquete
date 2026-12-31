@@ -20,7 +20,7 @@ Candidatas miradas: la venta de la bandera, el taurazo, adiós sucre (guardar pa
 - Tema: latinoamérica. Colombia: un soldado del batallón que peleó en la guerra de Corea se lleva escondido en una bolsa a un niño coreano huérfano, que crece allá como Carlos Arturo Gallón.
 - Fuentes: 1) BBC News Mundo (en El Observador, 30/4/2025, y Acento)  2) buscar una segunda (El Tiempo, Semana o El Espectador). Portada con su «#2» y título «… · Latinoamérica increíble #2».
 
-## #5 · VIDEO 5 · ECUADOR (comidas, COM-07) · franja noche tarde (21-23, cerca de las 21:45) · gancho DESENLACE PRIMERO · solo IG y YT · El helado que se hace sin congelador
+## #5 · VIDEO 5 · ECUADOR (comidas, COM-07) · franja noche tarde (21-23, cerca de las 21:45) · gancho DESENLACE PRIMERO · solo IG y YT · El helado que se hace sin congelador · HECHO Y PROGRAMADO (119, 02/01 a las 15:36, tarde)
 - Tema: inventos y ciencia. Ibarra, 1896 o 1897: Rosalía Suárez, adolescente, hace helado batiendo jugo en una paila de bronce sobre hielo con sal y paja. Por qué la sal enfría más el hielo. La familia sigue con la heladería.
 - Fuentes: 1) El Comercio o Primicias (TasteAtlas, 2025)  2) Christian Science Monitor (5/12/2023) o RT (el bisnieto). Por verificar: el año cambia (1896/1897) y lo del hielo del Imbabura es relato de familia: «cuentan que…».
 

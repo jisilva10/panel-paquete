@@ -1,0 +1,21 @@
+# 119. El helado que nació sin congelador · Ibarra (Ecuador), 1896 → hoy · COM-07 El helado de paila
+# Fuentes: 1) RT en Español, «Helados de paila: un regalo que se convirtió en tradición gastronómica de Ecuador» (2018, entrevista a Ricardo Suárez, bisnieto): Rosalía, adolescente, y una amiga no tenían qué regalar a una compañera que cumplía 15; jugo sobre una batea de madera con hielo del volcán Imbabura y paja alrededor; le dan vueltas y sale helado; después pone paila de bronce y sal; la gente hacía cola.
+# 2) El Telégrafo, «Helados que recrean la tradición ancestral de los pueblos» (el historiador Amílcar Tapia: hasta entrado el siglo XX el hielo venía de los montes Imbabura o Cayambe, envuelto en paja y sal) y «Helados de paila, una deliciosa tradición ecuatoriana» (batea de madera, paja, hielo del Imbabura al principio, luego de fábrica).
+# Apoyo: El Comercio (30/7/2025: primer helado en 1896, según relatos). The Christian Science Monitor (5/12/2023): «cuenta la leyenda» que lo inventó Rosalía; el Imbabura antes tenía nieve y hoy casi no quedan glaciares; quinta generación.
+# Ojo: el año cambia (1896 o 1897) y la invención es relato de familia (en Quito hay una heladería que dice hacer helado en paila desde 1858): por eso «su familia cuenta». La voz no dice «inventó». RT dice que la sal llegó después; Tapia, que el hielo ya venía con sal: la voz no dice cuándo. Nadie real habla. No hay retrato: Rosalía es dibujo libre.
+# Física: hielo puro = 0 °C; el jugo con azúcar se congela por debajo de 0; hielo con sal baja varios grados bajo cero (hasta −21 °C con sal común).
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El jugo gira sobre paja... y se vuelve *helado*.
+NARRADOR [confidencial]: Ibarra, Ecuador, mil ochocientos noventa y seis. En esta casa no hay *congelador*.
+NARRADOR [tierno]: Su familia cuenta que Rosalía Suárez no tenía qué *regalar*. Una compañera cumplía quince.
+NARRADOR [misterio]: Pero cerca hay un volcán, el Imbabura... y arriba tiene *hielo*.
+NARRADOR [tension]: Lo bajan envuelto en *paja*... para que no llegue hecho agua.
+NARRADOR [confidencial]: Abajo, el hielo. Encima, el jugo... y a darle *vueltas*.
+NARRADOR [burla]: Solo que el hielo está a cero grados... y el jugo dulce necesita más *frío*.
+NARRADOR [misterio]: El secreto está bajo la paila, la olla de bronce. Es... *sal*.
+NARRADOR [asombro]: La sal lo derrite... y al derretirse, se enfría todavía *más*.
+NARRADOR [tension]: Baja de cero, el bronce se hiela... y el jugo se *cuaja*.
+NARRADOR [confidencial]: Rosalía lo vende, y la gente hace *cola*.
+NARRADOR [tierno]: Cinco generaciones después, su familia sigue dándole *vueltas*.
+NARRADOR [cierre]: Al volcán se le acabó el hielo... y a Ibarra, nunca el *helado*.
+NARRADOR [burla]: Síguenos... y pasa la *sal*.

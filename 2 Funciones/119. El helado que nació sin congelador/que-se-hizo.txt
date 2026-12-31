@@ -1,0 +1,94 @@
+QUÉ SE HIZO · 119. El helado que nació sin congelador
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 119
+Título: El helado que nació sin congelador
+Nombre en el panel: 119. El helado que nació sin congelador
+Creado: 2026-12-31
+Hora programada: 2027-01-02 15:36 (Ecuador · sábado) · solo Instagram y YouTube
+Duración (s): 60.2
+Tipo: inventos y ciencia (nicho Ecuador · comidas · COM-07)
+Tema en una frase: en Ibarra, hacia 1896, Rosalía Suárez no tenía qué regalar a una compañera que cumplía 15 y, según su familia, batió jugo sobre hielo del volcán Imbabura; la sal es lo que baja el hielo de cero y lo cuaja; cinco generaciones después siguen, y el volcán ya no tiene hielo.
+Por qué debería enganchar: se ve el jugo volverse helado en 3 segundos sin ninguna máquina, y queda la duda de cómo.
+Fuentes: 1) RT en Español (2018, entrevista al bisnieto Ricardo Suárez)  2) El Telégrafo (historiador Amílcar Tapia; heladería de Ibarra). Apoyo: El Comercio (30/7/2025), The Christian Science Monitor (5/12/2023)
+
+== TEXTO ==
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El jugo gira sobre paja... y se vuelve helado.» (9 palabras) + texto arriba «HELADO ANTES DEL CONGELADOR» (0-3 s)
+Tipo de gancho: desenlace primero (prueba de ganchos de enero)
+Estructura: el jugo se vuelve helado en la paila (0-2,7) · Ibarra 1896, el congelador tachado (2,8-8,2) · no tenía qué regalar, la quinceañera (8,2-12,9) · el volcán y su hielo (12,9-17,7) · lo bajan en paja (17,8-21,2) · caen hielo y jugo, a dar vueltas (21,3-24,9) · problema: 0 grados no alcanzan, termómetro (25-29,9) · silencio y «sal» (29,9-35) · el hielo se derrite y baja a -10 (35,4-39,6) · el bronce se hiela y el jugo se cuaja (39,7-44,1) · la ventana y la cola (44,7-47,6) · la casa crece un piso por generación, 1896 a 2026, y arriba el visor con la foto real (47,7-52,6) · el volcán pierde la nieve, se ve todo Ibarra (52,6-57,3) · llamado, el saco de sal (57,4-60,2)
+Desarrollo (cómo se cuenta): misterio que se revela al final (qué congela el jugo; la respuesta, la sal, llega en el segundo 34)
+Giros (cuántos y cuáles): 4 · fue por no tener regalo · el hielo a 0 grados no alcanza · la sal, que derrite el hielo, es la que enfría · al volcán se le acabó el hielo
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): giro final + «Síguenos»
+Frase de cierre (literal): «Al volcán se le acabó el hielo... y a Ibarra, nunca el helado.» + «Síguenos... y pasa la sal.»
+Palabras totales: 150
+Emociones usadas en la voz: asombro, confidencial, tierno, misterio, tension, confidencial, burla, misterio, asombro, tension, confidencial, tierno, cierre, burla
+Ritmo de la voz: medio; silencios recortados a 0,12 s, con 0,5 s de aire tras «sal» y «se cuaja»
+Velocidad de la voz: 1.00 (acelerada un 3 % al final para quedar en 60 s)
+
+== EDICIÓN ==
+Mundo (lugar de papel): el volcán Imbabura en corte (capas de lava, conducto apagado, nieve arriba) y a su pie la casa de Rosalía, también en corte: sala, cocina y ventana a la calle. La batea de madera se ve en corte: paja, trozos de hielo, sal, agua, la paila de bronce y el jugo. Bajo tierra: raíces, vasijas y un cuy dormido.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase
+Personajes dibujados (y a quién se parecen): Rosalía Suárez y su amiga (dibujo libre, no hay retrato), la quinceañera, 2 que bajan el hielo, 6 en la cola, 4 de las generaciones siguientes, quien toma la foto
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · helado de paila sobre hielo, Agencia Andes (Wikimedia, CC BY-SA 2.0), en el visor de una cámara en la terraza (50,2-52,3 s), recortada
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): PRUEBA «más grandes al centro»: Lilita 118 px con borde de 22, en y=1250, la que suena en amarillo; la cámara baja 0,22 del ancho para que las caras queden encima
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio) · whoosh («Lo bajan») · cartón («hielo») · golpe seco («sal») · cartón («Cinco») · papel («a Ibarra»)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,55 s de silencio total antes de «sal» (33,7-34,3)
+Transiciones y cámara (cómo cambia y cada cuánto): 14 paradas (unos 4,3 s), sin cortes, paneo suave, viaje de lado
+El primer segundo (qué se ve y qué se mueve): Rosalía ya está batiendo, el jugo gira y la cámara se abre
+Portada (escena y titular): la cara de la protagonista con el helado cuajado · «HELADO DE 1896» / «¿SIN CONGELADOR?»
+Texto de la publicación: cifra · «En 1896 no había congelador en Ibarra. El helado se hacía con hielo de un volcán… y sal»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: subtitulos
+Historia: Tema: inventos y ciencia · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: tierno · Nicho: ecuador · Categoría de Ecuador: comidas
+Texto: Tipo de gancho: desenlace primero · Primera palabra: el/la + cosa · Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: visor de cámara · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · ★ Subtítulos: más grandes al centro · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: tarde (14-17)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): lo que se esconde debajo, en corte, y el contador que corre (088); el mismo lugar en dos épocas con el hielo que se va (071); los objetos del misterio a la vista desde el primer cuadro (009)
+Lo nuevo que se probó en este video:
+- subtitulos · de «Lilita 84 px abajo» a «más grandes al centro» · lo pidió el laboratorio (2 veces antes, 0,26, pero en videos viejos sin formato corte)
+- idea nueva · la batea en corte como el volcán, y la casa que crece un piso por cada generación
+- gancho · «desenlace primero», lo fija la prueba de enero
+Hipótesis (qué espero que pase): la pregunta de cómo se congela sin máquina aguanta hasta el segundo 34; si la retención cae antes, los subtítulos al centro estorban al dibujo
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 119. El helado que nació sin congelador · Ibarra (Ecuador), 1896 → hoy · COM-07 El helado de paila
+# Fuentes: 1) RT en Español, «Helados de paila: un regalo que se convirtió en tradición gastronómica de Ecuador» (2018, entrevista a Ricardo Suárez, bisnieto): Rosalía, adolescente, y una amiga no tenían qué regalar a una compañera que cumplía 15; jugo sobre una batea de madera con hielo del volcán Imbabura y paja alrededor; le dan vueltas y sale helado; después pone paila de bronce y sal; la gente hacía cola.
+# 2) El Telégrafo, «Helados que recrean la tradición ancestral de los pueblos» (el historiador Amílcar Tapia: hasta entrado el siglo XX el hielo venía de los montes Imbabura o Cayambe, envuelto en paja y sal) y «Helados de paila, una deliciosa tradición ecuatoriana» (batea de madera, paja, hielo del Imbabura al principio, luego de fábrica).
+# Apoyo: El Comercio (30/7/2025: primer helado en 1896, según relatos). The Christian Science Monitor (5/12/2023): «cuenta la leyenda» que lo inventó Rosalía; el Imbabura antes tenía nieve y hoy casi no quedan glaciares; quinta generación.
+# Ojo: el año cambia (1896 o 1897) y la invención es relato de familia (en Quito hay una heladería que dice hacer helado en paila desde 1858): por eso «su familia cuenta». La voz no dice «inventó». RT dice que la sal llegó después; Tapia, que el hielo ya venía con sal: la voz no dice cuándo. Nadie real habla. No hay retrato: Rosalía es dibujo libre.
+# Física: hielo puro = 0 °C; el jugo con azúcar se congela por debajo de 0; hielo con sal baja varios grados bajo cero (hasta −21 °C con sal común).
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El jugo gira sobre paja... y se vuelve *helado*.
+NARRADOR [confidencial]: Ibarra, Ecuador, mil ochocientos noventa y seis. En esta casa no hay *congelador*.
+NARRADOR [tierno]: Su familia cuenta que Rosalía Suárez no tenía qué *regalar*. Una compañera cumplía quince.
+NARRADOR [misterio]: Pero cerca hay un volcán, el Imbabura... y arriba tiene *hielo*.
+NARRADOR [tension]: Lo bajan envuelto en *paja*... para que no llegue hecho agua.
+NARRADOR [confidencial]: Abajo, el hielo. Encima, el jugo... y a darle *vueltas*.
+NARRADOR [burla]: Solo que el hielo está a cero grados... y el jugo dulce necesita más *frío*.
+NARRADOR [misterio]: El secreto está bajo la paila, la olla de bronce. Es... *sal*.
+NARRADOR [asombro]: La sal lo derrite... y al derretirse, se enfría todavía *más*.
+NARRADOR [tension]: Baja de cero, el bronce se hiela... y el jugo se *cuaja*.
+NARRADOR [confidencial]: Rosalía lo vende, y la gente hace *cola*.
+NARRADOR [tierno]: Cinco generaciones después, su familia sigue dándole *vueltas*.
+NARRADOR [cierre]: Al volcán se le acabó el hielo... y a Ibarra, nunca el *helado*.
+NARRADOR [burla]: Síguenos... y pasa la *sal*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: la #5 de hoy.md. Que Rosalía lo «inventó» es relato de familia (en Quito hay una heladería que dice venir de 1858): la voz dice «su familia cuenta». El año cambia (1896 o 1897). 2. Voz: Qwen medio 1.00 en una toma (3 min, tarjeta libre); 67,7 s, acelerada 3 % y silencios a 0,12 s hasta 60,2 (revisada con Whisper, no de oído). Whisper había puesto «Es» y «sal» medio segundo antes: se corrigieron a mano. 3. El mundo se dibujó con tiempos simulados mientras salía la voz. 4. Corregido mirando cuadros: la batea tapaba las bocas (las dos subieron), el letrero de los grados salía cortado, el saco de sal quedaba fuera de cuadro, el texto del gancho tapaba la repisa y el calendario, Rosalía saltaba de la ventana a la cocina a la vista, las bocas cerradas parecían bigotes. 5. La cámara se iba apenas sonaban «sal» y «se cuaja»: se dejó 0,5 s de aire y se rehízo el render. 6. suspenso.mp3 trae 3,5 s mudos al final y al repetirse dejaba un hueco sin música: ahora construir.py le quita las puntas y la pega consigo misma (arreglado también en la plantilla base).
