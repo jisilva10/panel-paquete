@@ -1,0 +1,96 @@
+QUÉ SE HIZO · 120. El agua que nace con burbujas
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 120
+Título: El agua que nace con burbujas
+Nombre en el panel: 120. El agua que nace con burbujas
+Creado: 2026-12-31
+Hora programada: 2027-01-03 12:08 (Ecuador · domingo) · Instagram, TikTok y YouTube
+Duración (s): 59.5
+Tipo: inventos y ciencia (nicho Ecuador · marcas y tiendas · MAR-01)
+Tema en una frase: en Machachi el agua mineral brota ya con gas; al principio la tapaban con tusas de maíz que salían disparadas y se vendía en boticas como purgante; el gas viene de la tierra volcánica y la marca calcula que cada gota tarda 30 años o más en llegar a la botella.
+Por qué debería enganchar: un corcho de maíz sale volando en el primer cuadro y nadie le puso gas; después, una marca que todos toman resulta que se vendía de purgante.
+Fuentes: 1) Revista Líderes (la bisnieta del fundador y un trabajador de 81 años)  2) Primicias (2020). Apoyo: El Universo (16/9/2018), guitigoficial.com/origen
+
+== TEXTO ==
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El tapón sale disparado... y nadie le puso gas.» (9 palabras) + texto arriba «BURBUJAS QUE NADIE PUSO» (0-3 s)
+Tipo de gancho: desenlace primero (prueba de ganchos de enero)
+Estructura: la tusa vuela (0-3,1) · el manantial en corte (3,2-7) · tapan con tusas y salen volando (7,2-12,6) · la botica, 1909 (12,7-16) · silencio y «purgante» (16-20,3) · «bondadosa» y el cliente corre al baño (20,6-25,6) · 1930, en el lugar del champán (25,8-30,3) · el corte entero y el volcán (30,5-33,3) · el hielo se derrite (33,4-37,6) · la gota baja al gas (37,7-42,9) · las burbujas se le pegan (43-47) · sube con el calendario, 30 años (47,2-50,7) · la cocina de hoy, el calendario vuelve a los noventa (50,9-54,6) · la pregunta (54,7-57,6) · llamado, salta la tapa (57,7-59,5)
+Desarrollo (cómo se cuenta): misterio que se revela al final (quién pone las burbujas; la respuesta llega en el segundo 42)
+Giros (cuántos y cuáles): 4 · se vendía de purgante · el purgante terminó en el lugar del champán · el gas es el de los volcanes · el agua de hoy entró a la tierra en los noventa
+Narrador en: tercera persona (el cierre le habla a quien mira)
+Personajes que hablan: solo narrador
+Cierre (estilo): pregunta (PRUEBA) + «Síguenos»
+Frase de cierre (literal): «¿Y tú... dónde estabas cuando esta gota empezó a bajar?» + «Síguenos... y ábrela con cuidado.»
+Palabras totales: 189
+Emociones usadas en la voz: asombro, confidencial, tierno, confidencial, burla, burla, asombro, misterio, tension, misterio, asombro, confidencial, asombro, cierre, burla
+Ritmo de la voz: medio; silencios recortados a 0,13 s
+Velocidad de la voz: 1.07 (la base pedía 1.00, pero con 1.00 duraba 63 s)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo corte de izquierda a derecha: el Cotopaxi abierto (hielo, capas de lava, conducto, magma), la bolsa de gas en lo profundo, la grieta que sube al manantial de Machachi, y arriba del suelo la embotelladora, el baño, la botica de Quito (1909), el comedor (1930) y una cocina de hoy. Bajo tierra: piedras, cristales, raíces, vasijas, lombrices, un cuy dormido y tubos.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase; en «¿quién le pone las burbujas?» se aleja y se ve el corte entero
+Personajes dibujados (y a quién se parecen): todos libres y sin nombre: embotellador y ayudante, mujer del balde, boticario y cliente, pareja de 1930, andinista con cámara, la persona de hoy, y la GOTA (títere de agua con cara)
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · el hielo del Cotopaxi, diego_cue (Wikimedia, CC BY-SA 3.0), en el visor de una cámara en la ladera (32,5-37 s)
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): PRUEBA «palabra por palabra»: una sola palabra en mayúsculas, Lilita 140 px amarilla con borde de 26, y=1600
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · pop (inicio) · pop («las tusas salen») · golpe seco («purgante») · whoosh grave («volcán») · papel («entró») · pop («ábrela»)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,56 s de silencio total antes de «de purgante» (18,9-19,4)
+Transiciones y cámara (cómo cambia y cada cuánto): 15 paradas (unos 4 s), sin cortes, paneo suave, viaje de lado; dos paradas siguen a la gota
+El primer segundo (qué se ve y qué se mueve): la cara del embotellador, la tusa ya volando y la espuma; la cámara se abre
+Portada (escena y titular): la cara del protagonista (el embotellador con la tusa en el aire) · «NACE CON GAS» / «¿QUIÉN SE LO PONE?»
+Texto de la publicación: PRUEBA «frase del video» · «El agua que abres hoy entró a la tierra en los años noventa»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: nuevo · Pruebas: subtitulos, texto_pub, cierre
+Historia: Tema: inventos y ciencia · Época: siglo XX · Dónde pasó: latinoamérica · Tono: chistoso · Nicho: ecuador · Categoría de Ecuador: marcas y tiendas
+Texto: Tipo de gancho: desenlace primero · Primera palabra: el/la + cosa · Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · ★ Frase final: pregunta · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: visor de cámara · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · ★ Subtítulos: palabra por palabra · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · ★ Texto de la publicación: frase del video
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: nuevo
+Lo que se repitió de los ganadores (y de cuál): lo que se esconde debajo, en corte, y la cifra que corre (088); los objetos del misterio a la vista desde el primer cuadro (009); el mismo lugar en varias épocas (071)
+Lo nuevo que se probó en este video:
+- subtitulos · de «Lilita 84 px abajo» a «palabra por palabra» · lo pidió el laboratorio (2 veces antes, 0,30, en videos viejos sin formato corte)
+- texto_pub · de «cifra» a «frase del video» · poco probada (0,37 con 6)
+- cierre · de «giro final» a «pregunta» · 3 veces antes (0,42); esta se puede contestar en un comentario: dónde estabas en los noventa
+- idea nueva · la gota es un títere y la cámara viaja con ella; lleva colgado un calendario que corre, y el de la cocina corre al revés
+- gancho · «desenlace primero», lo fija la prueba de enero
+Hipótesis (qué espero que pase): el «purgante» del segundo 19 sostiene la mitad y la pregunta trae comentarios; si no los trae, el cierre en pregunta se descarta
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 120. El agua que nace con burbujas · Machachi (Ecuador), 1909 → hoy · MAR-01 Güitig
+# Fuentes: 1) Revista Líderes, «Güitig, una historia de más de 100 años» (Marta Zaldumbide, bisnieta del fundador: se vendía en boticas de Quito, «se la usaba como purgante»; para 1930 había tomado el lugar del champán en la mesa. Juan Amable Jácome, 81 años, trabajador: «las botellas se tapaban con tusas de mazorcas, que salían disparadas por la fuerza del agua»).
+# 2) Primicias, «El agua de Güitig dará el salto a España» (2020, gerente de marca: deshielos de Cotopaxi, Ilinizas y Pasochoa; el gas emerge de una falla geológica en Machachi; 30 a 35 años de viaje; no se le añade gas; gütig = bueno en alemán).
+# Apoyo: El Universo, 16/9/2018 (desde 1909 en boticas y hoteles de Quito); guitigoficial.com/origen (CO2 de origen volcánico); viajandox (el origen del nombre no está del todo documentado).
+# Ojo: los 30-35 años los calcula la marca (no hay estudio independiente): la voz dice «la marca calcula». 2027 − 30/35 = 1992-1997 = «los años noventa». Sin premios ni publicidad. Nadie real habla ni se nombra.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El tapón sale disparado... y nadie le puso *gas*.
+NARRADOR [confidencial]: Machachi, Ecuador. Aquí el agua brota del suelo... ya con *burbujas*.
+NARRADOR [tierno]: Al principio tapan las botellas con tusas, el corazón del maíz... y las tusas salen *volando*.
+NARRADOR [confidencial]: Mil novecientos nueve. En Quito, esta agua se vende en la *farmacia*.
+NARRADOR [burla]: Pero no la compran por sed. La compran... de *purgante*.
+NARRADOR [burla]: Se llama Güitig, por una palabra alemana. Quiere decir... *bondadosa*.
+NARRADOR [asombro]: Y para mil novecientos treinta, el purgante ya está en la mesa... en el lugar del *champán*.
+NARRADOR [misterio]: Pero ¿quién le pone las burbujas? Hay que ir al *volcán*.
+NARRADOR [tension]: Arriba, el hielo del Cotopaxi se derrite... y el agua se mete en la *tierra*.
+NARRADOR [misterio]: Baja entre las rocas, gota a gota... y en lo profundo la espera un *gas*.
+NARRADOR [asombro]: Es el mismo gas que sueltan los *volcanes*. Y la gota se lo lleva puesto.
+NARRADOR [confidencial]: Pero el viaje es lento. La marca calcula treinta años... o *más*.
+NARRADOR [asombro]: O sea, el agua que abres hoy entró a la tierra en los años *noventa*.
+NARRADOR [cierre]: ¿Y tú... dónde estabas cuando esta gota empezó a *bajar*?
+NARRADOR [burla]: Síguenos... y ábrela con *cuidado*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: MAR-01; se descartó Fioravanti (su fecha de 1878 casi solo está en Wikipedia y blogs). Que una mujer descubrió la fuente solo lo dice una nota de la marca: no se usó. Los 30 años los calcula la marca: la voz lo dice así. Sin premios ni publicidad. 2. Voz: Qwen medio en una toma, 70 s; silencios a 0,13 s y acelerada 7,5 % hasta 59,5 (revisada con los tiempos de Whisper, no de oído). Whisper había puesto «de» 0,6 s antes de donde suena: corregido a mano para que el silencio caiga bien. 3. Corregido mirando cuadros: el texto del gancho tapaba el letrero MACHACHI (ahora aparece después), el cielo se acababa en el plano general, el volcán era una aguja, la gota bajaba por dentro del hielo, tres notas salían cortadas o bajo el subtítulo, el calendario tapaba la botella.

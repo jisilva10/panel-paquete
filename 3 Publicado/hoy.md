@@ -4,7 +4,7 @@ Tercer día de la serie «Latinoamérica increíble» y de la prueba de ganchos.
 La armó la tarea 2 el 31/12 a las 4:50 (el laboratorio le dio DIA 2027-01-03 VIDEO 1). Franjas del laboratorio: video 1 mediodía (~12:00), video 2 mañana (~8:30), video 3 noche (~19:00), video 4 noche tarde (~21:45), video 5 tarde (~15:30).
 Candidatas miradas: Güitig, Fioravanti (la fecha de 1878 sale casi solo de Wikipedia y blogs), La Universal, Pingüino, el Andino de Aymesa, la Diablada de Píllaro, el primer canal de TV, Crespi, el avión de SAETA (NO ahora: el 30/12 hubo un accidente aéreo con fallecidos en Cuenca), el fusilado de Halachó.
 
-## #1 · VIDEO 1 · ECUADOR (marcas y tiendas, MAR-01) · franja mediodía (11-13, cerca de las 12:00) · gancho DESENLACE PRIMERO · El agua que ya sale con gas de la tierra
+## #1 · VIDEO 1 · ECUADOR (marcas y tiendas, MAR-01) · franja mediodía (11-13, cerca de las 12:00) · gancho DESENLACE PRIMERO · El agua que ya sale con gas de la tierra · HECHO Y PROGRAMADO (120, 03/01 a las 12:08)
 - Tema: inventos y ciencia. En Machachi el agua brota con burbujas: el gas lo pone la tierra volcánica. Al principio tapaban las botellas con tusas de maíz y salían disparadas; se vendía en boticas, como purgante. Hoy la marca calcula que cada gota tarda 30 a 35 años bajo tierra.
 - Fuentes: 1) Revista Líderes «Güitig, una historia de más de 100 años»  2) Primicias (2020, el gas de una falla geológica y los 30-35 años) y El Universo (16/9/2018, 1909 en boticas). Sin premios ni publicidad.
 
