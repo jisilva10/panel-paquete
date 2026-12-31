@@ -1,0 +1,93 @@
+QUÉ SE HIZO · 123. El padre que compraba oro de hojalata
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 123
+Título: El padre que compraba oro de hojalata
+Nombre en el panel: 123. El padre que compraba oro de hojalata
+Creado: 2026-12-31
+Hora programada: 2027-01-03 21:52 (Ecuador · domingo) · solo Instagram y YouTube
+Duración (s): 59.8
+Tipo: golpe/estafa (nicho Ecuador · leyendas y misterios · LEY-19)
+Tema en una frase: En Cuenca, el padre Carlos Crespi recibía y pagaba láminas brillantes que le llevaban los vecinos; un escritor suizo publicó en 1972 que eran oro de una civilización perdida; eran hojalata y latón hechos ahí mismo, pero entre la lata había unas 5.000 piezas auténticas que compró el Banco Central.
+Por qué debería enganchar: todos compramos algo feo por ayudar; el «oro» se vuelve lata a la vista y al final sí había un tesoro, de barro
+Fuentes: 1) El Mercurio (Cuenca, 31/1/2026; J. Cordero Íñiguez y el informe de Porras de 1968)  2) Novillo y Vera, ArqueoWeb 18 (2017, Universidad de Cuenca). Apoyo: Ancient Origins (2016), Wikipedia, Jason Colavito (cita a Randi, Turolla y Holm)
+
+== TEXTO ==
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El adorno feo que compraste... solo por ayudar.» (8 palabras, sin texto arriba)
+Tipo de gancho: frase identificable (lo fija la prueba de enero)
+Estructura: gancho en el puesto, la llama de lata bizca (0-3,2) · Crespi y la casa llena (3,2-7,5) · la fila: pirámide, elefante, letras (7,5-13,9) · recibe y paga (13,9-16,4) · 1972, el escritor y la foto real (16,4-21,9) · el libro da la vuelta al mundo y llegan curiosos (21,9-26,9) · GIRO 1: hojalata, latón y el flotador (26,9-32) · el taller y el libro de Egipto (32-35,7) · dos versiones: no distinguía / pagaba a propósito (35,7-45,3) · GIRO 2 con silencio: caen las láminas, piezas auténticas (45,3-49,8) · la bóveda, 5.000, y las láminas afuera (49,8-53,9) · GIRO 3 y cierre: el tesoro era de barro (53,9-57,4) · llamado y todo el corte (57,4-59,8)
+Desarrollo (cómo se cuenta): misterio que se revela al final
+Giros (cuántos y cuáles): 3 · el oro es hojalata · quizá pagaba a propósito · había miles de piezas auténticas
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): giro final + «Síguenos»
+Frase de cierre (literal): «Todos miraban lo que brillaba... y el tesoro era de barro.» + «Síguenos... y no botes el adorno feo.»
+Palabras totales: 161
+Emociones usadas en la voz: burla, confidencial, misterio, confidencial, asombro, tension, burla, confidencial, misterio, tierno, asombro, confidencial, cierre, burla
+Ritmo de la voz: medio
+Velocidad de la voz: 1.07 (real 1.087: la toma salió de 68,2 s; silencios a 0,16 s, con pausas a propósito antes y después de «auténticas», y tras «inodoro» y «barro»)
+
+== EDICIÓN ==
+Mundo (lugar de papel): Cuenca en corte de lado a lado: taller del artesano, calle con puesto y fila, la casa de Crespi en dos pisos llena de láminas, la calle de los curiosos y el Banco Central con su bóveda bajo tierra; cúpulas celestes y montañas al fondo; vasijas enterradas en la tierra
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar; en los viajes de más de 500 unidades se aleja y se ve el mundo
+Personajes dibujados (y a quién se parecen): Crespi como en su foto (calvo, barba blanca, sotana negra); los demás sin nombre: comprador, vendedora, tres vecinos, escritor suizo, tres curiosos, perito, artesano, mamá e hijo. Nadie habla
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Crespi con una lámina grande (archivo, vía Ancient Origins; sin licencia libre indicada), por una ventana que se abre (19-22 s)
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso.mp3 al 20 %, se aparta de la voz
+Efectos de sonido (cuántos y en qué palabras): 6 · metal (0,3 s), papel-despliega (publica), whoosh-cine (el mundo), metal (hojalata), carton-cae (auténticas), carton-pone (cinco mil)
+Audio original de los clips: no hay clip
+Silencios: sí, 0,66 s antes de «auténticas»
+Transiciones y cámara (cómo cambia y cada cuánto): viaje de lado, 14 paradas (una por frase), paneo suave, ningún corte
+El primer segundo (qué se ve y qué se mueve): la llama de lata bizca pasa de la vendedora a quien compra mientras la cámara se aleja
+Portada (escena y titular): el objeto clave: las láminas doradas en la fila (11,3 s) · «LO LLAMARON ORO» / «¿Y QUÉ ERA?»
+Texto de la publicación: cifra (ver texto.txt)
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: clip_entra, portada_escena
+Historia: Tema: golpe/estafa · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso · Nicho: ecuador · Categoría de Ecuador: leyendas y misterios
+Texto: Tipo de gancho: frase identificable · Primera palabra: el/la + cosa · Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · ★ Cómo entra lo real: ventana · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · ★ Escena de portada: el objeto clave · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche tarde (21-23)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): algo que se ve debajo de lo visible (088), ironía de buscar oro y perder (071), contador que corre
+Lo nuevo que se probó en este video: 
+- Cómo entra lo real: visor de cámara → ventana · la rival más cercana (0,59 contra 0,64): ver si la ventana que se abre retiene igual.
+- Escena de portada: la cara del protagonista → el objeto clave · la rival más cercana (0,54 contra 0,56).
+- Además (idea nueva, no es palanca): el color cuenta la historia; todas las láminas son doradas hasta «hojalata» y ahí se vuelven grises a la vez.
+Hipótesis (qué espero que pase): pico de retención cuando el oro se vuelve lata (29 s) y cuando caen las láminas (48 s); compartidos en Cuenca
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 123. El padre que compraba oro de hojalata · Carlos Crespi (Cuenca, Ecuador), años 60-80 → hoy · LEY-19
+# Fuentes: 1) El Mercurio (Cuenca, 31/1/2026), con el historiador Juan Cordero Íñiguez y el informe de Pedro Porras (1968): en sus últimos años adquirió láminas de hojalata y latón dorado con dibujos imaginados o sacados de libros de arqueología de Egipto; las tabletas son «burdas falsificaciones», pero lo auténtico, separado, haría un museo «extremadamente interesante».
+# 2) Novillo y Vera (Universidad de Cuenca), «De arqueologías y fantasías: el mito del padre Crespi», ArqueoWeb 18 (2017): la gente le vendía artesanías aprovechando su vejez; el libro de Von Däniken fue best seller y trajo visitantes; el Banco Central compró lo rescatado, hoy en Pumapungo.
+# Apoyo: Ancient Origins (2016, visita a la bóveda: miles de piezas catalogadas; el Banco no compró las láminas por falsas; Coppens: pagaba a familias pobres a las que el orgullo no dejaba pedir). Wikipedia «Carlo Crespi Croci» (más de 5.000 objetos). Jason Colavito (2015), que cita a James Randi y Pino Turolla: el flotador de cobre de un inodoro, latas, elefantes y pirámides; Olaf Holm: no distinguía latón de oro.
+# Ojo: que él lo supiera es solo UNA versión; la voz cuenta las dos. Sin hablar de fe ni de su causa. No es la historia del 012 (Armstrong y los Tayos). Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: El adorno feo que compraste... solo por *ayudar*.
+NARRADOR [confidencial]: En Cuenca, Ecuador, el padre Crespi llenó cuartos enteros de cosas *así*.
+NARRADOR [misterio]: Los vecinos le llevaban láminas brillantes, con pirámides, elefantes y letras que nadie podía *leer*.
+NARRADOR [confidencial]: Él las recibía... y les *pagaba*.
+NARRADOR [asombro]: En mil novecientos setenta y dos, un escritor suizo publica que son *oro*, de una civilización perdida.
+NARRADOR [tension]: El libro da la vuelta al mundo... y a Cuenca llegan curiosos de todas *partes*.
+NARRADOR [burla]: Pero alguien mira de cerca. Es hojalata, latón... y el flotador de un *inodoro*.
+NARRADOR [confidencial]: Las hacían artesanos de ahí mismo, copiando libros de *Egipto*.
+NARRADOR [misterio]: Unos dicen que el padre, ya viejo, no distinguía el latón del *oro*.
+NARRADOR [tierno]: Otros, que pagaba a propósito... a familias que tenían vergüenza de *pedir*.
+NARRADOR [asombro]: Pero entre tanta lata había miles de piezas... *auténticas*.
+NARRADOR [confidencial]: El Banco Central compró unas cinco mil. Las láminas... no las *quiso*.
+NARRADOR [cierre]: Todos miraban lo que brillaba... y el tesoro era de *barro*.
+NARRADOR [burla]: Síguenos... y no botes el adorno *feo*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: la #4 de hoy.md. hoy.md decía que Crespi «sabía» que eran falsas: solo lo sostiene una versión (Coppens, vía Ancient Origins: pagaba a familias que no se animaban a pedir); otros (Holm, los autores de ArqueoWeb) dicen que por su edad no distinguía o se aprovecharon de él. La voz cuenta las dos. El año de la compra del Banco Central cambia (1978, 1980 o 1982): no se dice. No se entra en su fe ni en su causa. 2. Voz: Qwen medio 1.00 en una toma con la tarjeta libre (revisada con Whisper, no de oído). 3. El mundo se dibujó con tiempos simulados (material/simular.py) mientras salía la voz. 4. Whisper ponía algunas palabras dentro del silencio («auténticas» 0,65 s antes): los tiempos se corrigieron con los silencios reales de la voz. 5. Corregido mirando cuadros sueltos: el perito y el flotador se veían antes de tiempo, una nota tapaba una pierna, la cámara se iba antes de terminar «inodoro» y «barro».
