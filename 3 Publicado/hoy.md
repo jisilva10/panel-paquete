@@ -12,7 +12,7 @@ Candidatas miradas: Güitig, Fioravanti (la fecha de 1878 sale casi solo de Wiki
 - Tema: historia absurda. La Diablada de Píllaro (del 1 al 6 de enero: el video sale en plena fiesta). Una versión de su origen: los padres de un barrio (Marcos Espinel) se ponían caretas de diablo de noche para espantar a los que venían a enamorar a sus hijas; el otro barrio (Tunguipamba) hizo lo mismo. Hay otra versión, la de las haciendas: decirlo. Sin lo religioso.
 - Fuentes: 1) Primicias (infografía de la diablada)  2) El Universo (6/1/2013) o El Comercio; apoyo: tesis de Flacso 2022. Por verificar: qué barrio hizo qué.
 
-## #3 · VIDEO 3 · ECUADOR (cosas antiguas, ANT-06) · franja noche (18-20, cerca de las 19:00) · gancho DESENLACE PRIMERO · El canal de televisión que salió de un equipo abandonado
+## #3 · VIDEO 3 · ECUADOR (cosas antiguas, ANT-06) · franja noche (18-20, cerca de las 19:00) · gancho DESENLACE PRIMERO · El canal de televisión que salió de un equipo abandonado · HECHO Y PROGRAMADO (122, 03/01 a las 19:08)
 - Tema: persona increíble. Gifford Hartwell encuentra en una bodega de General Electric (Syracuse, Nueva York) un equipo de TV abandonado, lo repara durante unos 4 años y lo manda a Quito. En paralelo, Linda Zambrano y su esposo José Rosenbaum traen equipos de una feria de Hannover: el Canal 4 de Guayaquil sale al aire el 12/12/1960.
 - Fuentes: 1) Razón y Palabra (artículo sobre la TV en Ecuador, cita a Mora 1982)  2) El Universo (5/12/2010, «Pionera de la televisión ecuatoriana»). Ojo: son dos historias paralelas y las fechas cambian; elegir una como hilo. Sin entrar en lo religioso (Hartwell trabajaba con una radio misionera: decir solo «una radio de Quito»).
 

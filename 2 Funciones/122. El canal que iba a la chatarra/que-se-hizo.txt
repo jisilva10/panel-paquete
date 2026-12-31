@@ -1,0 +1,87 @@
+QUÉ SE HIZO · 122. El canal que iba a la chatarra
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 122
+Título: El canal que iba a la chatarra
+Nombre en el panel: 122. El canal que iba a la chatarra
+Creado: 2026-12-31
+Hora programada: 2027-01-03 19:08 (Ecuador · domingo) · Instagram, TikTok y YouTube
+Duración (s): 29.75
+Tipo: persona increíble (nicho Ecuador · cosas antiguas · ANT-06)
+Tema en una frase: Giff Hartwell, ingeniero de General Electric en Nueva York, compró equipos de TV que iban a la chatarra, armó en su garaje equipo para dos canales y con eso salió en Quito, en 1959, la primera señal del Ecuador.
+Por qué debería enganchar: algo que todos tienen en casa (la tele) empezó con basura, y la gente ya había comprado televisores sin que hubiera canal.
+Fuentes: 1) Reach Beyond, «1959 · HCJB Television, The Window of the Andes»  2) Razón y Palabra n.º 93 (2016), que cita a Alba Luz Mora (1982). Apoyo: HCJB («Window of the Andes»).
+
+== TEXTO ==
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El primer canal de Ecuador... iba a la chatarra.» (9 palabras) + texto arriba «LA PRIMERA SEÑAL DEL ECUADOR»
+Tipo de gancho: desenlace primero (prueba de ganchos de enero)
+Estructura: la sala de Quito, nieve en la tele y de golpe la imagen (0-3) · la cámara rebobina todo el mundo hasta la fábrica: botan equipos, Giff los compra (3,1-8,3) · el garaje, corren las horas, silencio y cae la sábana: dos canales (8,3-13) · el barco (13-14,6) · la oficina sin reglamento (14,6-17,6) · la palanca, 1954 a 1959, la antena (17,6-21) · 250 televisores se encienden (21-24) · foto real en el visor (24,2-26,3) · el abuelo salva su tele (26,7-29,75)
+Desarrollo (cómo se cuenta): misterio que se revela al final (la gente había comprado las teles antes de que hubiera canal, seg. 24,5)
+Giros (cuántos y cuáles): 4 · compra la chatarra · no arma un canal sino dos · no existe ni reglamento · ya había 250 televisores sin canal
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): giro final + pide seguir
+Frase de cierre (literal): «Y ya la esperaban unos doscientos cincuenta televisores... comprados antes de que hubiera canal.» + «Síguenos... y no botes la tele vieja.»
+Palabras totales: 75
+Emociones usadas en la voz: asombro, confidencial, misterio, tension, asombro, cierre, burla
+Ritmo de la voz: medio; silencios recortados a 0,13 s, con 0,56 s antes de «hay dos»
+Velocidad de la voz: 1.07 (la real es 1.10: se generó a 1.00 y se aceleró para entrar en 30 s)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un solo corte de norte a sur: fábrica de Nueva York con techo de sierra → garaje con desván → mar con peces → Quito, más alto: oficina, estación con antena, cerro con 25 casas, cámara gigante, sala y vereda. Bajo tierra, tuercas y cables al norte, vasijas en Quito. Atrás, el Pichincha.
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase; cuando el viaje es largo se aleja y muestra todo el mundo
+Personajes dibujados (y a quién se parecen): Giff Hartwell (pelo corto castaño, lentes, traje oscuro y corbata, como en la foto de Reach Beyond), un obrero, un funcionario, una niña, su papá y su abuela, un señor con su tele vieja.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · una familia de Quito mirando HCJB-TV (Reach Beyond), en el visor de una cámara gigante (24,2-26,3)
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio) · whoosh grave (viaje a la fábrica) · cartón («bota») · pop («dos») · whoosh («señal») · pop («doscientos»)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,5 s sin nada antes de «hay dos» (11,05-11,6)
+Transiciones y cámara (cómo cambia y cada cuánto): 7 paradas (unos 4,2 s), sin cortes, paneo suave, viaje de lado
+El primer segundo (qué se ve y qué se mueve): la niña salta frente a la tele con nieve y la cámara se abre; en 0,8 s entra la imagen
+Portada (escena y titular): Giff junto al contenedor con el sello COMPRADO (la cara del protagonista) · «COMPRÓ CHATARRA» / «¿Y SALIÓ UN CANAL?»
+Texto de la publicación: cifra · «Unas 2.000 horas en un garaje y 1.800 dólares: así nació el primer canal de TV de Ecuador»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: duracion
+Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso · Nicho: ecuador · Categoría de Ecuador: cosas antiguas
+Texto: Tipo de gancho: desenlace primero · Primera palabra: el/la + cosa · Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: visor de cámara · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: ★ Duración: 20-30 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): el mundo en corte y las 6 marcas de sonido (088), la contradicción que se entiende en una frase (009 y 088), el final con vuelta (071)
+Lo nuevo que se probó en este video: duracion · de 50-60 s a 20-30 s · ver si la historia corta retiene más. Idea nueva: la cámara rebobina el mundo entero después del gancho y al final se encienden 250 televisores, dibujados uno por uno.
+Hipótesis (qué espero que pase): más % visto y más repeticiones que los de 60 s; quizá menos seguidores por ser tan corto. Ojo al leerla: la voz va 10 % más rápida que la base.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 122. El canal que iba a la chatarra · Syracuse (Nueva York) → Quito, 1954-1959 · ANT-06 Los primeros televisores del país
+# Fuentes: 1) Reach Beyond (la organización de la radio HCJB), «1959 · HCJB Television, The Window of the Andes»: Giff Hartwell, técnico de radio y TV, compra equipos que General Electric iba a botar como chatarra; usa el taller de la fábrica en la hora de almuerzo; unas 2.000 horas de trabajo y 1.800 dólares; en su garaje junta equipo para DOS estaciones; señales de prueba mientras esperaba la licencia; unos 250 televisores en el país antes de la primera emisión.
+# 2) Revista Razón y Palabra n.º 93 (2016), «La llegada de la televisión al Ecuador» (cita a Alba Luz Mora, 1982): Hartwell trabajaba en la General Electric de Syracuse; el arreglo dura cuatro años (1954-1958); los equipos llegan a Quito en enero de 1959; la licencia se niega porque no existía reglamento.
+# Apoyo: HCJB («Window of the Andes»): primera emisión el 10 de agosto de 1959, más de 250 televisores vendidos antes. UASB (libro sobre la TV abierta): Mora y Macías Pinargote; este último reclama el título para los Rosenbaum de Guayaquil (Canal 4, 12/12/1960, el primero comercial).
+# Ojo: el día exacto cambia (31 de julio, según Mora; 10 de agosto, según HCJB): la voz dice solo el año. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El primer canal de Ecuador... iba a la *chatarra*.
+NARRADOR [confidencial]: Una fábrica de Nueva York bota equipos de televisión. Giff, su ingeniero, los *compra*.
+NARRADOR [misterio]: Dos mil horas después, en su garaje... hay *dos* canales.
+NARRADOR [tension]: Viajan a Quito. Pero Ecuador no tiene ni *reglamento* de televisión.
+NARRADOR [asombro]: Igual, en mil novecientos cincuenta y nueve, sale la *señal*.
+NARRADOR [cierre]: Y ya la esperaban unos doscientos cincuenta televisores... comprados *antes* de que hubiera canal.
+NARRADOR [burla]: Síguenos... y no botes la tele vieja.
+
+== CÓMO SE ARMÓ ==
+1. hoy.md traía «equipo abandonado, 4 años»: Reach Beyond da mejores datos (chatarra de GE, 2.000 horas, 1.800 dólares, equipo para dos canales) y se usaron esos. El día exacto de la primera señal cambia (31 de julio o 10 de agosto): la voz dice solo 1959. Los Rosenbaum (Canal 4 de Guayaquil, 1960) reclaman ser los pioneros; no se nombran.
+2. La voz salió de 35,8 s. Para la prueba de 20-30 s: silencios a 0,13 s y voz acelerada un 10 %, con los tiempos y la boca movidos a la vez.
+3. Whisper marcó mal «Giff», «hay», «nueve», «sale» y «comprados»: corregidos a mano con otra pasada sobre la voz final.
+4. Fallas corregidas en los cuadros: los lentes salían negros (el dibujo sin relleno se pinta negro), el sello COMPRADO caía cuando la cámara ya se iba, el calendario se cortaba y la foto se veía antes de tiempo.
+5. El barco es una ilustración: las fuentes dicen que los equipos se enviaron, no cómo.
