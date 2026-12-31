@@ -1,0 +1,19 @@
+# 121. El suegro que se vistió de diablo · Píllaro (Tungurahua, Ecuador), leyenda → hoy · FIE-04 La Diablada de Píllaro
+# Fuentes: 1) EFE en Vistazo, «Cientos de "diablos" bailaron seis días en Píllaro»: la leyenda cuenta que los padres de Marcos Espinel se ponían de noche caretas de diablo para ahuyentar a los jóvenes que querían enamorar a sus hijas; los de Tunguipamba hacían lo mismo; la riña terminó en un enfrentamiento en la plaza central.
+# 2) El Universo, «Comparsas, colectivos y parejas se alistan para la Diablada Pillareña» (dic. 2026): del 1 al 6 de enero; Ítalo Espín: los protagonistas no son los diablos sino las parejas de línea, y los diablos las protegen para que tengan espacio.
+# Apoyo: El Telégrafo (serenatas; sábanas blancas y caretas con cachos de venado); El Comercio (Néstor Bonilla: los diablos cuidan a las parejas de línea); Primicias/EFE (4/1/2026: un cabecilla calcula unos 10.000 diablos; otras versiones del origen: los trabajadores de las haciendas).
+# Ojo: es LEYENDA y hay varias (padres según EFE; hermanos y novios según El Telégrafo): la voz dice «cuentan» y nombra la otra versión. Los 10.000 son cálculo de un cabecilla, no conteo oficial. No se entra en lo religioso. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: El suegro te mira feo... y ni has *saludado*.
+NARRADOR [confidencial]: En Píllaro, Ecuador, cuentan que un muchacho cruzaba de barrio, de noche, a dar *serenata*.
+NARRADOR [misterio]: Pero en el camino algo suena... y asoman unos *cuernos*.
+NARRADOR [alarma]: Es un *diablo*. Y el muchacho corre.
+NARRADOR [misterio]: Entonces el diablo se quita la careta. Es... el *papá* de ella.
+NARRADOR [burla]: Cachos de venado, una sábana... y adiós, *yerno*.
+NARRADOR [confidencial]: Solo que en el otro barrio también había hijas... y papás con la misma *idea*.
+NARRADOR [tension]: Diablos de un lado, diablos del otro... hasta que chocaron en la *plaza*.
+NARRADOR [confidencial]: Otra versión dice que eran peones, burlándose del dueño de la *hacienda*.
+NARRADOR [asombro]: Hoy bailan los primeros seis días de enero. En dos mil veintiséis calcularon diez mil *diablos*.
+NARRADOR [misterio]: Pero no son los protagonistas. En el centro van... las *parejas*.
+NARRADOR [cierre]: El diablo que espantaba novios... ahora les cuida el *baile*.
+NARRADOR [burla]: Dale like... si tu suegro ya te *saluda*.

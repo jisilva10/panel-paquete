@@ -1,0 +1,92 @@
+QUÉ SE HIZO · 121. El suegro que se vistió de diablo
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 121
+Título: El suegro que se vistió de diablo
+Nombre en el panel: 121. El suegro que se vistió de diablo
+Creado: 2026-12-31
+Hora programada: 2027-01-03 08:22 (Ecuador · domingo) · Instagram, TikTok y YouTube
+Duración (s): 57.7
+Tipo: historia absurda (nicho Ecuador · fiestas y costumbres · FIE-04)
+Tema en una frase: la Diablada de Píllaro: la leyenda cuenta que los papás de dos barrios se vestían de diablo para espantar a los novios de sus hijas; hoy bailan miles de diablos y su trabajo es cuidar a las parejas que bailan.
+Por qué debería enganchar: todos conocen al suegro que mira feo, y el diablo que da miedo resulta ser él; sale en plena fiesta (1 al 6 de enero).
+Fuentes: 1) EFE en Vistazo (los padres de Marcos Espinel y los de Tunguipamba, y el enfrentamiento en la plaza)  2) El Universo, dic. 2026 (Ítalo Espín: los protagonistas son las parejas de línea y los diablos las protegen). Apoyo: El Telégrafo, El Comercio, Primicias/EFE (4/1/2026).
+
+== TEXTO ==
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El suegro te mira feo... y ni has saludado.» (9 palabras, sin texto arriba)
+Tipo de gancho: frase identificable (prueba de ganchos de enero)
+Estructura: el suegro en su puerta y el muchacho con guitarra (0-3,3) · Píllaro, cruza de barrio, se ve todo el valle de noche (3,4-9) · algo suena, asoman los cuernos detrás del penco (9,2-12,4) · es un diablo, suelta la guitarra y corre (12,5-15,2) · se quita la careta, silencio, «el papá» (15,3-20,8) · cachos, sábana y adiós yerno (20,9-25,2) · el otro barrio, la hija y otro papá (25,3-30,6) · bajan los dos bandos y chocan en la plaza (30,8-35,6) · la otra versión, los peones y el hacendado (35,7-39,5) · se hace de día, 1 al 6 de enero, visor con la careta real y 10.000 (39,6-45,6) · las parejas al centro (45,7-50,5) · el diablo les cuida el baile (50,7-54) · like, el suegro levanta la careta y saluda (54,2-57,7)
+Desarrollo (cómo se cuenta): misterio que se revela al final (quién es el diablo, seg. 19,9; y qué hace hoy, seg. 53)
+Giros (cuántos y cuáles): 4 · el diablo es el papá · en el otro barrio hacen lo mismo · los diablos no son los protagonistas · ahora cuidan a las parejas
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): giro final + pide like
+Frase de cierre (literal): «El diablo que espantaba novios... ahora les cuida el baile.» + «Dale like... si tu suegro ya te saluda.»
+Palabras totales: 146
+Emociones usadas en la voz: burla, confidencial, misterio, alarma, misterio, burla, confidencial, tension, confidencial, asombro, misterio, cierre, burla
+Ritmo de la voz: medio; silencios recortados a 0,20 s, con 0,62 s antes de «el papá»
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): un valle en V, en corte: a la izquierda la loma de Tunguipamba, a la derecha la de Marcos Espinel, abajo la plaza con sus casas; más a la derecha, la hacienda. Volcán nevado y cerros atrás, banderines de poste a poste. Bajo tierra: capas, papas, vasijas y un cuy dormido. Es de noche en la leyenda y se hace de día en «Hoy».
+Lugares y cómo se entra a cada uno: la cámara viaja sin cortar, una parada por frase
+Personajes dibujados (y a quién se parecen): el suegro, el muchacho, 2 hijas en su ventana, otro papá, 10 papás-diablo (careta con cachos de venado y sábana), 3 peones y el hacendado, 25 diablos de hoy (cuernos de toro y melena), una pareja de línea. Nadie real.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · careta de diablo de la fiesta, Gabalt74 (Wikimedia, CC BY-SA 4.0), en el visor de una cámara (42,5-45,5 s)
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio) · whoosh grave («cuernos») · golpe seco («diablo») · papel («papá») · cartón («chocaron») · pop («like»)
+Audio original de los clips: no hay clip
+Silencios: sí: 0,6 s de silencio total antes de «el papá» (19,1-19,7)
+Transiciones y cámara (cómo cambia y cada cuánto): 13 paradas (unos 4,4 s), sin cortes, paneo suave, viaje de lado
+El primer segundo (qué se ve y qué se mueve): la cara del suegro de cerca; el muchacho entra con su guitarra y la cámara se abre
+Portada (escena y titular): el papá con la careta en la mano (la cara del protagonista) · «SE VISTIÓ DE DIABLO» / «¿POR SU HIJA?»
+Texto de la publicación: cifra · «En 2026 calcularon 10.000 diablos en Píllaro, Ecuador. La leyenda culpa a unos papás celosos»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: llamado
+Historia: Tema: historia absurda · Época: antes de 1900 · Dónde pasó: latinoamérica · Tono: chistoso · Nicho: ecuador · Categoría de Ecuador: fiestas y costumbres
+Texto: Tipo de gancho: frase identificable · Primera palabra: el/la + cosa · Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · ★ Llamado al público: pide like
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: paneo suave · Fotos + clips reales: 0-1 · Cómo entra lo real: visor de cámara · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mañana (7-10)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): el dibujo en corte y el contador que corre (088), el mismo lugar en dos épocas (071), el objeto del misterio a la vista antes de explicarlo (009)
+Lo nuevo que se probó en este video:
+- llamado · de «pide seguir» a «pide like» · lo pidió el laboratorio (3 veces antes, 0,31, en videos sin formato corte); va unido al chiste del suegro y con un corazón de papel
+- idea nueva · mundo en V con un bando en cada loma que baja a chocar al centro, y la noche que se vuelve día en «Hoy»
+- gancho · «frase identificable», lo fija la prueba de enero
+Hipótesis (qué espero que pase): el suegro hace que se queden los 3 primeros segundos y que se lo manden a la pareja; más likes por vista que los que piden seguir
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 121. El suegro que se vistió de diablo · Píllaro (Tungurahua, Ecuador), leyenda → hoy · FIE-04 La Diablada de Píllaro
+# Fuentes: 1) EFE en Vistazo, «Cientos de "diablos" bailaron seis días en Píllaro»: la leyenda cuenta que los padres de Marcos Espinel se ponían de noche caretas de diablo para ahuyentar a los jóvenes que querían enamorar a sus hijas; los de Tunguipamba hacían lo mismo; la riña terminó en un enfrentamiento en la plaza central.
+# 2) El Universo, «Comparsas, colectivos y parejas se alistan para la Diablada Pillareña» (dic. 2026): del 1 al 6 de enero; Ítalo Espín: los protagonistas no son los diablos sino las parejas de línea, y los diablos las protegen para que tengan espacio.
+# Apoyo: El Telégrafo (serenatas; sábanas blancas y caretas con cachos de venado); El Comercio (Néstor Bonilla: los diablos cuidan a las parejas de línea); Primicias/EFE (4/1/2026: un cabecilla calcula unos 10.000 diablos; otras versiones del origen: los trabajadores de las haciendas).
+# Ojo: es LEYENDA y hay varias (padres según EFE; hermanos y novios según El Telégrafo): la voz dice «cuentan» y nombra la otra versión. Los 10.000 son cálculo de un cabecilla, no conteo oficial. No se entra en lo religioso. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: El suegro te mira feo... y ni has *saludado*.
+NARRADOR [confidencial]: En Píllaro, Ecuador, cuentan que un muchacho cruzaba de barrio, de noche, a dar *serenata*.
+NARRADOR [misterio]: Pero en el camino algo suena... y asoman unos *cuernos*.
+NARRADOR [alarma]: Es un *diablo*. Y el muchacho corre.
+NARRADOR [misterio]: Entonces el diablo se quita la careta. Es... el *papá* de ella.
+NARRADOR [burla]: Cachos de venado, una sábana... y adiós, *yerno*.
+NARRADOR [confidencial]: Solo que en el otro barrio también había hijas... y papás con la misma *idea*.
+NARRADOR [tension]: Diablos de un lado, diablos del otro... hasta que chocaron en la *plaza*.
+NARRADOR [confidencial]: Otra versión dice que eran peones, burlándose del dueño de la *hacienda*.
+NARRADOR [asombro]: Hoy bailan los primeros seis días de enero. En dos mil veintiséis calcularon diez mil *diablos*.
+NARRADOR [misterio]: Pero no son los protagonistas. En el centro van... las *parejas*.
+NARRADOR [cierre]: El diablo que espantaba novios... ahora les cuida el *baile*.
+NARRADOR [burla]: Dale like... si tu suegro ya te *saluda*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: la #2 de hoy.md. Verificado: los padres con caretas están en EFE; El Telégrafo cuenta que eran hermanos y novios, por eso «cuentan» y se nombra la otra versión (los peones de las haciendas). Los 10.000 son el cálculo de un cabecilla en enero de 2026, no un conteo oficial. 2. Voz: Qwen medio 1.00 en una toma, 62,7 s; silencios a 0,20 s hasta 57,7 (revisada con Whisper, no de oído). 3. El mundo se dibujó mientras salía la voz. 4. Corregido mirando cuadros sueltos: el diablo se veía debajo del penco antes de asomar (ahora lo recorta el suelo), los papás del otro barrio salían antes de tiempo, las notas caían lejos o cortadas, la careta levantada tapaba los ojos del suegro, el letrero de 10.000 salía cortado en los planos de cerca (ahora se guarda). 5. Al principio salía en blanco por una función que faltaba (nube): se revisa el dibujo con node antes de sacar cuadros. 6. 2 renders (--crf 23): el primero tenía los postes de los banderines encima de los letreros de los barrios y un peón cortado por el borde.
