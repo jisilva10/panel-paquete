@@ -4,7 +4,7 @@ Cuarto día de la serie «Latinoamérica increíble» y de la prueba de ganchos.
 La armó la tarea 2 el 01/01 a las 4:50 (el laboratorio le dio DIA 2027-01-04 VIDEO 1). Franjas del laboratorio: video 1 mañana (~8:30), video 2 mediodía (~12:00), video 3 noche (~19:00), video 4 noche tarde (~21:45), video 5 tarde (~15:30).
 Candidatas miradas: la fuga de Punta Carretas, la guerra de la langosta, Matilde Hidalgo, Pancho Segura, la cascada San Rafael, Zaruma, la hora ecuatoriana (2003), la hora de Sixto, la refinería de Esmeraldas, El Niño y el maíz.
 
-## #1 · VIDEO 1 · ABIERTO · SERIE «Latinoamérica increíble» #4 · franja mañana (7-10, cerca de las 8:30) · La cárcel que decía que todo estaba tranquilo
+## #1 · VIDEO 1 · ABIERTO · SERIE «Latinoamérica increíble» #4 · franja mañana (7-10, cerca de las 8:30) · La cárcel que decía que todo estaba tranquilo · HECHO Y PROGRAMADO (125 «La cárcel que perdió 111 presos», 04/01 a las 08:36)
 - Tema: latinoamérica. Montevideo, 6/9/1971: 111 presos (106 tupamaros y 5 comunes) se van por un túnel de 40 m que cruza la calle; por el camino se topan con el túnel de otra fuga, la de los anarquistas de 1931. El vecino llama a la policía y no le creen: en la cárcel dicen que todo está tranquilo. Uno de los fugados, José Mujica, termina de presidente. La cárcel es hoy un centro comercial.
 - Fuentes: 1) BBC Mundo, relato de Mujica (en El Observador, 13/5/2025)  2) Infobae/EFE (6/9/2021) y El País de Montevideo (14/4/1972). Apoyo: Antonio Bandera Lima, «El abuso» (participante), Wikipedia. Hechos, sin opinión.
 

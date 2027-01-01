@@ -1,0 +1,22 @@
+# 125. La cárcel que perdió 111 presos · Montevideo (Uruguay), 1971 → hoy · Serie «Latinoamérica increíble» #4
+# Fuentes: 1) BBC Mundo, José Mujica cuenta su vida (reproducida en El Observador, 13/5/2025): raspan la mezcla con los alambres de las camas, abren paso de celda en celda, revoque de cemento blanco con harina ensuciado con café y yerba, el túnel empieza en la celda de un preso común de abajo, «sacábamos la tierra en bolsitas y la íbamos poniendo debajo de las camas», cruzan la calle y salen en la casa de enfrente; lo vuelven a detener.
+# 2) Infobae / EFE, 6/9/2021: 106 guerrilleros y 5 presos comunes, túnel de unos 40 m, el cruce con el túnel de los anarquistas, robos de bancos y secuestros, Mujica presidente de 2010 a 2015, la cárcel es hoy un centro comercial.
+# Apoyo: El País (Montevideo), 14/4/1972: fuga del 18/3/1931 (carbonería «El Buen Trato») y la del 6/9/1971, 106 + 5, casi 40 m · Antonio Bandera Lima, «El abuso» (participante): el cruce de los túneles y el cartel «dos generaciones, dos ideologías y un mismo destino: la libertad»; cita la prensa del 8/9/1971: el dueño de la casa llama a las 4:10, no le creen: «Dicen en la cárcel que todo está tranquilo» · Rebelión (misma llamada) · Wikipedia «Penal de Punta Carretas» (1915-1986, centro comercial desde 1994, sin un solo tiro).
+# Foto: la cárcel de Punta Carretas en 1918 (Centro de Fotografía de Montevideo, Wikimedia Commons, dominio público).
+# Ojo: Infobae dice que el túnel viejo les dio aire; el participante dice que el aire vino de un caño: no se dice. El cartel lo cuenta un participante: «cuentan». Las cifras: 111 = 106 tupamaros + 5 comunes. Hechos, sin opinión: se dice que asaltaban bancos y secuestraban. Nadie real habla.
+# 1931 → 1971 = 40 años.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: La cárcel dice que todo está tranquilo... y le faltan ciento once *presos*.
+NARRADOR [confidencial]: Montevideo, mil novecientos setenta y uno. Casi todos son tupamaros, una guerrilla que asalta bancos y *secuestra*.
+NARRADOR [misterio]: Con alambres de las camas raspan la pared... y abren paso de celda en *celda*.
+NARRADOR [burla]: Tapan los huecos con cemento, harina... y *café*.
+NARRADOR [tension]: Abajo, en otra celda, empieza el *túnel*.
+NARRADOR [burla]: ¿Y la tierra? En bolsitas... debajo de las *camas*.
+NARRADOR [misterio]: Cavando, chocan con... otro *túnel*.
+NARRADOR [asombro]: Era de unos anarquistas que escaparon de ahí... cuarenta años *antes*.
+NARRADOR [conmovido]: Cuentan que dejaron un cartel... dos generaciones, un mismo destino, la *libertad*.
+NARRADOR [tension]: Cruzan la calle por debajo... y salen, uno por uno, en la casa de *enfrente*.
+NARRADOR [alarma]: El dueño llama a la policía... y no le *creen*.
+NARRADOR [misterio]: A muchos los atrapan. Pero uno de ellos, José Mujica... termina de *presidente*.
+NARRADOR [cierre]: ¿Y la cárcel? Hoy es un centro *comercial*.
+NARRADOR [burla]: ¿Tú comprarías zapatos... donde hubo una *celda*?
