@@ -11,7 +11,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] NOT-01 · **El Niño 2026: qué está pasando** · lluvias e inundaciones en la Costa; explicar por qué un mar más caliente inunda una ciudad. Las cifras cambian cada día: usar el último informe de Gestión de Riesgos, con su fecha · Inamhi, SNGR, Primicias, Ecuavisa
 - [x] NOT-02 · **El Niño y la marea alta en Guayaquil** · por qué la ciudad se inunda aunque deje de llover · Inamhi, Inocar, El Universo → 2026-12-29 video 1
 - [x] NOT-03 · **Lo que El Niño le hace al cacao, el banano y el camarón** · del campo al precio en la tienda · Primicias, Expreso, gremios → 2027-01-02 video 3
-- [ ] NOT-04 · **La refinería de Esmeraldas bajo el agua** · ¿qué pasó y qué se detuvo? · Petroecuador, Primicias
+- [x] NOT-04 · **La refinería de Esmeraldas bajo el agua** · ¿qué pasó y qué se detuvo? · Petroecuador, Primicias → 2027-01-04 video 5
 - [ ] NOT-05 · **La vía Alóag-Santo Domingo** · por qué la carretera que une Sierra y Costa se cierra tanto · MTOP, El Comercio
 - [ ] NOT-06 · **1982-83, 1997-98 y ahora** · los otros El Niño que cambiaron al país, comparados con el actual · CAF, Cepal, Inamhi
 - [ ] NOT-07 · **La reforma al seguro social** · qué cambia, contado solo con el texto aprobado y sin opinión · Asamblea, Primicias
@@ -127,7 +127,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 
 ## PER · personas
 - [ ] PER-01 · **Jefferson Pérez** · el marchista que ganó el primer oro olímpico del país · Comité Olímpico, El Mercurio
-- [ ] PER-02 · **Matilde Hidalgo** · la mujer que preguntó dónde decía que no podía votar, 1924 · CNE, El Comercio
+- [x] PER-02 · **Matilde Hidalgo** · la mujer que preguntó dónde decía que no podía votar, 1924 · CNE, El Comercio → 2027-01-04 video 2
 - [ ] PER-03 · **Julio Jaramillo** · el Ruiseñor de América; su entierro paró Guayaquil · El Universo, Casa de la Cultura
 - [ ] PER-04 · **Alberto Spencer** · el máximo goleador de la Libertadores · Conmebol, El Universo
 - [ ] PER-05 · **Manuela Sáenz** · la noche en que salvó a Bolívar · Wikipedia, El Comercio
@@ -153,7 +153,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] LUG-04 · **Ingapirca** · incas sobre cañaris · INPC, Universidad de Cuenca
 - [ ] LUG-05 · **El Quilotoa** · el lago dentro de un volcán y su erupción gigante · Instituto Geofísico, Wikipedia
 - [ ] LUG-06 · **Baños, el pueblo evacuado que volvió a la fuerza** · 1999-2000, el Tungurahua · Instituto Geofísico, El Comercio
-- [ ] LUG-07 · **Zaruma, la ciudad que se hunde** · túneles de minas debajo de las casas · Primicias, El Universo
+- [x] LUG-07 · **Zaruma, la ciudad que se hunde** · túneles de minas debajo de las casas · Primicias, El Universo → 2027-01-04 video 3
 - [ ] LUG-08 · **La isla Puná** · donde se cruzaron Pizarro y los punáes · cronistas, El Universo
 - [ ] LUG-09 · **El Panecillo y su virgen de aluminio** · contar la obra de ingeniería, no la fe · El Comercio, Quito Informa
 - [ ] LUG-10 · **El Malecón y el cerro Santa Ana** · escalón por escalón · El Universo, Municipio de Guayaquil
@@ -176,7 +176,7 @@ Los signos «¿…?» marcan lo que hay que averiguar. Cuando una categoría baj
 - [ ] JER-06 · **El sombrero de Panamá es de Ecuador** · por qué lleva el nombre de otro país · Unesco, BBC Mundo
 - [ ] JER-07 · **Ecuador casi se llama Quito** · 1830 y una línea imaginaria · Academia Nacional de Historia, Wikipedia
 - [ ] JER-08 · **La hora ecuatoriana** · la campaña de 2003 para que el país llegara a tiempo · BBC, The New Yorker
-- [ ] JER-09 · **La hora de Sixto** · el país adelantó el reloj por los apagones de los 90 · El Universo, El Comercio
+- [x] JER-09 · **La hora de Sixto** · el país adelantó el reloj por los apagones de los 90 · El Universo, El Comercio → 2027-01-04 video 4
 - [ ] JER-10 · **«Caleta», «camello», «biela»** · el diccionario de la calle · Academia Ecuatoriana de la Lengua, El Universo
 - [x] JER-11 · **La radio que anunció marcianos en Quito** · 1949, La guerra de los mundos y una tragedia real · Wikipedia, El Comercio → 2027-01-01 video 4
 - [ ] JER-12 · **Monos y longos: los apodos entre regiones** · contarlo con cuidado: algunos son insulto · Academia Ecuatoriana de la Lengua, Flacso

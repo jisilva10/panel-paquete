@@ -1,3 +1,34 @@
+# Hoy · 04/01/2027
+
+Cuarto día de la serie «Latinoamérica increíble» y de la prueba de ganchos. 4 de Ecuador (personas · lugares · jerga y curiosidades · noticias actuales) y 1 abierto (serie #4). Cinco temas distintos (latinoamérica · persona increíble · crimen · política · noticia/tendencia).
+La armó la tarea 2 el 01/01 a las 4:50 (el laboratorio le dio DIA 2027-01-04 VIDEO 1). Franjas del laboratorio: video 1 mañana (~8:30), video 2 mediodía (~12:00), video 3 noche (~19:00), video 4 noche tarde (~21:45), video 5 tarde (~15:30).
+Candidatas miradas: la fuga de Punta Carretas, la guerra de la langosta, Matilde Hidalgo, Pancho Segura, la cascada San Rafael, Zaruma, la hora ecuatoriana (2003), la hora de Sixto, la refinería de Esmeraldas, El Niño y el maíz.
+
+## #1 · VIDEO 1 · ABIERTO · SERIE «Latinoamérica increíble» #4 · franja mañana (7-10, cerca de las 8:30) · La cárcel que decía que todo estaba tranquilo
+- Tema: latinoamérica. Montevideo, 6/9/1971: 111 presos (106 tupamaros y 5 comunes) se van por un túnel de 40 m que cruza la calle; por el camino se topan con el túnel de otra fuga, la de los anarquistas de 1931. El vecino llama a la policía y no le creen: en la cárcel dicen que todo está tranquilo. Uno de los fugados, José Mujica, termina de presidente. La cárcel es hoy un centro comercial.
+- Fuentes: 1) BBC Mundo, relato de Mujica (en El Observador, 13/5/2025)  2) Infobae/EFE (6/9/2021) y El País de Montevideo (14/4/1972). Apoyo: Antonio Bandera Lima, «El abuso» (participante), Wikipedia. Hechos, sin opinión.
+
+## #2 · VIDEO 2 · ECUADOR (personas, PER-02) · franja mediodía (11-13, cerca de las 12:00) · gancho FRASE IDENTIFICABLE · Matilde Hidalgo, la mujer que preguntó dónde decía que no podía votar
+- Tema: persona increíble. Machala, 1924: va a inscribirse para votar y le dicen que no; la consulta llega al Consejo de Estado, que le da la razón.
+- Fuentes: 1) El Universo «5 mayo 1924» (15/6/2016)  2) Primicias (centenario, 2024) y revista Anales de la UCE. Por verificar: las fechas no coinciden (2 de mayo la inscripción, 10 de mayo o 9 de junio el voto o la respuesta): no decir el día si no cuadra; «primera de Latinoamérica» solo con fuente.
+
+## #3 · VIDEO 3 · ECUADOR (lugares, LUG-07) · franja noche (18-20, cerca de las 19:00) · gancho DESENLACE PRIMERO · Zaruma, la ciudad que se hunde en su propio oro
+- Tema: crimen. 15/12/2021: un hueco se traga casas del centro; debajo, galerías de minería ilegal. Corte vertical perfecto.
+- Fuentes: 1) El Comercio / Vistazo (Gestión de Riesgos, 15/12/2021)  2) CNN en Español (15/12/2021) y Bloomberg Línea (23/7/2022). Ojo: el número de casas y el tamaño del hueco cambian según el día; no señalar a nadie con nombre.
+
+## #4 · VIDEO 4 · ECUADOR (jerga y curiosidades, JER-09) · franja noche tarde (21-23, cerca de las 21:45) · gancho FRASE IDENTIFICABLE · solo IG y YT · La hora de Sixto: el país que adelantó el reloj
+- Tema: política. Del 28/11/1992 al 5/2/1993, por la sequía y los apagones, el gobierno de Sixto Durán Ballén adelanta el reloj una hora; clases a oscuras. Sin bando.
+- Fuentes: 1) El Comercio «La hora de Sixto fue en 1993»  2) Primicias («Hora sixtina») y Extra.
+
+## #5 · VIDEO 5 · ECUADOR (noticias actuales, NOT-04) · franja tarde (14-17, cerca de las 15:30) · gancho DESENLACE PRIMERO · solo IG y YT · La refinería bajo el agua y las filas por gasolina
+- Tema: noticia/tendencia. Navidad de 2026: la lluvia inunda la refinería de Esmeraldas y se detiene; días después hay filas por gasolina Extra en Quito e Ibarra. Contar cómo llega la gasolina de la costa a la montaña (no caduca).
+- Fuentes: 1) Primicias (paralización y abastecimiento)  2) Teleamazonas (28/12/2026), Extra, Expreso. **Volver a comprobar todo el día que se haga** (¿ya reanudó?). Petroecuador dice abastecimiento normal y los medios muestran filas: decir las dos cosas, sin culpar.
+
+## Reservas
+- Ecuador (lugares, LUG-12) · inventos y ciencia · La cascada San Rafael que se apagó el 2/2/2020 · Mongabay + El Comercio. Solo si no va el #3.
+- Abierto (serie) · hay que buscar una historia de otro país (Paraguay aún no sale en la serie).
+
+---
 # Hoy · 03/01/2027
 
 Tercer día de la serie «Latinoamérica increíble» y de la prueba de ganchos. 4 de Ecuador (marcas · fiestas · cosas antiguas · leyendas y misterios) y 1 abierto (serie #3). Cinco temas distintos (inventos y ciencia · historia absurda · persona increíble · golpe/estafa · latinoamérica).
