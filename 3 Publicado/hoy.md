@@ -20,7 +20,7 @@ Candidatas miradas: Güitig, Fioravanti (la fecha de 1878 sale casi solo de Wiki
 - Tema: golpe/estafa. En Cuenca, Carlos Crespi juntó miles de piezas que le llevaban los vecinos; entre las buenas había falsas, y él lo sabía. Las láminas de metal se volvieron leyenda; el Banco Central compró la colección, pero no las láminas, porque las consideró falsas.
 - Fuentes: 1) Wikipedia «Carlo Crespi Croci»  2) Jason Colavito (la pieza que era el flotador de un tanque de baño) + El Comercio (Óscar Vela) y El Mercurio. Por verificar: por qué las compraba y el año (1979-1982). No repetir el 012 (Armstrong y los Tayos). Sin hablar de fe ni de su causa de beatificación. Si no se sostiene: LEY-14 (los gigantes de Santa Elena) y otro tema.
 
-## #5 · VIDEO 5 · ABIERTO · SERIE «Latinoamérica increíble» #3 · franja tarde (14-17, cerca de las 15:30) · El fusilado que vivió para contarlo
+## #5 · VIDEO 5 · ABIERTO · SERIE «Latinoamérica increíble» #3 · franja tarde (14-17, cerca de las 15:30) · El fusilado que vivió para contarlo · HECHO Y PROGRAMADO (124 «El muerto que apareció en Broadway», 03/01 a las 15:27)
 - Tema: latinoamérica. México, 18/3/1915: Wenceslao Moguel recibe la descarga del pelotón y el tiro de gracia en Halachó, Yucatán, y sobrevive. En 1937 cuenta su historia en la radio de Ripley. Murió en 1976.
 - Fuentes: 1) Wikipedia «Wenceslao Moguel»  2) México Desconocido / La República (12/1/2023) / ExecutedToday. Por verificar: cuántos disparos (8 o 9) y en qué bando iba (varias fuentes dicen villista; otras, del batallón yucateco). Sin mostrar heridas crudas.
 

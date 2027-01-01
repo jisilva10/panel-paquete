@@ -1,8 +1,8 @@
 {
  "tipo": "latinoamérica",
- "epoca": "",
+ "epoca": "siglo XX",
  "region": "latinoamérica",
- "tono": "",
+ "tono": "suspenso",
  "nicho": "mundo",
  "categoria_ec": "no es de Ecuador",
  "gancho": "en medio del lío",
@@ -38,11 +38,12 @@
  "pruebas": [
   "gancho"
  ],
- "novedad": "",
+ "novedad": "una radiografía de papel enterrada bajo la pared y dos países en un solo corte con el mar en medio; las ondas de radio cruzan de Nueva York a Yucatán",
  "edicion": "corte",
  "dia": "2027-01-03",
  "serie": "Latinoamérica increíble",
  "episodio": 3,
  "redes": "instagram,youtube",
- "hora_sugerida": "15:30"
+ "hora_sugerida": "15:30",
+ "portada_ms": 4000
 }

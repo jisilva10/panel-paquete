@@ -6,52 +6,61 @@ Número: 124
 Título: El muerto que apareció en Broadway
 Nombre en el panel: 124. El muerto que apareció en Broadway
 Creado: 2027-01-01
-Hora programada: (AAAA-MM-DD HH:MM, Ecuador · día de la semana)
-Duración (s):
-Tipo: (noticia/tendencia | historia absurda | persona increíble | error de millones | golpe/estafa | política | crimen | inventos y ciencia | latinoamérica)
-Tema en una frase:
-Por qué debería enganchar:
-Fuentes: 1) …  2) …
+Hora programada: 2027-01-03 15:27 (Ecuador · domingo) · solo Instagram y YouTube
+Duración (s): 59.8
+Tipo: latinoamérica (nicho mundo · serie «Latinoamérica increíble», episodio #3)
+Tema en una frase: en 1915, en Halachó (Yucatán), a Wenceslao Moguel lo fusilan con unos ocho tiros y uno más a la cabeza; sobrevive con la boca destrozada, un excompañero lo encuentra años después en un cartel de Broadway, y en 1937 cuenta su historia por la radio.
+Por qué debería enganchar: un muerto que abre el ojo en los primeros 4 segundos, y la ironía: la bala le rompió la boca y se hizo famoso hablando por la radio.
+Fuentes: 1) Infobae México, 3/8/2024 (cronista Gonzalo Navarrete y cable de Notimex)  2) México Desconocido. Apoyo: meridadeyucatan.com, Wikipedia, EcuRed, La República. Ojo: los tiros cambian (7, 8 o 9, con o sin el de gracia): la voz dice «unos ocho… y uno más»; el bando se discute (villista o batallón local contra Alvarado): no se nombra; el encuentro en Broadway no tiene fecha clara (1918 o hacia 1935): «años después, cuentan»; la edad es dudosa: no se dice. Lo del santo no se cuenta.
 
 == TEXTO ==
-Primera palabra:
-Gancho (primera frase, literal):
-Tipo de gancho: (en medio del lío | pregunta | dato imposible | frase del protagonista | otro)
-Estructura: intro (s a s) · desarrollo (s a s) · giro (s) · cierre (s a s)
-Desarrollo (cómo se cuenta): (cronológico | final primero | lista de 3 | misterio al final | cuenta regresiva | dos versiones)
-Giros (cuántos y cuáles):
-Narrador en: (tercera persona | segunda persona «tú» | primera persona)
-Personajes que hablan:
-Cierre (estilo): (dato que remata | ironía | bucle al gancho | frase del protagonista | pregunta | otro)
-Frase de cierre (literal):
-Palabras totales:
-Emociones usadas en la voz:
-Ritmo de la voz: (rapido | medio | dramatico: el tercer dato de voces.py)
-Velocidad de la voz: (1.00 | 1.07 | 1.12 | 1.17: el cuarto dato de voces.py)
+Primera palabra: El (el/la + cosa)
+Gancho (primera frase, literal): «El pelotón baja los fusiles... y uno de los muertos sigue vivo.»
+Tipo de gancho: en medio del lío (PRUEBA)
+Estructura: los soldados bajan los fusiles y Moguel abre el ojo (0-4,4) · jóvenes contra un ejército (4,9-10) · contra la pared (10,1-14,1) · los casquillos contados, 8 y el 9 rojo (14,5-19) · la radiografía (19,1-23,4) · las dos versiones (23,5-27,4) · la casa, los años corren y se apaga la luz (27,8-30) · Broadway (30,4-35,9) · el cartel con su cara (36-39) · Ripley y la marquesina (39,3-43,2) · la foto real y el micrófono (43,3-47,2) · silencio y la radio (47,3-51,4) · 61 años más (51,8-57,5) · llamado (57,6-59,6)
+Desarrollo (cómo se cuenta): misterio que se revela al final (qué fue de él: se revela en la radio y en los 61 años)
+Giros (cuántos y cuáles): 4 · sigue vivo · ninguna bala toca un órgano vital · su cara aparece en Broadway · lo cuenta por la radio con la boca rota
+Narrador en: tercera persona
+Personajes que hablan: solo narrador
+Cierre (estilo): giro final + «Síguenos»
+Frase de cierre (literal): «El pelotón lo dio por muerto... y él vivió sesenta y un años más.» + «Síguenos... y a nadie des por muerto.»
+Palabras totales: 159
+Emociones usadas en la voz: asombro, confidencial, tension, tension, misterio, confidencial, triste, misterio, asombro, burla, tension, conmovido, cierre, burla
+Ritmo de la voz: medio (silencios recortados a 0,17 s; más aire tras «vivo», «juicio», «cargaron», «apaga», «Moguel» y «radio»)
+Velocidad de la voz: 1.00
 
 == EDICIÓN ==
-Mundo (lugar de papel):
-Lugares y cómo se entra a cada uno:
-Personajes dibujados (y a quién se parecen):
-Fotos reales (cuántas, de dónde, en qué segundo):
-Clips reales (cuántos, de dónde, cuánto duran, cómo entran):
-Subtítulos (estilo, tamaño, posición):
-Música (cuál y a qué volumen):
-Efectos de sonido (cuántos y en qué palabras):
-Audio original de los clips:
-Silencios:
-Transiciones y cámara (cómo cambia y cada cuánto):
-El primer segundo (qué se ve y qué se mueve):
-Portada (escena y titular):
-Texto de la publicación:
+Mundo (lugar de papel): un solo corte de Yucatán a Nueva York con el mar en medio: abajo, el cenote, la radiografía de papel enterrada, los peces y el metro
+Lugares y cómo se entra a cada uno: camino con henequén, iglesia de Halachó, pared, radiografía bajo tierra, casa en corte, mar con barco, Broadway, teatro, estudio de radio encima del teatro, mercado de Mérida; viaje de lado, sin cortes
+Personajes dibujados (y a quién se parecen): Moguel joven, vendado, en 1937 (pelo corto, suéter de punto y cicatriz, como en la foto) y viejo con su canasta; 4 jóvenes, el ejército, 4 soldados del pelotón, 2 que lo cargan, el compañero (pañuelo verde, el mismo de 1915), Ripley (corbatín), un fotógrafo
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · Moguel muestra una cicatriz, The Plain Dealer, 19/7/1937, Wikimedia Commons, dominio público (43-46 s), en el visor de la cámara de prensa
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px, y=1600
+Música (cuál y a qué volumen): suspenso, al 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · papel (inicio), metal («ocho»), golpe seco («cabeza»), pop («apaga»), whoosh grave (cruza el mar), sintonía de radio hecha con ffmpeg («radio»)
+Audio original de los clips: no
+Silencios: sí: 0,6 s de silencio total antes de «y él lo contó por la radio»
+Transiciones y cámara (cómo cambia y cada cuánto): 14 paradas (unos 4,2 s), viaje de lado, siempre en movimiento, sin cortes
+El primer segundo (qué se ve y qué se mueve): la cara de un soldado de cerca, bajo la placa de la serie, y los fusiles que bajan
+Portada (escena y titular): la cara del protagonista: Moguel caído con el ojo abierto · placa de la serie #3 · «9 BALAS EN EL CUERPO» / «¿Y ABRE LOS OJOS?»
+Texto de la publicación: cifra · «9 balas no pudieron con él · Latinoamérica increíble #3»
 
-== PALANCAS == (lo escribe solo limpiar.py desde etiquetas.json)
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: gancho
+Historia: Tema: latinoamérica · Época: siglo XX · Dónde pasó: latinoamérica · Tono: suspenso · Nicho: mundo · Categoría de Ecuador: no es de Ecuador
+Texto: ★ Tipo de gancho: en medio del lío · Primera palabra: el/la + cosa · Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: siempre en movimiento · Fotos + clips reales: 0-1 · Cómo entra lo real: visor de cámara · Letreros en pantalla: contador o calendario que corre · El primer segundo: primer plano de la cara · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: tarde (14-17)
 
 == QUÉ SE PROBÓ ==
-Modo del laboratorio: (explorar | ganador | rival | nuevo)
-Lo que se repitió de los ganadores (y de cuál):
-Lo nuevo que se probó en este video: (una línea por prueba: palanca · de qué a qué · por qué)
-Hipótesis (qué espero que pase):
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): algo escondido bajo tierra que se ve en corte y el calendario que corre (088); cifras dibujadas en cada vuelta (009, 071)
+Lo nuevo que se probó en este video: 
+- gancho · de «contradicción» a «en medio del lío» · es de lo menos probado (3 veces) y aquí el lío ya pasó: se abre justo después de los tiros
+- (serie) tercer episodio de «Latinoamérica increíble»
+- (no es prueba) idea nueva: la radiografía de papel enterrada y las ondas de radio que cruzan el mar de vuelta a Yucatán
+Hipótesis (qué espero que pase): mejor retención a los 3-4 s porque el ojo se abre justo ahí; muchos comentarios de México
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: ___  Instagram: ___  YouTube: ___
@@ -59,7 +68,28 @@ Retención IG: ___
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==
-(pegar aquí guion.txt tal cual, con fuentes)
+# 124. El muerto que apareció en Broadway · Halachó, Yucatán, 1915 → Nueva York, 1937 · Serie «Latinoamérica increíble» #3
+# Fuentes: 1) Infobae México, 3/8/2024 (con el cronista de Mérida Gonzalo Navarrete y un cable de Notimex de 2015): batallón de jóvenes sin experiencia contra el ejército de Salvador Alvarado, fusilamientos en Halachó, el tiro de gracia le atravesó las mejillas, ningún órgano vital tocado, hospital O'Horán, la marquesina en Nueva York, hablaba con mucha dificultad, murió unos 60 años después.
+# 2) México Desconocido: nueve disparos y el de gracia, entró por la nuca y le deshizo mentón y lengua; dos versiones de cómo llegó a la iglesia; su historia se fue olvidando; Julio Molina, excompañero, ve su foto en un cartel de Broadway a las puertas del Ripley Auditorium; NBC.
+# Apoyo: meridadeyucatan.com (ocho tiros y el de gracia, media lengua; Julio Molina en Broadway; Ripley lo contrata) · Wikipedia (sin juicio; 8-9 disparos; radio de Ripley, 16/7/1937, citando The Free Lance-Star; muere el 29/7/1976) · EcuRed (contra la pared de la iglesia; 16/7/1937) · La República (12/1/2023).
+# Foto: Wenceslao Moguel muestra una cicatriz, The Plain Dealer, 19/7/1937 (Wikimedia Commons, dominio público).
+# Ojo: los tiros cambian según la fuente (7, 8 o 9): la voz dice «unos ocho». Varias fuentes lo ponen como soldado de Villa; los cronistas de Mérida, en un batallón local de jóvenes contra Alvarado: la voz no nombra bandos. El encuentro en Broadway no tiene fecha clara (1918 o hacia 1935): la voz dice «años después» y «cuentan». Edad dudosa (nació en 1890, 1896 o 1899): no se dice. Nadie real habla. No se cuenta lo del santo (nada religioso) ni se muestran heridas.
+# 1915 → 1976 = 61 años.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El pelotón baja los fusiles... y uno de los muertos sigue *vivo*.
+NARRADOR [confidencial]: Yucatán, mil novecientos quince. Jóvenes sin experiencia salen a frenar a un *ejército*.
+NARRADOR [tension]: Pierden. A Wenceslao Moguel lo ponen contra la *pared*, sin juicio.
+NARRADOR [tension]: Recibe unos ocho tiros... y uno más a la cabeza, para *asegurarse*.
+NARRADOR [misterio]: Esa bala le destroza la *boca*... pero ninguna toca un órgano vital.
+NARRADOR [confidencial]: Unos dicen que se arrastró hasta la iglesia. Otros, que lo *cargaron*.
+NARRADOR [triste]: Se cura... y su historia se *apaga*.
+NARRADOR [misterio]: Años después, cuentan, un compañero de batalla pasea por *Broadway*.
+NARRADOR [asombro]: Y en la puerta de un teatro... ve la cara de *Moguel*.
+NARRADOR [burla]: Ripley, el de Aunque usted no lo crea, lo presenta como El *Fusilado*.
+NARRADOR [tension]: En mil novecientos treinta y siete, lo sientan frente a un *micrófono*.
+NARRADOR [conmovido]: Le habían roto la boca... y él lo contó por la *radio*.
+NARRADOR [cierre]: El pelotón lo dio por muerto... y él vivió sesenta y un años *más*.
+NARRADOR [burla]: Síguenos... y a nadie des por *muerto*.
 
 == CÓMO SE ARMÓ ==
-(paso a paso corto: qué escena tiene cada línea, qué se cambió del motor, qué falló y cómo se arregló)
+1. Historia: la #5 de hoy.md. La foto de 1937 está en Commons desde octubre de 2026. El artículo del historiador en Informe Fracto no se pudo abrir (certificado vencido). 2. Voz: 62,2 s; ajustar.py la dejó en 59,8 sin tocar la velocidad. Revisada con Whisper, no de oído. 3. Mundo nuevo sobre la plantilla «corte». Sin sangre ni heridas: los tiros se cuentan con casquillos en el suelo y las balas se ven en un dibujo anatómico. 4. Corregido mirando cuadros: la cámara se iba antes de «vivo», la radiografía asomaba debajo de los subtítulos antes de tiempo, las cicatrices parecían bigote, el taxi tapaba al compañero, el calendario y la marquesina salían cortados. 5. El silencio estaba mal puesto: W("él") encuentra «El» (se quitan las tildes); se ató a «contó» y se cambió solo el audio del video ya hecho. 1 render (--crf 23, 2 min 30 s).

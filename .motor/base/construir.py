@@ -13,7 +13,7 @@ S = os.path.join(_d, '.motor', 'sonidos') + os.sep; MUS = os.path.join(_d, '.mot
 T = json.load(open(f'tiempos-{MOTOR}.json', encoding='utf8'))
 norm = lambda s: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode())
 PAL = [(norm(w['p']), w['a']) for l in T['lineas'] for w in l['palabras']]
-def W(p, k=1):
+def W(p, k=1):   # ojo: sin tildes, W('él') encuentra también «El» (01/01/2027)
     c = 0
     for n, a in PAL:
         if n == norm(p):
