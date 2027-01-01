@@ -1,0 +1,91 @@
+QUÉ SE HIZO · 127. El pueblo que se quedó sin piso
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 127
+Título: El pueblo que se quedó sin piso
+Nombre en el panel: 127. El pueblo que se quedó sin piso
+Creado: 2027-01-01 (tarea 4, con adelanto: video 3 del 04/01/2027)
+Hora programada: 2027-01-04 19:06 (Ecuador · lunes)
+Duración (s): 59.85
+Tipo: crimen (nicho Ecuador · lugares · LUG-07)
+Tema en una frase: Zaruma, 15-16/12/2021: un hueco de metro y medio se traga una casa en 40 minutos y al día siguiente mide 25 m; debajo del pueblo hay kilómetros de túneles de oro que durante 70 años fueron subiendo hasta la roca blanda, y algunos empezaban dentro de las casas.
+Por qué debería enganchar: una calle que desaparece es un miedo de todos; el corte deja ver lo que nadie veía, y el giro final es que la entrada estaba en las salas de las casas.
+Fuentes: 1) El Comercio, «Zaruma es una ciudad que ha sido perforada durante décadas» y «La minería ilegal hunde a Zaruma» (12/2021)  2) El Mercurio (22/12/2021). Apoyo: Primicias (2021 y 12/2022), Expreso (17/12/2022), CNN en Español (15/12/2021).
+
+== TEXTO ==
+Primera palabra: «El» (el + cosa)
+Gancho (primera frase, literal): «El auto cae... y la calle ya no está.» (9 palabras) + texto arriba «LA CALLE SE HUNDIÓ» (0-3 s)
+Tipo de gancho: desenlace primero
+Estructura: gancho (0-2,6) · todo vuelve atrás y se ve el pueblo sobre la montaña (2,8-8,2) · el vecino y el golpe (8,4-14,5) · el hueco y la casa (14,7-19,7) · 25 metros y 300 personas (19,9-24,2) · giro 1: debajo no había nada (24,4-29,1) · los túneles y el oro (29,3-32,8) · 300 m y van subiendo (33-38,5) · la roca blanda (38,7-43,3) · la escuela, 2016 (43,5-46,5) · giro: túneles dentro de las casas (46,7-52,1) · cierre (52,3-56) · llamado (56,2-59,7)
+Desarrollo (cómo se cuenta): misterio que se revela al final
+Giros (cuántos y cuáles): 3 o más (debajo no había nada · los túneles venían subiendo hacia el pueblo · ya se había hundido una escuela · empezaban dentro de las casas)
+Narrador en: tercera persona
+Personajes que hablan: ninguno
+Cierre (estilo): giro final
+Frase de cierre (literal): «Sacaron el oro de abajo... y con el oro, se fue el piso.» + «Síguenos... y fíjate dónde estacionas.»
+Palabras totales: unas 150
+Emociones usadas en la voz: asombro, confidencial, misterio, tension, alarma, indignado, cierre, burla
+Ritmo de la voz: medio (silencios recortados a 0,27 s con ajustar.py; 0,7 s antes de «no había nada»)
+Velocidad de la voz: 1.00
+
+== EDICIÓN ==
+Mundo (lugar de papel): Zaruma en corte sobre su montaña: la calle con casas de madera de dos pisos y balcón, debajo la roca blanda (ocre) y la dura (marrón), una veta de oro con borde morado que serpentea y seis galerías con escaleras hasta los 300 m.
+Lugares y cómo se entra a cada uno: la calle y el hueco → el pueblo entero → la sala del vecino → el hueco de noche → el visor de la cámara → la calle con los 300 → el vacío (detrás del auto) → la galería del carrito → la red entera → la galería de hace 70 años → sube la escalera → la galería en la roca blanda → la escuela → la sala con alfombra → la montaña entera → el que se estaciona. Siempre viaje de la cámara.
+Personajes dibujados (y a quién se parecen): un vecino canoso con gafas y café (sin nombre), dos mineros de los años 50, un minero de hoy con casco naranja, uno con carrito, 300 vecinos chiquitos (contados), un chofer. Nadie se señala por su nombre.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · el socavón de Zaruma con las obras · Presidencia de la República del Ecuador, dominio público (Wikimedia Commons) · 19,5-22 s, en el visor de una cámara
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo
+Música (cuál y a qué volumen): suspenso, 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · carton-cae (el auto, 0,75 s) · golpe-seco («seco») · carton-cae («casa») · whoosh-cine («Después») · carton-cae («hundido») · pop («dentro»)
+Audio original de los clips: no
+Silencios: la música calla 0,66 s antes de «no había nada»
+Transiciones y cámara (cómo cambia y cada cuánto): viaje sin cortes, una parada por frase; la cámara persigue al auto que cae (dos veces), al carrito de oro y al minero que sube
+El primer segundo (qué se ve y qué se mueve): el auto gris en el borde se inclina, cae al hueco y la cámara baja detrás
+Portada (escena y titular): el vecino con su café, pensando en dinamita (12,9 s) · «OYÓ UN GOLPE SECO» / «¿QUÉ HABÍA ABAJO?»
+Texto de la publicación: «El hueco medía 1,5 metros... y en 40 minutos se tragó una casa»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: ganador · Pruebas: camara
+Historia: Tema: crimen · Época: últimos 10 años · Dónde pasó: latinoamérica · Tono: suspenso · Nicho: ecuador · Categoría de Ecuador: lugares
+Texto: Tipo de gancho: desenlace primero · Primera palabra: el/la + cosa · Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · ★ Cámara: persigue lo que cruza · Fotos + clips reales: 0-1 · Cómo entra lo real: visor de cámara · Letreros en pantalla: contador o calendario que corre · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: Duración: 50-60 s · Pausas de la voz: medio · Velocidad de la voz: 1.00 · Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: noche (18-20)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: ganador
+Lo que se repitió de los ganadores (y de cuál): el pueblo con el peligro escondido debajo (088), la ironía de buscar oro y perder (071), contador que corre.
+Lo nuevo que se probó en este video:
+- camara · de «siempre en movimiento» a «persigue lo que cruza» · la historia baja y sube: el auto, el carrito y el minero llevan a la cámara de un lugar al otro.
+- idea nueva: el auto cae dos veces; la primera es el gancho y la segunda, la respuesta. La veta de oro se vuelve negra cuando la voz dice «con el oro».
+Hipótesis (qué espero que pase): más retención en la mitad (24-38 s), cuando la cámara persigue al auto y al minero, y comentarios de gente de El Oro.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 127. El pueblo que se quedó sin piso · Zaruma (El Oro, Ecuador), 15-16/12/2021 · LUG-07
+# Fuentes: 1) El Comercio, «Zaruma es una ciudad que ha sido perforada durante décadas» (12/2021): empezó con 1,5 m de diámetro en la calle Colón; en 40 minutos se tragó la primera casa; 25 m en las primeras 24 horas; un auto estacionado cayó; 300 evacuados; kilómetros de galerías; las de los años 50 del siglo XX, a 300 m por debajo, y el sistema fue ascendiendo (estudio de la U. Central); la minería ilegal excavó la roca suave bajo el casco central; en 2019, inspecciones hallaron túneles que entraban al subsuelo desde las casas.
+# 2) El Comercio, «La minería ilegal hunde a Zaruma»: el auto gris cayó el 16/12 a las 17:00; la evacuación temprana salvó vidas (Gestión de Riesgos). 3) El Mercurio (22/12/2021): Mauricio Carrión, 78 años, oyó «una detonación seca», pensó que fue dinamita y no se alarmó.
+# Apoyo: Primicias (la escuela La Inmaculada, 2016; cinco socavones en seis años), Expreso (17/12/2022; 19:14), CNN en Español (15/12/2021).
+# Ojo: el tamaño cambia según la hora (25 m a las 24 h; el viceministro habló después de 40): se dice «al día siguiente». Lasso dijo que también hubo concesiones legales con actividades ilegales. No se señala a nadie. En la zona se excava desde la colonia: por eso «hace setenta años iban a trescientos metros», no «los primeros».
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El auto cae... y la calle ya no *está*.
+NARRADOR [confidencial]: Zaruma, Ecuador, dos mil veintiuno. Un pueblo antiguo sobre una *montaña*.
+NARRADOR [misterio]: La noche anterior, un vecino oye un golpe seco. Cree que es *dinamita*... y no se alarma.
+NARRADOR [tension]: En la calle se abre un hueco de metro y medio. En cuarenta minutos... se traga una *casa*.
+NARRADOR [alarma]: Al día siguiente mide veinticinco metros. Trescientas personas salen a *tiempo*.
+NARRADOR [misterio]: Porque debajo de la calle... no había *nada*.
+NARRADOR [confidencial]: Solo túneles. Kilómetros de túneles, detrás del *oro*.
+NARRADOR [misterio]: Hace setenta años iban a trescientos metros de hondo. Después fueron *subiendo*.
+NARRADOR [indignado]: Mineros ilegales cavaron hasta la roca blanda... la que sostiene el *pueblo*.
+NARRADOR [tension]: En dos mil dieciséis ya se había hundido una *escuela*.
+NARRADOR [asombro]: Y cuando revisaron el barrio, había túneles que empezaban... *dentro* de las casas.
+NARRADOR [cierre]: Sacaron el oro de abajo... y con el oro, se fue el *piso*.
+NARRADOR [burla]: Síguenos... y fíjate dónde *estacionas*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: la #3 de hoy.md. El tamaño del hueco cambia según la hora (1,5 m al empezar; 25 m a las 24 horas; un viceministro habló después de 40): se dice «al día siguiente». El auto cayó el 16/12 a las 17:00, ya evacuada la zona. La causa se atribuye a la minería ilegal; el presidente de entonces dijo que también hubo concesiones legales haciendo actividades ilegales: está en las notas del guion, no en la voz. 2. Voz: una toma de Qwen de 61,3 s; recortada a 59,85. Whisper ponía palabras dentro de los silencios: se llevaron al final de cada silencio antes de ajustar. Revisada con Whisper, no de oído (escribió «Creé» por «Cree»: puede ser solo suyo). 3. Lo que se corrigió mirando cuadros: la veta con rayitas parecía una carretera (ahora tiene pepitas), el fondo del hueco tenía un borde raro, las patas del trípode tocaban los subtítulos, el brazo del café salía como triángulo y las caras de los mineros estaban lejos. 4. Dos renders con --crf 21: en el primero la escuela se hundía cuando la cámara ya se iba (sale 0,75 s antes de la frase siguiente); lo que cae en la última palabra de una frase hay que adelantarlo.

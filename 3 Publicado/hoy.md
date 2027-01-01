@@ -12,7 +12,7 @@ Candidatas miradas: la fuga de Punta Carretas, la guerra de la langosta, Matilde
 - Tema: persona increíble. Machala, 1924: va a inscribirse para votar y le dicen que no; la consulta llega al Consejo de Estado, que le da la razón.
 - Fuentes: 1) El Universo «5 mayo 1924» (15/6/2016)  2) Primicias (centenario, 2024) y revista Anales de la UCE. Por verificar: las fechas no coinciden (2 de mayo la inscripción, 10 de mayo o 9 de junio el voto o la respuesta): no decir el día si no cuadra; «primera de Latinoamérica» solo con fuente.
 
-## #3 · VIDEO 3 · ECUADOR (lugares, LUG-07) · franja noche (18-20, cerca de las 19:00) · gancho DESENLACE PRIMERO · Zaruma, la ciudad que se hunde en su propio oro
+## #3 · VIDEO 3 · ECUADOR (lugares, LUG-07) · franja noche (18-20, cerca de las 19:00) · gancho DESENLACE PRIMERO · Zaruma, la ciudad que se hunde en su propio oro · HECHO Y PROGRAMADO (127, 04/01 a las 19:06)
 - Tema: crimen. 15/12/2021: un hueco se traga casas del centro; debajo, galerías de minería ilegal. Corte vertical perfecto.
 - Fuentes: 1) El Comercio / Vistazo (Gestión de Riesgos, 15/12/2021)  2) CNN en Español (15/12/2021) y Bloomberg Línea (23/7/2022). Ojo: el número de casas y el tamaño del hueco cambian según el día; no señalar a nadie con nombre.
 

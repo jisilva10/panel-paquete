@@ -1,0 +1,19 @@
+# 127. El pueblo que se quedó sin piso · Zaruma (El Oro, Ecuador), 15-16/12/2021 · LUG-07
+# Fuentes: 1) El Comercio, «Zaruma es una ciudad que ha sido perforada durante décadas» (12/2021): empezó con 1,5 m de diámetro en la calle Colón; en 40 minutos se tragó la primera casa; 25 m en las primeras 24 horas; un auto estacionado cayó; 300 evacuados; kilómetros de galerías; las de los años 50 del siglo XX, a 300 m por debajo, y el sistema fue ascendiendo (estudio de la U. Central); la minería ilegal excavó la roca suave bajo el casco central; en 2019, inspecciones hallaron túneles que entraban al subsuelo desde las casas.
+# 2) El Comercio, «La minería ilegal hunde a Zaruma»: el auto gris cayó el 16/12 a las 17:00; la evacuación temprana salvó vidas (Gestión de Riesgos). 3) El Mercurio (22/12/2021): Mauricio Carrión, 78 años, oyó «una detonación seca», pensó que fue dinamita y no se alarmó.
+# Apoyo: Primicias (la escuela La Inmaculada, 2016; cinco socavones en seis años), Expreso (17/12/2022; 19:14), CNN en Español (15/12/2021).
+# Ojo: el tamaño cambia según la hora (25 m a las 24 h; el viceministro habló después de 40): se dice «al día siguiente». Lasso dijo que también hubo concesiones legales con actividades ilegales. No se señala a nadie. En la zona se excava desde la colonia: por eso «hace setenta años iban a trescientos metros», no «los primeros».
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El auto cae... y la calle ya no *está*.
+NARRADOR [confidencial]: Zaruma, Ecuador, dos mil veintiuno. Un pueblo antiguo sobre una *montaña*.
+NARRADOR [misterio]: La noche anterior, un vecino oye un golpe seco. Cree que es *dinamita*... y no se alarma.
+NARRADOR [tension]: En la calle se abre un hueco de metro y medio. En cuarenta minutos... se traga una *casa*.
+NARRADOR [alarma]: Al día siguiente mide veinticinco metros. Trescientas personas salen a *tiempo*.
+NARRADOR [misterio]: Porque debajo de la calle... no había *nada*.
+NARRADOR [confidencial]: Solo túneles. Kilómetros de túneles, detrás del *oro*.
+NARRADOR [misterio]: Hace setenta años iban a trescientos metros de hondo. Después fueron *subiendo*.
+NARRADOR [indignado]: Mineros ilegales cavaron hasta la roca blanda... la que sostiene el *pueblo*.
+NARRADOR [tension]: En dos mil dieciséis ya se había hundido una *escuela*.
+NARRADOR [asombro]: Y cuando revisaron el barrio, había túneles que empezaban... *dentro* de las casas.
+NARRADOR [cierre]: Sacaron el oro de abajo... y con el oro, se fue el *piso*.
+NARRADOR [burla]: Síguenos... y fíjate dónde *estacionas*.
