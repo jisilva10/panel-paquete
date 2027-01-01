@@ -65,7 +65,7 @@ Hipótesis (qué espero que pase): la lista de 3 sube la retención del último 
 
 == RESULTADO (se llena después; lo actualiza la rutina) ==
 48 h · TikTok: 124  Instagram: 163  YouTube: 890
-Retención IG: 16 %  · puntaje 0.067 (puesto 92 de 94)
+Retención IG: 16 %  · puntaje 0.064 (puesto 97 de 99)
 Lectura: (¿ganó, perdió? ¿por qué creo?)
 
 == GUION COMPLETO ==

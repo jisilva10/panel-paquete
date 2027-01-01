@@ -1,0 +1,22 @@
+# 124. El muerto que apareció en Broadway · Halachó, Yucatán, 1915 → Nueva York, 1937 · Serie «Latinoamérica increíble» #3
+# Fuentes: 1) Infobae México, 3/8/2024 (con el cronista de Mérida Gonzalo Navarrete y un cable de Notimex de 2015): batallón de jóvenes sin experiencia contra el ejército de Salvador Alvarado, fusilamientos en Halachó, el tiro de gracia le atravesó las mejillas, ningún órgano vital tocado, hospital O'Horán, la marquesina en Nueva York, hablaba con mucha dificultad, murió unos 60 años después.
+# 2) México Desconocido: nueve disparos y el de gracia, entró por la nuca y le deshizo mentón y lengua; dos versiones de cómo llegó a la iglesia; su historia se fue olvidando; Julio Molina, excompañero, ve su foto en un cartel de Broadway a las puertas del Ripley Auditorium; NBC.
+# Apoyo: meridadeyucatan.com (ocho tiros y el de gracia, media lengua; Julio Molina en Broadway; Ripley lo contrata) · Wikipedia (sin juicio; 8-9 disparos; radio de Ripley, 16/7/1937, citando The Free Lance-Star; muere el 29/7/1976) · EcuRed (contra la pared de la iglesia; 16/7/1937) · La República (12/1/2023).
+# Foto: Wenceslao Moguel muestra una cicatriz, The Plain Dealer, 19/7/1937 (Wikimedia Commons, dominio público).
+# Ojo: los tiros cambian según la fuente (7, 8 o 9): la voz dice «unos ocho». Varias fuentes lo ponen como soldado de Villa; los cronistas de Mérida, en un batallón local de jóvenes contra Alvarado: la voz no nombra bandos. El encuentro en Broadway no tiene fecha clara (1918 o hacia 1935): la voz dice «años después» y «cuentan». Edad dudosa (nació en 1890, 1896 o 1899): no se dice. Nadie real habla. No se cuenta lo del santo (nada religioso) ni se muestran heridas.
+# 1915 → 1976 = 61 años.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [asombro]: El pelotón baja los fusiles... y uno de los muertos sigue *vivo*.
+NARRADOR [confidencial]: Yucatán, mil novecientos quince. Jóvenes sin experiencia salen a frenar a un *ejército*.
+NARRADOR [tension]: Pierden. A Wenceslao Moguel lo ponen contra la *pared*, sin juicio.
+NARRADOR [tension]: Recibe unos ocho tiros... y uno más a la cabeza, para *asegurarse*.
+NARRADOR [misterio]: Esa bala le destroza la *boca*... pero ninguna toca un órgano vital.
+NARRADOR [confidencial]: Unos dicen que se arrastró hasta la iglesia. Otros, que lo *cargaron*.
+NARRADOR [triste]: Se cura... y su historia se *apaga*.
+NARRADOR [misterio]: Años después, cuentan, un compañero de batalla pasea por *Broadway*.
+NARRADOR [asombro]: Y en la puerta de un teatro... ve la cara de *Moguel*.
+NARRADOR [burla]: Ripley, el de Aunque usted no lo crea, lo presenta como El *Fusilado*.
+NARRADOR [tension]: En mil novecientos treinta y siete, lo sientan frente a un *micrófono*.
+NARRADOR [conmovido]: Le habían roto la boca... y él lo contó por la *radio*.
+NARRADOR [cierre]: El pelotón lo dio por muerto... y él vivió sesenta y un años *más*.
+NARRADOR [burla]: Síguenos... y a nadie des por *muerto*.

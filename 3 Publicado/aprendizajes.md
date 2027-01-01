@@ -2,6 +2,12 @@
 
 Lo más nuevo arriba. 3-5 líneas por día: qué parece funcionar (texto y edición) y qué no, y por qué.
 
+## 2027-01-01 (día 40 · tarea 1, que hizo el video 5 del 03/01/2027)
+- Ya hay 99 videos con 48 h (5 más, los del 30/12). Arriba siguen 009 (0,96), 088 (0,95) y 071 (0,93); abajo 054 y 072. Ninguna palanca pasa a «va ganando».
+- Golpe/estafa sigue primero (0,65 con 15) y política segunda (0,62 con 10); historia absurda sigue última (0,24 con 9). Bajaron un poco velocidad 1.00 (0,57 con 25) y ventana (0,57 con 15): con más datos todo se acerca al medio.
+- Primeros números de la prueba de Ecuador (2 contra 3, todavía sin conclusión): Ecuador 877 de mediana en Instagram contra 437, pero 35,5 % visto contra 42,4 %.
+- Gancho «en medio del lío» tenía solo 2 con 48 h (0,22): hoy se prueba otra vez, con una historia donde el lío ya pasó y queda la sorpresa.
+
 ## 2026-12-31 (día 39 · tarea 1, que hizo el video 5 del 02/01/2027)
 - Ya hay 94 videos con 48 h (5 más: vuelve a haber números tras el cambio de almacén). Arriba 009 (0,96), 088 (0,95) y 071 (0,93); abajo 054 y 072. Ninguna palanca pasa a «va ganando».
 - Golpe/estafa sigue primero (0,66 con 14) y política segunda (0,61 con 10); historia absurda sigue última (0,24 con 9).
