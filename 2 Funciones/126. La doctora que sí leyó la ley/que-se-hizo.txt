@@ -1,0 +1,88 @@
+QUÉ SE HIZO · 126. La doctora que sí leyó la ley
+(Todo lo necesario para entender y replicar este video SIN verlo. El video.mp4 queda en esta carpeta solo en la PC; a GitHub va solo el texto.)
+
+== FICHA ==
+Número: 126
+Título: La doctora que sí leyó la ley
+Nombre en el panel: 126. La doctora que sí leyó la ley
+Creado: 2027-01-01 (tarea 3, con adelanto: video 2 del 04/01/2027)
+Hora programada: 2027-01-04 11:54 (Ecuador · lunes)
+Duración (s): 30.0
+Tipo: persona increíble (nicho Ecuador · personas · PER-02)
+Tema en una frase: Machala, 1924: la junta electoral le dice a la doctora Matilde Hidalgo que votar es solo para hombres; ella lee la Constitución, que solo pedía 21 años y saber leer y escribir; vota, y el Consejo de Estado le da la razón por unanimidad sin cambiar la ley.
+Por qué debería enganchar: a todos nos han negado un trámite sin explicar por qué; el giro es que la prohibición no estaba escrita en ninguna parte.
+Fuentes: 1) Primicias (Enrique Ayala Mora, 18/6/2022; EFE/Primicias, 10/5/2024)  2) Mariana Yépez Andrade, Anales de la Universidad Central del Ecuador 382 (2026). Apoyo: otro artículo del mismo número, El Universo (15/6/2016), Billiken.
+
+== TEXTO ==
+Primera palabra: «El» (el + cosa)
+Gancho (primera frase, literal): «El trámite que te niegan... sin decirte por qué.» (9 palabras, sin texto arriba)
+Tipo de gancho: frase identificable
+Estructura: gancho (0-3,4) · quién es y qué quiere (3,4-7,1) · el no (7,2-9,7) · lee la ley (9,8-14) · giro: no dice nada de ser hombre (14-16,4) · vota (16,5-20,4) · el Consejo (20,4-23,6) · cierre (23,6-27,4) · llamado (27,5-30)
+Desarrollo (cómo se cuenta): misterio que se revela al final
+Giros (cuántos y cuáles): 3 (la ley no habla de ser hombre · vota y es la primera en una elección nacional de Latinoamérica · le dan la razón sin cambiar una letra)
+Narrador en: tercera persona
+Personajes que hablan: ninguno; Matilde solo mueve la boca mientras lee la Constitución (leyó el artículo en voz alta ante la mesa, según Anales)
+Cierre (estilo): giro final
+Frase de cierre (literal): «No cambiaron ni una letra. Solo había que leerla.» + «Síguenos... y lee la letra chica.»
+Palabras totales: 79
+Emociones usadas en la voz: burla, confidencial, tension, asombro, misterio, admiracion, solemne, cierre
+Ritmo de la voz: medio (silencios recortados a 0,11 s con ajustar.py)
+Velocidad de la voz: 1.07 (el plan decía 1.00; con 1.00 no cabía en 30 s)
+
+== EDICIÓN ==
+Mundo (lugar de papel): un corte de arriba abajo. Arriba a la derecha, Quito sobre la montaña con el Consejo de Estado abierto; abajo, la calle de Machala y la casa electoral cortada en dos salas; y el suelo de todos es un libro gigante: la Constitución abierta, con el artículo en grande y renglones en blanco debajo.
+Lugares y cómo se entra a cada uno: la mesa → la calle y la cámara del fotógrafo → la mesa → baja al artículo escrito bajo el suelo → la parte en blanco → sube a la sala de la urna → sube a Quito → se aleja y se ve todo el mundo sobre el libro → la esquina de la página con la letra chica. Siempre viaje de la cámara.
+Personajes dibujados (y a quién se parecen): Matilde Hidalgo (melena corta con raya, collar de cuentas, como en su foto; vestido verde azulado), tres hombres de la mesa, un testigo con la boca abierta, cinco consejeros. Los hombres son inventados, sin nombre.
+Fotos reales (cuántas, de dónde, en qué segundo): 1 · retrato de Matilde Hidalgo (Colegio Matilde Hidalgo de Procel, Machala; Wikimedia Commons, marcada de dominio público) · 3-7 s, en el visor de una cámara de trípode
+Clips reales (cuántos, de dónde, cuánto duran, cómo entran): 0
+Subtítulos (estilo, tamaño, posición): Lilita 84 px abajo
+Música (cuál y a qué volumen): suspenso, 20 %
+Efectos de sonido (cuántos y en qué palabras): 6 · golpe-seco (el sello, 0,2 s) · papel-swish («niegan») · papel-despliega («veintiún») · pop («no dice») · carton-pone («Vota») · whoosh-cine (se aleja, «No cambiaron»)
+Audio original de los clips: no
+Silencios: la música calla en «De ser hombre... [0,45 s] no dice nada»
+Transiciones y cámara (cómo cambia y cada cuánto): viaje sin cortes, una parada por frase (cada 3-4 s), siempre en movimiento
+El primer segundo (qué se ve y qué se mueve): un funcionario de bigote baja el sello sobre una hoja, deja una X roja y la empuja fuera de la mesa
+Portada (escena y titular): Matilde leyendo el libro frente al funcionario · «LE DIJERON QUE NO» / «¿DÓNDE LO DICE?»
+Texto de la publicación: «En 1924 la ley pedía 2 cosas para votar... y ninguna era ser hombre»
+
+== PALANCAS == (copiado de etiquetas.json; ★ = se probó a propósito en este video)
+Modo: rival · Pruebas: duracion, texto_pantalla
+Historia: Tema: persona increíble · Época: siglo XX · Dónde pasó: latinoamérica · Tono: indignante · Nicho: ecuador · Categoría de Ecuador: personas
+Texto: Tipo de gancho: frase identificable · Primera palabra: el/la + cosa · Cómo se desarrolla: misterio que se revela al final · Giros: 3 o más · Narrador: tercera persona · Quién habla: solo narrador · Frase final: giro final · Llamado al público: pide seguir
+Edición y sonido: Transición: viaje de lado · Cada cuánto cambia la imagen: tranquilo (4-5 s) · Cámara: siempre en movimiento · Fotos + clips reales: 0-1 · Cómo entra lo real: visor de cámara · ★ Letreros en pantalla: pocos · El primer segundo: ya en movimiento · Subtítulos: Lilita 84 px abajo · Música: suspenso · Volumen de música: baja (≈20 %) · Efectos de sonido: pocos (≤6) · Audio original del clip: no · Silencio antes del giro: sí (todo calla 0,5 s)
+Voz, duración, portada: ★ Duración: 20-30 s · Pausas de la voz: medio · Velocidad de la voz: 1.07 · Escena de portada: la cara del protagonista · Titular de portada: afirmación + pregunta · Texto de la publicación: cifra
+Publicación: Hora de subida: mediodía (11-13)
+
+== QUÉ SE PROBÓ ==
+Modo del laboratorio: rival
+Lo que se repitió de los ganadores (y de cuál): la frase corta con cifra y el objeto que cuenta la historia (009); una explicación simple que deja en ridículo a la autoridad (088).
+Lo nuevo que se probó en este video:
+- duracion · de 50-60 s a 20-30 s (quedó en 30,0) · es la rival más cercana; la historia cabe en una sola idea y se puede terminar de ver.
+- texto_pantalla · de contador que corre a pocos · solo el cartel «MACHALA 1924», «CONSEJO DE ESTADO» y el artículo de la ley, que es parte de la historia.
+- idea nueva: la ley es el suelo del mundo; al buscar «hombre» con la lupa solo aparece el ojo del que busca.
+Hipótesis (qué espero que pase): más % visto que los de 60 s por ser la mitad de largo, y compartidos por la frase final.
+
+== RESULTADO (se llena después; lo actualiza la rutina) ==
+48 h · TikTok: ___  Instagram: ___  YouTube: ___
+Retención IG: ___
+Lectura: (¿ganó, perdió? ¿por qué creo?)
+
+== GUION COMPLETO ==
+# 126. La doctora que sí leyó la ley · Matilde Hidalgo (Machala, Ecuador), 1924 · PER-02
+# Fuentes: 1) Primicias: Enrique Ayala Mora (18/6/2022) y EFE/Primicias (10/5/2024): se acercó a la junta de Machala, hubo reparos, insistió; la Constitución pedía «21 años de edad y saber leer y escribir»; votó; el Consejo de Estado resolvió por unanimidad el 9/6/1924.
+# 2) Mariana Yépez Andrade, Anales de la Universidad Central del Ecuador 382 (2026), que cita a Jenny Estrada (1981): la junta decía que el voto era solo para hombres; quedó empadronada con reserva de consulta; votó el 10/5/1924; el Consejo, por unanimidad, el 9/6.
+# Apoyo: otro texto del mismo número de Anales (leyó el artículo en voz alta ante la mesa); El Universo (15/6/2016); Billiken («primera en una elección nacional en Latinoamérica»: antes hubo votos sueltos municipales, como Julieta Lanteri en Buenos Aires, 1911).
+# Ojo: el día de la inscripción varía (2 o 10 de mayo) y no se dice. En 1929 la Constitución sí lo escribió expresamente: «no cambiaron ni una letra» es sobre el fallo de 1924.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: El trámite que te niegan... sin decirte *por qué*.
+NARRADOR [confidencial]: Ecuador, hace un siglo. La doctora Matilde Hidalgo quiere *votar*.
+NARRADOR [tension]: La mesa dice que es solo para *hombres*.
+NARRADOR [asombro]: Ella lee la Constitución. Pide veintiún años... y saber leer y *escribir*.
+NARRADOR [misterio]: De ser hombre... no dice *nada*.
+NARRADOR [admiracion]: Vota. La primera en una elección nacional de *Latinoamérica*.
+NARRADOR [solemne]: El Consejo de Estado le da la razón... por *unanimidad*.
+NARRADOR [cierre]: No cambiaron ni una letra. Solo había que *leerla*.
+NARRADOR [burla]: Síguenos... y lee la letra *chica*.
+
+== CÓMO SE ARMÓ ==
+1. Historia: la #2 de hoy.md. El día de la inscripción varía según la fuente (2 o 10 de mayo): no se dice. «Primera de Latinoamérica» se dice con «en una elección nacional» porque hubo votos sueltos municipales antes (Lanteri, Buenos Aires, 1911). Votó en mayo y el Consejo resolvió el 9 de junio; en 1929 la Constitución lo escribió de forma expresa. 2. Voz: tres tomas de Qwen; la primera duró 39 s y la segunda 35: se acortó el guion (fuera «mil novecientos veinticuatro»: el año está en el cartel) y se subió a 1.07. Para 30 s hacen falta unas 75 palabras. Revisada con Whisper, no de oído. 3. Lo que se corrigió mirando cuadros: el sello caía fuera de la mesa, las manos levantadas tapaban caras, el que busca colgaba de cuerdas que tachaban el texto (ahora es un títere en un palo largo) y el ojo en la lupa se veía muy poco. 4. Del motor solo cambió: títere con un brazo que gira en el hombro (conBrazo). 5. Dos renders con --crf 21.

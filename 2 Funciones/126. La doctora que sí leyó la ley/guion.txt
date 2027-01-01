@@ -1,0 +1,15 @@
+# 126. La doctora que sí leyó la ley · Matilde Hidalgo (Machala, Ecuador), 1924 · PER-02
+# Fuentes: 1) Primicias: Enrique Ayala Mora (18/6/2022) y EFE/Primicias (10/5/2024): se acercó a la junta de Machala, hubo reparos, insistió; la Constitución pedía «21 años de edad y saber leer y escribir»; votó; el Consejo de Estado resolvió por unanimidad el 9/6/1924.
+# 2) Mariana Yépez Andrade, Anales de la Universidad Central del Ecuador 382 (2026), que cita a Jenny Estrada (1981): la junta decía que el voto era solo para hombres; quedó empadronada con reserva de consulta; votó el 10/5/1924; el Consejo, por unanimidad, el 9/6.
+# Apoyo: otro texto del mismo número de Anales (leyó el artículo en voz alta ante la mesa); El Universo (15/6/2016); Billiken («primera en una elección nacional en Latinoamérica»: antes hubo votos sueltos municipales, como Julieta Lanteri en Buenos Aires, 1911).
+# Ojo: el día de la inscripción varía (2 o 10 de mayo) y no se dice. En 1929 la Constitución sí lo escribió expresamente: «no cambiaron ni una letra» es sobre el fallo de 1924.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: El trámite que te niegan... sin decirte *por qué*.
+NARRADOR [confidencial]: Ecuador, hace un siglo. La doctora Matilde Hidalgo quiere *votar*.
+NARRADOR [tension]: La mesa dice que es solo para *hombres*.
+NARRADOR [asombro]: Ella lee la Constitución. Pide veintiún años... y saber leer y *escribir*.
+NARRADOR [misterio]: De ser hombre... no dice *nada*.
+NARRADOR [admiracion]: Vota. La primera en una elección nacional de *Latinoamérica*.
+NARRADOR [solemne]: El Consejo de Estado le da la razón... por *unanimidad*.
+NARRADOR [cierre]: No cambiaron ni una letra. Solo había que *leerla*.
+NARRADOR [burla]: Síguenos... y lee la letra *chica*.

@@ -8,7 +8,7 @@ Candidatas miradas: la fuga de Punta Carretas, la guerra de la langosta, Matilde
 - Tema: latinoamérica. Montevideo, 6/9/1971: 111 presos (106 tupamaros y 5 comunes) se van por un túnel de 40 m que cruza la calle; por el camino se topan con el túnel de otra fuga, la de los anarquistas de 1931. El vecino llama a la policía y no le creen: en la cárcel dicen que todo está tranquilo. Uno de los fugados, José Mujica, termina de presidente. La cárcel es hoy un centro comercial.
 - Fuentes: 1) BBC Mundo, relato de Mujica (en El Observador, 13/5/2025)  2) Infobae/EFE (6/9/2021) y El País de Montevideo (14/4/1972). Apoyo: Antonio Bandera Lima, «El abuso» (participante), Wikipedia. Hechos, sin opinión.
 
-## #2 · VIDEO 2 · ECUADOR (personas, PER-02) · franja mediodía (11-13, cerca de las 12:00) · gancho FRASE IDENTIFICABLE · Matilde Hidalgo, la mujer que preguntó dónde decía que no podía votar
+## #2 · VIDEO 2 · ECUADOR (personas, PER-02) · franja mediodía (11-13, cerca de las 12:00) · gancho FRASE IDENTIFICABLE · Matilde Hidalgo, la mujer que preguntó dónde decía que no podía votar · HECHO Y PROGRAMADO (126, 04/01 a las 11:54)
 - Tema: persona increíble. Machala, 1924: va a inscribirse para votar y le dicen que no; la consulta llega al Consejo de Estado, que le da la razón.
 - Fuentes: 1) El Universo «5 mayo 1924» (15/6/2016)  2) Primicias (centenario, 2024) y revista Anales de la UCE. Por verificar: las fechas no coinciden (2 de mayo la inscripción, 10 de mayo o 9 de junio el voto o la respuesta): no decir el día si no cuadra; «primera de Latinoamérica» solo con fuente.
 
