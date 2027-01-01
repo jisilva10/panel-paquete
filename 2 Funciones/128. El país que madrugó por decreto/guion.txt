@@ -1,0 +1,20 @@
+# 128. El país que madrugó por decreto · la «hora de Sixto», Ecuador, 28/11/1992 - 5/2/1993 · JER-09
+# Fuentes: 1) El Comercio, «La 'hora de Sixto' fue en 1993» y «Modificación del huso horario» (15/4/2016): decreto 285, una hora adelante para aprovechar la luz solar, del 28/11/1992 al 5/2/1993; clases a las 06:00; apagones de más de 4 horas.
+# 2) Infobae (23/4/2023): el caudal de Paute baja de 108 a 50 m3/s; el presidente dice en enero de 1993 (libro «A mi manera») que la sequía se enfrentó «sin racionamiento»; las lluvias vuelven a fines de enero.
+# Apoyo: Primicias (27/10/2023: una madre: «no sirvió de nada, seguían los apagones»); Expreso (historiadora Ivonne Velasco: la gente decía que los gallos se estaban volviendo locos); El Universo (diez semanas).
+# El archivo: base de datos tz (IANA), lista de correo del 15/12/2016 (Alois Treindl: una persona nacida en Ecuador esos días le escribió), y NEWS de la versión 2017a. Antes solo decía que hubo un experimento en 1992, «sin datos».
+# Ojo: Infobae dice que terminó el 30 de enero; El Comercio, El Universo, Primicias y tz, el 5 de febrero. Política: las dos versiones, sin opinión. Nadie real habla.
+# Una frase = una parada de la cámara. Formato: QUIEN [emoción]: texto  ·  ... = pausa larga  ·  *palabra* = con fuerza
+NARRADOR [burla]: La alarma que suena... cuando todavía es de *noche*.
+NARRADOR [confidencial]: Ecuador, mil novecientos noventa y dos. No llueve, y el río que da la luz baja a la mitad.
+NARRADOR [solemne]: El presidente, Sixto Durán Ballén, firma un decreto... y adelanta todos los relojes una *hora*.
+NARRADOR [tension]: Faltan sesenta y nueve días para devolverla.
+NARRADOR [tierno]: Las clases empiezan a las seis. Los niños llegan antes que el *sol*.
+NARRADOR [burla]: Faltan cincuenta. En la calle bromean... que los gallos se volvieron *locos*.
+NARRADOR [confidencial]: Faltan treinta. El gobierno dice que así evitó los cortes de luz. Hay madres que recuerdan... apagones igual.
+NARRADOR [asombro]: Faltan pocos... y por fin *llueve*.
+NARRADOR [solemne]: Cero. El país devuelve la hora.
+NARRADOR [misterio]: Pero el archivo que da la hora a las computadoras del mundo... no la tenía *anotada*.
+NARRADOR [confidencial]: Lo avisó alguien que había nacido en esos días.
+NARRADOR [cierre]: La hora de Sixto duró diez semanas... y el mundo tardó veinticuatro *años* en anotarla.
+NARRADOR [burla]: Síguenos... y duerme cinco minutitos más.

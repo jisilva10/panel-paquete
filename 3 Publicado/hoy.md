@@ -16,7 +16,7 @@ Candidatas miradas: la fuga de Punta Carretas, la guerra de la langosta, Matilde
 - Tema: crimen. 15/12/2021: un hueco se traga casas del centro; debajo, galerías de minería ilegal. Corte vertical perfecto.
 - Fuentes: 1) El Comercio / Vistazo (Gestión de Riesgos, 15/12/2021)  2) CNN en Español (15/12/2021) y Bloomberg Línea (23/7/2022). Ojo: el número de casas y el tamaño del hueco cambian según el día; no señalar a nadie con nombre.
 
-## #4 · VIDEO 4 · ECUADOR (jerga y curiosidades, JER-09) · franja noche tarde (21-23, cerca de las 21:45) · gancho FRASE IDENTIFICABLE · solo IG y YT · La hora de Sixto: el país que adelantó el reloj
+## #4 · VIDEO 4 · ECUADOR (jerga y curiosidades, JER-09) · franja noche tarde (21-23, cerca de las 21:45) · gancho FRASE IDENTIFICABLE · solo IG y YT · La hora de Sixto: el país que adelantó el reloj · HECHO Y PROGRAMADO (128, 04/01 a las 21:41)
 - Tema: política. Del 28/11/1992 al 5/2/1993, por la sequía y los apagones, el gobierno de Sixto Durán Ballén adelanta el reloj una hora; clases a oscuras. Sin bando.
 - Fuentes: 1) El Comercio «La hora de Sixto fue en 1993»  2) Primicias («Hora sixtina») y Extra.
 
